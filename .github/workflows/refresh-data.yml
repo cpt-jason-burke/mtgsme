@@ -1,7 +1,7 @@
 name: Refresh card data
 
-# Every 6 hours: fetch news headlines, and rebuild the card data only if the mtg.wtf source changed.
-# Once a day: refresh the known combos from Commander Spellbook, the headliner cards and their prices, the most valuable cards per set, and sealed product prices.
+# Every 6 hours: fetch news headlines, read the newest Secret Lair cards, and rebuild the card data only if the mtg.wtf source changed.
+# Once a day: refresh the known combos from Commander Spellbook, the whole Secret Lair set (drop dates), the headliner cards and their prices, the most valuable cards per set, and sealed product prices.
 # Publishes only when something the app shows actually changed.
 on:
   schedule:
@@ -70,6 +70,15 @@ jobs:
 
       - name: Fetch news headlines
         run: python3 tools/fetch_news.py || echo "News fetch failed; keeping the previous headlines."
+
+      - name: Refresh Secret Lair cards and drop dates
+        run: |
+          # every run reads the newest cards (one request); the first run after midnight UTC also rereads the whole set to recheck drop dates
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ] && [ "$(date -u +%H)" -ge 6 ]; then
+            python3 tools/build_secretlair.py || echo "Secret Lair refresh failed; keeping the previous data."
+          else
+            python3 tools/build_secretlair.py --full || echo "Secret Lair refresh failed; keeping the previous data."
+          fi
 
       - name: Refresh headliner cards and prices
         run: |

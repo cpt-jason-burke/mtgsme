@@ -184,7 +184,7 @@
     state.theme = n.theme || ""; $("#themesel").value = state.theme;
     renderResults();
     for (const sv of n.sheets || []) {
-      if (["set", "deck", "sld"].includes(sv.type)) await ensureSets();
+      if (["set", "deck", "sld", "slhub"].includes(sv.type)) await ensureSets();
       if (["headliners", "headliner"].includes(sv.type)) await ensureHL();
       if (sv.type === "sealed") await ensureSealed().catch(() => {});
       const v = sv.type === "card" ? (card(sv.n) ? { type: "card", card: card(sv.n) } : null) : sv;
@@ -210,6 +210,7 @@
     keywords: [() => "Keywords & themes", keywordsView],
     set: [(v) => (SETS.data.byCode.get(v.code) || {}).n || "Set", setView],
     sld: [(v) => "Secret Lair · " + v.year, sldView],   // v.year holds a release date (or a year, from older saved pages)
+    slhub: [() => "Secret Lair", slhubView],
     deck: [(v) => SETS.data.precons[v.i].n, deckView],
     rule: [(v) => (v.rule.startsWith("gloss:") ? "Glossary" : "Rule " + v.rule), (v) => ruleView(v.rule)],
     headliners: [() => "Headliners", hlView],
@@ -299,6 +300,8 @@
       if (act === "copydeck") return copyPrecon(v.i);
       if (act === "t25all") { v.t25all = true; return renderTop25(v); }
       if (act === "slall") { v.slall = true; return v.type === "sealed" ? drawSheet() : renderSealed(v); }
+      if (act === "sxnews") { v.newsAll = true; return drawSheet(); }
+      if (act === "sxcmd") return openSheet(Object.assign(newTimeline(), { sl: "only" }));
       if (act === "usep") return usePrinting(v, a.dataset.p, a.dataset.f);
       if (act === "ringall") { v.ringAll = true; return renderRing(v, printCache.get(v.card.n) || []); }
       if (act === "upmode") { UPS.mode = a.dataset.v; store.set("upgrade", UPS); return drawSheet(); }
@@ -309,6 +312,7 @@
       if (act === "upapply") return applyUpgrade(v);
     }
     const dk = t.closest("[data-deck]"); if (dk) return openSheet({ type: "deck", i: +dk.dataset.deck });
+    const sy = t.closest("[data-sld]"); if (sy) return openSheet({ type: "sld", year: sy.dataset.sld });
     const hc = t.closest("[data-hlcard]"); if (hc) return openSheet({ type: "headliner", key: hc.dataset.hlcard });
     const r = t.closest("[data-rule]"); if (r) return openSheet({ type: "rule", rule: r.dataset.rule });
     const cd = t.closest("[data-card]"); if (cd && card(cd.dataset.card)) return openSheet({ type: "card", card: card(cd.dataset.card) });
@@ -575,6 +579,8 @@
     $("#results").addEventListener("click", (e) => {
       if (e.target.closest("[data-more]")) { state.shown += 50; return renderResults(); }
       if (e.target.closest("[data-hl]")) { openTrek(); return; }
+      if (e.target.closest("[data-sxhub]")) return openSXHub();
+      const sx = e.target.closest("[data-sxdate]"); if (sx) return sx.dataset.sxlisted === "1" ? ensureSets().then(() => openSheet({ type: "sld", year: sx.dataset.sxdate })) : openSXHub();
       const hs = e.target.closest("[data-hset]"); if (hs) { ensureSets().then(() => openSheet({ type: "set", code: hs.dataset.hset })); return; }
       const sp = e.target.closest("[data-spoil]"); if (sp) { const c = card(sp.dataset.spoil); if (c) openSheet({ type: "card", card: c }); else if (sp.dataset.url) lightbox(sp.dataset.url, sp.dataset.url, sp.dataset.spoil, sp.dataset.sset); return; }
       const nt = e.target.closest("[data-ntab]"); if (nt) { HOME.tab = nt.dataset.ntab; return renderHome(); }
@@ -683,6 +689,7 @@
     const get = (f) => fetch("data/" + f + DATA_V).then((x) => (x.ok ? x.json() : null)).catch(() => null);
     [HOME.sets, HOME.events, HOME.news, HOME.announced] = await Promise.all([get("sets.json"), get("events.json"), get("news.json"), get("announced.json")]);
     if (HOME.shown) renderHome();
+    const top = stack[stack.length - 1]; if (top && top.type === "slhub") drawSheet();   // a restored Secret Lair page was waiting for the news
     loadSpoilers();
     ensureHL().then(() => { if (HOME.shown && HL.data) renderHome(); });
   }
@@ -740,6 +747,7 @@
       }).join("") + "</div>" + (groups.length > 1 ? '<div class="dots cddots">' + groups.map((_, i) => "<i" + (i ? "" : ' class="on"') + "></i>").join("") + "</div>" : "");
     }
     h += hlBanner();
+    h += sxHome();
     // newly revealed cards
     h += '<section class="block"><h2>Newly revealed</h2>';
     if (HOME.spoilers === null) h += '<div class="d">Loading the latest previews…</div>';
@@ -765,14 +773,23 @@
     const tabs = [["wizards", "Wizards"], ["edhrec", "EDHREC"], ["reddit", "Community"]];
     h += '<section class="block"><h2>News</h2><div class="chips" style="padding-top:0">' + tabs.map(([k, l]) => '<button class="chip' + (HOME.tab === k ? " on" : "") + '" data-ntab="' + k + '">' + l + "</button>").join("") +
       (HOME.tab === "reddit" ? '<button class="chip' + (HOME.leaks ? " on" : "") + '" data-leaks>' + (HOME.leaks ? "Showing leaks" : "Leaks hidden") + "</button>" : "") + "</div>";
-    const s = HOME.tab === "reddit" && HOME.reddit ? HOME.reddit : src[HOME.tab];
-    if (HOME.tab === "reddit" && !(s && s.items && s.items.length) && !HOME.redditTried) loadRedditHere();
-    let items = (s && s.items) || [];
-    if (HOME.tab === "reddit" && !HOME.leaks) items = items.filter((i) => !i.leak);
+    let s = src[HOME.tab];
+    // The refresh job can't always reach Reddit (it was refused from mid-November on), so unless the job's copy is healthy, ask Reddit from this device.
+    if (HOME.tab === "reddit") {
+      if (HOME.reddit && HOME.reddit.ok) s = HOME.reddit;
+      else if (!(s && s.ok && s.items && s.items.length) && !HOME.redditTried) loadRedditHere();
+    }
+    let items = ((s && s.items) || []).slice();
+    if (HOME.tab === "reddit") { if (!HOME.leaks) items = items.filter((i) => !i.leak); }
+    else items.sort(byDateDesc);
     if (!HOME.news) h += '<div class="d">News loads with the next data refresh.</div>';
-    else if (!items.length) h += '<div class="d">No headlines from this source right now' + (s && s.error ? " (" + esc(s.error.split(":")[0]) + ")" : "") + ".</div>";
-    else h += items.slice(0, 12).map((i) => '<a class="panel row newsrow" href="' + esc(i.link) + '" target="_blank" rel="noopener">' + (i.img ? '<div class="thumb" style="background-image:url(&quot;' + esc(i.img) + '&quot;)"></div>' : "") + '<div class="body"><h4>' + esc(i.title) + '</h4><div class="ty">' + esc(i.source) + (i.flair ? " · " + esc(i.flair) : "") + (i.date ? " · " + esc(ago(i.date)) : "") + (i.comments ? " · " + i.comments + " comments" : "") + "</div></div></a>").join("");
-    if (HOME.news && HOME.news.built) h += '<div class="d" style="font-size:12px;margin-top:8px;opacity:.7">Headlines checked ' + esc(ago(HOME.news.built)) + ". Tap one to read it on the source's site.</div>";
+    else if (HOME.tab === "reddit" && HOME.redditBusy && !items.length) h += '<div class="d">Asking Reddit…</div>';
+    else if (!items.length) h += '<div class="d">' + (HOME.tab === "reddit" ? "Reddit isn\u2019t answering right now, so there are no community headlines. The app asks again each time you open this page." : "No headlines from this source right now" + (s && s.error ? " (" + esc(s.error.replace(/\s*\(last worked.*$/, "").split(":")[0]) + ")" : "") + ".") + "</div>";
+    else {
+      if (s && s.ok === false) h += '<div class="d" style="font-size:12.5px;margin:0 0 8px">Couldn\u2019t refresh this source just now' + (s.at ? ". It last worked " + esc(ago(s.at)) : "; these may be out of date") + ".</div>";
+      h += items.slice(0, 12).map(newsRow).join("");
+    }
+    if (HOME.news && HOME.news.built) h += '<div class="d" style="font-size:12px;margin-top:8px;opacity:.7">Headlines last updated ' + esc(ago(HOME.news.built)) + " (the app looks again every 6 hours). Tap one to read it on the source's site.</div>";
     h += "</section>";
     el.innerHTML = h;
     const car = $("#cdcar");
@@ -781,7 +798,7 @@
   }
   // If the refresh job could not reach Reddit, ask from this device instead.
   async function loadRedditHere() {
-    HOME.redditTried = true;
+    HOME.redditTried = true; HOME.redditBusy = true;
     try {
       const r = await fetch("https://www.reddit.com/r/magicTCG/hot.json?limit=40&raw_json=1");
       if (!r.ok) throw new Error("Reddit answered " + r.status);
@@ -793,12 +810,113 @@
       });
       HOME.reddit = { ok: true, items, error: "" };
     } catch (e) { HOME.reddit = { ok: false, items: [], error: String(e.message || e) }; }
+    HOME.redditBusy = false;
     if (HOME.shown && HOME.tab === "reddit") renderHome();
   }
   function ago(t) {
     const m = Math.round((Date.now() - new Date(t)) / 60000);
     if (isNaN(m)) return "";
+    if (m >= 45 * 1440) return new Date(t).toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" });
     return m < 60 ? Math.max(1, m) + " min ago" : m < 1440 ? Math.round(m / 60) + " h ago" : Math.round(m / 1440) + " d ago";
+  }
+  const byDateDesc = (a, b) => (b.date || "").localeCompare(a.date || "");
+  // One headline row (home News, and the Secret Lair news lists).
+  const newsRow = (i) => '<a class="panel row newsrow" href="' + esc(i.link) + '" target="_blank" rel="noopener">' + (i.img ? '<div class="thumb" style="background-image:url(&quot;' + esc(i.img) + '&quot;)"></div>' : "") + '<div class="body"><h4>' + esc(i.title) + '</h4><div class="ty">' + esc(i.source) + (i.cat ? " · " + esc(i.cat) : "") + (i.flair ? " · " + esc(i.flair) : "") + (i.date ? " · " + esc(ago(i.date)) : "") + (i.comments ? " · " + i.comments + " comments" : "") + "</div></div></a>";
+
+  // ---------- Secret Lair: a block on the home page and a page of its own ----------
+  // Drop names, card lists and release dates come from precons.json (mtg.wtf). That source lags on new drops and dates most older
+  // drops later than they first went on sale (Star Trek: Wizards says Nov 9, mtg.wtf says Dec 16). data/secretlair.json
+  // (tools/build_secretlair.py, from Scryfall) corrects those dates and lists the newest cards, so the dates here are Scryfall's.
+  const SX = { slx: null, slxP: null, pre: null, busy: false, failedAt: 0 };
+  const SX_FOIL = / Foil Edition$/;
+  // secretlair.json is a bonus (fresh cards, corrected dates): without it the lists still work, and a failed read is tried again next time.
+  const sxData = () => SX.slxP || (SX.slxP = fetch("data/secretlair.json" + DATA_V).then((x) => (x.ok ? x.json() : null)).catch(() => null).then((j) => { if (!j) SX.slxP = null; else SX.slx = j; return SX.slx; }));
+  function sxFix(precons, slx) {   // put Scryfall's first-sale date on each drop it knows (the old date stays in d0)
+    if (!slx || !slx.fix) return;
+    for (const p of precons) {
+      if (p.y !== "sld" || p.d0) continue;
+      const r = (p.main || []).find((x) => x[2] === "sld"), f = r && slx.fix[r[3]];
+      if (f && f !== p.d) { p.d0 = p.d; p.d = f; }
+    }
+  }
+  // For the home block: just the drop list, not the whole set data (the page that opens from it loads that).
+  async function loadSX() {
+    if (SX.busy || SX.pre) return;
+    SX.busy = true;
+    const pc = await fetch("data/precons.json" + DATA_V).then((x) => (x.ok ? x.json() : null)).catch(() => null);
+    await sxData();
+    if (pc) { SX.pre = pc.d || pc; sxFix(SX.pre, SX.slx); } else { SX.failedAt = Date.now(); setTimeout(() => { if (!SX.pre && HOME.shown) renderHome(); }, 61000); }
+    SX.busy = false;
+    if (HOME.shown) renderHome();
+  }
+  // Drops grouped by release date, newest first. A "Foil Edition" twin is folded into its drop. Cards Scryfall has that no drop lists yet go in g.cards.
+  // A Wizards announcement that gives an on-sale date (item.launch, read from the article by tools/fetch_news.py) goes in g.news: it names a date
+  // whose cards aren't listed yet, and an announced date still ahead gets a group of its own.
+  function sxGroups(precons, slx, news) {
+    const by = new Map(), known = new Set();
+    const grp = (d) => { if (!by.has(d)) by.set(d, { d, drops: [], cards: [], news: [] }); return by.get(d); };
+    for (const p of precons) {
+      if (p.y !== "sld") continue;
+      for (const r of p.main || []) if (r[2] === "sld") known.add(r[3]);
+      if (!SX_FOIL.test(p.n)) grp(p.d).drops.push(p);
+    }
+    for (const c of (slx && slx.recent) || []) if (!known.has(c[1])) grp(c[2]).cards.push(c);
+    for (const i of news || []) if (i.launch && (by.has(i.launch) || (i.launch > TODAY && (i.date || "").slice(0, 10) >= sxCut(120)))) grp(i.launch).news.push(i);   // an announced date still ahead only counts while the announcement is recent
+    return [...by.values()].sort((a, b) => (a.d < b.d ? 1 : a.d > b.d ? -1 : 0));
+  }
+  const sxCut = (days) => new Date(Date.now() - days * 864e5).toISOString().slice(0, 10);
+  const sxNews = () => { const s = HOME.news && HOME.news.sources && HOME.news.sources.secretlair; return ((s && s.items) || []).filter((i) => !i.leak || HOME.leaks); };
+  function sxWhen(d) {
+    const n = Math.round((Date.parse(d) - Date.parse(TODAY)) / 864e5);
+    return n === 0 ? "Today" : n === 1 ? "Tomorrow" : n > 1 ? "In " + n + " days" : n === -1 ? "Yesterday" : -n + " days ago";
+  }
+  const sxPrice = (c) => Math.max(c[3] || 0, c[4] || 0);
+  function sxRow(g) {
+    const dt = new Date(g.d + "T00:00:00"), names = g.drops.map((p) => p.n), n = g.cards.length, ann = g.news[0] && g.news[0].title.replace(/^Secret Lair:\s*/, "");
+    const title = names.length ? names.slice(0, 2).join(" · ") + (names.length > 2 ? " + " + (names.length - 2) + " more" : "") : ann || n + " new card" + (n === 1 ? "" : "s");
+    const top = g.cards.slice().sort((a, b) => sxPrice(b) - sxPrice(a)).slice(0, 3).map((c) => c[0]);
+    const sub = (names.length ? names.length + " drop" + (names.length === 1 ? "" : "s") : "") + (names.length && n ? " · " : "") + (n ? (names.length ? n + " more cards" : (ann ? n + " cards" : top.join(", ") + (n > 3 ? " …" : ""))) + " not in our drop list yet" : "")
+      + (!names.length && !n ? "Announced by Wizards · cards not listed yet" : "");
+    return '<div class="panel row evrow sxrow" data-sxdate="' + esc(g.d) + '" data-sxlisted="' + (names.length ? 1 : 0) + '"><div class="evdate"><b>' + dt.getDate() + "</b><span>" + esc(dt.toLocaleDateString(undefined, { month: "short" })) + '</span></div><div class="body"><h4>' + esc(title) + '</h4><div class="ty">' + esc(sub) + '</div><div class="why">' + esc(sxWhen(g.d)) + "</div></div></div>";
+  }
+  function sxHome() {
+    if (!SX.pre && !SX.busy && Date.now() - SX.failedAt > 60000) loadSX();   // after a failed read, tries again at the next redraw a minute later
+    let h = '<section class="block sxhome"><h2>Secret Lair</h2>';
+    if (!SX.pre) h += '<div class="d">' + (SX.failedAt ? "Couldn\u2019t load the Secret Lair drop list. It tries again shortly; the button below still works." : "Loading Secret Lair drops…") + "</div>";
+    else {
+      const cut = sxCut(60), gs = sxGroups(SX.pre, SX.slx, sxNews()).filter((g) => g.d >= cut).slice(0, 3);
+      h += gs.length ? gs.map(sxRow).join("") : '<div class="d">No Secret Lair drops in the last two months.</div>';
+    }
+    const news = sxNews().slice(0, 3);
+    if (news.length) h += '<div class="sxsub">Latest news</div>' + news.map(newsRow).join("");
+    return h + '<button class="btn" data-sxhub>All Secret Lair drops &amp; news ›</button></section>';
+  }
+  const openSXHub = () => ensureSets().then(() => openSheet({ type: "slhub" }));
+  function slhubView(v) {
+    const D = SETS.data, gs = sxGroups(D.precons, SX.slx, sxNews()), cut = sxCut(60);
+    const coming = gs.filter((g) => g.d > TODAY).reverse(), recent = gs.filter((g) => g.d <= TODAY && g.d >= cut);
+    const day = (g) => '<div class="sxh"><b>' + esc(shortDate(g.d)) + "</b><span>" + esc(sxWhen(g.d)) + "</span></div>" + g.news.map(newsRow).join("") + g.drops.map(deckTile).join("") + sxNewCards(g);
+    let h = '<div class="d">Dates are Scryfall’s first-sale dates. Drop names come from our card source, which can lag a few days on new drops.</div>';
+    h += '<section class="block"><h2>Coming up</h2>' + (coming.length ? coming.map(day).join("") : '<div class="d">No upcoming drops in the data yet. New ones appear here once Scryfall lists their cards, usually on launch day. Announcements show under News.</div>') + "</section>";
+    h += '<section class="block"><h2>Just released</h2>' + (recent.length ? recent.map(day).join("") : '<div class="d">Nothing in the last two months.</div>') + "</section>";
+    const news = sxNews(), s = HOME.news && HOME.news.sources && HOME.news.sources.secretlair;
+    h += '<section class="block"><h2>News</h2>' + (!HOME.news ? '<div class="d">Loading news…</div>' : news.length ? news.slice(0, v.newsAll ? 40 : 6).map(newsRow).join("") : '<div class="d">No Secret Lair news yet.</div>');
+    if (news.length > 6 && !v.newsAll) h += '<div class="chips"><button class="btn" data-act="sxnews">Show all ' + news.length + "</button></div>";
+    if (s && s.ok === false) h += '<div class="d" style="font-size:12.5px">Wizards’ news archive couldn’t be reached on the last check' + (s.at ? " (last worked " + esc(ago(s.at)) + ")" : "") + ".</div>";
+    h += "</section>";
+    const years = new Map();
+    for (const p of D.precons) if (p.y === "sld" && !SX_FOIL.test(p.n)) years.set(p.d.slice(0, 4), (years.get(p.d.slice(0, 4)) || 0) + 1);
+    h += '<section class="block"><h2>Earlier drops</h2><div class="chips" style="padding-top:0">' + [...years].sort().reverse().map(([y, n]) => '<button class="chip" data-sld="' + esc(y) + '">' + esc(y) + " · " + n + "</button>").join("") + "</div>" +
+      '<div class="chips"><button class="btn" data-act="sxcmd">Secret Lair Commander decks</button></div>' +
+      '<div class="chips"><a class="btn" href="https://secretlair.wizards.com" target="_blank" rel="noopener" style="text-decoration:none">Official store ↗</a><a class="btn" href="https://scryfall.com/sets/sld" target="_blank" rel="noopener" style="text-decoration:none">All cards on Scryfall ↗</a></div></section>';
+    return h;
+  }
+  // Cards Scryfall lists for a release date that none of our drops contain yet.
+  function sxNewCards(g) {
+    if (!g.cards.length) return "";
+    const n = g.cards.length, top = g.cards.slice().sort((a, b) => sxPrice(b) - sxPrice(a) || a[1].localeCompare(b[1], undefined, { numeric: true })).slice(0, 6);
+    return '<div class="panel item sxnew"><b>' + n + " card" + (n === 1 ? "" : "s") + " not in our drop list yet</b><div class=\"d\">" + top.map((c) => esc(c[0]) + (sxPrice(c) ? " ≈ " + money(sxPrice(c)) : "")).join(" · ") + (n > top.length ? " · +" + (n - top.length) + " more" : "") + "</div>" +
+      '<a class="btn small" href="https://scryfall.com/search?q=' + encodeURIComponent("set:sld date=" + g.d) + '&unique=prints&order=released" target="_blank" rel="noopener" style="text-decoration:none;display:inline-block;margin-top:8px">See them on Scryfall ↗</a></div>';
   }
 
   // ---------- interact ----------
@@ -1865,11 +1983,12 @@
     try {
       // set lists point at cards by position, so they must come from the same build as the card file
       const get = (f, opt) => fetch("data/" + f + ".json" + DATA_V, opt).then((x) => x.json());
-      let [sets, sc, pc] = await Promise.all([get("sets"), get("setcards"), get("precons")]);
+      let [sets, sc, pc] = await Promise.all([get("sets"), get("setcards"), get("precons"), sxData()]);
       const fresh = (j) => j.n === undefined || j.n === CARDS.length;
       if (!fresh(sc) || !fresh(pc)) [sc, pc] = await Promise.all([get("setcards", { cache: "reload" }), get("precons", { cache: "reload" })]);
       if (!fresh(sc) || !fresh(pc)) throw new Error("set data is from a different update; reload in a few minutes");
       const setcards = sc.s || sc, precons = pc.d || pc;
+      sxFix(precons, SX.slx);   // Secret Lair drops get Scryfall's first-sale dates
       const precBySet = new Map();
       precons.forEach((p, i) => { p.i = i; if (p.y === "cmd") { if (!precBySet.has(p.s)) precBySet.set(p.s, []); precBySet.get(p.s).push(p); } });
       SETS.data = { sets, setcards, precons, precBySet, byCode: new Map(sets.map((s) => [s.c, s])) };
@@ -1879,7 +1998,7 @@
   }
   function initSetFilters() {
     const f = SETS.f;
-    $("#setfilters").innerHTML = '<button class="chip hlchip" id="shl">\u2605 Headliners</button><button class="chip" id="ssl">Sealed deals</button><button class="chip" id="stl">Precon timeline</button><button class="chip" id="sfbtn">Filters</button><div class="chips hidden" id="sfbody" style="width:100%">' + Object.entries(KINDS).map(([k, v]) => '<button class="chip on" data-kind="' + k + '">' + v + "</button>").join("") +
+    $("#setfilters").innerHTML = '<button class="chip hlchip" id="shl">\u2605 Headliners</button><button class="chip" id="ssx">Secret Lair</button><button class="chip" id="ssl">Sealed deals</button><button class="chip" id="stl">Precon timeline</button><button class="chip" id="sfbtn">Filters</button><div class="chips hidden" id="sfbody" style="width:100%">' + Object.entries(KINDS).map(([k, v]) => '<button class="chip on" data-kind="' + k + '">' + v + "</button>").join("") +
       ["W", "U", "B", "R", "G", "C"].map((c) => '<button class="chip" data-ci="' + c + '" aria-label="' + c + '"><i class="ms ' + c + '">' + c + "</i></button>").join("") +
       '<select class="sel" id="stype"><option value="">Any type</option>' + MTGDeck.TYPE_ORDER.concat("Legendary").map((t) => "<option>" + t + "</option>").join("") + "</select>" +
       '<select class="sel" id="smv"><option value="">Any mana value</option>' + [0, 1, 2, 3, 4, 5, 6, 7].map((n) => '<option value="' + n + '">MV ' + (n === 7 ? "7+" : n) + "</option>").join("") + "</select>" +
@@ -1888,6 +2007,7 @@
     $("#setfilters").addEventListener("click", (e) => {
       const b = e.target.closest("button"); if (!b) return;
       if (b.id === "shl") { openHeadliners(); return; }
+      if (b.id === "ssx") { openSheet({ type: "slhub" }); return; }
       if (b.id === "ssl") { ensureSealed().then(() => openSheet({ type: "sealed" }), () => openSheet({ type: "sealed" })); return; }
       if (b.id === "stl") { openSheet(newTimeline()); return; }
       if (b.id === "sfbtn") { $("#sfbody").classList.toggle("hidden"); return; }
@@ -1998,8 +2118,9 @@
     return h;
   }
   function sldView(v) {
-    const drops = SETS.data.precons.filter((p) => p.y === "sld" && p.d.startsWith(v.year));
-    return '<div class="d" style="margin-bottom:10px">' + drops.length + " Secret Lair drop" + (drops.length === 1 ? "" : "s") + " released " + esc(v.year) + ". Tap a drop to see its cards and value.</div>" + drops.map(deckTile).join("");
+    const drops = SETS.data.precons.filter((p) => p.y === "sld" && p.d.startsWith(v.year)).sort((a, b) => (a.d < b.d ? 1 : a.d > b.d ? -1 : a.n < b.n ? -1 : 1));   // newest first
+    const twins = drops.filter((p) => SX_FOIL.test(p.n)).length, n = drops.length - twins;
+    return '<div class="d" style="margin-bottom:10px">' + n + " Secret Lair drop" + (n === 1 ? "" : "s") + " released " + esc(v.year) + (twins ? " (the list also has " + twins + " Foil Edition page" + (twins === 1 ? "" : "s") + ")" : "") + ". Tap a drop to see its cards and value.</div>" + drops.map(deckTile).join("");
   }
   function deckRows(p) { return (p.cmd || []).map((r) => ({ q: r[0], c: CARDS[r[1]], set: r[2], num: r[3], cmd: true })).concat((p.main || []).map((r) => ({ q: r[0], c: CARDS[r[1]], set: r[2], num: r[3] }))); }
   function deckView(v) {
