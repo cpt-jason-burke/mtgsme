@@ -896,7 +896,7 @@
     const D = SETS.data, gs = sxGroups(D.precons, SX.slx, sxNews()), cut = sxCut(60);
     const coming = gs.filter((g) => g.d > TODAY).reverse(), recent = gs.filter((g) => g.d <= TODAY && g.d >= cut);
     const day = (g) => '<div class="sxh"><b>' + esc(shortDate(g.d)) + "</b><span>" + esc(sxWhen(g.d)) + "</span></div>" + g.news.map(newsRow).join("") + g.drops.map(deckTile).join("") + sxNewCards(g);
-    let h = '<div class="d">Dates are Scryfall’s first-sale dates. Drop names come from our card source, which can lag a few days on new drops.</div>';
+    let h = '<div class="d">Dates are Scryfall’s first-sale dates. Drops it has no cards for yet (under Coming up) keep our card source’s date, which can be off. Drop names come from that source too, and it can lag a few days.</div>';
     h += '<section class="block"><h2>Coming up</h2>' + (coming.length ? coming.map(day).join("") : '<div class="d">No upcoming drops in the data yet. New ones appear here once Scryfall lists their cards, usually on launch day. Announcements show under News.</div>') + "</section>";
     h += '<section class="block"><h2>Just released</h2>' + (recent.length ? recent.map(day).join("") : '<div class="d">Nothing in the last two months.</div>') + "</section>";
     const news = sxNews(), s = HOME.news && HOME.news.sources && HOME.news.sources.secretlair;
