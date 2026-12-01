@@ -526,8 +526,8 @@ Text: Flash
 Cost: {2}{u}{u} | Type: Creature — Human Ninja | Color identity: U | P/T: 2/2 | Commander: legal
 Text: Flash
   This spell costs {2} less to cast if there are no instant or sorcery cards in your hand.
-  When Saiba Syphoner enters the battlefield, return target instant or sorcery card from your graveyard to your hand.
-  If Saiba Syphoner would die, shuffle it into your library instead.
+  When this creature enters, return target instant or sorcery card from your graveyard to your hand.
+  If this creature would die, shuffle it into its owner's library instead.
 
 ## Saiba Trespassers
 Cost: {4}{u} | Type: Artifact Creature — Moonfolk Rogue | Color identity: U | P/T: 3/5 | Commander: legal
@@ -5951,32 +5951,32 @@ Text: When this creature enters, each opponent sacrifices a creature with the gr
 
 ## Shadowheart, Cleric of Graves
 Cost: {1}{b}{b} | Type: Legendary Creature — Human Elf Cleric | Color identity: B | P/T: 4/4 | Commander: legal
-Text: Deathtouch, lifelink
-  At the beginning of your end step, Shadowheart, Cleric of Graves deals 1 damage to each player.
+Text: Deathtouch, Lifelink
+  At the beginning of your end step, Shadowheart deals 1 damage to each player.
 
 ## Shadowheart, Cleric of Order
 Cost: {1}{w}{b} | Type: Legendary Creature — Human Elf Cleric | Color identity: BW | P/T: 4/4 | Commander: legal
 Text: Deathtouch
-  At the beginning of your end step, Shadowheart, Cleric of Order deals 1 damage to each player.
+  At the beginning of your end step, Shadowheart deals 1 damage to each player.
   Whenever you lose life during your turn, create a 2/2 white Knight creature token.
 
 ## Shadowheart, Cleric of Trickery
 Cost: {1}{u}{b} | Type: Legendary Creature — Human Elf Cleric | Color identity: BU | P/T: 4/4 | Commander: legal
 Text: Deathtouch
-  At the beginning of your end step, Shadowheart, Cleric of Trickery deals 1 damage to each player.
+  At the beginning of your end step, Shadowheart deals 1 damage to each player.
   Whenever you lose life during your turn, draw a card.
 
 ## Shadowheart, Cleric of Twilight
 Cost: {1}{b}{g} | Type: Legendary Creature — Human Elf Cleric | Color identity: BG | P/T: 4/4 | Commander: legal
 Text: Deathtouch
-  Shadowheart, Cleric of Twilight can't be blocked by creatures with power 2 or less.
+  Shadowheart can't be blocked by creatures with power 2 or less.
   At the beginning of your end step, Shadowheart deals 1 damage to each player.
   Whenever you lose life during your turn, put a +1/+1 counter on Shadowheart.
 
 ## Shadowheart, Cleric of War
 Cost: {1}{b}{r} | Type: Legendary Creature — Human Elf Cleric | Color identity: BR | P/T: 4/4 | Commander: legal
 Text: Deathtouch
-  At the beginning of your end step, Shadowheart, Cleric of War deals 1 damage to each player.
+  At the beginning of your end step, Shadowheart deals 1 damage to each player.
   Whenever you lose life during your turn, Shadowheart deals that much damage to each opponent.
 
 ## Shadowheart, Dark Justiciar
@@ -7588,7 +7588,7 @@ Text: Support 2. (Put a +1/+1 counter on each of up to two target creatures.)
 
 ## Shove Aside
 Cost: {r} | Type: Sorcery | Color identity: R | Commander: legal
-Text: If you aren't the starting player, you may cast Shove Aside as though it had flash.
+Text: If you aren't the starting player, you may cast this spell as though it had flash.
   Shove Aside deals 3 damage to target creature or planeswalker.
 
 ## Shoving Match
@@ -9522,27 +9522,27 @@ Text: Whenever Skanos Dragonheart attacks, it gets +X/+X until end of turn, wher
 ## Skanos, Black Dragon Vassal
 Cost: {4}{b}{g} | Type: Legendary Creature — Dragon Ranger | Color identity: BG | P/T: 5/5 | Commander: legal
 Text: Menace
-  Whenever Skanos, Black Dragon Vassal attacks, another target attacking creature gains menace and gets +X/+0 until end of turn, where X is Skanos's power.
+  Whenever Skanos attacks, another target attacking creature gains menace and gets +X/+0 until end of turn, where X is Skanos's power.
 
 ## Skanos, Blue Dragon Vassal
 Cost: {4}{g}{u} | Type: Legendary Creature — Dragon Ranger | Color identity: GU | P/T: 4/4 | Commander: legal
 Text: Flying
-  Whenever Skanos, Blue Dragon Vassal attacks, another target attacking creature gains flying and gets +X/+0 until end of turn, where X is Skanos's power.
+  Whenever Skanos attacks, another target attacking creature gains flying and gets +X/+0 until end of turn, where X is Skanos's power.
 
 ## Skanos, Green Dragon Vassal
 Cost: {4}{g}{g} | Type: Legendary Creature — Dragon Ranger | Color identity: G | P/T: 6/6 | Commander: legal
 Text: Vigilance
-  Whenever Skanos, Green Dragon Vassal attacks, untap another target attacking creature. It gets +X/+0 until end of turn, where X is Skanos's power.
+  Whenever Skanos attacks, untap another target attacking creature. It gets +X/+0 until end of turn, where X is Skanos's power.
 
 ## Skanos, Red Dragon Vassal
 Cost: {4}{r}{g} | Type: Legendary Creature — Dragon Ranger | Color identity: GR | P/T: 5/5 | Commander: legal
 Text: First strike
-  Whenever Skanos, Red Dragon Vassal attacks, another target attacking creature gains first strike and gets +X/+0 until end of turn, where X is Skanos's power.
+  Whenever Skanos attacks, another target attacking creature gains first strike and gets +X/+0 until end of turn, where X is Skanos's power.
 
 ## Skanos, White Dragon Vassal
 Cost: {4}{g}{w} | Type: Legendary Creature — Dragon Ranger | Color identity: GW | P/T: 4/4 | Commander: legal
 Text: Lifelink
-  Whenever Skanos, White Dragon Vassal attacks, another target attacking creature gains lifelink and gets +X/+0 until end of turn, where X is Skanos's power.
+  Whenever Skanos attacks, another target attacking creature gains lifelink and gets +X/+0 until end of turn, where X is Skanos's power.
 
 ## Skarrg Goliath
 Cost: {6}{g}{g} | Type: Creature — Beast | Color identity: G | P/T: 9/9 | Commander: legal
@@ -15834,7 +15834,7 @@ Text: Search your library for a basic land card, reveal that card, put it into y
 
 ## Sproutwatch Dryad
 Cost: {1}{g}{g} | Type: Creature — Dryad | Color identity: G | P/T: 3/3 | Commander: legal
-Text: At the beginning of each combat, Sproutwatch Dryad gains flying until end of turn if a creature you control or a card in your hand has flying. The same is true for first strike, double strike, deathtouch, haste, hexproof, indestructible, lifelink, menace, reach, trample, and vigilance.
+Text: At the beginning of each combat, this creature gains flying until end of turn if a creature you control or a card in your hand has flying. The same is true for first strike, double strike, deathtouch, haste, hexproof, indestructible, lifelink, menace, reach, trample, and vigilance.
 
 ## Spry and Mighty
 Cost: {4}{g} | Type: Sorcery | Color identity: G | Commander: legal
@@ -16298,7 +16298,7 @@ Text: Vigilance
 ## Stalwart Realmwarden
 Cost: {1}{w}{w} | Type: Creature — Human Soldier | Color identity: W | P/T: 2/2 | Commander: legal
 Text: First strike, Lifelink
-  When Stalwart Realmwarden enters, the next noncreature spell target opponent casts costs {2} more to cast.
+  When this creature enters, the next noncreature spell target opponent casts costs {2} more to cast.
 
 ## Stalwart Shield-Bearers
 Cost: {1}{w} | Type: Creature — Human Soldier | Color identity: W | P/T: 0/3 | Commander: legal
@@ -18271,7 +18271,7 @@ Text: Flying
 ## Stormkeld Curator
 Cost: {4}{w}{w} | Type: Creature — Giant | Color identity: UW | P/T: 6/6 | Commander: legal
 Faces: Stormkeld Curator // Giant Secrets (adventure)
-Text: When Stormkeld Curator enters, you may put any number of Aura cards from your graveyard and/or hand onto the battlefield attached to it.
+Text: When this creature enters, you may put any number of Aura cards from your graveyard and/or hand onto the battlefield attached to it.
 
 ## Stormkeld Prowler
 Cost: {1}{u} | Type: Creature — Human Rogue | Color identity: U | P/T: 2/1 | Commander: legal
@@ -20619,7 +20619,7 @@ Text: ({B/P} can be paid with either {B} or 2 life.)
 ## Surgical Metamorph
 Cost: {3}{u} | Type: Artifact Creature — Phyrexian Shapeshifter | Color identity: U | P/T: 0/0 | Commander: legal
 Text: This spell costs {1} less to cast if you weren't the starting player.
-  You may have Surgical Metamorph enter as a copy of any permanent on the battlefield, except it's an artifact in addition to its other types.
+  You may have this creature enter as a copy of any permanent on the battlefield, except it's an artifact in addition to its other types.
 
 ## Surgical Precision
 Cost: {1}{w} | Type: Sorcery | Color identity: W | Commander: legal
