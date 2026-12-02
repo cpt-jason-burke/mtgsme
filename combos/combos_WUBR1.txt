@@ -1224,7 +1224,7 @@ Steps: Activate The Chain Veil by paying {4} and tapping it, allowing an extra a
 
 ## Combo 193-1124-3604
 Cards: Cadric, Soul Kindler + Aminatou, the Fateshifter + The Chain Veil
-Color identity: WUBR | Bracket: 3-4+ (Spicy) | Popularity: 51 | Commander: legal | Mana needed: {W}{U}{B}
+Color identity: WUBR | Bracket: 3-4+ (Spicy) | Popularity: 52 | Commander: legal | Mana needed: {W}{U}{B}
 Produces: Infinite mana permanents you control that enter the battlefield untapped can produce; Infinite mana lands you control can produce; Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite blinking of permanents; Infinite copies of legendary permanents you own in play until end of turn
 Start: Cadric, Soul Kindler (battlefield); Aminatou, the Fateshifter (hand); The Chain Veil (battlefield)
 Prerequisites: You control a permanent that enters the battlefield untapped and can tap to produce at least {1}.
@@ -1269,7 +1269,7 @@ Notes: This combo requires a turn of setup before getting infinite turns. If you
 
 ## Combo 193-1180-2247-6803
 Cards: Aminatou, the Fateshifter + Teferi, Master of Time + Nicol Bolas, Dragon-God + Gideon, Champion of Justice
-Color identity: WUBR | Bracket: 4+ (Ruthless) | Popularity: 25 | Commander: legal
+Color identity: WUBR | Bracket: 4+ (Ruthless) | Popularity: 26 | Commander: legal
 Produces: Infinite turns; Lock
 Start: Aminatou, the Fateshifter (battlefield); Teferi, Master of Time (battlefield); Nicol Bolas, Dragon-God (battlefield: with seven or more loyalty counters); Gideon, Champion of Justice (battlefield)
 Prerequisites: An opponent controls three or more creatures.
@@ -1981,7 +1981,7 @@ Steps: Activate Marneus by paying {4}, creating two 2/2 Astartes Warrior creatur
 
 ## Combo 245-2440
 Cards: Marneus Calgar + Mana Echoes
-Color identity: WUBR | Bracket: 4+ (Ruthless) | Popularity: 36 | Commander: legal | Mana needed: {6}
+Color identity: WUBR | Bracket: 4+ (Ruthless) | Popularity: 35 | Commander: legal | Mana needed: {6}
 Produces: Infinite card draw; Near-infinite colorless mana; Near-infinite creature tokens; Infinite draw triggers; Near-infinite creature ETB
 Start: Marneus Calgar (battlefield); Mana Echoes (battlefield)
 Steps: Activate Marneus Calgar by paying {6}, creating two 2/2 Astartes Warrior creature tokens.
@@ -5731,6 +5731,24 @@ Steps: Activate Vish Kal by sacrificing a creature with a +1/+1 counter on it.
   Repeat from step 1.
 Notes: Once Vish Kal has infinite +1/+1 counters, you may activate its last ability any number of times to reduce the toughnesses of any number of creatures to 0.
 
+## Combo 574-4890-6981
+Cards: Perigee Beckoner + Vish Kal, Blood Arbiter + Dack's Duplicate
+Color identity: WUBR | Bracket: 2-3+ (Oddball) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
+Produces: Infinite +1/+1 counters on a creature; Destroy all creatures opponents control; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Perigee Beckoner (hand); Vish Kal, Blood Arbiter (battlefield); Dack's Duplicate (battlefield)
+Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
+  When Perigee Beckoner enters, it triggers, targeting Dack's Duplicate.
+  Activate Vish Kal by sacrificing Dack's Duplicate.
+  When Dack's Duplicate dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
+  When Dack's Duplicate enters, it triggers, targeting Perigee Beckoner.
+  Resolve Vish Kal's ability, putting a number of +1/+1 counters on them equal to the sacrificed creature's power.
+  Activate Vish Kal by sacrificing Perigee Beckoner
+  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
+  When Perigee Beckoner enters, it triggers, targeting Dack's Duplicate.
+  Resolve Vish Kal's ability, putting a number of +1/+1 counters on them equal to the sacrificed creature's power.
+  Repeat from step 3.
+Notes: Once Vish Kal has infinite +1/+1 counters, you may activate its last ability any number of times to reduce the toughnesses of any number of creatures to 0.
+
 ## Combo 585-4094-4508-5880
 Cards: Malcolm, Keen-Eyed Navigator + Magmaw + Unnatural Selection + Kaya, Geist Hunter
 Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
@@ -5914,7 +5932,7 @@ Steps: Activate Nicol Bolas using Jace's first loyalty ability by putting a loya
 
 ## Combo 600-1180-3334
 Cards: Lae'zel, Vlaakith's Champion + Jace, Cunning Castaway + Nicol Bolas, Dragon-God
-Color identity: WUBR | Bracket: 4+ (Ruthless) | Popularity: 660 | Commander: legal | Mana needed: {U}{B}{B}{B}{R}
+Color identity: WUBR | Bracket: 4+ (Ruthless) | Popularity: 670 | Commander: legal | Mana needed: {U}{B}{B}{B}{R}
 Produces: Infinite card draw; Infinite creature tokens; Infinite copies of a specific planeswalker; Exile all permanents opponents control; Infinite draw triggers; Infinite creature ETB; Mass Land Denial
 Start: Lae'zel, Vlaakith's Champion (battlefield); Jace, Cunning Castaway (battlefield); Nicol Bolas, Dragon-God (hand)
 Steps: Cast Nicol Bolas by paying {U}{B}{B}{B}{R}.
@@ -9448,7 +9466,7 @@ Steps: Cast All-Fates Stalker by paying its mana cost.
 
 ## Combo 670-1619-6139-6473
 Cards: Radiant Solar + Sefris of the Hidden Ways + Caves of Chaos Adventurer + Mardu Siegebreaker
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 14 | Commander: legal | Mana needed: {1}{R}{W}{B}
+Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 15 | Commander: legal | Mana needed: {1}{R}{W}{B}
 Produces: Near-infinite lifeloss for all players; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Start: Radiant Solar (battlefield); Sefris of the Hidden Ways (battlefield); Caves of Chaos Adventurer (battlefield); Mardu Siegebreaker (hand)
 Prerequisites: You are currently venturing in Tomb of Annihilation in the Trapped Entry room.
@@ -9553,7 +9571,7 @@ Steps: Cast Mardu Siegebreaker by paying its mana cost.
 
 ## Combo 670-1619-6143-6473
 Cards: Radiant Solar + Sefris of the Hidden Ways + Feywild Caretaker + Mardu Siegebreaker
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 11 | Commander: legal | Mana needed: {1}{R}{W}{B}
+Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 12 | Commander: legal | Mana needed: {1}{R}{W}{B}
 Produces: Near-infinite lifeloss for all players; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Start: Radiant Solar (battlefield); Sefris of the Hidden Ways (battlefield); Feywild Caretaker (battlefield); Mardu Siegebreaker (hand)
 Prerequisites: You are currently venturing in Tomb of Annihilation in the Trapped Entry room.
@@ -9574,7 +9592,7 @@ Steps: Cast Mardu Siegebreaker by paying its mana cost.
 
 ## Combo 670-1619-6144-6473
 Cards: Radiant Solar + Sefris of the Hidden Ways + Goliath Paladin + Mardu Siegebreaker
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal | Mana needed: {1}{R}{W}{B}
+Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal | Mana needed: {1}{R}{W}{B}
 Produces: Near-infinite lifeloss for all players; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Start: Radiant Solar (battlefield); Sefris of the Hidden Ways (battlefield); Goliath Paladin (battlefield); Mardu Siegebreaker (hand)
 Prerequisites: You are currently venturing in Tomb of Annihilation in the Trapped Entry room.
@@ -9637,7 +9655,7 @@ Steps: Cast Mardu Siegebreaker by paying its mana cost.
 
 ## Combo 670-1619-6147-6473
 Cards: Radiant Solar + Sefris of the Hidden Ways + Rilsa Rael, Kingpin + Mardu Siegebreaker
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 19 | Commander: legal | Mana needed: {1}{R}{W}{B}
+Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 20 | Commander: legal | Mana needed: {1}{R}{W}{B}
 Produces: Near-infinite lifeloss for all players; Near-infinite creature sacrifice triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers
 Start: Radiant Solar (battlefield); Sefris of the Hidden Ways (battlefield); Rilsa Rael, Kingpin (battlefield); Mardu Siegebreaker (hand)
 Prerequisites: You are currently venturing in Tomb of Annihilation in the Trapped Entry room.
@@ -9658,7 +9676,7 @@ Steps: Cast Mardu Siegebreaker by paying its mana cost.
 
 ## Combo 670-1619-6148-6473
 Cards: Radiant Solar + Sefris of the Hidden Ways + Seasoned Dungeoneer + Mardu Siegebreaker
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 20 | Commander: legal | Mana needed: {1}{R}{W}{B}
+Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 21 | Commander: legal | Mana needed: {1}{R}{W}{B}
 Produces: Near-infinite lifeloss for all players; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Start: Radiant Solar (battlefield); Sefris of the Hidden Ways (battlefield); Seasoned Dungeoneer (battlefield); Mardu Siegebreaker (hand)
 Prerequisites: You are currently venturing in Tomb of Annihilation in the Trapped Entry room.
@@ -9679,7 +9697,7 @@ Steps: Cast Mardu Siegebreaker by paying its mana cost.
 
 ## Combo 670-1619-6149-6473
 Cards: Radiant Solar + Sefris of the Hidden Ways + Stirring Bard + Mardu Siegebreaker
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal | Mana needed: {1}{R}{W}{B}
+Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 5 | Commander: legal | Mana needed: {1}{R}{W}{B}
 Produces: Near-infinite lifeloss for all players; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Start: Radiant Solar (battlefield); Sefris of the Hidden Ways (battlefield); Stirring Bard (battlefield); Mardu Siegebreaker (hand)
 Prerequisites: You are currently venturing in Tomb of Annihilation in the Trapped Entry room.
@@ -9721,7 +9739,7 @@ Steps: Cast All-Fates Stalker by paying its mana cost.
 
 ## Combo 670-1619-6150-6473
 Cards: Radiant Solar + Sefris of the Hidden Ways + Tomb of Horrors Adventurer + Mardu Siegebreaker
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 13 | Commander: legal | Mana needed: {1}{R}{W}{B}
+Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 14 | Commander: legal | Mana needed: {1}{R}{W}{B}
 Produces: Near-infinite lifeloss for all players; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Start: Radiant Solar (battlefield); Sefris of the Hidden Ways (battlefield); Tomb of Horrors Adventurer (battlefield); Mardu Siegebreaker (hand)
 Prerequisites: You are currently venturing in Tomb of Annihilation in the Trapped Entry room.
@@ -9805,7 +9823,7 @@ Steps: Cast Mardu Siegebreaker by paying its mana cost.
 
 ## Combo 670-1619-6154-6473
 Cards: Radiant Solar + Sefris of the Hidden Ways + White Plume Adventurer + Mardu Siegebreaker
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 22 | Commander: legal | Mana needed: {1}{R}{W}{B}
+Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 23 | Commander: legal | Mana needed: {1}{R}{W}{B}
 Produces: Near-infinite lifeloss for all players; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Start: Radiant Solar (battlefield); Sefris of the Hidden Ways (battlefield); White Plume Adventurer (battlefield); Mardu Siegebreaker (hand)
 Prerequisites: You are currently venturing in Tomb of Annihilation in the Trapped Entry room.
@@ -17381,7 +17399,7 @@ Steps: At the beginning of your upkeep, Descent into Avernus triggers, putting t
 
 ## Combo 1558-3049
 Cards: Sophina, Spearsage Deserter + Time Sieve
-Color identity: WUBR | Bracket: 4+ (Ruthless) | Popularity: 690 | Commander: legal
+Color identity: WUBR | Bracket: 4+ (Ruthless) | Popularity: 700 | Commander: legal
 Produces: Infinite turns; Lock
 Start: Sophina, Spearsage Deserter (battlefield); Time Sieve (battlefield)
 Prerequisites: Sophina does not have summoning sickness.
@@ -18768,7 +18786,7 @@ Steps: Cast Magister Sphinx targetinging an opponent, putting their life total t
 
 ## Combo 1636-1959
 Cards: Tariel, Reckoner of Souls + Intruder Alarm
-Color identity: WUBR | Bracket: 2-3+ (Oddball) | Popularity: 11 | Commander: legal
+Color identity: WUBR | Bracket: 2-3+ (Oddball) | Popularity: 10 | Commander: legal
 Produces: Return all creature cards from each opponent's graveyard to the battlefield under your control
 Start: Tariel, Reckoner of Souls (battlefield); Intruder Alarm (battlefield)
 Prerequisites: Tariel does not have summoning sickness.
@@ -22347,7 +22365,7 @@ Steps: Activate Fanatical Firebrand by tapping and sacrificing it.
 
 ## Combo 2523-2869-5147
 Cards: Ratadrabik of Urborg + Leyline of Singularity + Goblin Bombardment
-Color identity: WUBR | Bracket: 3-4+ (Spicy) | Popularity: 3 | Commander: legal
+Color identity: WUBR | Bracket: 3-4+ (Spicy) | Popularity: 2 | Commander: legal
 Produces: Infinite damage; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Ratadrabik of Urborg (battlefield); Leyline of Singularity (battlefield); Goblin Bombardment (battlefield)
 Prerequisites: You control at least one additional creature.
@@ -23624,7 +23642,7 @@ Steps: Use Zedruu the Greathearted to give Blightbeetle to an opponent
 
 ## Combo 2736-6676
 Cards: Demonic Pact + Zedruu the Greathearted
-Color identity: WUBR | Bracket: 3-4+ (Spicy) | Popularity: 690 | Commander: legal | Mana needed: {U}{R}{W}
+Color identity: WUBR | Bracket: 3-4+ (Spicy) | Popularity: 700 | Commander: legal | Mana needed: {U}{R}{W}
 Produces: Target opponent loses the game at the beginning of their next upkeep
 Start: Demonic Pact (battlefield); Zedruu the Greathearted (battlefield)
 Prerequisites: The first three modes of Demonic Pact have been selected.
@@ -24231,6 +24249,23 @@ Steps: Activate Detective's Satchel by tapping it, creating a 1/1 Thopter artifa
   When the Thopter dies, Dross Scorpion triggers, untapping Detective's Satchel.
   Resolve the Bartolomé del Presidio ability.
   Repeat.
+
+## Combo 2921-4890-6981
+Cards: Perigee Beckoner + Bartolomé del Presidio + Dack's Duplicate
+Color identity: WUBR | Bracket: 2-3+ (Oddball) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
+Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Perigee Beckoner (hand); Bartolomé del Presidio (battlefield); Dack's Duplicate (battlefield)
+Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
+  When Perigee Beckoner enters, it triggers, targeting Dack's Duplicate.
+  Activate Bartolomé del Presidio by sacrificing Dack's Duplicate.
+  When Dack's Duplicate dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
+  When Dack's Duplicate enters, it triggers, targeting Perigee Beckoner.
+  Resolve the Bartolomé del Presidio ability, putting a +1/+1 counter on them.
+  Activate Bartolomé del Presidio by sacrificing Perigee Beckoner
+  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
+  When Perigee Beckoner enters, it triggers, targeting Dack's Duplicate.
+  Resolve the Bartolomé del Presidio ability, putting a +1/+1 counter on them.
+  Repeat from step 3.
 
 ## Combo 2921-5263-6243
 Cards: Optimus Prime, Hero // Optimus Prime, Autobot Leader + Valkyrie's Call + Bartolomé del Presidio
@@ -27977,6 +28012,41 @@ Steps: Cast Dack's Duplicate by paying its mana cost. Choose to have it enter th
   Resolve Dack's Duplicate's second trigger and Rakdos Joins Up's trigger, dealing damage to target opponent.
   Resolve Dack's Duplicate's first trigger, returning it from your graveyard to the battlefield with two +1/+1 counters on it as a copy of Rakdos Joins Up.
   Repeat from step 2.
+
+## Combo 4890-5686-6981
+Cards: Perigee Beckoner + Shilgengar, Sire of Famine + Dack's Duplicate
+Color identity: WUBR | Bracket: 2-3+ (Oddball) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
+Produces: Infinite artifact tokens; Infinite Blood tokens; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Perigee Beckoner (hand); Shilgengar, Sire of Famine (battlefield); Dack's Duplicate (battlefield)
+Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
+  When Perigee Beckoner enters, it triggers, targeting Dack's Duplicate.
+  Activate Shilgengar by sacrificing Dack's Duplicate.
+  When Dack's Duplicate dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
+  When Dack's Duplicate enters, it triggers, targeting Perigee Beckoner.
+  Resolve the Shilgengar ability, creating a Blood token.
+  Activate Shilgengar by sacrificing Perigee Beckoner
+  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
+  When Perigee Beckoner enters, it triggers, targeting Dack's Duplicate.
+  Resolve the Shilgengar ability, creating a Blood token.
+  Repeat from step 3.
+
+## Combo 4890-6981-7272
+Cards: Perigee Beckoner + Dack's Duplicate + Reaper of Flight Moonsilver
+Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
+Produces: Infinitely large creature until end of turn; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Perigee Beckoner (hand); Dack's Duplicate (battlefield); Reaper of Flight Moonsilver (battlefield)
+Prerequisites: You have at least four card types in your graveyard.
+Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
+  When Perigee Beckoner enters, it triggers, targeting Dack's Duplicate.
+  Activate Reaper of Flight Moonsilver by sacrificing Dack's Duplicate.
+  When Dack's Duplicate dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
+  When Dack's Duplicate enters, it triggers, targeting Perigee Beckoner.
+  Resolve Reaper of Flight Moonsilver's ability, giving it +2/+1 until end of turn.
+  Activate Reaper of Flight Moonsilver by sacrificing Perigee Beckoner
+  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
+  When Perigee Beckoner enters, it triggers, targeting Dack's Duplicate.
+  Resolve Reaper of Flight Moonsilver's ability, giving it +2/+1 until end of turn.
+  Repeat from step 3.
 
 ## Combo 5014-5742-5743-6441
 Cards: Mary Read and Anne Bonny + Gilded Assault Cart + Putrid Imp + Elspeth, Storm Slayer

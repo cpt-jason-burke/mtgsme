@@ -1,3 +1,32 @@
+## Combo 1734-3839-6473
+Cards: Fiend Hunter + Changeling Hero + Mardu Siegebreaker
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
+Produces: Infinite creature ETB; Infinite creature LTB
+Start: Fiend Hunter (hand, battlefield, exile: Exiled by the creature on the battlefield); Changeling Hero (hand, battlefield, exile: Exiled by the creature on the battlefield); Mardu Siegebreaker (hand, battlefield, exile: Exiled by the creature on the battlefield)
+Prerequisites: Mardu Siegebreaker must be exiled by Changeling Hero, and Fiend Hunter must begin in hand. (This starting order is not fixed, and their initial positions may be interchanged as necessary.)
+Steps: Cast Fiend Hunter for its mana cost.
+  When Fiend Hunter enters, it exiles Changeling Hero until Fiend Hunter leaves the battlefield. Resolve any additional effects of Fiend Hunter's ETB.
+  When Changeling Hero leaves the battlefield, Mardu Siegebreaker is returned from exile to the battlefield.
+  When Mardu Siegebreaker enters, it exiles Fiend Hunter until Mardu Siegebreaker leaves the battlefield. Resolve any additional effects of Mardu Siegebreaker's ETB.
+  When Fiend Hunter leaves the battlefield, Changeling Hero is returned from exile to the battlefield.
+  When Changeling Hero enters, it exiles Mardu Siegebreaker until Changeling Hero leaves the battlefield. Resolve any additional effects of Changeling Hero's ETB.
+  When Mardu Siegebreaker leaves the battlefield, Fiend Hunter is returned from exile to the battlefield.
+  Repeat from step 2.
+Notes: Due to differences in card templating between the various banisher effects (linked triggered abilities vs "until" clause), steps 3, 5, and 7 may return the creature to the battlefield during the resolution of the preceding step rather than creating a separate event. This should not affect the overall execution of the combo, only how many objects pass through the stack (and thus rounds of priority available per loop).
+
+## Combo 1734-3913-4050
+Cards: Crypt Champion + Fiend Hunter + Phyrexian Altar
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {1}{W}{W}
+Produces: Infinite colored mana; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
+Start: Crypt Champion (battlefield); Fiend Hunter (hand); Phyrexian Altar (battlefield)
+Steps: Cast Fiend Hunter by paying {1}{W}{W}.
+  Fiend Hunter enters the battlefield, exiling Crypt Champion.
+  Activate Phyrexian Altar by sacrificing Fiend Hunter, adding one mana of any color.
+  Fiend Hunter leaves the battlefield, returning Crypt Champion from exile to the battlefield.
+  Crypt Champion enters the battlefield, triggering its first and second abilities.
+  Resolve the first Crypt Champion trigger, returning Fiend Hunter from your graveyard to the battlefield.
+  Repeat from step 2.
+
 ## Combo 1734-3913-5147
 Cards: Crypt Champion + Fiend Hunter + Goblin Bombardment
 Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 7 | Commander: legal | Mana needed: {1}{W}{W}
@@ -1089,7 +1118,7 @@ Steps: Cast Acererak by paying {B}.
 
 ## Combo 1827-8194-8195
 Cards: Dack Fayden, Helping Hand + Venser, Fervent Forger + Vampiric Tutor
-Color identity: RWB | Bracket: 3+ (Powerful) | Popularity: 230 | Commander: legal | Mana needed: {4}{W}{W}{B}
+Color identity: RWB | Bracket: 3+ (Powerful) | Popularity: 240 | Commander: legal | Mana needed: {4}{W}{W}{B}
 Produces: Infinite creature tokens with haste; Infinite artifact tokens; Infinite copies of permanents opponents control; Infinite artifact ETB; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers
 Start: Dack Fayden, Helping Hand (hand); Venser, Fervent Forger (library); Vampiric Tutor (hand)
 Prerequisites: You have at least 3 life.
@@ -10992,7 +11021,7 @@ Steps: Activate Ashnod's Altar by sacrificing Ebondeath, adding {C}{C}.
 
 ## Combo 2034-4558-7494-7520
 Cards: Extus, Oriq Overlord // Awaken the Blood Avatar + Blazing Firesinger // Seething Song + Goblin Glasswright // Craft with Pride + Ashnod's Altar
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 11 | Commander: legal | Mana needed: {R}
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 10 | Commander: legal | Mana needed: {R}
 Produces: Infinite Treasure tokens; Infinite colored mana; Infinite artifact tokens; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite magecraft triggers; Infinite creature sacrifice triggers; Infinite storm count; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers
 Start: Extus, Oriq Overlord // Awaken the Blood Avatar (battlefield); Blazing Firesinger // Seething Song (battlefield, graveyard); Goblin Glasswright // Craft with Pride (battlefield, graveyard); Ashnod's Altar (battlefield)
 Steps: Activate Ashnod's Altar by sacrificing Goblin Glasswright, adding {C}{C}.
@@ -15525,7 +15554,7 @@ Steps: Activate Viscera Seer by sacrificing another creature that has an Aura at
 
 ## Combo 2292-3951-4192-5703
 Cards: Éomer, Marshal of Rohan + Altaïr Ibn-La'Ahad + Viscera Seer + Ashes of the Fallen
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 10 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 9 | Commander: legal
 Produces: Infinite combat phases; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite scry 1
 Start: Éomer, Marshal of Rohan (graveyard); Altaïr Ibn-La'Ahad (battlefield); Viscera Seer (battlefield); Ashes of the Fallen (battlefield: with "Assassin" chosen)
 Prerequisites: Altaïr does not have summoning sickness.
@@ -19458,7 +19487,7 @@ Steps: Cause a 2/2 creature to enter the battlefield under your control, which e
 
 ## Combo 2577-5670-6458
 Cards: Warren Soultrader + Gravecrawler + Thunder of Unity
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 14 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 15 | Commander: legal
 Produces: Infinite lifeloss; Infinite lifegain triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
 Start: Warren Soultrader (battlefield); Gravecrawler (battlefield); Thunder of Unity (battlefield, graveyard)
 Prerequisites: Thunder of Unity's second or third chapter ability has triggered this turn.
@@ -20036,7 +20065,7 @@ Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so a
 
 ## Combo 2732-4681-5147
 Cards: Prowling Geistcatcher + Karmic Guide + Goblin Bombardment
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 68 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 67 | Commander: legal
 Produces: Infinite damage; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Prowling Geistcatcher (battlefield); Karmic Guide (battlefield); Goblin Bombardment (battlefield)
 Steps: Activate Goblin Bombardment by sacrificing Karmic Guide.
@@ -20200,7 +20229,7 @@ Steps: Cast Soul Collector by paying {3}{B}{B}.
 
 ## Combo 2781-3817-5147
 Cards: Goblin Bombardment + Felidar Guardian + Sister Hospitaller
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 180 | Commander: legal | Mana needed: {3}{W}
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 190 | Commander: legal | Mana needed: {3}{W}
 Produces: Infinite damage; Infinite lifegain; Infinite lifegain triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Goblin Bombardment (battlefield); Felidar Guardian (hand); Sister Hospitaller (battlefield)
 Steps: Cast Felidar Guardian by paying its mana cost.
@@ -22277,6 +22306,23 @@ Steps: Cast All-Out Assault by paying {2}{R}{W}{B}.
   Resolve the Bartolomé del Presidio ability.
   Repeat from step 3.
 
+## Combo 2921-5291-6981
+Cards: Perigee Beckoner + Bartolomé del Presidio + Cursed Mirror
+Color identity: RWB | Bracket: 2-3+ (Oddball) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
+Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Perigee Beckoner (hand); Bartolomé del Presidio (battlefield); Cursed Mirror (battlefield)
+Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
+  When Perigee Beckoner enters, it triggers, targeting Cursed Mirror.
+  Activate Bartolomé del Presidio by sacrificing Cursed Mirror.
+  When Cursed Mirror dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
+  When Cursed Mirror enters, it triggers, targeting Perigee Beckoner.
+  Resolve the Bartolomé del Presidio ability, putting a +1/+1 counter on them.
+  Activate Bartolomé del Presidio by sacrificing Perigee Beckoner
+  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
+  When Perigee Beckoner enters, it triggers, targeting Cursed Mirror.
+  Resolve the Bartolomé del Presidio ability, putting a +1/+1 counter on them.
+  Repeat from step 3.
+
 ## Combo 2921-5541-5571--6
 Cards: Blightbeetle + Bartolomé del Presidio + Bazaar Trader
 Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
@@ -22369,7 +22415,7 @@ Steps: Declare Squall and Fear of Missing Out as attackers.
 
 ## Combo 2921-6247-6249--5
 Cards: Olivia, Mobilized for War + Bartolomé del Presidio + High-Society Hunter
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 60 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 61 | Commander: legal
 Produces: Infinite looting; Near-infinite +1/+1 counters on a creature; Near-infinite creature ETB; Infinite draw triggers; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers; Infinite self-discard triggers
 Requires: Persist Creature (battlefield)
 Start: Olivia, Mobilized for War (battlefield); Bartolomé del Presidio (battlefield); High-Society Hunter (battlefield)
@@ -23087,7 +23133,7 @@ Steps: Cast Oathsworn Vampire either from your hand or graveyard by paying {1}{B
 
 ## Combo 3054-3416-5332-5670
 Cards: Edgar Markov + Oathsworn Vampire + Warren Soultrader + Carmen, Cruel Skymarcher
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 240 | Commander: legal | Mana needed: {1}{B}
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 250 | Commander: legal | Mana needed: {1}{B}
 Produces: Infinite +1/+1 counters on a creature; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
 Start: Edgar Markov (battlefield, command zone); Oathsworn Vampire (hand, graveyard); Warren Soultrader (battlefield); Carmen, Cruel Skymarcher (battlefield)
 Prerequisites: You've gained life this turn if Oathsworn Vampire is in your graveyard.
@@ -23177,7 +23223,7 @@ Steps: Cast Oathsworn Vampire either from your hand or graveyard by paying {1}{B
 
 ## Combo 3054-3416-5670-6094
 Cards: Edgar Markov + Oathsworn Vampire + Warren Soultrader + Vengeful Bloodwitch
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 890 | Commander: legal | Mana needed: {1}{B}
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 900 | Commander: legal | Mana needed: {1}{B}
 Produces: Infinite lifeloss; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
 Start: Edgar Markov (battlefield); Oathsworn Vampire (battlefield); Warren Soultrader (battlefield); Vengeful Bloodwitch (battlefield)
 Prerequisites: You've gained life this turn if Oathsworn Vampire is in your graveyard.
@@ -23745,7 +23791,7 @@ Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so a
 
 ## Combo 3175-4681-4812-5147
 Cards: Sun Titan + Karmic Guide + Animate Dead + Goblin Bombardment
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 1300 | Commander: legal | Mana needed: {4}{W}{W}
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 1400 | Commander: legal | Mana needed: {4}{W}{W}
 Produces: Infinite damage; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Sun Titan (hand); Karmic Guide (graveyard); Animate Dead (graveyard); Goblin Bombardment (battlefield)
 Steps: Cast Sun Titan.
@@ -26864,7 +26910,7 @@ Steps: Declare Altaïr as an attacker. Altaïr triggers, exiling Éomer from you
 
 ## Combo 3951-3975-4192-5703
 Cards: Altaïr Ibn-La'Ahad + Éomer, Marshal of Rohan + Isshin, Two Heavens as One + Ashes of the Fallen
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 70 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 69 | Commander: legal
 Produces: Infinite combat phases; Infinite creature LTB; Infinite creature ETB; Infinite death triggers
 Start: Altaïr Ibn-La'Ahad (battlefield: without summoning sickness and cannot be blocked and killed by an opponent); Éomer, Marshal of Rohan (graveyard); Isshin, Two Heavens as One (battlefield); Ashes of the Fallen (battlefield: with "Assassin" chosen)
 Steps: Declare Altaïr as an attacker, triggering its ability twice.
@@ -27016,7 +27062,7 @@ Steps: Declare Altaïr as an attacker, triggering its ability, exiling Éomer fr
 
 ## Combo 3951-4192-5147-5703
 Cards: Éomer, Marshal of Rohan + Altaïr Ibn-La'Ahad + Goblin Bombardment + Ashes of the Fallen
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 40 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 39 | Commander: legal
 Produces: Infinite damage; Infinite combat phases; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Éomer, Marshal of Rohan (graveyard); Altaïr Ibn-La'Ahad (battlefield); Goblin Bombardment (battlefield); Ashes of the Fallen (battlefield: with "Assassin" chosen)
 Prerequisites: Altaïr does not have summoning sickness.
@@ -27150,7 +27196,7 @@ Steps: Declare Altaïr as an attacker. Altaïr triggers, exiling Éomer from you
 
 ## Combo 3951-4192-5703-7122
 Cards: Altaïr Ibn-La'Ahad + Éomer, Marshal of Rohan + Ashes of the Fallen + Windcrag Siege
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 47 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 46 | Commander: legal
 Produces: Infinite combat phases; Infinite creature LTB; Infinite creature ETB; Infinite death triggers
 Start: Altaïr Ibn-La'Ahad (battlefield: without summoning sickness and cannot be blocked and killed by an opponent); Éomer, Marshal of Rohan (graveyard); Ashes of the Fallen (battlefield: with "Assassin" chosen); Windcrag Siege (battlefield: with "Mardu" chosen)
 Steps: Declare Altaïr as an attacker, triggering its ability twice.
@@ -28243,7 +28289,7 @@ Steps: Cast Kobolds of Kher Keep by paying {0}.
 
 ## Combo 4050-4364-4681-6332
 Cards: Terra, Herald of Hope + Aurelia, the Warleader + Phyrexian Altar + Karmic Guide
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 720 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 730 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite self-mill; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Terra, Herald of Hope (battlefield); Aurelia, the Warleader (battlefield); Phyrexian Altar (battlefield); Karmic Guide (battlefield)
 Prerequisites: An opponent cannot block creatures you control.
@@ -28654,7 +28700,7 @@ Steps: Activate Fanatical Firebrand by tapping and sacrificing it.
 
 ## Combo 4079-8194-8195
 Cards: Dack Fayden, Helping Hand + Venser, Fervent Forger + Scheming Symmetry
-Color identity: RWB | Bracket: 2+ (Core) | Popularity: 95 | Commander: legal | Mana needed: {4}{W}{W}{B}
+Color identity: RWB | Bracket: 2+ (Core) | Popularity: 100 | Commander: legal | Mana needed: {4}{W}{W}{B}
 Produces: Infinite creature tokens with haste; Infinite artifact tokens; Infinite copies of permanents opponents control; Infinite artifact ETB; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers
 Start: Dack Fayden, Helping Hand (hand); Venser, Fervent Forger (library); Scheming Symmetry (hand)
 Steps: Cast Scheming Symmetry targeting yourself and an opponent by paying {B}, searching your library for Venser, shuffling your library, and putting that card on top. The opponent you targeted does the same for their own chosen card.
@@ -30960,58 +31006,4 @@ Prerequisites: Necrogen Communion attached to Brotherhood Outcast.
 Steps: Activate Thermopod by sacrificing Brotherhood Outcast.
   When Brotherhood Outcast dies, Necrogen Communion triggers, returning Brotherhood Outcast from your graveyard to the battlefield.
   When Brotherhood Outcast enters the battlefield, it triggers, returning Necrogen Communion from your graveyard to the battlefield attached to Brotherhood Outcast.
-  Repeat.
-
-## Combo 4775-6495-6553
-Cards: Brotherhood Outcast + Evereth, Viceroy of Plunder + Necrogen Communion
-Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 1 | Commander: legal
-Produces: Infinite damage; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Brotherhood Outcast (battlefield); Evereth, Viceroy of Plunder (battlefield); Necrogen Communion (battlefield: attached to Brotherhood Outcast)
-Steps: Activate Evereth by sacrificing Brotherhood Outcast.
-  When Brotherhood Outcast dies, Necrogen Communion triggers, returning Brotherhood Outcast from your graveyard to the battlefield.
-  When Brotherhood Outcast enters the battlefield, it triggers, returning Necrogen Communion from your graveyard to the battlefield attached to Brotherhood Outcast.
-  Resolve the Evereth ability.
-  Repeat.
-Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so after putting a significant amount of +1/+1 counters on it to deal damage to each opponent using its second ability.
-
-## Combo 4779-4907-6972
-Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Tatterkite + Krark-Clan Grunt
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinitely powerful creature until end of turn
-Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Tatterkite (battlefield); Krark-Clan Grunt (battlefield)
-Steps: Activate Krark-Clan Grunt by sacrificing Tatterkite
-  When Tatterkite dies, its persist ability triggers, returning it from your graveyard to the battlefield without a -1/-1 counter on it due to its static effect.
-  Resolve the Krark-Clan Grunt ability.
-  Repeat.
-
-## Combo 4779-5086-6972
-Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Krark-Clan Grunt + Triskelavus
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinitely powerful creature until end of turn; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers
-Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Krark-Clan Grunt (battlefield); Triskelavus (battlefield: without a -1/-1 counter on it)
-Steps: Activate Krark-Clan Grunt by sacrificing Triskelavus.
-  When Triskelavus dies, its persist ability triggers, returning it from your graveyard to the battlefield without a -1/-1 counter on it due to its replacement effect.
-  Resolve the Krark-Clan Grunt ability.
-  Repeat.
-
-## Combo 4779-5359-6972
-Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Krark-Clan Grunt + Threefold Thunderhulk
-Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
-Produces: Infinite creature tokens; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinitely powerful creature until end of turn; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers
-Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Krark-Clan Grunt (battlefield); Threefold Thunderhulk (battlefield: without a -1/-1 counter on it)
-Steps: Activate Krark-Clan Grunt by sacrificing Threefold Thunderhulk.
-  When Threefold Thunderhulk dies, its persist ability triggers, returning it from your graveyard to the battlefield without a -1/-1 counter on it due to its replacement effect.
-  Resolve the Krark-Clan Grunt ability.
-  Repeat.
-
-## Combo 4779-6835-6972
-Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Krark-Clan Grunt + Arcbound Overseer
-Color identity: RWB | Bracket: 2-3+ (Oddball) | Popularity: 0 | Commander: legal
-Produces: Infinite +1/+1 counters on certain creatures; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinitely powerful creature until end of turn
-Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Krark-Clan Grunt (battlefield); Arcbound Overseer (battlefield)
-Steps: Activate Krark-Clan Grunt by sacrificing Arcbound Overseer.
-  When Arcbound Overseer dies, its modular ability and persist ability trigger.
-  Resolve the modular trigger, putting Arcbound Overseer's +1/+1 counters on another artifact creature.
-  Resolve the persist trigger, returning Arcbound Overseer from your graveyard to the battlefield. It will not have a -1/-1 counter on it due to its modular ability.
-  Resolve the Krark-Clan Grunt ability.
   Repeat.

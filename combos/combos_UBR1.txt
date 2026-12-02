@@ -2306,7 +2306,7 @@ Steps: Cast Capture of Jingzhou by paying {3}{U}{U} and sacrificing a creature w
 
 ## Combo 117-185-2104-2501-3098
 Cards: Anhelo, the Painter + Talrand, Sky Summoner + Call to Mind + Mystic Retrieval + Temporal Manipulation
-Color identity: UBR | Bracket: 4+ (Ruthless) | Popularity: 7 | Commander: legal | Mana needed: {3}{U}{U} on the first turn, with at most {6}{U}{U}{U} available each other extra turn
+Color identity: UBR | Bracket: 4+ (Ruthless) | Popularity: 6 | Commander: legal | Mana needed: {3}{U}{U} on the first turn, with at most {6}{U}{U}{U} available each other extra turn
 Produces: Infinite turns; Lock
 Start: Anhelo, the Painter (battlefield); Talrand, Sky Summoner (battlefield); Call to Mind (hand); Mystic Retrieval (graveyard); Temporal Manipulation (hand)
 Prerequisites: You control at least one additional creature with power two or greater.
@@ -2387,7 +2387,7 @@ Steps: Cast Walk the Aeons by paying {4}{U}{U} and sacrificing a creature with p
 
 ## Combo 117-185-2501-3098-4872
 Cards: Anhelo, the Painter + Talrand, Sky Summoner + Call to Mind + Mystic Retrieval + Time Warp
-Color identity: UBR | Bracket: 4+ (Ruthless) | Popularity: 15 | Commander: legal | Mana needed: {3}{U}{U} on the first turn, with at most {6}{U}{U}{U} available each other extra turn
+Color identity: UBR | Bracket: 4+ (Ruthless) | Popularity: 14 | Commander: legal | Mana needed: {3}{U}{U} on the first turn, with at most {6}{U}{U}{U} available each other extra turn
 Produces: Infinite turns; Lock
 Start: Anhelo, the Painter (battlefield); Talrand, Sky Summoner (battlefield); Call to Mind (hand); Mystic Retrieval (graveyard); Time Warp (hand)
 Prerequisites: You control at least one additional creature with power two or greater.
@@ -3817,7 +3817,7 @@ Steps: Cast Undying Malice by paying its mana cost.
 
 ## Combo 141-5147-5188
 Cards: Goblin Bombardment + Naru Meha, Master Wizard + Dread Return
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 12 | Commander: legal | Mana needed: {4}{U}{U}{B}{B}
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 11 | Commander: legal | Mana needed: {4}{U}{U}{B}{B}
 Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite magecraft triggers; Infinite creature sacrifice triggers
 Start: Goblin Bombardment (battlefield); Naru Meha, Master Wizard (hand); Dread Return (hand)
 Prerequisites: You have a creature card in your graveyard.
@@ -5226,7 +5226,7 @@ Steps: Cast Capture of Jingzhou by paying {3}{U}{U} and sacrificing a creaature 
 
 ## Combo 185-796-2104-2501-3098
 Cards: Anhelo, the Painter + Poppet Stitcher // Poppet Factory + Temporal Manipulation + Call to Mind + Mystic Retrieval
-Color identity: UBR | Bracket: 4+ (Ruthless) | Popularity: 7 | Commander: legal | Mana needed: {3}{U}{U} on the first turn, with at most {6}{U}{U}{U} available each other extra turn
+Color identity: UBR | Bracket: 4+ (Ruthless) | Popularity: 6 | Commander: legal | Mana needed: {3}{U}{U} on the first turn, with at most {6}{U}{U}{U} available each other extra turn
 Produces: Infinite turns; Lock
 Start: Anhelo, the Painter (battlefield); Poppet Stitcher // Poppet Factory (battlefield); Temporal Manipulation (hand); Call to Mind (hand); Mystic Retrieval (graveyard)
 Prerequisites: You control at least one additional creature with power two or greater.
@@ -5253,7 +5253,7 @@ Steps: Cast Temporal Manipulation by paying {3}{U}{U} and sacrificing a creaatur
 
 ## Combo 185-796-2501-3098-4872
 Cards: Anhelo, the Painter + Poppet Stitcher // Poppet Factory + Time Warp + Call to Mind + Mystic Retrieval
-Color identity: UBR | Bracket: 4+ (Ruthless) | Popularity: 17 | Commander: legal | Mana needed: {3}{U}{U} on the first turn, with at most {6}{U}{U}{U} available each other extra turn
+Color identity: UBR | Bracket: 4+ (Ruthless) | Popularity: 16 | Commander: legal | Mana needed: {3}{U}{U} on the first turn, with at most {6}{U}{U}{U} available each other extra turn
 Produces: Infinite turns; Lock
 Start: Anhelo, the Painter (battlefield); Poppet Stitcher // Poppet Factory (battlefield); Time Warp (hand); Call to Mind (hand); Mystic Retrieval (graveyard)
 Prerequisites: You control at least one additional creature with power two or greater.
@@ -6733,7 +6733,7 @@ Steps: Activate Altar of Dementia by sacrificing Coral Trickster.
 
 ## Combo 313-813-1777
 Cards: Burnt Offering + Corpse Dance + Scholar of the Ages
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 720 | Commander: legal | Mana needed: {B}
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 730 | Commander: legal | Mana needed: {B}
 Produces: Infinite black mana; Infinite red mana; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count; Return all instant and sorcery cards from your graveyard to your hand; Infinite creature sacrifice triggers
 Start: Burnt Offering (hand); Corpse Dance (hand); Scholar of the Ages (battlefield)
 Steps: Cast Burnt Offering by paying {B} and sacrificing Scholar of the Ages, adding {B}{B} and then an amount of additional {B} and/or {R} equal to its mana value minus 2.
@@ -7535,6 +7535,56 @@ Steps: Cast Hulking Metamorph by paying its mana cost, choosing to have it enter
   Bladewing's enter-the-battlefield ability triggers, returning it from your graveyard to the battlefield.
   Repeat from step 4.
 
+## Combo 390-5147-6981
+Cards: Perigee Beckoner + Goblin Bombardment + Hulking Metamorph
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
+Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Perigee Beckoner (hand); Goblin Bombardment (battlefield); Hulking Metamorph (battlefield)
+Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
+  When Perigee Beckoner enters, it triggers, targeting Hulking Metamorph.
+  Activate Goblin Bombardment by sacrificing Hulking Metamorph.
+  When Hulking Metamorph dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
+  When Hulking Metamorph enters, it triggers, targeting Perigee Beckoner.
+  Resolve the Goblin Bombardment ability, dealing 1 damage to its target.
+  Activate Goblin Bombardment by sacrificing Perigee Beckoner
+  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
+  When Perigee Beckoner enters, it triggers, targeting Hulking Metamorph.
+  Resolve the Goblin Bombardment ability, dealing 1 damage to its target.
+  Repeat from step 3.
+
+## Combo 390-5231-6981
+Cards: Perigee Beckoner + Thermopod + Hulking Metamorph
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
+Produces: Infinite red mana; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Perigee Beckoner (hand); Thermopod (battlefield); Hulking Metamorph (battlefield)
+Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
+  When Perigee Beckoner enters, it triggers, targeting Hulking Metamorph.
+  Activate Thermopod by sacrificing Hulking Metamorph, adding {R}.
+  When Hulking Metamorph dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
+  When Hulking Metamorph enters, it triggers, targeting Perigee Beckoner.
+  Activate Thermopod by sacrificing Perigee Beckoner, adding {R}
+  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
+  When Perigee Beckoner enters, it triggers, targeting Hulking Metamorph.
+  Repeat from step 3.
+
+## Combo 390-6495-6981
+Cards: Perigee Beckoner + Evereth, Viceroy of Plunder + Hulking Metamorph
+Color identity: UBR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
+Produces: Infinite damage; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Perigee Beckoner (hand); Evereth, Viceroy of Plunder (battlefield); Hulking Metamorph (battlefield)
+Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
+  When Perigee Beckoner enters, it triggers, targeting Hulking Metamorph.
+  Activate Evereth by sacrificing Hulking Metamorph.
+  When Hulking Metamorph dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
+  When Hulking Metamorph enters, it triggers, targeting Perigee Beckoner.
+  Resolve the Evereth ability, putting a +1/+1 counter on them.
+  Activate Evereth by sacrificing Perigee Beckoner
+  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
+  When Perigee Beckoner enters, it triggers, targeting Hulking Metamorph.
+  Resolve the Evereth ability, putting a +1/+1 counter on them.
+  Repeat from step 3.
+Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so after putting a significant amount of +1/+1 counters on it to deal damage to each opponent using its second ability.
+
 ## Combo 392-413-3440-4867
 Cards: Cormela, Glamour Thief + Demonic Gifts + Birgi, God of Storytelling // Harnfel, Horn of Bounty + Blasting Station
 Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 13 | Commander: legal | Mana needed: {1}
@@ -8026,7 +8076,7 @@ Steps: Cast Bladewing's Thrall by paying {2}{B}{B}.
 
 ## Combo 413-719-5853
 Cards: Wick, the Whorled Mind + Blasting Station + Xenograft
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 53 | Commander: legal | Mana needed: {3}{B} plus enough mana to pay for commander tax, if applicable
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 54 | Commander: legal | Mana needed: {3}{B} plus enough mana to pay for commander tax, if applicable
 Produces: Infinite damage; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Wick, the Whorled Mind (hand, command zone); Blasting Station (battlefield); Xenograft (battlefield)
 Prerequisites: Xenograft on the battlefield with "Rat" chosen.
@@ -8358,6 +8408,27 @@ Steps: Activate Blasting Station by tapping it and sacrificing another artifact,
   When the Treasure enters as a creature due to March of the Machines, Blasting Station triggers, untapping Blasting Station
   Repeat.
 Notes: The anthem effect must boost the toughness of artifact creatures you control by 1 or more.
+
+## Combo 413-4890-6981
+Cards: Perigee Beckoner + Blasting Station + Dack's Duplicate
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
+Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Perigee Beckoner (hand); Blasting Station (battlefield); Dack's Duplicate (battlefield)
+Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
+  When Perigee Beckoner enters, it and Blasting Station trigger
+  Resolve the Perigee Beckoner trigger, targeting Dack's Duplicate.
+  Resolve the Blasting Station trigger, untapping it.
+  Activate Blasting Station by tapping it and sacrificing Dack's Duplicate.
+  When Dack's Duplicate dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
+  When Dack's Duplicate enters, it and Blasting Station trigger.
+  Resolve the Blasting Station trigger, untapping it.
+  Resolve the Dack's Duplicate trigger, targeting Perigee Beckoner.
+  Resolve the Blasting Station ability, dealing 1 damage to its target.
+  Activate Blasting Station by tapping it and sacrificing Perigee Beckoner
+  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
+  Repeat steps 2 through 4 once.
+  Resolve the Blasting Station ability, dealing 1 damage to its target.
+  Repeat from step 5.
 
 ## Combo 413-5853-5929
 Cards: Wick, the Whorled Mind + Blasting Station + Leyline of Transformation
@@ -10344,7 +10415,7 @@ Steps: Cast Culling the Weak by paying {B} and sacrificing another creature, add
 
 ## Combo 500-2103-4867
 Cards: Cormela, Glamour Thief + Saw in Half + Capture of Jingzhou
-Color identity: UBR | Bracket: 4+ (Ruthless) | Popularity: 27 | Commander: legal | Mana needed: {5}{U} each turn
+Color identity: UBR | Bracket: 4+ (Ruthless) | Popularity: 26 | Commander: legal | Mana needed: {5}{U} each turn
 Produces: Infinite turns; Lock
 Start: Cormela, Glamour Thief (battlefield); Saw in Half (hand); Capture of Jingzhou (hand)
 Steps: Activate Cormela by paying {1} and tapping it, adding {U}{B}{R} that can only be spent to cast instant or sorcery spells.
@@ -10428,7 +10499,7 @@ Steps: Activate Cormela by paying {1} and tapping it, adding {U}{B}{R} that can 
 
 ## Combo 500-4867-4872
 Cards: Cormela, Glamour Thief + Saw in Half + Time Warp
-Color identity: UBR | Bracket: 4+ (Ruthless) | Popularity: 89 | Commander: legal | Mana needed: {5}{U} each turn
+Color identity: UBR | Bracket: 4+ (Ruthless) | Popularity: 88 | Commander: legal | Mana needed: {5}{U} each turn
 Produces: Infinite turns; Lock
 Start: Cormela, Glamour Thief (battlefield); Saw in Half (hand); Time Warp (hand)
 Steps: Activate Cormela by paying {1} and tapping it, adding {U}{B}{R} that can only be spent to cast instant or sorcery spells.
@@ -11497,6 +11568,23 @@ Prerequisites: An opponent controls a permanent that shares a type with the one 
 Steps: Cast Role Reversal by paying {U}{U}{R}, exchanging control of a permanent an opponent controls and Demonic Pact.
   At the beginning of the opponent's upkeep, Demonic Pact triggers, causing them to select the fourth mode and lose the game.
 
+## Combo 595-4890-6981
+Cards: Perigee Beckoner + Nantuko Husk + Dack's Duplicate
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
+Produces: Infinitely large creature until end of turn; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Perigee Beckoner (hand); Nantuko Husk (battlefield); Dack's Duplicate (battlefield)
+Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
+  When Perigee Beckoner enters, it triggers, targeting Dack's Duplicate.
+  Activate Nantuko Husk by sacrificing Dack's Duplicate.
+  When Dack's Duplicate dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
+  When Dack's Duplicate enters, it triggers, targeting Perigee Beckoner.
+  Resolve the Nantuko Husk ability, giving it +2/+2 until end of turn
+  Activate Nantuko Husk by sacrificing Perigee Beckoner
+  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
+  When Perigee Beckoner enters, it triggers, targeting Dack's Duplicate.
+  Resolve the Nantuko Husk ability, giving it +2/+2 until end of turn
+  Repeat from step 3.
+
 ## Combo 598-2452-5147
 Cards: Liliana, Untouched by Death + Rooftop Storm + Goblin Bombardment
 Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 29 | Commander: legal
@@ -11798,7 +11886,7 @@ Steps: Activate Kiki-Jiki by tapping it, creating a token copy of Underworld Her
 
 ## Combo 618-1603--112
 Cards: Kiki-Jiki, Mirror Breaker + Evil Twin
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 89 | Commander: legal
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 88 | Commander: legal
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite death triggers
 Requires: Effects that Alter a Creature's Power/Toughness (Anthem Effects) (battlefield)
 Start: Kiki-Jiki, Mirror Breaker (battlefield); Evil Twin (battlefield: not copying anything)
@@ -12417,9 +12505,59 @@ Steps: Activate Evereth by sacrificing Phantasmal Image.
   Repeat.
 Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so after putting a significant amount of +1/+1 counters on it to deal damage to each opponent using its second ability.
 
+## Combo 624-5147-6981
+Cards: Perigee Beckoner + Goblin Bombardment + Phantasmal Image
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
+Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Perigee Beckoner (hand); Goblin Bombardment (battlefield); Phantasmal Image (battlefield)
+Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
+  When Perigee Beckoner enters, it triggers, targeting Phantasmal Image.
+  Activate Goblin Bombardment by sacrificing Phantasmal Image.
+  When Phantasmal Image dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
+  When Phantasmal Image enters, it triggers, targeting Perigee Beckoner.
+  Resolve the Goblin Bombardment ability, dealing 1 damage to its target.
+  Activate Goblin Bombardment by sacrificing Perigee Beckoner
+  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
+  When Perigee Beckoner enters, it triggers, targeting Phantasmal Image.
+  Resolve the Goblin Bombardment ability, dealing 1 damage to its target.
+  Repeat from step 3.
+
+## Combo 624-5231-6981
+Cards: Perigee Beckoner + Thermopod + Phantasmal Image
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
+Produces: Infinite red mana; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Perigee Beckoner (hand); Thermopod (battlefield); Phantasmal Image (battlefield)
+Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
+  When Perigee Beckoner enters, it triggers, targeting Phantasmal Image.
+  Activate Thermopod by sacrificing Phantasmal Image, adding {R}.
+  When Phantasmal Image dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
+  When Phantasmal Image enters, it triggers, targeting Perigee Beckoner.
+  Activate Thermopod by sacrificing Perigee Beckoner, adding {R}
+  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
+  When Perigee Beckoner enters, it triggers, targeting Phantasmal Image.
+  Repeat from step 3.
+
+## Combo 624-6495-6981
+Cards: Perigee Beckoner + Evereth, Viceroy of Plunder + Phantasmal Image
+Color identity: UBR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
+Produces: Infinite damage; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Perigee Beckoner (hand); Evereth, Viceroy of Plunder (battlefield); Phantasmal Image (battlefield)
+Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
+  When Perigee Beckoner enters, it triggers, targeting Phantasmal Image.
+  Activate Evereth by sacrificing Phantasmal Image.
+  When Phantasmal Image dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
+  When Phantasmal Image enters, it triggers, targeting Perigee Beckoner.
+  Resolve the Evereth ability, putting a +1/+1 counter on them.
+  Activate Evereth by sacrificing Perigee Beckoner
+  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
+  When Perigee Beckoner enters, it triggers, targeting Phantasmal Image.
+  Resolve the Evereth ability, putting a +1/+1 counter on them.
+  Repeat from step 3.
+Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so after putting a significant amount of +1/+1 counters on it to deal damage to each opponent using its second ability.
+
 ## Combo 624-6909
 Cards: Carnage, Crimson Chaos + Phantasmal Image
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 210 | Commander: legal | Mana needed: {2}{B}{R}
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 220 | Commander: legal | Mana needed: {2}{B}{R}
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite death triggers
 Start: Carnage, Crimson Chaos (hand); Phantasmal Image (graveyard)
 Steps: Cast Carnage by paying {2}{B}{R}. When it enters, it triggers, returning Phantasmal Image from your graveyard to the battlefield as a copy of Carnage.
@@ -13220,7 +13358,7 @@ Steps: Activate Mairsil using Myr Propagator's ability by paying {3} and tapping
 
 ## Combo 647-3259-7358
 Cards: Breath of Fury + Urabrask the Hidden + Maestros Diabolist
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 92 | Commander: legal
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 94 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite damage; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
 Start: Breath of Fury (battlefield: attached to another creature you control ); Urabrask the Hidden (battlefield); Maestros Diabolist (battlefield)
 Prerequisites: You don't control a Devil token.
@@ -13298,7 +13436,7 @@ Steps: Activate Thermopod's second ability by sacrificing Tenacious Tomeseeker, 
 
 ## Combo 654-774-3257
 Cards: Patron of the Moon + Amulet of Vigor + Rakdos Carnarium
-Color identity: UBR | Bracket: 3-4+ (Spicy) | Popularity: 95 | Commander: legal | Mana needed: {1}
+Color identity: UBR | Bracket: 3-4+ (Spicy) | Popularity: 94 | Commander: legal | Mana needed: {1}
 Produces: Infinite black mana; Infinite red mana; Infinite landfall triggers
 Start: Patron of the Moon (battlefield); Amulet of Vigor (battlefield); Rakdos Carnarium (hand)
 Steps: Activate Patron of the Moon by paying {1}, putting Rakdos Carnarium from your hand onto the battlefield.
@@ -13777,7 +13915,7 @@ Steps: Cast Bladewing's Thrall by paying {2}{B}{B}.
 
 ## Combo 719-997-5853
 Cards: Wick, the Whorled Mind + Woe Strider + Xenograft
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 28 | Commander: legal | Mana needed: {3}{B} plus enough mana to pay for commander tax, if applicable
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 29 | Commander: legal | Mana needed: {3}{B} plus enough mana to pay for commander tax, if applicable
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite scry 1
 Start: Wick, the Whorled Mind (hand, command zone); Woe Strider (battlefield); Xenograft (battlefield)
 Prerequisites: Xenograft on the battlefield with "Rat" chosen.
@@ -14145,7 +14283,7 @@ Steps: Cast Dread Slaver by paying {3}{B}{B}.
 
 ## Combo 719-2034-5853
 Cards: Wick, the Whorled Mind + Ashnod's Altar + Xenograft
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 76 | Commander: legal | Mana needed: {3}{B} plus enough mana to pay for commander tax, if applicable
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 77 | Commander: legal | Mana needed: {3}{B} plus enough mana to pay for commander tax, if applicable
 Produces: Infinite colorless mana; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Wick, the Whorled Mind (hand, command zone); Ashnod's Altar (battlefield); Xenograft (battlefield)
 Prerequisites: Xenograft on the battlefield with "Rat" chosen.
@@ -14170,7 +14308,7 @@ Steps: Cast Kindred Charge for free due to Vision, choosing a creature type gran
 
 ## Combo 719-2292-5853
 Cards: Wick, the Whorled Mind + Viscera Seer + Xenograft
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 40 | Commander: legal | Mana needed: {3}{B} plus enough mana to pay for commander tax, if applicable
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 41 | Commander: legal | Mana needed: {3}{B} plus enough mana to pay for commander tax, if applicable
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite scry 1
 Start: Wick, the Whorled Mind (hand, command zone); Viscera Seer (battlefield); Xenograft (battlefield)
 Prerequisites: Xenograft on the battlefield with "Rat" chosen.
@@ -14317,7 +14455,7 @@ Steps: Cast Wick either from your hand or from the command zone by paying {3}{B}
 
 ## Combo 719-4050-5853
 Cards: Wick, the Whorled Mind + Phyrexian Altar + Xenograft
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 70 | Commander: legal | Mana needed: {3}{B} plus enough mana to pay for commander tax, if applicable
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 71 | Commander: legal | Mana needed: {3}{B} plus enough mana to pay for commander tax, if applicable
 Produces: Infinite colored mana; Near-infinite damage; Infinite card draw; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite draw triggers
 Start: Wick, the Whorled Mind (battlefield); Phyrexian Altar (battlefield); Xenograft (battlefield)
 Prerequisites: Xenograft on the battlefield with "Rat" chosen.
@@ -14420,7 +14558,7 @@ Steps: Cast Wick either from your hand or from the command zone by paying {3}{B}
 
 ## Combo 719-5256-5853
 Cards: Wick, the Whorled Mind + Altar of Dementia + Xenograft
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 50 | Commander: legal | Mana needed: {3}{B} plus enough mana to pay for commander tax, if applicable
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 51 | Commander: legal | Mana needed: {3}{B} plus enough mana to pay for commander tax, if applicable
 Produces: Infinite mill; Infinite self-mill; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Wick, the Whorled Mind (hand, command zone); Altar of Dementia (battlefield); Xenograft (battlefield)
 Prerequisites: Xenograft on the battlefield with "Rat" chosen.
@@ -15151,6 +15289,23 @@ Steps: Activate Grimgrin by sacrificing another creature.
   Resolve the Grimgrin ability.
   Repeat.
 
+## Combo 728-4890-6981
+Cards: Perigee Beckoner + Grimgrin, Corpse-Born + Dack's Duplicate
+Color identity: UBR | Bracket: 2-3+ (Oddball) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
+Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Perigee Beckoner (hand); Grimgrin, Corpse-Born (battlefield); Dack's Duplicate (battlefield)
+Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
+  When Perigee Beckoner enters, it triggers, targeting Dack's Duplicate.
+  Activate Grimgrin by sacrificing Dack's Duplicate.
+  When Dack's Duplicate dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
+  When Dack's Duplicate enters, it triggers, targeting Perigee Beckoner.
+  Resolve the Grimgrin ability, untapping it and putting a +1/+1 counter on it.
+  Activate Grimgrin by sacrificing Perigee Beckoner
+  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
+  When Perigee Beckoner enters, it triggers, targeting Dack's Duplicate.
+  Resolve the Grimgrin ability, untapping it and putting a +1/+1 counter on it.
+  Repeat from step 3.
+
 ## Combo 728-5003-7283-7649
 Cards: Thorin, Mountain-king + Raphael, Ninja Destroyer + Nim Deathmantle + Grimgrin, Corpse-Born
 Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {4}
@@ -15192,6 +15347,23 @@ Steps: Activate Grimgrin by sacrificing Metamorphosis Fanatic.
   When Metamorphosis Fanatic enters, it triggers, returning Junji from your graveyard to the battlefield.
   Resolve the Grimgrin ability.
   Repeat.
+
+## Combo 728-5291-6981
+Cards: Perigee Beckoner + Grimgrin, Corpse-Born + Cursed Mirror
+Color identity: UBR | Bracket: 2-3+ (Oddball) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
+Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Perigee Beckoner (hand); Grimgrin, Corpse-Born (battlefield); Cursed Mirror (battlefield)
+Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
+  When Perigee Beckoner enters, it triggers, targeting Cursed Mirror.
+  Activate Grimgrin by sacrificing Cursed Mirror.
+  When Cursed Mirror dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
+  When Cursed Mirror enters, it triggers, targeting Perigee Beckoner.
+  Resolve the Grimgrin ability, untapping it and putting a +1/+1 counter on it.
+  Activate Grimgrin by sacrificing Perigee Beckoner
+  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
+  When Perigee Beckoner enters, it triggers, targeting Cursed Mirror.
+  Resolve the Grimgrin ability, untapping it and putting a +1/+1 counter on it.
+  Repeat from step 3.
 
 ## Combo 728-5541-5571--6
 Cards: Blightbeetle + Grimgrin, Corpse-Born + Bazaar Trader
@@ -15323,6 +15495,56 @@ Steps: Cast Mirrorhall Mimic by paying {3}{U}. Choose to have it enter as a copy
   Mirrorhall Mimic triggers, returning Grub, Storied Matriarch from your graveyard to your hand.
   Repeat from step 5.
 Notes: This combo functions as Mirrorhall Mimic will only copy the characteristics from Grub, Storied Matriarch and not Grub, Notorious Auntie. This is outlined here: "712.8d While a double-faced permanent has its front face up, it has only the characteristics of its front face."
+
+## Combo 745-5147-6981
+Cards: Perigee Beckoner + Goblin Bombardment + Mirrorhall Mimic // Ghastly Mimicry
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
+Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Perigee Beckoner (hand); Goblin Bombardment (battlefield); Mirrorhall Mimic // Ghastly Mimicry (battlefield)
+Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
+  When Perigee Beckoner enters, it triggers, targeting Mirrorhall Mimic.
+  Activate Goblin Bombardment by sacrificing Mirrorhall Mimic.
+  When Mirrorhall Mimic dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
+  When Mirrorhall Mimic enters, it triggers, targeting Perigee Beckoner.
+  Resolve the Goblin Bombardment ability, dealing 1 damage to its target.
+  Activate Goblin Bombardment by sacrificing Perigee Beckoner
+  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
+  When Perigee Beckoner enters, it triggers, targeting Mirrorhall Mimic.
+  Resolve the Goblin Bombardment ability, dealing 1 damage to its target.
+  Repeat from step 3.
+
+## Combo 745-5231-6981
+Cards: Perigee Beckoner + Thermopod + Mirrorhall Mimic // Ghastly Mimicry
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
+Produces: Infinite red mana; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Perigee Beckoner (hand); Thermopod (battlefield); Mirrorhall Mimic // Ghastly Mimicry (battlefield)
+Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
+  When Perigee Beckoner enters, it triggers, targeting Mirrorhall Mimic.
+  Activate Thermopod by sacrificing Mirrorhall Mimic, adding {R}.
+  When Mirrorhall Mimic dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
+  When Mirrorhall Mimic enters, it triggers, targeting Perigee Beckoner.
+  Activate Thermopod by sacrificing Perigee Beckoner, adding {R}
+  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
+  When Perigee Beckoner enters, it triggers, targeting Mirrorhall Mimic.
+  Repeat from step 3.
+
+## Combo 745-6495-6981
+Cards: Perigee Beckoner + Evereth, Viceroy of Plunder + Mirrorhall Mimic // Ghastly Mimicry
+Color identity: UBR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
+Produces: Infinite damage; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Perigee Beckoner (hand); Evereth, Viceroy of Plunder (battlefield); Mirrorhall Mimic // Ghastly Mimicry (battlefield)
+Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
+  When Perigee Beckoner enters, it triggers, targeting Mirrorhall Mimic.
+  Activate Evereth by sacrificing Mirrorhall Mimic.
+  When Mirrorhall Mimic dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
+  When Mirrorhall Mimic enters, it triggers, targeting Perigee Beckoner.
+  Resolve the Evereth ability, putting a +1/+1 counter on them.
+  Activate Evereth by sacrificing Perigee Beckoner
+  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
+  When Perigee Beckoner enters, it triggers, targeting Mirrorhall Mimic.
+  Resolve the Evereth ability, putting a +1/+1 counter on them.
+  Repeat from step 3.
+Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so after putting a significant amount of +1/+1 counters on it to deal damage to each opponent using its second ability.
 
 ## Combo 751-2048-3390-6075
 Cards: Shrieking Drake + Abaddon the Despoiler + Lotus Bloom + Epitaph Golem
@@ -15866,7 +16088,7 @@ Steps: Cast Windfall by paying {2}{U}, causing each player to discard their hand
 
 ## Combo 790-4651-5919
 Cards: Windfall + Phyresis + Razorkin Needlehead
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 3900 | Commander: legal | Mana needed: {2}{U}
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 4000 | Commander: legal | Mana needed: {2}{U}
 Produces: Each opponent loses the game
 Start: Windfall (battlefield); Phyresis (battlefield: attached to Razorkin Needlehead); Razorkin Needlehead (battlefield)
 Prerequisites: A player has a number of cards in hand that is greater than or equal to 10 minus the lowest amount of poison counters an opponent has.
@@ -16066,7 +16288,7 @@ Steps: Cast Bladewing's Thrall by paying {2}{B}{B}.
 
 ## Combo 803-997-5853
 Cards: Wick, the Whorled Mind + Woe Strider + Arcane Adaptation
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 35 | Commander: legal | Mana needed: {3}{B} plus enough mana to pay for commander tax, if applicable
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 36 | Commander: legal | Mana needed: {3}{B} plus enough mana to pay for commander tax, if applicable
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite scry 1
 Start: Wick, the Whorled Mind (hand, command zone); Woe Strider (battlefield); Arcane Adaptation (battlefield)
 Prerequisites: Arcane Adaptation on the battlefield with "Rat" chosen.
@@ -16561,7 +16783,7 @@ Steps: Put a counter on War Elemental.
 
 ## Combo 803-3413-5147
 Cards: Xathrid Necromancer + Goblin Bombardment + Arcane Adaptation
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 12 | Commander: legal
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 11 | Commander: legal
 Produces: Infinite damage; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Xathrid Necromancer (battlefield); Goblin Bombardment (battlefield); Arcane Adaptation (battlefield: with "Human" chosen)
 Prerequisites: You control another creature.
@@ -16760,6 +16982,56 @@ Steps: Cast Wick either from your hand or from the command zone by paying {3}{B}
   When the Snail enters the battlefield as a Rat due to Arcane Adaptation, Wick triggers.
   Repeat from step 3.
 
+## Combo 804-5147-6981
+Cards: Perigee Beckoner + Goblin Bombardment + Sakashima the Impostor
+Color identity: UBR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
+Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Perigee Beckoner (hand); Goblin Bombardment (battlefield); Sakashima the Impostor (battlefield)
+Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
+  When Perigee Beckoner enters, it triggers, targeting Sakashima the Impostor.
+  Activate Goblin Bombardment by sacrificing Sakashima the Impostor.
+  When Sakashima the Impostor dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
+  When Sakashima the Impostor enters, it triggers, targeting Perigee Beckoner.
+  Resolve the Goblin Bombardment ability, dealing 1 damage to its target.
+  Activate Goblin Bombardment by sacrificing Perigee Beckoner
+  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
+  When Perigee Beckoner enters, it triggers, targeting Sakashima the Impostor.
+  Resolve the Goblin Bombardment ability, dealing 1 damage to its target.
+  Repeat from step 3.
+
+## Combo 804-5231-6981
+Cards: Perigee Beckoner + Thermopod + Sakashima the Impostor
+Color identity: UBR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
+Produces: Infinite red mana; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Perigee Beckoner (hand); Thermopod (battlefield); Sakashima the Impostor (battlefield)
+Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
+  When Perigee Beckoner enters, it triggers, targeting Sakashima the Impostor.
+  Activate Thermopod by sacrificing Sakashima the Impostor, adding {R}.
+  When Sakashima the Impostor dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
+  When Sakashima the Impostor enters, it triggers, targeting Perigee Beckoner.
+  Activate Thermopod by sacrificing Perigee Beckoner, adding {R}
+  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
+  When Perigee Beckoner enters, it triggers, targeting Sakashima the Impostor.
+  Repeat from step 3.
+
+## Combo 804-6495-6981
+Cards: Perigee Beckoner + Evereth, Viceroy of Plunder + Sakashima the Impostor
+Color identity: UBR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
+Produces: Infinite damage; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Perigee Beckoner (hand); Evereth, Viceroy of Plunder (battlefield); Sakashima the Impostor (battlefield)
+Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
+  When Perigee Beckoner enters, it triggers, targeting Sakashima the Impostor.
+  Activate Evereth by sacrificing Sakashima the Impostor.
+  When Sakashima the Impostor dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
+  When Sakashima the Impostor enters, it triggers, targeting Perigee Beckoner.
+  Resolve the Evereth ability, putting a +1/+1 counter on them.
+  Activate Evereth by sacrificing Perigee Beckoner
+  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
+  When Perigee Beckoner enters, it triggers, targeting Sakashima the Impostor.
+  Resolve the Evereth ability, putting a +1/+1 counter on them.
+  Repeat from step 3.
+Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so after putting a significant amount of +1/+1 counters on it to deal damage to each opponent using its second ability.
+
 ## Combo 813-1070-1777
 Cards: Scholar of the Ages + Rise Again + Burnt Offering
 Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {B}
@@ -16832,7 +17104,7 @@ Steps: Cast Burnt Offering by paying {B} and sacrificing Scholar of the Ages, ad
 
 ## Combo 813-1777-3085
 Cards: Scholar of the Ages + Burnt Offering + Zombify
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 18 | Commander: legal | Mana needed: {B}
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 19 | Commander: legal | Mana needed: {B}
 Produces: Infinite black mana; Infinite creature sacrifice triggers; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count; Return all instant and sorcery cards from your graveyard to your hand
 Start: Scholar of the Ages (battlefield); Burnt Offering (hand); Zombify (hand)
 Steps: Cast Burnt Offering by paying {B} and sacrificing Scholar of the Ages, adding seven mana in any combination of {B} and/or {R}.
@@ -18776,7 +19048,7 @@ Notes: This combo will steadily put more +1/+1 counters on Ebondeath and the Zom
 
 ## Combo 997-3249-6586
 Cards: Havengul Lich + Vivi Ornitier + Woe Strider
-Color identity: UBR | Bracket: 3-4+ (Spicy) | Popularity: 1 | Commander: legal | Mana needed: {2}{U}{R}
+Color identity: UBR | Bracket: 3-4+ (Spicy) | Popularity: 2 | Commander: legal | Mana needed: {2}{U}{R}
 Produces: Infinite blue mana; Infinite red mana; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite scry 1; Infinite storm count
 Start: Havengul Lich (battlefield); Vivi Ornitier (graveyard); Woe Strider (battlefield)
 Steps: Activate Havengul Lich by paying {1}, targeting Vivi.
@@ -18828,9 +19100,26 @@ Steps: Activate Detective's Satchel by tapping it, creating a 1/1 Thopter artifa
   Resolve the Woe Strider ability.
   Repeat.
 
+## Combo 997-4890-6981
+Cards: Perigee Beckoner + Woe Strider + Dack's Duplicate
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
+Produces: Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite scry 1
+Start: Perigee Beckoner (hand); Woe Strider (battlefield); Dack's Duplicate (battlefield)
+Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
+  When Perigee Beckoner enters, it triggers, targeting Dack's Duplicate.
+  Activate Woe Strider by sacrificing Dack's Duplicate.
+  When Dack's Duplicate dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
+  When Dack's Duplicate enters, it triggers, targeting Perigee Beckoner.
+  Resolve the Woe Strider ability, scrying 1.
+  Activate Woe Strider by sacrificing Perigee Beckoner
+  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
+  When Perigee Beckoner enters, it triggers, targeting Dack's Duplicate.
+  Resolve the Woe Strider ability, scrying 1.
+  Repeat from step 3.
+
 ## Combo 997-5853-5929
 Cards: Wick, the Whorled Mind + Woe Strider + Leyline of Transformation
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 42 | Commander: legal | Mana needed: {3}{B} plus enough mana to pay for commander tax, if applicable
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 43 | Commander: legal | Mana needed: {3}{B} plus enough mana to pay for commander tax, if applicable
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite scry 1
 Start: Wick, the Whorled Mind (hand, command zone); Woe Strider (battlefield); Leyline of Transformation (battlefield)
 Prerequisites: "Rat" chosen with Leyline of Transformation.
@@ -19180,7 +19469,7 @@ Steps: Cast Myr Retriever by paying {0}.
 
 ## Combo 1022-1055-6497
 Cards: Phenax, God of Deception + Sewer Nemesis + Lord Xander, the Collector
-Color identity: UBR | Bracket: 3-4+ (Spicy) | Popularity: 33 | Commander: legal
+Color identity: UBR | Bracket: 3-4+ (Spicy) | Popularity: 34 | Commander: legal
 Produces: Infinite mill for target opponent
 Start: Phenax, God of Deception (battlefield); Sewer Nemesis (battlefield: without summoning sickness and with an opponent chosen); Lord Xander, the Collector (battlefield: without summoning sickness)
 Steps: Declare Lord Xander as an attacker attacking the opponent named by Sewer Nemesis. Lord Xander's second ability triggers, causing the opponent to mill half their library, rounded up.
@@ -19371,7 +19660,7 @@ Steps: Activate Thermopod's second ability by sacrificing Horde Ambusher, adding
 
 ## Combo 1045-4424-5256
 Cards: Missy + Altar of Dementia + Horde Ambusher
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 140 | Commander: legal
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 150 | Commander: legal
 Produces: Infinite mill; Infinite self-mill; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Missy (battlefield); Altar of Dementia (battlefield); Horde Ambusher (battlefield)
 Prerequisites: You have at least one red card in hand.
@@ -20117,7 +20406,7 @@ Steps: During your upkeep, activate Hell's Caretaker by tapping and sacrificing 
 
 ## Combo 1115-3259-7358
 Cards: Breath of Fury + Hammer of Purphoros + Maestros Diabolist
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 31 | Commander: legal
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 32 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite damage; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
 Start: Breath of Fury (battlefield: attached to another creature you control ); Hammer of Purphoros (battlefield); Maestros Diabolist (battlefield)
 Prerequisites: You don't control a Devil token.
@@ -20802,7 +21091,7 @@ Steps: Cast a copy of the prepared spell from exile by paying one mana, unprepar
 
 ## Combo 1170-5195-8280
 Cards: Displacer Kitten + Storm-Kiln Artist + Hallway Heckler // Vicious Verse
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 170 | Commander: legal | Mana needed: {B/R}
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 180 | Commander: legal | Mana needed: {B/R}
 Produces: Infinite damage; Infinite damage to most opponents; Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count
 Start: Displacer Kitten (battlefield); Storm-Kiln Artist (battlefield); Hallway Heckler // Vicious Verse (battlefield)
 Prerequisites: Hallway Heckler is prepared.
@@ -20815,7 +21104,7 @@ Steps: Cast the copy of Vicious Verse by paying {B/R}.
 
 ## Combo 1170-5195-8281
 Cards: Displacer Kitten + Storm-Kiln Artist + Whiplash Wordsmith // Vicious Verse
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 75 | Commander: legal | Mana needed: {B/R}
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 74 | Commander: legal | Mana needed: {B/R}
 Produces: Infinite damage; Infinite damage to most opponents; Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count
 Start: Displacer Kitten (battlefield); Storm-Kiln Artist (battlefield); Whiplash Wordsmith // Vicious Verse (battlefield)
 Prerequisites: Whiplash Wordsmith is prepared.
@@ -23147,7 +23436,7 @@ Steps: Activate Ashnod's Altar by sacrificing another creature with haste or fla
 
 ## Combo 1339-2034-7920
 Cards: The Locust God + Ashnod's Altar + Tresserhorn's Lord, Returned
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 230 | Commander: legal
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 240 | Commander: legal
 Produces: Infinite card draw; Near-infinite colorless mana; Near-infinite lifegain; Near-infinite lifegain triggers; Infinite draw triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers
 Start: The Locust God (battlefield); Ashnod's Altar (battlefield); Tresserhorn's Lord, Returned (battlefield)
 Prerequisites: You control at least one additional creature.
@@ -25433,6 +25722,56 @@ Steps: Activate Thermopod by sacrificing Mirror Image, adding {R}.
   When Mirror Image enters the battlefield, its first triggered ability from Cavalier of Night triggers; choose not to sacrifice a creature.
   Repeat.
 
+## Combo 1430-5147-6981
+Cards: Perigee Beckoner + Goblin Bombardment + Mirror Image
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {1}{B}
+Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Perigee Beckoner (hand); Goblin Bombardment (battlefield); Mirror Image (battlefield)
+Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
+  When Perigee Beckoner enters, it triggers, targeting Mirror Image.
+  Activate Goblin Bombardment by sacrificing Mirror Image.
+  When Mirror Image dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
+  When Mirror Image enters, it triggers, targeting Perigee Beckoner.
+  Resolve the Goblin Bombardment ability, dealing 1 damage to its target.
+  Activate Goblin Bombardment by sacrificing Perigee Beckoner
+  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
+  When Perigee Beckoner enters, it triggers, targeting Mirror Image.
+  Resolve the Goblin Bombardment ability, dealing 1 damage to its target.
+  Repeat from step 3.
+
+## Combo 1430-5231-6981
+Cards: Perigee Beckoner + Thermopod + Mirror Image
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {1}{B}
+Produces: Infinite red mana; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Perigee Beckoner (hand); Thermopod (battlefield); Mirror Image (battlefield)
+Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
+  When Perigee Beckoner enters, it triggers, targeting Mirror Image.
+  Activate Thermopod by sacrificing Mirror Image, adding {R}.
+  When Mirror Image dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
+  When Mirror Image enters, it triggers, targeting Perigee Beckoner.
+  Activate Thermopod by sacrificing Perigee Beckoner, adding {R}
+  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
+  When Perigee Beckoner enters, it triggers, targeting Mirror Image.
+  Repeat from step 3.
+
+## Combo 1430-6495-6981
+Cards: Perigee Beckoner + Evereth, Viceroy of Plunder + Mirror Image
+Color identity: UBR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
+Produces: Infinite damage; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Perigee Beckoner (hand); Evereth, Viceroy of Plunder (battlefield); Mirror Image (battlefield)
+Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
+  When Perigee Beckoner enters, it triggers, targeting Mirror Image.
+  Activate Evereth by sacrificing Mirror Image.
+  When Mirror Image dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
+  When Mirror Image enters, it triggers, targeting Perigee Beckoner.
+  Resolve the Evereth ability, putting a +1/+1 counter on them.
+  Activate Evereth by sacrificing Perigee Beckoner
+  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
+  When Perigee Beckoner enters, it triggers, targeting Mirror Image.
+  Resolve the Evereth ability, putting a +1/+1 counter on them.
+  Repeat from step 3.
+Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so after putting a significant amount of +1/+1 counters on it to deal damage to each opponent using its second ability.
+
 ## Combo 1434-1439-3191-3890-4050
 Cards: Kairi, the Swirling Sky + Protean Raider + Phyrexian Altar + Unearth + Mirror Box
 Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
@@ -25607,7 +25946,7 @@ Steps: Cast Banishing Knack by paying {U}, targeting Rona.
 
 ## Combo 1469-1558-5471
 Cards: Obeka, Splitter of Seconds + Time Sieve + Court of Vantress
-Color identity: UBR | Bracket: 4+ (Ruthless) | Popularity: 480 | Commander: legal
+Color identity: UBR | Bracket: 4+ (Ruthless) | Popularity: 490 | Commander: legal
 Produces: Infinite turns; Lock
 Start: Obeka, Splitter of Seconds (battlefield); Time Sieve (battlefield); Court of Vantress (battlefield)
 Prerequisites: Obeka has power 4 or greater and cannot be blocked by an opponent.
@@ -26022,7 +26361,7 @@ Steps: Attack with Hoard Robber.
 
 ## Combo 1558-3888
 Cards: Olivia's Attendants + Time Sieve
-Color identity: UBR | Bracket: 4+ (Ruthless) | Popularity: 40 | Commander: legal
+Color identity: UBR | Bracket: 4+ (Ruthless) | Popularity: 41 | Commander: legal
 Produces: Infinite turns; Lock
 Start: Olivia's Attendants (battlefield); Time Sieve (battlefield)
 Prerequisites: Olivia's Attendants does not have summoning sickness.
@@ -26034,7 +26373,7 @@ Steps: Deal combat damage with Olivia's Attendants.
 
 ## Combo 1558-3976-5211
 Cards: Magar of the Magic Strings + Brass's Bounty + Time Sieve
-Color identity: UBR | Bracket: 4+ (Ruthless) | Popularity: 3 | Commander: legal | Mana needed: {1}{B}{R}
+Color identity: UBR | Bracket: 4+ (Ruthless) | Popularity: 2 | Commander: legal | Mana needed: {1}{B}{R}
 Produces: Infinite turns; Lock
 Start: Magar of the Magic Strings (battlefield); Brass's Bounty (graveyard); Time Sieve (battlefield)
 Prerequisites: An opponent is unable to block and kill creatures you control.
@@ -26112,7 +26451,7 @@ Steps: At the beginning of your upkeep, Replicating Ring triggers, putting a nig
 
 ## Combo 1558-5471-7651
 Cards: Obeka, Splitter of Seconds + Smaug the Magnificent + Time Sieve
-Color identity: UBR | Bracket: 4+ (Ruthless) | Popularity: 73 | Commander: legal
+Color identity: UBR | Bracket: 4+ (Ruthless) | Popularity: 74 | Commander: legal
 Produces: Infinite turns; Lock
 Start: Obeka, Splitter of Seconds (battlefield: without summoning sickness and with power 4 or greater); Smaug the Magnificent (battlefield); Time Sieve (battlefield)
 Prerequisites: An opponent cannot block Obeka.
@@ -26160,7 +26499,7 @@ Steps: Declare any creature as an attacker. Dawnsire triggers, dealing 100 damag
 
 ## Combo 1558-7748
 Cards: Ant-Man, Elusive Avenger + Time Sieve
-Color identity: UBR | Bracket: 4+ (Ruthless) | Popularity: 16 | Commander: legal
+Color identity: UBR | Bracket: 4+ (Ruthless) | Popularity: 17 | Commander: legal
 Produces: Infinite turns; Lock
 Start: Ant-Man, Elusive Avenger (battlefield: with power 5 or greater); Time Sieve (battlefield)
 Prerequisites: An opponent cannot block Ant-Man.
@@ -26170,7 +26509,7 @@ Steps: Deal combat damage using Ant-Man, triggering its ability, creating at lea
 
 ## Combo 1558-7903
 Cards: Thorin, Company's Leader + Time Sieve
-Color identity: UBR | Bracket: 4+ (Ruthless) | Popularity: 2 | Commander: legal
+Color identity: UBR | Bracket: 4+ (Ruthless) | Popularity: 3 | Commander: legal
 Produces: Infinite turns; Lock
 Start: Thorin, Company's Leader (battlefield); Time Sieve (battlefield)
 Prerequisites: You control at least three Dwarves that don't have summoning sickness and that cannot be blocked by an opponent.
@@ -26321,7 +26660,7 @@ Steps: Cast Harmless Offering by paying {2}{R}, giving Necropotence to an oppone
 
 ## Combo 1603-3362
 Cards: Bladewing the Risen + Evil Twin
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 24 | Commander: legal
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 25 | Commander: legal
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite death triggers
 Start: Bladewing the Risen (battlefield); Evil Twin (hand)
 Prerequisites: You have enough mana to cast Evil Twin
@@ -26331,6 +26670,56 @@ Steps: Cast Evil Twin by paying its mana cost, choosing to have it enter the bat
   Put Bladewing into your graveyard due to the legend rule.
   Bladewing's enter-the-battlefield ability triggers, returning it from your graveyard to the battlefield.
   Repeat from step 4.
+
+## Combo 1603-5147-6981
+Cards: Perigee Beckoner + Goblin Bombardment + Evil Twin
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
+Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Perigee Beckoner (hand); Goblin Bombardment (battlefield); Evil Twin (battlefield)
+Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
+  When Perigee Beckoner enters, it triggers, targeting Evil Twin.
+  Activate Goblin Bombardment by sacrificing Evil Twin.
+  When Evil Twin dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
+  When Evil Twin enters, it triggers, targeting Perigee Beckoner.
+  Resolve the Goblin Bombardment ability, dealing 1 damage to its target.
+  Activate Goblin Bombardment by sacrificing Perigee Beckoner
+  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
+  When Perigee Beckoner enters, it triggers, targeting Evil Twin.
+  Resolve the Goblin Bombardment ability, dealing 1 damage to its target.
+  Repeat from step 3.
+
+## Combo 1603-5231-6981
+Cards: Perigee Beckoner + Thermopod + Evil Twin
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
+Produces: Infinite red mana; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Perigee Beckoner (hand); Thermopod (battlefield); Evil Twin (battlefield)
+Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
+  When Perigee Beckoner enters, it triggers, targeting Evil Twin.
+  Activate Thermopod by sacrificing Evil Twin, adding {R}.
+  When Evil Twin dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
+  When Evil Twin enters, it triggers, targeting Perigee Beckoner.
+  Activate Thermopod by sacrificing Perigee Beckoner, adding {R}
+  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
+  When Perigee Beckoner enters, it triggers, targeting Evil Twin.
+  Repeat from step 3.
+
+## Combo 1603-6495-6981
+Cards: Perigee Beckoner + Evereth, Viceroy of Plunder + Evil Twin
+Color identity: UBR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
+Produces: Infinite damage; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Perigee Beckoner (hand); Evereth, Viceroy of Plunder (battlefield); Evil Twin (battlefield)
+Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
+  When Perigee Beckoner enters, it triggers, targeting Evil Twin.
+  Activate Evereth by sacrificing Evil Twin.
+  When Evil Twin dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
+  When Evil Twin enters, it triggers, targeting Perigee Beckoner.
+  Resolve the Evereth ability, putting a +1/+1 counter on them.
+  Activate Evereth by sacrificing Perigee Beckoner
+  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
+  When Perigee Beckoner enters, it triggers, targeting Evil Twin.
+  Resolve the Evereth ability, putting a +1/+1 counter on them.
+  Repeat from step 3.
+Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so after putting a significant amount of +1/+1 counters on it to deal damage to each opponent using its second ability.
 
 ## Combo 1618-2056-2440-7376
 Cards: The Tenth Doctor + Mana Echoes + Charnel Serenade + Saheeli, Sublime Artificer
@@ -27181,7 +27570,7 @@ Steps: Activate a creature by tapping it, adding at least {U}.
 
 ## Combo 1649-2068-3255-4404
 Cards: Ashnod the Uncaring + Goblin Engineer + Corridor Monitor + Commander's Sphere
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 86 | Commander: legal
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 87 | Commander: legal
 Produces: Infinite card draw; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite draw triggers
 Start: Ashnod the Uncaring (battlefield); Goblin Engineer (battlefield); Corridor Monitor (battlefield); Commander's Sphere (battlefield)
 Prerequisites: Goblin Engineer does not have summoning sickness.
@@ -27432,7 +27821,7 @@ Steps: Activate Phyrexian Altar by sacrificing Kolaghan Stormsinger, adding {R}.
 
 ## Combo 1693-3750-5471-7131
 Cards: Obeka, Splitter of Seconds + Braid of Fire + Aggravated Assault + Leyline Tyrant
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 68 | Commander: legal
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 69 | Commander: legal
 Produces: Infinite combat phases; Infinite red mana; Infinite mana creatures you control can produce; Infinite combat damage; Infinite damage to one opponent; Infinite untap of creatures you control
 Start: Obeka, Splitter of Seconds (battlefield: without summoning sickness); Braid of Fire (battlefield); Aggravated Assault (graveyard); Leyline Tyrant (battlefield)
 Prerequisites: Braid of Fire has an age counter on it, or Obeka's power is 3 or greater.
@@ -27480,7 +27869,7 @@ Steps: Activate Thermopod's second ability by sacrificing another creature, addi
 
 ## Combo 1742-1824-6896
 Cards: Norman Osborn // Green Goblin + Acererak the Archlich + Skirge Familiar
-Color identity: UBR | Bracket: 3-4+ (Spicy) | Popularity: 850 | Commander: legal
+Color identity: UBR | Bracket: 3-4+ (Spicy) | Popularity: 860 | Commander: legal
 Produces: Infinite card draw; Near-infinite lifegain; Near-infinite lifeloss; Near-infinite colored mana; Near-infinite creature tokens; Near-infinite Treasure tokens; Near-infinite ventures into the dungeon; Near-infinite +1/+1 counters on creatures you control; Near-infinite lifegain triggers; Infinite self-discard triggers; Near-infinite creature ETB; Infinite draw triggers; Near-infinite storm count; Near-infinite creature LTB
 Start: Norman Osborn // Green Goblin (battlefield); Acererak the Archlich (hand); Skirge Familiar (battlefield)
 Prerequisites: You have not completed or are currently venturing in Tomb of Annihilation.
@@ -27892,7 +28281,7 @@ Steps: Activate Thermopod's second ability by sacrificing Ruthless Ripper, addin
 
 ## Combo 1794-4424-5256
 Cards: Missy + Altar of Dementia + Ruthless Ripper
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 200 | Commander: legal
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 210 | Commander: legal
 Produces: Infinite lifeloss; Infinite mill; Infinite self-mill; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Missy (battlefield); Altar of Dementia (battlefield); Ruthless Ripper (battlefield)
 Prerequisites: You have at least one black card in hand.
@@ -28755,7 +29144,7 @@ Steps: Activate Phyrexian Altar by sacrificing Scornful Egotist, adding {U}.
 
 ## Combo 1972-2770-4691
 Cards: Nekusar, the Mindrazer + Vilis, Broker of Blood + Donate
-Color identity: UBR | Bracket: 3-4+ (Spicy) | Popularity: 20 | Commander: legal | Mana needed: {2}{U}
+Color identity: UBR | Bracket: 3-4+ (Spicy) | Popularity: 19 | Commander: legal | Mana needed: {2}{U}
 Produces: Near-infinite damage to one opponent; Target opponent loses the game; Infinite card draw for target opponent; Infinite draw triggers for target opponent
 Start: Nekusar, the Mindrazer (battlefield); Vilis, Broker of Blood (battlefield); Donate (hand)
 Steps: Cast Donate by paying {2}{U}, giving control of Vilis to an opponent.
@@ -28766,7 +29155,7 @@ Steps: Cast Donate by paying {2}{U}, giving control of Vilis to an opponent.
 
 ## Combo 1972-3090-4691
 Cards: Nekusar, the Mindrazer + Vilis, Broker of Blood + Harmless Offering
-Color identity: UBR | Bracket: 3-4+ (Spicy) | Popularity: 30 | Commander: legal | Mana needed: {2}{R}
+Color identity: UBR | Bracket: 3-4+ (Spicy) | Popularity: 29 | Commander: legal | Mana needed: {2}{R}
 Produces: Near-infinite damage to one opponent; Target opponent loses the game; Infinite card draw for target opponent; Infinite draw triggers for target opponent
 Start: Nekusar, the Mindrazer (battlefield); Vilis, Broker of Blood (battlefield); Harmless Offering (hand)
 Steps: Cast Harmless Offering by paying {2}{R}, giving control of Vilis to an opponent.
@@ -28903,6 +29292,56 @@ Steps: Cast Quicksilver Gargantuan by paying its mana cost, choosing to have it 
   Put Bladewing into your graveyard due to the legend rule.
   Bladewing's enter-the-battlefield ability triggers, returning it from your graveyard to the battlefield.
   Repeat from step 4.
+
+## Combo 1974-5147-6981
+Cards: Perigee Beckoner + Goblin Bombardment + Quicksilver Gargantuan
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
+Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Perigee Beckoner (hand); Goblin Bombardment (battlefield); Quicksilver Gargantuan (battlefield)
+Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
+  When Perigee Beckoner enters, it triggers, targeting Quicksilver Gargantuan.
+  Activate Goblin Bombardment by sacrificing Quicksilver Gargantuan.
+  When Quicksilver Gargantuan dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
+  When Quicksilver Gargantuan enters, it triggers, targeting Perigee Beckoner.
+  Resolve the Goblin Bombardment ability, dealing 1 damage to its target.
+  Activate Goblin Bombardment by sacrificing Perigee Beckoner
+  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
+  When Perigee Beckoner enters, it triggers, targeting Quicksilver Gargantuan.
+  Resolve the Goblin Bombardment ability, dealing 1 damage to its target.
+  Repeat from step 3.
+
+## Combo 1974-5231-6981
+Cards: Perigee Beckoner + Thermopod + Quicksilver Gargantuan
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
+Produces: Infinite red mana; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Perigee Beckoner (hand); Thermopod (battlefield); Quicksilver Gargantuan (battlefield)
+Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
+  When Perigee Beckoner enters, it triggers, targeting Quicksilver Gargantuan.
+  Activate Thermopod by sacrificing Quicksilver Gargantuan, adding {R}.
+  When Quicksilver Gargantuan dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
+  When Quicksilver Gargantuan enters, it triggers, targeting Perigee Beckoner.
+  Activate Thermopod by sacrificing Perigee Beckoner, adding {R}
+  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
+  When Perigee Beckoner enters, it triggers, targeting Quicksilver Gargantuan.
+  Repeat from step 3.
+
+## Combo 1974-6495-6981
+Cards: Perigee Beckoner + Evereth, Viceroy of Plunder + Quicksilver Gargantuan
+Color identity: UBR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
+Produces: Infinite damage; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Perigee Beckoner (hand); Evereth, Viceroy of Plunder (battlefield); Quicksilver Gargantuan (battlefield)
+Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
+  When Perigee Beckoner enters, it triggers, targeting Quicksilver Gargantuan.
+  Activate Evereth by sacrificing Quicksilver Gargantuan.
+  When Quicksilver Gargantuan dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
+  When Quicksilver Gargantuan enters, it triggers, targeting Perigee Beckoner.
+  Resolve the Evereth ability, putting a +1/+1 counter on them.
+  Activate Evereth by sacrificing Perigee Beckoner
+  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
+  When Perigee Beckoner enters, it triggers, targeting Quicksilver Gargantuan.
+  Resolve the Evereth ability, putting a +1/+1 counter on them.
+  Repeat from step 3.
+Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so after putting a significant amount of +1/+1 counters on it to deal damage to each opponent using its second ability.
 
 ## Combo 1978-2364-5159
 Cards: Mishra, Eminent One + Voltaic Construct + Mana Vault
@@ -29833,6 +30272,21 @@ Steps: Activate Ashnod's Altar by sacrificing Wretched Throng, adding {C}{C}.
   The Vision and Scarlet Witch triggers, putting a +1/+1 counter on it and adding {R}.
   Repeat.
 
+## Combo 2034-4890-6981
+Cards: Perigee Beckoner + Ashnod's Altar + Dack's Duplicate
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
+Produces: Infinite colorless mana; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Perigee Beckoner (hand); Ashnod's Altar (battlefield); Dack's Duplicate (battlefield)
+Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
+  When Perigee Beckoner enters, it triggers, targeting Dack's Duplicate.
+  Activate Ashnod's Altar by sacrificing Dack's Duplicate, adding {C}{C}.
+  When Dack's Duplicate dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
+  When Dack's Duplicate enters, it triggers, targeting Perigee Beckoner.
+  Activate Ashnod's Altar by sacrificing Perigee Beckoner, adding {C}{C}
+  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
+  When Perigee Beckoner enters, it triggers, targeting Dack's Duplicate.
+  Repeat from step 3.
+
 ## Combo 2034-5003-6773-6965
 Cards: Nim Deathmantle + Ashnod's Altar + Xu-Ifit, Osteoharmonist + Frostcliff Siege
 Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
@@ -29943,432 +30397,3 @@ Steps: Activate Bolas's Citadel by tapping it and sacrificing ten other nonland 
   Ashnod the Uncaring triggers, copying Bolas's Citadel's ability.
   Resolve both Bolas's Citadel abilities, causing each opponent to lose 20 life.
   Each remaining opponent loses the game due to having 0 or less life.
-
-## Combo 2068-2173-4993
-Cards: Ashnod the Uncaring + Manifold Key + Bolas's Citadel
-Color identity: UBR | Bracket: 3+ (Powerful) | Popularity: 67 | Commander: legal | Mana needed: {1}
-Produces: Each opponent loses the game; Near-infinite damage
-Start: Ashnod the Uncaring (battlefield); Manifold Key (battlefield); Bolas's Citadel (battlefield)
-Prerequisites: Each opponent's life total is no greater than 40.
-  You control at least 18 other nonland permanents.
-Steps: Activate Bolas's Citadel by tapping it and sacrificing ten other nonland permanents you control.
-  Ashnod the Uncaring triggers, copying Bolas's Citadel's ability.
-  Resolve both Bolas's Citadel abilities, causing each opponent to lose 20 life.
-  Each opponent that had 20 or less life loses the game due to having 0 or less life.
-  Activate Manifold Key's first ability by paying {1} and tapping it, untapping Bolas's Citadel.
-  Activate Bolas's Citadel by tapping it and sacrificing itself, Manifold Key, and eight other nonland permanents you control.
-  Ashnod the Uncaring triggers, copying Bolas's Citadel's ability.
-  Resolve both Bolas's Citadel abilities, causing each opponent to lose 20 life.
-  Each remaining opponent loses the game due to having 0 or less life.
-
-## Combo 2068-2178-4283
-Cards: Ashnod the Uncaring + Whisper, Blood Liturgist + Thornbite Staff
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 9 | Commander: legal
-Produces: Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
-Start: Ashnod the Uncaring (battlefield); Whisper, Blood Liturgist (battlefield); Thornbite Staff (battlefield)
-Prerequisites: Thornbite Staff attached to Whisper.
-  Whisper does not have summoning sickness.
-  You control at least two additional nontoken creatures.
-  You have at least two creature cards in your graveyard.
-Steps: Activate Whisper by tapping it and sacrificing two other creatures you control, targeting any creature card in your graveyard.
-  Ashnod and Whisper trigger.
-  Resolve the Whisper trigger, untapping it.
-  Resolve the Ashnod trigger, copying Whisper's ability, targeting another creature card in your graveyard.
-  Resolve both remaining Whisper abilities, returning two creature cards from your graveyard to the battlefield.
-  Repeat.
-
-## Combo 2068-2198-4283
-Cards: Ashnod the Uncaring + Whisper, Blood Liturgist + Deceiver Exarch
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal
-Produces: Infinite recursion of creature cards in your graveyard; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
-Start: Ashnod the Uncaring (battlefield); Whisper, Blood Liturgist (battlefield); Deceiver Exarch (battlefield)
-Prerequisites: You control at least one additional nontoken creature.
-  You have at least one creature card in your graveyard.
-  Whisper does not have summoning sickness.
-Steps: Activate Whisper by tapping it, sacrificing Deceiver Exarch and any other creature you control, targeting any other creature card in your graveyard.
-  Ashnod the Uncaring triggers, copying Whisper's ability, targeting Deceiver Exarch.
-  Resolve the copy of Whisper's ability, returning Deceiver Exarch from your graveyard to the battlefield.
-  When Deceiver Exarch enters the battlefield, it triggers, untapping Whisper.
-  Resolve the original Whisper ability, returning the targeted creature from your graveyard to the battlefield.
-  Repeat.
-
-## Combo 2068-2232-3866-5502
-Cards: Ashnod the Uncaring + Akul the Unrepentant + Cloudstone Curio + Abhorrent Overlord
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite creature tokens; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
-Start: Ashnod the Uncaring (battlefield); Akul the Unrepentant (battlefield); Cloudstone Curio (battlefield); Abhorrent Overlord (hand)
-Prerequisites: You control at least three additional creatures.
-Steps: Activate Akul the Unrepentant by sacrificing three creatures.
-  Ashnod the Uncaring triggers, copying Akul the Unrepentant's ability.
-  Resolve the copy of Akul the Unrepentant's ability, putting Abhorrent Overlord from your hand onto the battlefield.
-  When Abhorrent Overlord enters the battlefield, it and Cloudstone Curio trigger.
-  Resolve the Abhorrent Overlord trigger, creating a number of 1/1 Harpy creature tokens equal to your devotion to black.
-  When the Harpys enter the battlefield, Cloudstone Curio triggers that many times, returning nothing to your hand from the battlefield.
-  Resolve the Cloudstone Curio trigger from step 4, returning Akul the Unrepentant from the battlefield to your hand.
-  Resolve Akul the Unrepentant's ability from step 1, putting it onto the battlefield from your hand.
-  When Akul the Unrepentant enters the battlefield, Cloudstone Curio triggers, returning Abhorrent Overlord from the battlefield to your hand.
-  Repeat.
-
-## Combo 2068-2232-3907-5502
-Cards: Ashnod the Uncaring + Akul the Unrepentant + Cloudstone Curio + Underworld Hermit
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite creature tokens; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
-Start: Ashnod the Uncaring (battlefield); Akul the Unrepentant (battlefield); Cloudstone Curio (battlefield); Underworld Hermit (hand)
-Prerequisites: You control at least three additional creatures.
-Steps: Activate Akul the Unrepentant by sacrificing three creatures.
-  Ashnod the Uncaring triggers, copying Akul the Unrepentant's ability.
-  Resolve the copy of Akul the Unrepentant's ability, putting Underworld Hermit from your hand onto the battlefield.
-  When Underworld Hermit enters the battlefield, it and Cloudstone Curio trigger.
-  Resolve the Underworld Hermit trigger, creating a number of 1/1 Squirrel creature tokens equal to your devotion to black.
-  When the Squirrels enter the battlefield, Cloudstone Curio triggers that many times, returning nothing to your hand from the battlefield.
-  Resolve the Cloudstone Curio trigger from step 4, returning Akul the Unrepentant from the battlefield to your hand.
-  Resolve Akul the Unrepentant's ability from step 1, putting it onto the battlefield from your hand.
-  When Akul the Unrepentant enters the battlefield, Cloudstone Curio triggers, returning Underworld Hermit from the battlefield to your hand.
-  Repeat.
-
-## Combo 2068-2435-3944
-Cards: Ashnod the Uncaring + Apprentice Necromancer + Blood Pet
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 19 | Commander: legal
-Produces: Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
-Start: Ashnod the Uncaring (battlefield); Apprentice Necromancer (battlefield); Blood Pet (battlefield)
-Prerequisites: Apprentice Necromancer does not have summoning sickness.
-Steps: Activate Blood Pet by sacrificing it, adding {B}.
-  Activate Apprentice Necromancer by paying {B}, tapping and sacrificing it, targeting Blood Pet.
-  Ashnod triggers, copying Apprentice Necromancer's ability, targeting Apprentice Necromancer.
-  Resolve both Apprentice Necromancer abilities, returning Apprentice Necromancer and Blood Pet from your graveyard to the battlefield, and giving them haste until end of turn.
-  Repeat.
-
-## Combo 2068-2435-4050
-Cards: Ashnod the Uncaring + Apprentice Necromancer + Phyrexian Altar
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 27 | Commander: legal
-Produces: Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
-Start: Ashnod the Uncaring (battlefield); Apprentice Necromancer (battlefield); Phyrexian Altar (battlefield)
-Prerequisites: You control another nontoken creature.
-  Apprentice Necromancer does not have summoning sickness.
-Steps: Activate Phyrexian Altar by sacrificing another nontoken creature, adding {B}.
-  Activate Apprentice Necromancer by paying {B}, tapping and sacrificing it, targeting any creature card in your graveyard.
-  Ashnod triggers, copying Apprentice Necromancer's ability, targeting Apprentice Necromancer.
-  Resolve both Apprentice Necromancer abilities, returning Apprentice Necromancer and another creature from your graveyard to the battlefield, and giving them haste until end of turn.
-  Repeat.
-
-## Combo 2068-2435-4465
-Cards: Ashnod the Uncaring + Apprentice Necromancer + Basal Sliver
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 5 | Commander: legal
-Produces: Infinite black mana; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
-Start: Ashnod the Uncaring (battlefield); Apprentice Necromancer (battlefield); Basal Sliver (battlefield)
-Prerequisites: Apprentice Necromancer does not have summoning sickness.
-Steps: Activate Basal Sliver by sacrificing it, adding {B}{B}.
-  Activate Apprentice Necromancer by paying {B}, tapping and sacrificing it, targeting Basal Sliver.
-  Ashnod triggers, copying Apprentice Necromancer's ability, targeting Apprentice Necromancer.
-  Resolve both Apprentice Necromancer abilities, returning Apprentice Necromancer and Basal Sliver from your graveyard to the battlefield, and giving them haste until end of turn.
-  Repeat.
-
-## Combo 2068-2435-5009
-Cards: Ashnod the Uncaring + Apprentice Necromancer + Ruthless Knave
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 110 | Commander: legal | Mana needed: {2}{B}
-Produces: Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
-Start: Ashnod the Uncaring (battlefield); Apprentice Necromancer (battlefield); Ruthless Knave (battlefield)
-Prerequisites: Apprentice Necromancer does not have summoning sickness.
-Steps: Activate Ruthless Knave's first ability by paying {2}{B} and sacrificing it.
-  Ashnod the Uncaring triggers, copying Ruthless Knave's ability.
-  Resolve both Ruthless Knave abilities, creating four Treasure artifact tokens.
-  Activate the four Treasures by tapping and sacrificing them, adding {2}{B}{B}.
-  Activate Apprentice Necromancer by paying {B}, tapping and sacrificing it, targeting Ruthless Knave.
-  Ashnod the Uncaring triggers, copying Apprentice Necromancer's ability, targeting Apprentice Necromancer.
-  Resolve both Apprentice Necromancer abilities, returning Apprentice Necromancer and Ruthless Knave from your graveyard to the battlefield, and giving them haste until end of turn.
-  Repeat.
-
-## Combo 2068-2534-4283
-Cards: Ashnod the Uncaring + Whisper, Blood Liturgist + Coercive Recruiter
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
-Produces: Infinite recursion of creature cards in your graveyard; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
-Start: Ashnod the Uncaring (battlefield); Whisper, Blood Liturgist (battlefield); Coercive Recruiter (battlefield)
-Prerequisites: You control at least one additional nontoken creature.
-  You have at least one creature card in your graveyard.
-  Whisper does not have summoning sickness.
-Steps: Activate Whisper by tapping it, sacrificing Coercive Recruiter and any other creature you control, targeting any other creature card in your graveyard.
-  Ashnod the Uncaring triggers, copying Whisper's ability, targeting Coercive Recruiter.
-  Resolve the copy of Whisper's ability, returning Coercive Recruiter from your graveyard to the battlefield.
-  When Coercive Recruiter enters the battlefield, it triggers, untapping Whisper.
-  Resolve the original Whisper ability, returning the targeted creature from your graveyard to the battlefield.
-  Repeat.
-
-## Combo 2068-2762-4050-5346
-Cards: Ashnod the Uncaring + Thopter Squadron + Crime Novelist + Phyrexian Altar
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal | Mana needed: {2}
-Produces: Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Ashnod the Uncaring (battlefield); Thopter Squadron (battlefield: with three or more +1/+1 counters on it); Crime Novelist (battlefield); Phyrexian Altar (battlefield)
-Steps: Activate Thopter Squadron's first ability twice by paying {2} and removing two +1/+1 counters from it, creating two 1/1 Thopter artifact creature tokens.
-  Activate Phyrexian Altar by sacrificing a Thopter, adding {1},
-  Crime Novelist triggers, causing you to add {R} and put a +1/+1 counter on it.
-  Activate Thopter Squadron's second ability by paying {1} and sacrificing the other Thopter token.
-  Ashnod and Crime Novelist trigger.
-  Resolve the Crime Novelist trigger, adding {R} and putting a +1/+1 counter on it.
-  Resolve the Ashnod trigger, copying Thopter Squadron's ability.
-  Resolve both Thopter Squadron abilities, putting two +1/+1 counters on it,.
-  Repeat.
-
-## Combo 2068-2762-4659-5346
-Cards: Ashnod the Uncaring + Thopter Squadron + Crime Novelist + Krark-Clan Ironworks
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 5 | Commander: legal | Mana needed: {2}
-Produces: Infinite colorless mana; Infinite red mana; Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Ashnod the Uncaring (battlefield); Thopter Squadron (battlefield: with three or more +1/+1 counters on it ); Crime Novelist (battlefield); Krark-Clan Ironworks (battlefield)
-Steps: Activate Thopter Squadron's first ability twice by paying {2} and removing two +1/+1 counters from it, creating two 1/1 Thopter artifact creature tokens.
-  Activate Krark-Clan Ironworks by sacrificing a Thopter, adding {C}{C},
-  Crime Novelist triggers, causing you to add {R} and put a +1/+1 counter on it.
-  Activate Thopter Squadron's second ability by paying {1} and sacrificing the other Thopter token.
-  Ashnod and Crime Novelist trigger.
-  Resolve the Crime Novelist trigger, adding {R} and putting a +1/+1 counter on it.
-  Resolve the Ashnod trigger, copying Thopter Squadron's ability.
-  Resolve both Thopter Squadron abilities, putting two +1/+1 counters on it,.
-  Repeat.
-
-## Combo 2068-2762-5231-5346
-Cards: Ashnod the Uncaring + Thopter Squadron + Crime Novelist + Thermopod
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
-Produces: Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Ashnod the Uncaring (battlefield); Thopter Squadron (battlefield: with three or more +1/+1 counters on it); Crime Novelist (battlefield); Thermopod (battlefield)
-Steps: Activate Thopter Squadron's first ability twice by paying {2} and removing two +1/+1 counters from it, creating two 1/1 Thopter artifact creature tokens.
-  Activate Thermopod by sacrificing a Thopter, adding {R},
-  Crime Novelist triggers, causing you to add {R} and put a +1/+1 counter on it.
-  Activate Thopter Squadron's second ability by paying {1} and sacrificing the other Thopter token.
-  Ashnod and Crime Novelist trigger.
-  Resolve the Crime Novelist trigger, adding {R} and putting a +1/+1 counter on it.
-  Resolve the Ashnod trigger, copying Thopter Squadron's ability.
-  Resolve both Thopter Squadron abilities, putting two +1/+1 counters on it,.
-  Repeat.
-
-## Combo 2068-2905-4283
-Cards: Ashnod the Uncaring + Whisper, Blood Liturgist + Pestermite
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 7 | Commander: legal
-Produces: Infinite recursion of creature cards in your graveyard; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
-Start: Ashnod the Uncaring (battlefield); Whisper, Blood Liturgist (battlefield); Pestermite (battlefield)
-Prerequisites: You control at least one additional nontoken creature.
-  You have at least one creature card in your graveyard.
-  Whisper does not have summoning sickness.
-Steps: Activate Whisper by tapping it, sacrificing Pestermite and any other creature you control, targeting any other creature card in your graveyard.
-  Ashnod the Uncaring triggers, copying Whisper's ability, targeting Pestermite.
-  Resolve the copy of Whisper's ability, returning Pestermite from your graveyard to the battlefield.
-  When Pestermite enters the battlefield, it triggers, untapping Whisper.
-  Resolve the original Whisper ability, returning the targeted creature from your graveyard to the battlefield.
-  Repeat.
-
-## Combo 2068-3899-4871
-Cards: Ashnod the Uncaring + Spawning Pit + Pitiless Plunderer
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 54 | Commander: legal
-Produces: Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Ashnod the Uncaring (battlefield); Spawning Pit (battlefield); Pitiless Plunderer (battlefield)
-Prerequisites: You control an additional creature.
-Steps: Activate Spawning Pit's first ability by sacrificing a creature.
-  Ashnod and Pitiless Plunderer trigger.
-  Resolve the Pitiless Plunderer trigger, creating a Treasure token.
-  Resolve the Ashnod trigger, copying Spawning Pit's ability.
-  Resolve both Spawning Pit abilities, putting two charge counters on it.
-  Activate the Treasure by tapping and sacrificing it, adding {1}.
-  Activate Spawning Pit's second ability by paying {1} and removing two charge counters from it, creating a 2/2 Spawn artifact creature token.
-  Repeat.
-
-## Combo 2068-4068-4283
-Cards: Ashnod the Uncaring + Whisper, Blood Liturgist + Anger
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 53 | Commander: legal
-Produces: Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
-Start: Ashnod the Uncaring (battlefield); Whisper, Blood Liturgist (battlefield); Anger (graveyard)
-Prerequisites: You have at least one additional creature card in your graveyard.
-  You control at least one additional nontoken creature.
-  You control a Mountain.
-Steps: Activate Whisper by tapping and sacrificing it and another nontoken creature you control, targeting any applicable creature card in your graveyard except Anger.
-  Ashnod triggers, copying Whisper's ability, targeting Whisper.
-  Resolve both Whisper abilities, returning Whisper and another creature from your graveyard to the battlefield.
-  Repeat.
-
-## Combo 2068-4283-4404
-Cards: Ashnod the Uncaring + Whisper, Blood Liturgist + Corridor Monitor
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 67 | Commander: legal
-Produces: Infinite recursion of creature cards in your graveyard; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
-Start: Ashnod the Uncaring (battlefield); Whisper, Blood Liturgist (battlefield); Corridor Monitor (battlefield)
-Prerequisites: You control at least one additional nontoken creature.
-  You have at least one creature card in your graveyard.
-  Whisper does not have summoning sickness.
-Steps: Activate Whisper by tapping it, sacrificing Corridor Monitor and any other creature you control, targeting any other creature card in your graveyard.
-  Ashnod the Uncaring triggers, copying Whisper's ability, targeting Corridor Monitor.
-  Resolve the copy of Whisper's ability, returning Corridor Monitor from your graveyard to the battlefield.
-  When Corridor Monitor enters the battlefield, it triggers, untapping Whisper.
-  Resolve the original Whisper ability, returning the targeted creature from your graveyard to the battlefield.
-  Repeat.
-
-## Combo 2068-4283-4894
-Cards: Ashnod the Uncaring + Whisper, Blood Liturgist + Breaching Hippocamp
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
-Produces: Infinite recursion of creature cards in your graveyard; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
-Start: Ashnod the Uncaring (battlefield); Whisper, Blood Liturgist (battlefield); Breaching Hippocamp (battlefield)
-Prerequisites: You control at least one additional nontoken creature.
-  You have at least one creature card in your graveyard.
-  Whisper does not have summoning sickness.
-Steps: Activate Whisper by tapping it, sacrificing Breaching Hippocamp and any other creature you control, targeting any other creature card in your graveyard.
-  Ashnod the Uncaring triggers, copying Whisper's ability, targeting Breaching Hippocamp.
-  Resolve the copy of Whisper's ability, returning Breaching Hippocamp from your graveyard to the battlefield.
-  When Breaching Hippocamp enters the battlefield, it triggers, untapping Whisper.
-  Resolve the original Whisper ability, returning the targeted creature from your graveyard to the battlefield.
-  Repeat.
-
-## Combo 2068-4283-5295
-Cards: Ashnod the Uncaring + Whisper, Blood Liturgist + Thousand-Year Elixir
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 32 | Commander: legal
-Produces: Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
-Start: Ashnod the Uncaring (battlefield); Whisper, Blood Liturgist (battlefield); Thousand-Year Elixir (battlefield)
-Prerequisites: You have at least one creature card in your graveyard.
-  You control at least one additional nontoken creature.
-Steps: Activate Whisper by tapping and sacrificing it and another nontoken creature you control, targeting any applicable creature card in your graveyard.
-  Ashnod triggers, copying Whisper's ability, targeting Whisper.
-  Resolve both Whisper abilities, returning Whisper and another creature from your graveyard to the battlefield.
-  Repeat.
-
-## Combo 2068-4283-7220
-Cards: Ashnod the Uncaring + Whisper, Blood Liturgist + Glamermite
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite recursion of creature cards in your graveyard; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Ashnod the Uncaring (battlefield); Whisper, Blood Liturgist (battlefield); Glamermite (battlefield)
-Prerequisites: You control at least one additional nontoken creature.
-  You have at least one creature card in your graveyard.
-  Whisper does not have summoning sickness.
-Steps: Activate Whisper by tapping it, sacrificing Glamermite and any other creature you control, targeting any other creature card in your graveyard.
-  Ashnod the Uncaring triggers, copying Whisper's ability, targeting Glamermite.
-  Resolve the copy of Whisper's ability, returning Glamermite from your graveyard to the battlefield.
-  When Glamermite enters the battlefield, it triggers, untapping Whisper.
-  Resolve the original Whisper ability, returning the targeted creature from your graveyard to the battlefield.
-  Repeat.
-
-## Combo 2068-4283-7747
-Cards: Ashnod the Uncaring + Whisper, Blood Liturgist + Giant-Sized Flying Ant
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite recursion of creature cards in your graveyard; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Ashnod the Uncaring (battlefield); Whisper, Blood Liturgist (battlefield); Giant-Sized Flying Ant (battlefield)
-Prerequisites: You control at least one additional nontoken creature.
-  You have at least one creature card in your graveyard.
-  Whisper does not have summoning sickness.
-Steps: Activate Whisper by tapping it, sacrificing Giant-Sized Flying Ant and any other creature you control, targeting any other creature card in your graveyard.
-  Ashnod the Uncaring triggers, copying Whisper's ability, targeting Giant-Sized Flying Ant.
-  Resolve the copy of Whisper's ability, returning Giant-Sized Flying Ant from your graveyard to the battlefield.
-  When Giant-Sized Flying Ant enters the battlefield, it triggers, untapping Whisper.
-  Resolve the original Whisper ability, returning the targeted creature from your graveyard to the battlefield.
-  Repeat.
-
-## Combo 2080-3277-4050
-Cards: Rise of the Dark Realms + Phyrexian Altar + Izzet Chronarch
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {7}{B} at most
-Produces: Infinite colored mana; Return all creature cards from all graveyards to the battlefield under your control; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite creature sacrifice triggers; Infinite storm count
-Start: Rise of the Dark Realms (hand); Phyrexian Altar (battlefield); Izzet Chronarch (battlefield)
-Prerequisites: The number of nontoken creatures you control plus the number of creature cards in all graveyards is at least nine.
-Steps: Activate Phyrexian Altar twice by sacrificing Izzet Chronarch, adding {B}.
-  Repeat step 1 for each other nontoken creature you control.
-  Cast Rise of the Dark Realms by paying {7}{B}{B}, returning all creature cards from all graveyards to the battlefield under your control.
-  When Izzet Chronarch enters the battlefield, it triggers, returning Rise of the Dark Realms to your hand from your graveyard.
-  Repeat.
-
-## Combo 2084-5112
-Cards: Mairsil, the Pretender + Mirror-Mad Phantasm
-Color identity: UBR | Bracket: 4+ (Ruthless) | Popularity: 560 | Commander: legal | Mana needed: {1}{U}
-Produces: Infinite self-mill
-Start: Mairsil, the Pretender (battlefield); Mirror-Mad Phantasm (exile: with a cage counter on it)
-Steps: Activate Mairsil using Mirror-Mad Phantasm's ability by paying {1}{U}, causing you to mill your entire library.
-
-## Combo 2091-2187-6785
-Cards: Devastating Onslaught + Mana Geyser + Possessed Skaab
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {3}{R}{R}
-Produces: Infinite red mana; Infinite creature tokens with haste; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count; Infinite magecraft triggers
-Start: Devastating Onslaught (hand); Mana Geyser (hand); Possessed Skaab (battlefield)
-Prerequisites: Opponents control at least ten tapped lands.
-Steps: Cast Mana Geyser by paying {3}{R}{R}, adding {R} for each tapped land your opponents control.
-  Cast Devastating Onslaught by paying {4}{R}, creating two token copies of Possessed Skaab with haste.
-  When the Possessed Skaab tokens enter, they trigger, returning Mana Geyser and Devastating Onslaught from your graveyard to your hand.
-  Repeat.
-
-## Combo 2099-2111-6792
-Cards: Sarcatog + Wingrattle Scarecrow + Mm'menon, Uthros Exile
-Color identity: UBR | Bracket: 2-3+ (Oddball) | Popularity: 0 | Commander: legal
-Produces: Infinitely large creature until end of turn; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Sarcatog (battlefield); Wingrattle Scarecrow (battlefield: without a -1/-1 counter on it); Mm'menon, Uthros Exile (battlefield)
-Steps: Activate Sarcatog by sacrificing Wingrattle Scarecrow
-  When Wingrattle Scarecrow dies, its persist ability triggers, returning it from your graveyard to the battlefield with a -1/-1 counter on it.
-  When Wingrattle Scarecrow enters, Mm'menon triggers, putting a +1/+1 counter on Wingrattle Scarecrow
-  Resolve the Sarcatog ability.
-  Repeat.
-
-## Combo 2099-2558-5687-5690
-Cards: Skittering Precursor + Sword of the Meek + Ruination Guide + Sarcatog
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
-Produces: Infinite colorless mana; Infinite creature tokens; Infinitely large creature until end of turn; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Skittering Precursor (battlefield); Sword of the Meek (battlefield); Ruination Guide (battlefield); Sarcatog (battlefield)
-Steps: Activate Sarcatog's second ability by sacrificing Sword of the Meek.
-  Skittering Precursor triggers, creating a 0/1 Eldrazi Spawn creature token.
-  When the Eldrazi Spawn enters the battlefield as a 1/1 due to Ruination Guide, Sword of the Meek triggers, returning Sword of the Meek from your graveyard to the battlefield attached to the Eldrazi Spawn.
-  Resolve the Sarcatog ability, giving it +1/+1 until end of turn.
-  Repeat.
-
-## Combo 2099-2793-5483
-Cards: Ugin's Nexus + Esoteric Duplicator + Sarcatog
-Color identity: UBR | Bracket: 4+ (Ruthless) | Popularity: 7 | Commander: legal | Mana needed: {2} each turn
-Produces: Infinite turns; Lock
-Start: Ugin's Nexus (battlefield); Esoteric Duplicator (battlefield); Sarcatog (battlefield)
-Steps: During your end step, activate Sarcatog's second ability by sacrificing Ugin's Nexus.
-  Ugin's Nexus is exiled instead of being put into your graveyard, causing you to take an extra turn after this one.
-  Esoteric Duplicator triggers, causing you to pay {2} to create a token copy of Ugin's Nexus at the beginning of your next end step.
-  Resolve the Sarcatog ability, giving it +1/+1 until end of turn.
-  Move to your extra turn.
-  At the beginning of your end step, Esoteric Duplicator triggers, creating a token copy of Ugin's Nexus.
-  Repeat.
-
-## Combo 2099-3734-4375
-Cards: Technomancer + Phyrexian Metamorph + Sarcatog
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {5}{B}{B}
-Produces: Infinite self-mill; Infinitely large creature until end of turn; Put all artifact creature cards with mana value 2 or less from your library onto the battlefield; Put all artifact creature cards with mana value 2 or less from your graveyard onto the battlefield; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Technomancer (hand); Phyrexian Metamorph (graveyard); Sarcatog (battlefield)
-Steps: Cast Technomancer by paying {5}{B}{B}.
-  When Technomancer enters, it triggers, causing you to mill three cards and return Phyrexian Metamorph from your graveyard to the battlefield as a copy of Technomancer.
-  When Phyrexian Metamorph enters, it triggers. Holding priority, activate Sarcatog by sacrificing Phyrexian Metamorph.
-  Resolve the Phyrexian Metamorph trigger, causing you to mill three cards and return Phyrexian Metamorph from your graveyard to the battlefield as a copy of Technomancer.
-  Repeat from step 3.
-
-## Combo 2099-3764-7363
-Cards: Donatello, the Brains + Summoning Station + Sarcatog
-Color identity: UBR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
-Produces: Infinite creature tokens; Infinitely large creature until end of turn; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB
-Start: Donatello, the Brains (battlefield); Summoning Station (battlefield); Sarcatog (battlefield)
-Steps: Activate Summoning Station by tapping it, creating a 2/2 Pincher creature token and a Mutagen token due to Donatello.
-  Activate Sarcatog by sacrificing the Mutagen.
-  Summoning Station triggers, untapping itself.
-  Resolve the Sarcatog ability.
-  Repeat.
-
-## Combo 2099-3764-7924
-Cards: Flitwing, Lyev Detective + Summoning Station + Sarcatog
-Color identity: UBR | Bracket: 2-3+ (Oddball) | Popularity: 0 | Commander: legal
-Produces: Infinitely large creature until end of turn; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers
-Start: Flitwing, Lyev Detective (battlefield); Summoning Station (battlefield); Sarcatog (battlefield)
-Steps: Activate Summoning Station by tapping it, creating a Clue token due to Flitwing.
-  Activate Sarcatog by sacrificing the Clue.
-  Summoning Station triggers, untapping it.
-  Resolve the Sarcatog ability, giving Sarcatog +1/+1 until end of turn
-  Repeat.
-
-## Combo 2099-4375-5361
-Cards: Technomancer + Sarcatog + Auton Soldier
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {5}{B}{B}
-Produces: Infinite self-mill; Infinitely large creature until end of turn; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Technomancer (hand); Sarcatog (battlefield); Auton Soldier (graveyard)
-Steps: Cast Technomancer by paying {5}{B}{B}.
-  When Technomancer enters, it triggers, causing you to mill three cards and return Auton Soldier from your graveyard to the battlefield as a copy of Technomancer.
-  When Auton Soldier enters, it triggers. Holding priority, activate Sarcatog by sacrificing Auton Soldier.
-  Resolve the Auton Soldier trigger, causing you to mill three cards and return Auton Soldier from your graveyard to the battlefield as a copy of Technomancer.
-  Repeat from step 3.
-
-## Combo 2099-4375-5400
-Cards: Technomancer + Synth Infiltrator + Sarcatog
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {5}{B}{B}
-Produces: Infinite self-mill; Infinitely large creature until end of turn; Put all artifact creature cards with mana value 1 or less from your library onto the battlefield; Put all artifact creature cards with mana value 1 or less from your graveyard onto the battlefield; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Technomancer (hand); Synth Infiltrator (graveyard); Sarcatog (battlefield)
-Steps: Cast Technomancer by paying {5}{B}{B}.
-  When Technomancer enters, it triggers, causing you to mill three cards and return Synth Infiltrator from your graveyard to the battlefield as a copy of Technomancer.
-  When Synth Infiltrator enters, it triggers. Holding priority, activate Sarcatog by sacrificing Synth Infiltrator.
-  Resolve the Synth Infiltrator trigger, causing you to mill three cards and return Synth Infiltrator from your graveyard to the battlefield as a copy of Technomancer.
-  Repeat from step 3.
