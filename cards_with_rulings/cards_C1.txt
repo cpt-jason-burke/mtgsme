@@ -5101,9 +5101,9 @@ Ruling (2012-07-01): Chandra's Fury targets only the player, not any creature. C
 ## Chandra's Ignition
 Cost: {3}{r}{r} | Type: Sorcery | Color identity: R | Commander: legal
 Text: Target creature you control deals damage equal to its power to each other creature and each opponent.
-Ruling (2015-06-22): If the creature becomes an illegal target by the time Chandra's Ignition tries to resolve (perhaps because another player controls it or it's left the battlefield), Chandra's Ignition won't resolve and none of its effects will happen. No damage will be dealt.
-Ruling (2015-06-22): The creature is the source of the damage, not Chandra's Ignition. For example, Chandra's Ignition can have a white creature deal damage to a creature with protection from red.
-Ruling (2015-06-22): Use the power of the target creature as Chandra's Ignition resolves to determine how much damage it deals to each other creature and each opponent.
+Ruling (2025-02-07): If the creature becomes an illegal target by the time this spell tries to resolve (perhaps because another player controls it or it's left the battlefield), this spell won't resolve and none of its effects will happen. No damage will be dealt.
+Ruling (2025-02-07): The creature is the source of the damage, not Chandra's Ignition. For example, Chandra's Ignition can have a white creature deal damage to a creature with protection from red.
+Ruling (2025-02-07): Use the power of the target creature as this spell resolves to determine how much damage that creature deals to each other creature and each opponent.
 
 ## Chandra's Incinerator
 Cost: {5}{r} | Type: Creature — Elemental | Color identity: R | P/T: 6/6 | Commander: legal
@@ -6625,7 +6625,16 @@ Cost: {6} | Type: Legendary Artifact | Color identity: colorless | Commander: le
 Text: Spells you control can't be countered.
   At the beginning of your end step, discover 5. (Exile cards from the top of your library until you exile a nonland card with mana value 5 or less. Cast it without paying its mana cost or put it into your hand. Put the rest on the bottom in a random order.)
 Ruling (2023-11-10): A spell or ability that counters spells can still target spells that can't be countered. When that spell or ability resolves, the uncounterable spell won't be countered, but any additional effects of the countering spell or ability will still happen.
+Ruling (2023-11-10): A spell's mana value is determined only by its mana cost. Ignore any alternative costs, additional costs, cost increases, or cost reductions.
 Ruling (2023-11-10): Chimil, the Inner Sun's first ability applies only while it's on the battlefield. While it's a spell, it can be countered.
+Ruling (2023-11-10): If the discovered card has {X} in its mana cost, you must choose 0 as the value of X when casting it without paying its mana cost.
+Ruling (2023-11-10): If you can't cast the discovered card (perhaps because there are no legal targets for the spell), you'll put it into your hand.
+Ruling (2023-11-10): If you cast a spell "without paying its mana cost", you can't choose to cast it for any alternative costs. You can, however, pay additional costs. If the spell has any mandatory additional costs, you must pay those to cast it.
+Ruling (2023-11-10): If you discover an adventurer card, split card, or modal double-faced card, you might be able to cast that card with either set of characteristics depending on the effect's discover value. For example, if you discover 4 and reveal Galvanic Giant (an adventurer card from Wilds of Eldraine with a mana value of 4), you could cast Galvanic Giant, but not Storm Reading (its Adventure, which has a mana value of 7). If you discover 7 and reveal Galvanic Giant, you could cast either Galvanic Giant or Storm Reading.
+Ruling (2023-11-10): Some spells and abilities that cause you to discover may require targets. If each target chosen is an illegal target as that spell or ability tries to resolve, it won't resolve and you won't discover.
+Ruling (2023-11-10): The mana value of a split card is determined by the combined mana cost of its two halves. If discover allows you to cast a split card, you may cast either half (as long as its mana value is less than or equal to the effect's discover value) but not both halves.
+Ruling (2023-11-10): When you discover, you must exile cards. The only optional part of the ability is whether you cast the exiled card or put it into your hand.
+Ruling (2023-11-10): You exile the cards face up. All players will be able to see them.
 
 ## Chimney Imp
 Cost: {4}{b} | Type: Creature — Imp | Color identity: B | P/T: 1/2 | Commander: legal
@@ -13444,8 +13453,8 @@ Text: Cosmium Blast deals 4 damage to target attacking or blocking creature.
 Cost: — | Type: Artifact | Color identity: R | Commander: legal
 Faces: Ore-Rich Stalactite // Cosmium Catalyst (transform)
 Text: {1}{R}, {T}: Choose an exiled card used to craft this artifact at random. You may cast that card without paying its mana cost.
-Ruling (2023-11-10): If a card that isn't a transforming double-faced card becomes a copy of a card with craft, it'll stay in exile if you activate the craft ability. It won't return to the battlefield.
-Ruling (2023-11-10): If the card has {X} in its mana cost, you must choose 0 as the value of X when casting it without paying its mana cost.
+Ruling (2023-11-10): If a card that isn't a double-faced card becomes a copy of a card with craft, it'll stay in exile if you activate the craft ability. It won't return to the battlefield.
+Ruling (2023-11-10): If the card has {X} in its mana cost, you must choose 0 as the value of X when casting it without paying its mana cost.
 Ruling (2023-11-10): If the materials required include multiple objects, you may exile some of them from among permanents you control and the rest from among cards in your graveyard. You don't have to choose all permanents or all cards from your graveyard.
 Ruling (2023-11-10): If you cast a card "without paying its mana cost," you can't pay any alternative costs. You can, however, pay additional costs. If the card has any mandatory additional costs, those must be paid to cast the card.
 Ruling (2023-11-10): The back faces of some cards with craft refer to cards "used to craft" it. This refers to the cards exiled as part of the cost of the craft ability of the front face. Those cards are considered to be "used to craft" that permanent as long as they remain exiled and the permanent remains on the battlefield, even if the permanent's controller changes or some of its characteristics change (because of a copy effect, for example.)
