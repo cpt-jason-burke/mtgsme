@@ -1,30 +1,3 @@
-## Combo 3490-4050-6097-6996
-Cards: Animation Module + Phyrexian Altar + Hinterland Sanctifier + The Destined White Mage
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal | Mana needed: {1}
-Produces: Infinite +1/+1 counters on creatures you control; Infinite lifegain; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Animation Module (battlefield); Phyrexian Altar (battlefield); Hinterland Sanctifier (battlefield); The Destined White Mage (battlefield)
-Prerequisites: You have a way to gain life.
-Steps: Gain life.
-  The Destined White Mage triggers, putting a +1/+1 counter on a creature you control.
-  Animation Module triggers, causing you to pay {1} to create a 1/1 Servo artifact creature token.
-  When the Servo enters, Hinterland Sanctifier triggers, causing you to gain life.
-  The Destined White Mage triggers. Holding priority, activate Phyrexian Altar by sacrificing the Servo, adding {1}.
-  Resolve the The Destined White Mage trigger, putting a +1/+1 counter on a creature you control 
-  Repeat from step 3.
-
-## Combo 3490-4050-6114
-Cards: Animation Module + Skyknight Squire + Phyrexian Altar
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 10 | Commander: legal | Mana needed: {1}
-Produces: Infinite +1/+1 counters on a creature; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Animation Module (battlefield); Skyknight Squire (battlefield); Phyrexian Altar (battlefield)
-Prerequisites: You have a way to put a +1/+1 counter on a creature you control.
-Steps: Put a +1/+1 counter on a creature you control.
-  Animation Module triggers, causing you to pay {1} to create a 1/1 Servo artifact creature token.
-  When the Servo enters the battlefield, Skyknight Squire triggers, putting a +1/+1 counter on it.
-  Animation Module triggers, holding priority, activate Phyrexian Altar by sacrificing the Servo, adding {1}.
-  Resolve the Animation Module trigger, causing you to pay {1} to create a 1/1 Servo artifact creature token.
-  Repeat from step 3.
-
 ## Combo 3490-4050-6719-6824
 Cards: Animation Module + Phyrexian Altar + Dazzling Angel + Spider-Man, Peter Parker
 Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal | Mana needed: {1}
@@ -69,7 +42,7 @@ Steps: Gain life.
 
 ## Combo 3490-4050-6720-6996
 Cards: Animation Module + Phyrexian Altar + Case of the Uneaten Feast + The Destined White Mage
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal | Mana needed: {1}
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal | Mana needed: {1}
 Produces: Infinite +1/+1 counters on creatures you control; Infinite lifegain; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Animation Module (battlefield); Phyrexian Altar (battlefield); Case of the Uneaten Feast (battlefield); The Destined White Mage (battlefield)
 Prerequisites: You have a way to gain life.
@@ -167,7 +140,7 @@ Steps: Gain life.
 
 ## Combo 3490-4050-6996-7818
 Cards: Animation Module + Phyrexian Altar + The Destined White Mage + Liliana the Faultless
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {1}
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal | Mana needed: {1}
 Produces: Infinite +1/+1 counters on creatures you control; Infinite lifegain; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Animation Module (battlefield); Phyrexian Altar (battlefield); The Destined White Mage (battlefield); Liliana the Faultless (battlefield)
 Prerequisites: You have a way to gain life.
@@ -667,6 +640,28 @@ Steps: Activate Coretapper's first ability by tapping it, putting a charge count
   Cast Coretapper by paying {2}.
   Repeat each turn.
 
+## Combo 3499-3652-8170-8287
+Cards: Rescue Girl, First Responder + Flickering Hound + Akroma's Memorial + Ornithopter
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
+Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite storm count
+Start: Rescue Girl, First Responder (battlefield); Flickering Hound (battlefield); Akroma's Memorial (battlefield); Ornithopter (battlefield)
+Steps: Activate Rescue Girl by tapping it, returning Ornithopter from the battlefield to your hand.
+  Cast Ornithopter by paying {0}.
+  Flickering Hound triggers, blinking Rescue Girl.
+  Resolve the Ornithopter spell.
+  Repeat.
+
+## Combo 3499-3661-8170-8287
+Cards: Rescue Girl, First Responder + Flickering Hound + Akroma's Memorial + Shield Sphere
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
+Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite storm count
+Start: Rescue Girl, First Responder (battlefield); Flickering Hound (battlefield); Akroma's Memorial (battlefield); Shield Sphere (battlefield)
+Steps: Activate Rescue Girl by tapping it, returning Shield Sphere from the battlefield to your hand.
+  Cast Shield Sphere by paying {0}.
+  Flickering Hound triggers, blinking Rescue Girl.
+  Resolve the Shield Sphere spell.
+  Repeat.
+
 ## Combo 3499-4053-5499--5
 Cards: Lotus Ring + Solemnity + Akroma's Memorial
 Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal
@@ -704,7 +699,7 @@ Steps: Activate Lion's Eye Diamond by sacrificing it and discarding your hand, a
 
 ## Combo 3560-4050-6290
 Cards: Lightwheel Enhancements + Phyrexian Altar + Archon of Sun's Grace
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal | Mana needed: {W}
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 5 | Commander: legal | Mana needed: {W}
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
 Start: Lightwheel Enhancements (hand, graveyard); Phyrexian Altar (battlefield); Archon of Sun's Grace (battlefield)
 Prerequisites: You have max speed.
@@ -766,7 +761,7 @@ Steps: Cast Cloudshift by paying {W}, blinking Karmic Guide.
 
 ## Combo 3609-4153--126
 Cards: Magistrate's Scepter + Resourceful Defense
-Color identity: W | Bracket: 4+ (Ruthless) | Popularity: 8300 | Commander: legal | Mana needed: {4}{W} each turn
+Color identity: W | Bracket: 4+ (Ruthless) | Popularity: 8400 | Commander: legal | Mana needed: {4}{W} each turn
 Produces: Infinite turns; Lock
 Requires: Spacecraft or Planet (battlefield)
 Start: Magistrate's Scepter (battlefield); Resourceful Defense (battlefield)
@@ -922,6 +917,17 @@ Steps: Activate Altar of Dementia by sacrificing Ornithopter.
   Cast Ornithopter from your graveyard by paying {0}. It will not enter with a finality counter on it due to Solemnity.
   Repeat.
 
+## Combo 3652-5295-8170-8287
+Cards: Rescue Girl, First Responder + Flickering Hound + Ornithopter + Thousand-Year Elixir
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal
+Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite storm count
+Start: Rescue Girl, First Responder (battlefield); Flickering Hound (battlefield); Ornithopter (battlefield); Thousand-Year Elixir (battlefield)
+Steps: Activate Rescue Girl by tapping it, returning Ornithopter from the battlefield to your hand.
+  Cast Ornithopter by paying {0}.
+  Flickering Hound triggers, blinking Rescue Girl.
+  Resolve the Ornithopter spell.
+  Repeat.
+
 ## Combo 3661-3698-4053-6989
 Cards: Leonardo, Sewer Samurai + Solemnity + Grinding Station + Shield Sphere
 Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 5 | Commander: legal
@@ -970,6 +976,17 @@ Produces: Infinite mill; Infinite self-mill; Infinite artifact ETB; Infinite art
 Start: Leonardo, Sewer Samurai (battlefield); Solemnity (battlefield); Altar of Dementia (battlefield); Shield Sphere (battlefield)
 Steps: Activate Altar of Dementia by sacrificing Shield Sphere.
   Cast Shield Sphere from your graveyard by paying {0}. It will not enter with a finality counter on it due to Solemnity.
+  Repeat.
+
+## Combo 3661-5295-8170-8287
+Cards: Rescue Girl, First Responder + Flickering Hound + Shield Sphere + Thousand-Year Elixir
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal
+Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite storm count
+Start: Rescue Girl, First Responder (battlefield); Flickering Hound (battlefield); Shield Sphere (battlefield); Thousand-Year Elixir (battlefield)
+Steps: Activate Rescue Girl by tapping it, returning Shield Sphere from the battlefield to your hand.
+  Cast Shield Sphere by paying {0}.
+  Flickering Hound triggers, blinking Rescue Girl.
+  Resolve the Shield Sphere spell.
   Repeat.
 
 ## Combo 3679-4050-4605-4681
@@ -1032,7 +1049,7 @@ Steps: Activate Celestial Unicorn by using Walking Ballista's ability by removin
 
 ## Combo 3693-4613-5292
 Cards: Agatha's Soul Cauldron + Walking Ballista + Voice of the Blessed
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 380 | Commander: legal
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 390 | Commander: legal
 Produces: Infinite damage; Infinite lifegain; Infinite lifegain triggers
 Start: Agatha's Soul Cauldron (battlefield); Walking Ballista (exile: by Agatha's Soul Cauldron); Voice of the Blessed (battlefield: with a +1/+1 counter on it and has lifelink)
 Steps: Activate Voice of the Blessed by using Walking Ballista's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
@@ -1041,7 +1058,7 @@ Steps: Activate Voice of the Blessed by using Walking Ballista's ability by remo
 
 ## Combo 3693-4613-5875
 Cards: Agatha's Soul Cauldron + Walking Ballista + Essence Channeler
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 190 | Commander: legal
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 200 | Commander: legal
 Produces: Infinite damage; Infinite lifegain; Infinite lifegain triggers
 Start: Agatha's Soul Cauldron (battlefield); Walking Ballista (exile: by Agatha's Soul Cauldron); Essence Channeler (battlefield: with a +1/+1 counter on it and has lifelink)
 Steps: Activate Essence Channeler by using Walking Ballista's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
@@ -1059,7 +1076,7 @@ Steps: Activate Elenda's Hierophant by using Walking Ballista's ability by remov
 
 ## Combo 3693-4613-6107
 Cards: Agatha's Soul Cauldron + Walking Ballista + Exemplar of Light
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 580 | Commander: legal
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 590 | Commander: legal
 Produces: Infinite damage; Infinite lifegain; Infinite lifegain triggers
 Start: Agatha's Soul Cauldron (battlefield); Walking Ballista (exile: by Agatha's Soul Cauldron); Exemplar of Light (battlefield: with a +1/+1 counter on it and has lifelink)
 Steps: Activate Exemplar of Light by using Walking Ballista's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
@@ -1068,7 +1085,7 @@ Steps: Activate Exemplar of Light by using Walking Ballista's ability by removin
 
 ## Combo 3693-4613-6582
 Cards: Agatha's Soul Cauldron + Walking Ballista + Aerith Gainsborough
-Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 1000 | Commander: legal
+Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 1100 | Commander: legal
 Produces: Infinite damage; Infinite lifegain; Infinite lifegain triggers
 Start: Agatha's Soul Cauldron (battlefield); Walking Ballista (exile: by Agatha's Soul Cauldron); Aerith Gainsborough (battlefield: with a +1/+1 counter on it)
 Steps: Activate Aerith Gainsborough by using Walking Ballista's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
@@ -1086,7 +1103,7 @@ Steps: Activate Minwu by using Walking Ballista's ability by removing a +1/+1 co
 
 ## Combo 3693-4613-6825
 Cards: Agatha's Soul Cauldron + Walking Ballista + MJ, Rising Star
-Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 50 | Commander: legal
+Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 51 | Commander: legal
 Produces: Infinite damage; Infinite lifegain; Infinite lifegain triggers
 Start: Agatha's Soul Cauldron (battlefield); Walking Ballista (exile: by Agatha's Soul Cauldron); MJ, Rising Star (battlefield: with a +1/+1 counter on it and has lifelink)
 Steps: Activate MJ by using Walking Ballista's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
@@ -1105,7 +1122,7 @@ Steps: Activate Anti-Venom using Walking Ballista's ability by removing a +1/+1 
 
 ## Combo 3693-4613-6878
 Cards: Agatha's Soul Cauldron + Walking Ballista + Qala, Ajani's Pridemate
-Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 91 | Commander: legal
+Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 94 | Commander: legal
 Produces: Infinite damage; Infinite lifegain; Infinite lifegain triggers
 Start: Agatha's Soul Cauldron (battlefield); Walking Ballista (exile: by Agatha's Soul Cauldron); Qala, Ajani's Pridemate (battlefield: with a +1/+1 counter on it and has lifelink)
 Steps: Activate Qala by using Walking Ballista's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
@@ -1114,7 +1131,7 @@ Steps: Activate Qala by using Walking Ballista's ability by removing a +1/+1 cou
 
 ## Combo 3693-4613-7289
 Cards: Agatha's Soul Cauldron + Walking Ballista + Leonardo, Cutting Edge
-Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 470 | Commander: legal
+Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 480 | Commander: legal
 Produces: Infinite damage; Infinite lifegain; Infinite lifegain triggers
 Start: Agatha's Soul Cauldron (battlefield); Walking Ballista (exile: by Agatha's Soul Cauldron); Leonardo, Cutting Edge (battlefield: with a +1/+1 counter on it and has lifelink)
 Steps: Activate Leonardo by using Walking Ballista's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
@@ -1123,7 +1140,7 @@ Steps: Activate Leonardo by using Walking Ballista's ability by removing a +1/+1
 
 ## Combo 3693-4613-7807
 Cards: Agatha's Soul Cauldron + Dr. Beverly Crusher + Walking Ballista
-Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 54 | Commander: legal
+Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 64 | Commander: legal
 Produces: Infinite damage; Infinite lifegain; Infinite +1/+1 counters on a creature; Infinite lifegain triggers
 Start: Agatha's Soul Cauldron (battlefield); Dr. Beverly Crusher (battlefield: with a +1/+1 counter on it and has lifelink); Walking Ballista (exile: by Agatha's Soul Cauldron)
 Steps: Activate Dr. Beverly Crusher by using Walking Ballista's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
@@ -1132,7 +1149,7 @@ Steps: Activate Dr. Beverly Crusher by using Walking Ballista's ability by remov
 
 ## Combo 3693-4659-4985-5224
 Cards: Together Forever + Walking Ballista + Krark-Clan Ironworks + Jhoira's Familiar
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 130 | Commander: legal | Mana needed: {2}
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 140 | Commander: legal | Mana needed: {2}
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
 Start: Together Forever (battlefield); Walking Ballista (hand); Krark-Clan Ironworks (battlefield); Jhoira's Familiar (battlefield)
 Steps: Cast Walking Ballista by paying {1} due to Jhoira's Familiar, causing it to enter the battlefield with a +1/+1 counter on it.
@@ -1143,7 +1160,7 @@ Steps: Cast Walking Ballista by paying {1} due to Jhoira's Familiar, causing it 
 
 ## Combo 3693-4659-5224-5705
 Cards: Together Forever + Glaring Fleshraker + Walking Ballista + Krark-Clan Ironworks
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 43 | Commander: legal | Mana needed: {2}
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 42 | Commander: legal | Mana needed: {2}
 Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
 Start: Together Forever (battlefield); Glaring Fleshraker (battlefield); Walking Ballista (hand); Krark-Clan Ironworks (battlefield)
 Steps: Cast Walking Ballista by paying {2}.
@@ -1157,7 +1174,7 @@ Steps: Cast Walking Ballista by paying {2}.
 
 ## Combo 3693-4659-5224-6289
 Cards: Together Forever + Walking Ballista + Krark-Clan Ironworks + Voyager Quickwelder
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 75 | Commander: legal | Mana needed: {2}
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 76 | Commander: legal | Mana needed: {2}
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
 Start: Together Forever (battlefield); Walking Ballista (hand); Krark-Clan Ironworks (battlefield); Voyager Quickwelder (battlefield)
 Steps: Cast Walking Ballista by paying {1} due to Voyager Quickwelder, causing it to enter the battlefield with a +1/+1 counter on it.
@@ -1180,7 +1197,7 @@ Steps: Cast Walking Ballista by paying {1} due to Gathering Stone, causing it to
 
 ## Combo 3693-6593-7803
 Cards: Gatta and Luzzu + Walking Ballista + Brad Boimler, Eager Ensign
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 10 | Commander: legal | Mana needed: {2}{W}
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 12 | Commander: legal | Mana needed: {2}{W}
 Produces: Infinite damage; Infinite +1/+1 counters on a creature
 Start: Gatta and Luzzu (hand); Walking Ballista (battlefield: with two or more +1/+1 counters on it); Brad Boimler, Eager Ensign (battlefield)
 Prerequisites: Brad Boimler has been tapped this turn.
@@ -1193,7 +1210,7 @@ Notes: You can forego step 4 to simply put infinite +1/+1 counters on Walking Ba
 
 ## Combo 3693-6593-8320
 Cards: Gatta and Luzzu + Walking Ballista + Yoshimaru, Beloved Companion
-Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 200 | Commander: legal | Mana needed: {2}{W}
+Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 220 | Commander: legal | Mana needed: {2}{W}
 Produces: Infinite damage; Infinite +1/+1 counters on a creature
 Start: Gatta and Luzzu (hand); Walking Ballista (battlefield: with two or more +1/+1 counters on it); Yoshimaru, Beloved Companion (battlefield)
 Steps: Cast Gatta and Luzzu by paying {2}{W}.
@@ -1205,7 +1222,7 @@ Notes: You can forego step 4 to simply put infinite +1/+1 counters on Walking Ba
 
 ## Combo 3693-6824
 Cards: Walking Ballista + Spider-Man, Peter Parker
-Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 810 | Commander: legal
+Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 830 | Commander: legal
 Produces: Infinite damage; Infinite lifegain; Infinite lifegain triggers
 Start: Walking Ballista (battlefield: with two or more +1/+1 counters on it); Spider-Man, Peter Parker (battlefield)
 Prerequisites: You have a way to give Walking Ballista lifelink.
@@ -1281,7 +1298,7 @@ Steps: Deal damage to Stuffy Doll, either using its ability or another method.
 
 ## Combo 3799-5166--86
 Cards: Guilty Conscience + Stuffy Doll
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 7900 | Commander: legal
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 8000 | Commander: legal
 Produces: Infinite damage to one opponent
 Requires: Card That Gives Indestructible (hand, battlefield)
 Start: Guilty Conscience (battlefield: attached to Stuffy Doll); Stuffy Doll (battlefield)
@@ -1293,7 +1310,7 @@ Steps: Cause Stuffy Doll to take damage by any method.
 
 ## Combo 3799-6899
 Cards: Stuffy Doll + With Great Power . . .
-Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 6400 | Commander: legal
+Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 6500 | Commander: legal
 Produces: Draw the game
 Start: Stuffy Doll (battlefield: naming you); With Great Power . . . (battlefield: attached to Stuffy Doll)
 Prerequisites: You have a way to deal damage to Stuffy Doll if it has summoning sickness.
@@ -1303,7 +1320,7 @@ Steps: Deal damage to Stuffy Doll, either using its ability or another method.
 
 ## Combo 3839-4344-5887
 Cards: Changeling Hero + Lumbering Battlement + Werefox Bodyguard
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 78 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 76 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
 Produces: Infinite creature ETB; Infinite creature LTB
 Start: Changeling Hero (hand, battlefield, exile: Exiled by the creature on the battlefield); Lumbering Battlement (hand, battlefield, exile: Exiled by the creature on the battlefield); Werefox Bodyguard (hand, battlefield, exile: Exiled by the creature on the battlefield)
 Prerequisites: Werefox Bodyguard must be exiled by Lumbering Battlement, and Changeling Hero must begin in hand. (This starting order is not fixed, and their initial positions may be interchanged as necessary.)
@@ -1365,7 +1382,7 @@ Notes: Due to differences in card templating between the various banisher effect
 
 ## Combo 3899-4153--5--195
 Cards: Spawning Pit + Resourceful Defense
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 400 | Commander: legal
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 410 | Commander: legal
 Produces: Infinite charge counters on a permanent; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Requires: 2x Persist Creature (battlefield)
 Requires: Increases +1/+1 Counter Placement but not -1/-1 (battlefield)
@@ -1463,7 +1480,7 @@ Steps: While you have Glacial Chasm on the battlefield, no damage can be dealt t
 
 ## Combo 3957-4481
 Cards: Famished Paladin + Heavy Arbalest
-Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 74 | Commander: legal
+Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 79 | Commander: legal
 Produces: Infinite damage; Infinite lifegain; Infinite lifegain triggers
 Start: Famished Paladin (battlefield); Heavy Arbalest (battlefield)
 Prerequisites: Heavy Arbalest attached to Famished Paladin.
@@ -1508,7 +1525,7 @@ Steps: Activate Twilight Drover by paying {2}{W} and removing a +1/+1 counter fr
 
 ## Combo 3996-4050-6441
 Cards: Twilight Drover + Phyrexian Altar + Elspeth, Storm Slayer
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 500 | Commander: legal | Mana needed: {2}{W}
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 510 | Commander: legal | Mana needed: {2}{W}
 Produces: Infinite colored mana; Infinite creature tokens; Infinite +1/+1 counters on a creature; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Twilight Drover (battlefield: with a +1/+1 counter on it); Phyrexian Altar (battlefield); Elspeth, Storm Slayer (battlefield)
 Steps: Activate Twilight Drover by paying {2}{W} and removing a +1/+1 counter from it, creating four 1/1 Spirit creature tokens with flying.
@@ -1551,7 +1568,7 @@ Steps: Spend {2}{C} to activate Eldrazi Displacer's ability targeting Myr Battle
 
 ## Combo 4013-5296
 Cards: Workhorse + Eldrazi Displacer
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 130 | Commander: legal | Mana needed: {2}{C}
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 120 | Commander: legal | Mana needed: {2}{C}
 Produces: Infinite creature ETB; Infinite creature LTB
 Start: Workhorse (battlefield); Eldrazi Displacer (battlefield)
 Steps: Activate Eldrazi Displacer by paying {2}{C}, blinking Workhorse, which enters the battlefield with four +1/+1 counters on it.
@@ -1770,7 +1787,7 @@ Steps: Gain life.
 
 ## Combo 4017-6720-7690--165
 Cards: Invisible Woman, Sue Storm + Sunbond + Case of the Uneaten Feast
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 8 | Commander: legal
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 9 | Commander: legal
 Produces: Infinite creature tokens; Infinite lifegain; Infinite +1/+1 counters on a creature; Infinite lifegain triggers; Infinite creature ETB
 Requires: Hero Creature (battlefield)
 Start: Invisible Woman, Sue Storm (battlefield); Sunbond (battlefield: attached to the other Hero); Case of the Uneaten Feast (battlefield)
@@ -1796,7 +1813,7 @@ Steps: Gain life.
 
 ## Combo 4017-6823-7690--165
 Cards: Invisible Woman, Sue Storm + Sunbond + Aunt May
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 20 | Commander: legal
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 19 | Commander: legal
 Produces: Infinite creature tokens; Infinite lifegain; Infinite +1/+1 counters on a creature; Infinite lifegain triggers; Infinite creature ETB
 Requires: Hero Creature (battlefield)
 Start: Invisible Woman, Sue Storm (battlefield); Sunbond (battlefield: attached to the other Hero); Aunt May (battlefield)
@@ -1892,7 +1909,7 @@ Notes: You want to reduce the affinity creature's cost by {2} or more using its 
 
 ## Combo 4050-4053--73
 Cards: Solemnity + Phyrexian Altar
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 3400 | Commander: legal
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 3500 | Commander: legal
 Produces: Infinite colored mana; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Requires: Creature with Persist or Undying (battlefield)
 Start: Solemnity (battlefield); Phyrexian Altar (battlefield)
@@ -1951,7 +1968,7 @@ Steps: Activate Phyrexian Altar by sacrificing Icewind Stalwart, adding {1}.
 
 ## Combo 4050-4200-4681
 Cards: Phyrexian Altar + Icewind Stalwart + Karmic Guide
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 190 | Commander: legal | Mana needed: {3}{W}
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 180 | Commander: legal | Mana needed: {3}{W}
 Produces: Infinite colored mana; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Phyrexian Altar (battlefield); Icewind Stalwart (hand); Karmic Guide (battlefield)
 Steps: Cast Icewind Stalwart by paying its mana cost.
@@ -1974,7 +1991,7 @@ Steps: Activate Phyrexian Altar by sacrificing another Angel.
 
 ## Combo 4050-4351-5003
 Cards: Nim Deathmantle + Phyrexian Altar + Hallowed Spiritkeeper
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 240 | Commander: legal | Mana needed: {3}
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 250 | Commander: legal | Mana needed: {3}
 Produces: Infinite colored mana; Infinite creature tokens; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Nim Deathmantle (battlefield); Phyrexian Altar (battlefield); Hallowed Spiritkeeper (battlefield)
 Prerequisites: You have at least four creature cards in your graveyard.
@@ -2046,7 +2063,7 @@ Notes: One of the {0} cost artifacts must be in your hand with the other on the 
 
 ## Combo 4050-4605-4681-5144
 Cards: Preston, the Vanisher + Karmic Guide + Ephemerate + Phyrexian Altar
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 540 | Commander: legal | Mana needed: {W}
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 550 | Commander: legal | Mana needed: {W}
 Produces: Infinite colored mana; Infinite creature tokens; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Preston, the Vanisher (battlefield); Karmic Guide (battlefield); Ephemerate (hand); Phyrexian Altar (battlefield)
 Steps: Cast Ephemerate by paying {W}, blinking Karmic Guide.
@@ -2072,7 +2089,7 @@ Steps: Cast Whitemane Lion by paying {1}{W}.
 
 ## Combo 4050-4770-6090-6441
 Cards: Arahbo, the First Fang + Whitemane Lion + Phyrexian Altar + Elspeth, Storm Slayer
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 39 | Commander: legal | Mana needed: {1}{W}
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 40 | Commander: legal | Mana needed: {1}{W}
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
 Start: Arahbo, the First Fang (battlefield); Whitemane Lion (hand); Phyrexian Altar (battlefield); Elspeth, Storm Slayer (battlefield)
 Steps: Cast Whitemane Lion by paying {1}{W}.
@@ -2221,7 +2238,7 @@ Steps: Activate Triskelavus by paying {1} and removing a +1/+1 counter from it, 
 
 ## Combo 4050-5276-6412
 Cards: Pre-War Formalwear + Leonin Relic-Warder + Phyrexian Altar
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 64 | Commander: legal | Mana needed: {W}{W}
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 65 | Commander: legal | Mana needed: {W}{W}
 Produces: Infinite colored mana; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Pre-War Formalwear (battlefield); Leonin Relic-Warder (hand); Phyrexian Altar (battlefield)
 Steps: Cast Leonin Relic-Warder by paying {W}{W}.
@@ -2287,7 +2304,7 @@ Steps: Activate Phyrexian Altar by sacrificing the persist creature that has a +
 
 ## Combo 4053-4437
 Cards: Celestial Convergence + Solemnity
-Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 490 | Commander: legal | Mana needed: {2}{W}{W}
+Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 500 | Commander: legal | Mana needed: {2}{W}{W}
 Produces: Win the game at the beginning of your next upkeep
 Start: Celestial Convergence (hand); Solemnity (battlefield)
 Prerequisites: You have the highest life total.
@@ -2304,7 +2321,7 @@ Steps: While you have zero or less life, Phyrexian Unlife causes all damage to b
 
 ## Combo 4053-5256--73
 Cards: Solemnity + Altar of Dementia
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 2600 | Commander: legal
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 2700 | Commander: legal
 Produces: Infinite mill; Infinite self-mill; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Requires: Creature with Persist or Undying (battlefield)
 Start: Solemnity (battlefield); Altar of Dementia (battlefield)
@@ -2379,7 +2396,7 @@ Steps: Whenever damage would be dealt to you, Pariah causes that damage to be re
 
 ## Combo 4090-7407
 Cards: Inviolability + Pariah
-Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 890 | Commander: legal
+Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 900 | Commander: legal
 Produces: Lock; Prevent all damage that would be dealt to you
 Start: Inviolability (battlefield); Pariah (battlefield: attached to [creature])
 Prerequisites: Inviolability and Pariah are attached to the same creature.
@@ -2396,7 +2413,7 @@ Steps: Any damage that would be dealt to you is redirected to Cho-Manno due to P
 
 ## Combo 4153-4873-6758
 Cards: Dawnsire, Sunstar Dreadnought + Darksteel Reactor + Resourceful Defense
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 6600 | Commander: legal
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 6700 | Commander: legal
 Produces: Win the game
 Start: Dawnsire, Sunstar Dreadnought (battlefield); Darksteel Reactor (battlefield); Resourceful Defense (battlefield)
 Prerequisites: You control a creature that can attack this turn.
@@ -2408,7 +2425,7 @@ Notes: You can instead use Resourceful Defense's activated ability to move the c
 
 ## Combo 4153-5256--5--195
 Cards: Altar of Dementia + Resourceful Defense
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 820 | Commander: legal
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 830 | Commander: legal
 Produces: Infinite mill; Infinite self-mill; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Requires: 2x Persist Creature (battlefield)
 Requires: Increases +1/+1 Counter Placement but not -1/-1 (battlefield)
@@ -2424,7 +2441,7 @@ Steps: Activate Altar of Dementia by sacrificing the persist creature that has a
 
 ## Combo 4200-4605-7431
 Cards: Preston, the Vanisher + Icewind Stalwart + Daydream
-Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 510 | Commander: legal | Mana needed: {W}
+Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 530 | Commander: legal | Mana needed: {W}
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite creature LTB; Infinite blinking
 Start: Preston, the Vanisher (battlefield); Icewind Stalwart (battlefield); Daydream (hand)
 Steps: Cast Daydream by paying its mana cost, blinking Icewind Stalwart.
@@ -2436,7 +2453,7 @@ Steps: Cast Daydream by paying its mana cost, blinking Icewind Stalwart.
 
 ## Combo 4200-4681-5256
 Cards: Altar of Dementia + Icewind Stalwart + Karmic Guide
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 180 | Commander: legal | Mana needed: {3}{W}
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 190 | Commander: legal | Mana needed: {3}{W}
 Produces: Infinite mill; Infinite self-mill; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Altar of Dementia (battlefield); Icewind Stalwart (hand); Karmic Guide (battlefield)
 Steps: Cast Icewind Stalwart by paying its mana cost.
@@ -2448,7 +2465,7 @@ Steps: Cast Icewind Stalwart by paying its mana cost.
 
 ## Combo 4200-6406-6867
 Cards: Appa, Steadfast Guardian + Dazzling Theater // Prop Room + Icewind Stalwart
-Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 81 | Commander: legal | Mana needed: {3}{W}{W} plus commander tax if applicable
+Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 80 | Commander: legal | Mana needed: {3}{W}{W} plus commander tax if applicable
 Produces: Infinite tapped creature tokens; Infinite creature LTB; Infinite creature ETB; Infinite storm count
 Start: Appa, Steadfast Guardian (hand, command zone); Dazzling Theater // Prop Room (battlefield: with Dazzling Theater unlocked); Icewind Stalwart (hand)
 Steps: Cast Appa either from your hand or from the command zone by paying {2}{W}{W} plus commander tax, if applicable.
@@ -2615,7 +2632,7 @@ Notes: If you sacrifice a creature to start using Krark-Clan Ironworks, the star
 
 ## Combo 4365-4682-7890
 Cards: Gleaming Splendor + Smothering Tithe + Mondrak, Glory Dominus
-Color identity: W | Bracket: 3+ (Powerful) | Popularity: 7400 | Commander: legal | Mana needed: {2}{W}
+Color identity: W | Bracket: 3+ (Powerful) | Popularity: 7700 | Commander: legal | Mana needed: {2}{W}
 Produces: Infinite card draw for any number of players; Near-infinite Treasure tokens; Near-infinite colored mana; Infinite draw triggers for any number of players; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers
 Start: Gleaming Splendor (battlefield); Smothering Tithe (battlefield); Mondrak, Glory Dominus (battlefield)
 Prerequisites: At least two opponents cannot pay for Smothering Tithe's trigger.
@@ -2672,7 +2689,7 @@ Steps: Activate Aethergeode Miner by paying {E}{E}, blinking it.
 
 ## Combo 4399-4518-6626--228
 Cards: Defiler of Faith + Kor Skyfisher + The Wind Crystal
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 210 | Commander: legal | Mana needed: {W/P}
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 220 | Commander: legal | Mana needed: {W/P}
 Produces: Infinite creature tokens; Infinite lifegain; Infinite lifeloss; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite energy counters; Infinite storm count
 Requires: Soul Sister (Gain life when a creature enters) (battlefield)
 Start: Defiler of Faith (battlefield); Kor Skyfisher (hand); The Wind Crystal (battlefield)
@@ -2848,7 +2865,7 @@ Steps: Gain life.
 
 ## Combo 4518-4986-5256--44
 Cards: Teshar, Ancestor's Apostle + Altar of Dementia + Kor Skyfisher
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 130 | Commander: legal
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 140 | Commander: legal
 Produces: Infinite mill; Infinite self-mill; Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite storm count
 Requires: 2x Artifact Castable for {0} that survives (hand, battlefield)
 Start: Teshar, Ancestor's Apostle (battlefield); Altar of Dementia (battlefield); Kor Skyfisher (graveyard)
@@ -2880,7 +2897,7 @@ Notes: If the other creature has mana value 1 or less, this combo nets infinite 
 
 ## Combo 4518-5554-6441
 Cards: Oltec Matterweaver + Kor Skyfisher + Elspeth, Storm Slayer
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 81 | Commander: legal | Mana needed: {1}{W}
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 82 | Commander: legal | Mana needed: {1}{W}
 Produces: Infinite artifact ETB; Infinite creature LTB; Infinite creature ETB; Infinite storm count
 Start: Oltec Matterweaver (battlefield); Kor Skyfisher (hand); Elspeth, Storm Slayer (battlefield)
 Prerequisites: You control at least one Treasure or Gold token.
@@ -2892,7 +2909,7 @@ Steps: Cast Kor Skyfisher by paying {1}{W}.
 
 ## Combo 4518-5554-6753
 Cards: Oltec Matterweaver + Kor Skyfisher + Exalted Sunborn
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 91 | Commander: legal | Mana needed: {1}{W}
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 93 | Commander: legal | Mana needed: {1}{W}
 Produces: Infinite artifact ETB; Infinite creature LTB; Infinite creature ETB; Infinite storm count
 Start: Oltec Matterweaver (battlefield); Kor Skyfisher (hand); Exalted Sunborn (battlefield)
 Prerequisites: You control at least one Treasure or Gold token.
@@ -2913,7 +2930,7 @@ Steps: Whenever damage would be dealt to you, Palisade Giant causes that damage 
 
 ## Combo 4549-7673-7674
 Cards: Relic of Legends + Arachne, Psionic Weaver + Spider-Man, Web-Slinger
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 610 | Commander: legal | Mana needed: {0} plus enough to pay for commander tax if applicable
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 620 | Commander: legal | Mana needed: {0} plus enough to pay for commander tax if applicable
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite storm count
 Start: Relic of Legends (battlefield); Arachne, Psionic Weaver (hand, battlefield); Spider-Man, Web-Slinger (hand, battlefield)
 Steps: Activate Relic of Legends's second ability by tapping Arachne, adding one mana of the appropriate color to cast Spider-Man.
@@ -2924,7 +2941,7 @@ Steps: Activate Relic of Legends's second ability by tapping Arachne, adding one
 
 ## Combo 4549-8269-8273--220
 Cards: Relic of Legends + Amazing Spider-Girl + Spider-UK
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 100 | Commander: legal | Mana needed: {0} plus enough to pay for commander tax if applicable
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 110 | Commander: legal | Mana needed: {0} plus enough to pay for commander tax if applicable
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite storm count
 Requires: Card that reduces creature spells by 2 or more generic mana (battlefield)
 Start: Relic of Legends (battlefield); Amazing Spider-Girl (hand, battlefield); Spider-UK (hand, battlefield)
@@ -3058,7 +3075,7 @@ Steps: Activate Automated Assembly Line by paying {E}{E}{E}, creating a 3/3 Robo
 
 ## Combo 4636-5391-6291
 Cards: Automated Assembly Line + Gonti's Aether Heart + Stridehangar Automaton
-Color identity: W | Bracket: 2+ (Core) | Popularity: 510 | Commander: legal
+Color identity: W | Bracket: 2+ (Core) | Popularity: 520 | Commander: legal
 Produces: Infinite tapped creature tokens; Infinite creature ETB; Infinite energy counters
 Start: Automated Assembly Line (battlefield); Gonti's Aether Heart (battlefield); Stridehangar Automaton (battlefield)
 Prerequisites: You have at least {E}{E}{E}.
@@ -3115,7 +3132,7 @@ Steps: Cast Tatterkite from your graveyard by paying {2} due to Gathering Stone.
 
 ## Combo 4659-4985-5224-6294
 Cards: Together Forever + Marketback Walker + Krark-Clan Ironworks + Jhoira's Familiar
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 50 | Commander: legal | Mana needed: {2}
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 51 | Commander: legal | Mana needed: {2}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite storm count
 Start: Together Forever (battlefield); Marketback Walker (hand); Krark-Clan Ironworks (battlefield); Jhoira's Familiar (battlefield)
 Steps: Cast Marketback Walker by paying {1} due to Jhoira's Familiar, causing it to enter the battlefield with a +1/+1 counter on it.
@@ -3224,7 +3241,7 @@ Steps: Cast Marketback Walker by paying {2}.
 
 ## Combo 4659-5224-6289-6294
 Cards: Together Forever + Marketback Walker + Krark-Clan Ironworks + Voyager Quickwelder
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 52 | Commander: legal | Mana needed: {2}
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 53 | Commander: legal | Mana needed: {2}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite storm count
 Start: Together Forever (battlefield); Marketback Walker (hand); Krark-Clan Ironworks (battlefield); Voyager Quickwelder (battlefield)
 Steps: Cast Marketback Walker by paying {1} due to Voyager Quickwelder, causing it to enter the battlefield with a +1/+1 counter on it.
@@ -3313,7 +3330,7 @@ Steps: Cast Glider Staff by paying {2}{W}.
 
 ## Combo 4682-6441-7890
 Cards: Gleaming Splendor + Smothering Tithe + Elspeth, Storm Slayer
-Color identity: W | Bracket: 3+ (Powerful) | Popularity: 6800 | Commander: legal | Mana needed: {2}{W}
+Color identity: W | Bracket: 3+ (Powerful) | Popularity: 7100 | Commander: legal | Mana needed: {2}{W}
 Produces: Infinite card draw for any number of players; Near-infinite Treasure tokens; Near-infinite colored mana; Infinite draw triggers for any number of players; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers
 Start: Gleaming Splendor (battlefield); Smothering Tithe (battlefield); Elspeth, Storm Slayer (battlefield)
 Prerequisites: At least two opponents cannot pay for Smothering Tithe's trigger.
@@ -3325,7 +3342,7 @@ Steps: Activate Gleaming Splendor by paying {2}{W}, causing two opponents to eac
 
 ## Combo 4682-6753-7890
 Cards: Gleaming Splendor + Smothering Tithe + Exalted Sunborn
-Color identity: W | Bracket: 3+ (Powerful) | Popularity: 5100 | Commander: legal | Mana needed: {2}{W}
+Color identity: W | Bracket: 3+ (Powerful) | Popularity: 5300 | Commander: legal | Mana needed: {2}{W}
 Produces: Infinite card draw for any number of players; Near-infinite Treasure tokens; Near-infinite colored mana; Infinite draw triggers for any number of players; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers
 Start: Gleaming Splendor (battlefield); Smothering Tithe (battlefield); Exalted Sunborn (battlefield)
 Prerequisites: At least two opponents cannot pay for Smothering Tithe's trigger.
@@ -3503,7 +3520,7 @@ Steps: Cast Sensei's Divining Top by paying {0}.
 
 ## Combo 5078-5642-8346
 Cards: Sensei's Divining Top + Echoes of Eternity + Type-03 Borg Vessel
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite storm count
 Start: Sensei's Divining Top (hand); Echoes of Eternity (battlefield); Type-03 Borg Vessel (battlefield)
 Steps: Cast Sensei's Divining Top by paying {0}.
@@ -3529,7 +3546,7 @@ Steps: Animate Isochron Scepter using Karn, the Great Creator.
 
 ## Combo 5095-5299
 Cards: Opalescence + Out of Time
-Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 620 | Commander: legal | Mana needed: {1}{W}{W}
+Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 630 | Commander: legal | Mana needed: {1}{W}{W}
 Produces: Permanently phase out all creatures and non-Aura enchantments on the battlefield; Lock
 Start: Opalescence (battlefield); Out of Time (hand)
 Steps: Cast Out of Time by paying {1}{W}{W}.
@@ -3553,7 +3570,7 @@ Steps: Animate Isochron Scepter using Living Brain.
 
 ## Combo 5166-7872--86
 Cards: Guilty Conscience + Black Panther, Most Dangerous
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 680 | Commander: legal
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 710 | Commander: legal
 Produces: Infinite damage
 Requires: Card That Gives Indestructible (hand, battlefield)
 Start: Guilty Conscience (battlefield: attached to Black Panther); Black Panther, Most Dangerous (battlefield)
@@ -3624,7 +3641,7 @@ Steps: Cast Charismatic Conqueror by paying {1}{W}.
 
 ## Combo 5484-7673-7674
 Cards: We Ride at Dawn + Arachne, Psionic Weaver + Spider-Man, Web-Slinger
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 80 | Commander: legal
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 81 | Commander: legal
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite storm count
 Start: We Ride at Dawn (battlefield); Arachne, Psionic Weaver (hand); Spider-Man, Web-Slinger (battlefield)
 Steps: Cast Arachne for its web-slinging cost, tapping Spider-Man to convoke the spell through We Ride at Dawn and then returning Spider-Man from the battlefield to your hand.
@@ -3633,7 +3650,7 @@ Steps: Cast Arachne for its web-slinging cost, tapping Spider-Man to convoke the
 
 ## Combo 5638-7070--141
 Cards: Monk Gyatso + Plate Armor
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 22 | Commander: legal
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 23 | Commander: legal
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite storm count
 Requires: Creature with Affinity (battlefield)
 Start: Monk Gyatso (battlefield); Plate Armor (battlefield)
@@ -3674,7 +3691,7 @@ Notes: This effect will persist so long as you have 30 or more life.
 
 ## Combo 5789-6824-7690
 Cards: Invisible Woman, Sue Storm + Spider-Man, Peter Parker + Lifecreed Duo
-Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 24 | Commander: legal
+Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 27 | Commander: legal
 Produces: Infinite creature tokens; Infinite lifegain; Infinite +1/+1 counters on certain creatures; Infinite lifegain triggers; Infinite creature ETB
 Start: Invisible Woman, Sue Storm (battlefield); Spider-Man, Peter Parker (battlefield); Lifecreed Duo (battlefield)
 Prerequisites: You have a way to gain life.
@@ -3700,7 +3717,7 @@ Steps: Gain life.
 
 ## Combo 5870-6824-7690
 Cards: Invisible Woman, Sue Storm + Spider-Man, Peter Parker + Guide of Souls
-Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 51 | Commander: legal
+Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 52 | Commander: legal
 Produces: Infinite creature tokens; Infinite lifegain; Infinite +1/+1 counters on certain creatures; Infinite lifegain triggers; Infinite creature ETB; Infinite energy counters
 Start: Invisible Woman, Sue Storm (battlefield); Spider-Man, Peter Parker (battlefield); Guide of Souls (battlefield)
 Prerequisites: You have a way to gain life.
@@ -3748,7 +3765,7 @@ Steps: Activate Dissection Tools' equip ability by sacrificing the creature it i
 
 ## Combo 6097-6824-7690
 Cards: Invisible Woman, Sue Storm + Spider-Man, Peter Parker + Hinterland Sanctifier
-Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 51 | Commander: legal
+Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 52 | Commander: legal
 Produces: Infinite creature tokens; Infinite lifegain; Infinite +1/+1 counters on certain creatures; Infinite lifegain triggers; Infinite creature ETB
 Start: Invisible Woman, Sue Storm (battlefield); Spider-Man, Peter Parker (battlefield); Hinterland Sanctifier (battlefield)
 Prerequisites: You have a way to gain life.
@@ -3774,7 +3791,7 @@ Steps: Gain life.
 
 ## Combo 6196-6832
 Cards: Cornered Market + Spy Kit
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 270 | Commander: legal
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 280 | Commander: legal
 Produces: Players cannot cast nonlegendary creature spells
 Start: Cornered Market (battlefield); Spy Kit (battlefield: attached to a creature you control)
 Steps: Because Spy Kit gives the creature the name of every nonlegendary creature card, no nonlegendary creature spells can be cast.
@@ -3791,7 +3808,7 @@ Steps: Cast Arachne for its web-slinging cost, tapping Spider-Man to convoke the
 
 ## Combo 6719-6824-7690
 Cards: Invisible Woman, Sue Storm + Spider-Man, Peter Parker + Dazzling Angel
-Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 21 | Commander: legal
+Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 22 | Commander: legal
 Produces: Infinite creature tokens; Infinite lifegain; Infinite +1/+1 counters on certain creatures; Infinite lifegain triggers; Infinite creature ETB
 Start: Invisible Woman, Sue Storm (battlefield); Spider-Man, Peter Parker (battlefield); Dazzling Angel (battlefield)
 Prerequisites: You have a way to gain life.
@@ -3817,7 +3834,7 @@ Steps: Gain life.
 
 ## Combo 6720-6824-7690
 Cards: Invisible Woman, Sue Storm + Spider-Man, Peter Parker + Case of the Uneaten Feast
-Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 30 | Commander: legal
+Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 31 | Commander: legal
 Produces: Infinite creature tokens; Infinite lifegain; Infinite +1/+1 counters on certain creatures; Infinite lifegain triggers; Infinite creature ETB
 Start: Invisible Woman, Sue Storm (battlefield); Spider-Man, Peter Parker (battlefield); Case of the Uneaten Feast (battlefield)
 Prerequisites: You have a way to gain life.
@@ -3830,7 +3847,7 @@ Notes: The +1/+1 counter can be placed on any Hero you control except Invisible 
 
 ## Combo 6720-6996-7690--165
 Cards: Invisible Woman, Sue Storm + Case of the Uneaten Feast + The Destined White Mage
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 10 | Commander: legal
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 11 | Commander: legal
 Produces: Infinite creature tokens; Infinite lifegain; Infinite +1/+1 counters on a creature; Infinite lifegain triggers; Infinite creature ETB
 Requires: Hero Creature (battlefield)
 Start: Invisible Woman, Sue Storm (battlefield); Case of the Uneaten Feast (battlefield); The Destined White Mage (battlefield)
@@ -3843,7 +3860,7 @@ Steps: Gain life.
 
 ## Combo 6752-6824-7690
 Cards: Invisible Woman, Sue Storm + Spider-Man, Peter Parker + Haliya, Guided by Light
-Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 67 | Commander: legal
+Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 70 | Commander: legal
 Produces: Infinite creature tokens; Infinite lifegain; Infinite +1/+1 counters on certain creatures; Infinite lifegain triggers; Infinite creature ETB
 Start: Invisible Woman, Sue Storm (battlefield); Spider-Man, Peter Parker (battlefield); Haliya, Guided by Light (battlefield)
 Prerequisites: You have a way to gain life.
@@ -3856,7 +3873,7 @@ Notes: The +1/+1 counter can be placed on any Hero you control except Invisible 
 
 ## Combo 6752-6996-7690--165
 Cards: Invisible Woman, Sue Storm + Haliya, Guided by Light + The Destined White Mage
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 29 | Commander: legal
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 30 | Commander: legal
 Produces: Infinite creature tokens; Infinite lifegain; Infinite +1/+1 counters on a creature; Infinite lifegain triggers; Infinite creature ETB
 Requires: Hero Creature (battlefield)
 Start: Invisible Woman, Sue Storm (battlefield); Haliya, Guided by Light (battlefield); The Destined White Mage (battlefield)
@@ -3879,7 +3896,7 @@ Steps: Declare any creature as an attacker. Dawnsire triggers, dealing 100 damag
 
 ## Combo 6823-6824-7690
 Cards: Invisible Woman, Sue Storm + Spider-Man, Peter Parker + Aunt May
-Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 210 | Commander: legal
+Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 220 | Commander: legal
 Produces: Infinite creature tokens; Infinite lifegain; Infinite +1/+1 counters on certain creatures; Infinite lifegain triggers; Infinite creature ETB
 Start: Invisible Woman, Sue Storm (battlefield); Spider-Man, Peter Parker (battlefield); Aunt May (battlefield)
 Prerequisites: You have a way to gain life.
@@ -3892,7 +3909,7 @@ Notes: The +1/+1 counter can be placed on any Hero you control except Invisible 
 
 ## Combo 6823-6996-7690--165
 Cards: Invisible Woman, Sue Storm + Aunt May + The Destined White Mage
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 21 | Commander: legal
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 20 | Commander: legal
 Produces: Infinite creature tokens; Infinite lifegain; Infinite +1/+1 counters on a creature; Infinite lifegain triggers; Infinite creature ETB
 Requires: Hero Creature (battlefield)
 Start: Invisible Woman, Sue Storm (battlefield); Aunt May (battlefield); The Destined White Mage (battlefield)
@@ -3905,7 +3922,7 @@ Steps: Gain life.
 
 ## Combo 6843-6899
 Cards: Anti-Venom, Horrifying Healer + With Great Power . . .
-Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 17000 | Commander: legal
+Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 18000 | Commander: legal
 Produces: Prevent all damage that would be dealt to you; Lock
 Start: Anti-Venom, Horrifying Healer (battlefield); With Great Power . . . (battlefield: attached to Anti-Venom)
 Steps: Whenever damage would be dealt to you, With Great Power... causes that damage to be redirected to Anti-Venom.
@@ -3913,7 +3930,7 @@ Steps: Whenever damage would be dealt to you, With Great Power... causes that da
 
 ## Combo 6899-7407
 Cards: Inviolability + With Great Power . . .
-Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 530 | Commander: legal
+Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 540 | Commander: legal
 Produces: Lock; Prevent all damage that would be dealt to you
 Start: Inviolability (battlefield); With Great Power . . . (battlefield: attached to [creature])
 Prerequisites: Inviolability and With Great Power... are attached to the same creature.
@@ -3930,7 +3947,7 @@ Steps: Any damage that would be dealt to you is redirected to Cho-Manno due to W
 
 ## Combo 7070-8182
 Cards: Emrakul, the Exigent Doom + Monk Gyatso
-Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 320 | Commander: legal
+Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 340 | Commander: legal
 Produces: Infinite mana lands you control can produce; Infinite untap of lands you control; Infinite creature ETB; Infinite creature LTB; Infinite storm count
 Start: Emrakul, the Exigent Doom (battlefield); Monk Gyatso (battlefield)
 Prerequisites: You have a card with an ability that only costs mana and that can repeatedly target Emrakul.
@@ -3965,7 +3982,7 @@ Steps: Whenever a nontoken creature enters that was cast, Mirror of Life Trappin
 
 ## Combo 7916-8090-8091
 Cards: Ekthi, Contaminator Priest + Armed with Proof + Case of the Pilfered Proof
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 13 | Commander: legal | Mana needed: {2}{W}
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 14 | Commander: legal | Mana needed: {2}{W}
 Produces: Draw the game; Infinite creature tokens; Infinite artifact ETB; Infinite creature ETB
 Start: Ekthi, Contaminator Priest (battlefield); Armed with Proof (hand); Case of the Pilfered Proof (battlefield)
 Prerequisites: You've solved Case of the Pilfered Proof.
