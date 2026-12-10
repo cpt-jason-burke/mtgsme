@@ -879,7 +879,7 @@ Steps: Activate any number of creatures by tapping it, adding at least {2}.
 
 ## Combo 116-283-512
 Cards: Halo Fountain + Kiora's Follower + Illusionist's Bracers
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 74 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 75 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB
 Start: Halo Fountain (battlefield); Kiora's Follower (battlefield); Illusionist's Bracers (battlefield)
 Prerequisites: Kiora's Follower does not have summoning sickness.
@@ -1074,7 +1074,7 @@ Notes: Once you have drawn your library, you may instead forego activating Accom
 
 ## Combo 116-512-5457
 Cards: Halo Fountain + Kiora's Follower + Selvala, Eager Trailblazer
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 71 | Commander: legal
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 70 | Commander: legal
 Produces: Infinite card draw; Near-infinite creature tokens; Infinite draw triggers; Near-infinite creature ETB
 Start: Halo Fountain (battlefield); Kiora's Follower (battlefield); Selvala, Eager Trailblazer (battlefield)
 Prerequisites: Selvala and Kiora's Follower do not have summoning sickness.
@@ -1125,7 +1125,7 @@ Notes: Once you have drawn your library, you may instead forego activating Avata
 
 ## Combo 116-512-7203
 Cards: Halo Fountain + Kiora's Follower + Brigid, Clachan's Heart // Brigid, Doun's Mind
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 19 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 20 | Commander: legal
 Produces: Infinite card draw; Near-infinite creature tokens; Infinite draw triggers; Near-infinite creature ETB
 Start: Halo Fountain (battlefield); Kiora's Follower (battlefield); Brigid, Clachan's Heart // Brigid, Doun's Mind (battlefield)
 Prerequisites: Brigid and Kiora's Follower do not have summoning sickness.
@@ -1966,6 +1966,25 @@ Steps: Cast Martyrdom by paying {1}{W}{W}, targeting Ruric Thar.
   Activate the ability granted to Ruric Thar by Martyrdom an arbitrarily large number of times by paying {0}, targeting itself.
   Ruric Thar triggers that many times, causing its controller to draw that many cards and lose the game due to drawing from an empty library.
 
+## Combo 164-4569-5344-8395
+Cards: Lucy MacLean, Positively Armed + Faerie Artisans + Charismatic Conqueror + Oko, Thief of Crowns
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{W}
+Produces: Infinite creature tokens; Infinite creature ETB; Infinite creature ETB for target opponent; Infinite creature tokens for target opponent
+Start: Lucy MacLean, Positively Armed (battlefield); Faerie Artisans (battlefield); Charismatic Conqueror (hand); Oko, Thief of Crowns (battlefield)
+Prerequisites: Oko has five or more loyalty counters on it.
+  An opponent controls a creature with power 3 or less.
+Steps: Activate Oko's last ability by removing five loyalty counters from it, exchanging control of a creature an opponent controls with power 3 or less and Faerie Artisans.
+  Cast Charismatic Conqueror by paying {1}{W}.
+  When your Charismatic Conqueror enters, Faerie Artisans triggers, causing its controller to create a token copy of Charismatic Conqueror.
+  Your Charismatic Conqueror and Lucy MacLean both trigger.
+  Resolve Lucy MacLean's trigger, creating a copy of your opponent's Charismatic Conqueror token.
+  When your token enters, the opponent's Charismatic Conqueror token triggers. Resolve the trigger, choosing not to tap your token and causing that opponent to create a 1/1 white Vampire creature token with lifelink.
+  When your opponent's token enters, both Charismatic Conquerors you control trigger.
+  Resolve a Charismatic Conqueror trigger. If your opponent chooses to tap the token, skip to Step 10. Otherwise, this causes you to create a 1/1 white Vampire creature token with lifelink.
+  Repeat from Step 6.
+  Resolve the second Charismatic Conqueror trigger created in Step 7. Because the token that triggered the effect is already tapped, your opponent cannot choose to tap it, causing you to create a 1/1 white Vampire creature token with lifelink.
+  Repeat from Step 6.
+
 ## Combo 168-1462-2686-4129
 Cards: Enchanted Evening + Oblivion Ring + Back to Nature + Barren Glory
 Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 11 | Commander: legal | Mana needed: {1}{G}
@@ -2260,7 +2279,7 @@ Steps: Cast Fractured Identity by paying {3}{W}{U}, exiling Eater of Days and cr
 
 ## Combo 195-570
 Cards: Chain Stasis + Faeburrow Elder
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 480 | Commander: legal | Mana needed: {U}
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 470 | Commander: legal | Mana needed: {U}
 Produces: Infinite non-blue mana of colors among permanents you control; Infinite magecraft triggers
 Start: Chain Stasis (hand); Faeburrow Elder (battlefield)
 Prerequisites: Faeburrow Elder does not have summoning sickness.There are at least four colors among permanents you control, one of which must be blue.
@@ -2368,7 +2387,7 @@ Steps: Activate Helga by tapping it, adding an amount of {U} equal to its power 
 
 ## Combo 215-3152-3821-5922
 Cards: Chakram Retriever + Temur Sabertooth + Helga, Skittish Seer + Peregrine Drake
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 380 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 390 | Commander: legal
 Produces: Infinite card draw; Near-infinite lifegain; Near-infinite mana lands you control can produce; Near-infinite colored mana that can only be spent to cast creature spells with mana value 4 or greater or creature spells with X in their mana cost; Near-infinite lifegain triggers; Near-infinite untap of lands you control; Near-infinite +1/+1 counters on a creature; Infinite draw triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite storm count
 Start: Chakram Retriever (battlefield); Temur Sabertooth (battlefield); Helga, Skittish Seer (battlefield); Peregrine Drake (hand)
 Prerequisites: You control up to five lands that can tap to produce at least {1}{G}.
@@ -2412,7 +2431,7 @@ Notes: Once you have infinite mana, you can continue the combo returning any non
 
 ## Combo 224-225-907-1772
 Cards: Zimone, Quandrix Prodigy + Retreat to Coralhelm + Stone-Seeder Hierophant + Selesnya Sanctuary
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 25 | Commander: legal | Mana needed: {1}
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 26 | Commander: legal | Mana needed: {1}
 Produces: Infinite mana lands you control can produce; Infinite green mana; Infinite white mana; Infinite untap of lands you control; Infinite landfall triggers
 Start: Zimone, Quandrix Prodigy (battlefield: without summoning sickness); Retreat to Coralhelm (battlefield); Stone-Seeder Hierophant (battlefield: without summoning sickness); Selesnya Sanctuary (hand)
 Steps: Activate Zimone's first ability by paying {1} and tapping it, putting Selesnya Sanctuary from your hand onto the battlefield.
@@ -2464,7 +2483,7 @@ Steps: Cast the creature in your hand by paying its mana cost.
 
 ## Combo 224-225-1772-3147
 Cards: Zimone, Quandrix Prodigy + Retreat to Coralhelm + Stone-Seeder Hierophant + Azorius Chancery
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 25 | Commander: legal | Mana needed: {1}
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 26 | Commander: legal | Mana needed: {1}
 Produces: Infinite mana lands you control can produce; Infinite blue mana; Infinite white mana; Infinite untap of lands you control; Infinite landfall triggers
 Start: Zimone, Quandrix Prodigy (battlefield: without summoning sickness); Retreat to Coralhelm (battlefield); Stone-Seeder Hierophant (battlefield: without summoning sickness); Azorius Chancery (hand)
 Steps: Activate Zimone's first ability by paying {1} and tapping it, putting Azorius Chancery from your hand onto the battlefield.
@@ -2909,7 +2928,7 @@ Steps: Play Selesnya Sanctuary.
 
 ## Combo 224-907-1772-2653
 Cards: Zimone, Quandrix Prodigy + Retreat to Coralhelm + Selesnya Sanctuary + Nissa, Resurgent Animist
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 25 | Commander: legal | Mana needed: {1}
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 26 | Commander: legal | Mana needed: {1}
 Produces: Infinite landfall triggers
 Start: Zimone, Quandrix Prodigy (battlefield: without summoning sickness); Retreat to Coralhelm (battlefield); Selesnya Sanctuary (hand); Nissa, Resurgent Animist (battlefield)
 Steps: Activate Zimone's first ability by paying {1} and tapping it, putting Selesnya Sanctuary from your hand onto the battlefield.
@@ -2921,7 +2940,7 @@ Steps: Activate Zimone's first ability by paying {1} and tapping it, putting Sel
 
 ## Combo 224-907-1772-3470
 Cards: Zimone, Quandrix Prodigy + Retreat to Coralhelm + Selesnya Sanctuary + Lotus Cobra
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 170 | Commander: legal | Mana needed: {1}
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 180 | Commander: legal | Mana needed: {1}
 Produces: Infinite landfall triggers
 Start: Zimone, Quandrix Prodigy (battlefield: without summoning sickness); Retreat to Coralhelm (battlefield); Selesnya Sanctuary (hand); Lotus Cobra (battlefield)
 Steps: Activate Zimone's first ability by paying {1} and tapping it, putting Selesnya Sanctuary from your hand onto the battlefield.
@@ -2994,7 +3013,7 @@ Steps: Activate Budoka Gardener by tapping it, putting Selesnya Sanctuary from y
 
 ## Combo 224-907-2248
 Cards: Retreat to Coralhelm + Selesnya Sanctuary + Skyshroud Ranger
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 910 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 920 | Commander: legal
 Produces: Infinite landfall triggers
 Start: Retreat to Coralhelm (battlefield); Selesnya Sanctuary (hand); Skyshroud Ranger (battlefield: without summoning sickness)
 Steps: Activate Skyshroud Ranger by tapping it, putting Selesnya Sanctuary from your hand onto the battlefield.
@@ -3133,7 +3152,7 @@ Steps: Cast the creature in your hand by paying its mana cost.
 
 ## Combo 224-1772-2653-3147
 Cards: Zimone, Quandrix Prodigy + Retreat to Coralhelm + Nissa, Resurgent Animist + Azorius Chancery
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 22 | Commander: legal | Mana needed: {1}
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 23 | Commander: legal | Mana needed: {1}
 Produces: Infinite landfall triggers
 Start: Zimone, Quandrix Prodigy (battlefield: without summoning sickness); Retreat to Coralhelm (battlefield); Nissa, Resurgent Animist (battlefield); Azorius Chancery (hand)
 Steps: Activate Zimone's first ability by paying {1} and tapping it, putting Azorius Chancery from your hand onto the battlefield.
@@ -3170,7 +3189,7 @@ Steps: Activate Zimone's first ability by paying {1} and tapping it, putting Azo
 
 ## Combo 224-1772-3147-5478
 Cards: Zimone, Quandrix Prodigy + Spelunking + Retreat to Coralhelm + Azorius Chancery
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 96 | Commander: legal | Mana needed: {1}
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 98 | Commander: legal | Mana needed: {1}
 Produces: Infinite blue mana; Infinite white mana; Infinite landfall triggers
 Start: Zimone, Quandrix Prodigy (battlefield: without summoning sickness); Spelunking (battlefield); Retreat to Coralhelm (battlefield); Azorius Chancery (hand)
 Steps: Activate Zimone's first ability by paying {1} and tapping it, putting Azorius Chancery from your hand onto the battlefield untapped due to Spelunking.
@@ -3509,7 +3528,7 @@ Steps: Activate Murasa Rootgrazer by tapping it, putting the land from your hand
 
 ## Combo 224-4543-5196
 Cards: Retreat to Coralhelm + Murasa Rootgrazer + Trench Behemoth
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 25 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 26 | Commander: legal
 Produces: Infinite mana basic lands you control can produce; Infinite landfall triggers
 Start: Retreat to Coralhelm (battlefield); Murasa Rootgrazer (battlefield); Trench Behemoth (battlefield)
 Prerequisites: You control at least one basic land.
@@ -4761,7 +4780,7 @@ Steps: Activate Urza's Bauble by tapping and sacrificing it, causing you to look
 
 ## Combo 231-1479-3390
 Cards: Kodama of the East Tree + Tameshi, Reality Architect + Lotus Bloom
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 26 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 27 | Commander: legal
 Produces: Infinite colored mana; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Tameshi, Reality Architect (battlefield); Lotus Bloom (battlefield)
 Prerequisites: You control at least one land.
@@ -5169,7 +5188,7 @@ Steps: On the end step prior to your turn, cast Ride the Avalanche by paying {G}
 
 ## Combo 273-5465-7070
 Cards: Monk Gyatso + Shuko + Doc Aurlock, Grizzled Genius
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 60 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 61 | Commander: legal
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite storm count
 Start: Monk Gyatso (battlefield); Shuko (battlefield); Doc Aurlock, Grizzled Genius (battlefield)
 Prerequisites: You control another nontoken creature.
@@ -5192,7 +5211,7 @@ Steps: Activate Mindslaver by paying {4}, tapping and sacrificing it, causing yo
 
 ## Combo 277-774-907
 Cards: Patron of the Moon + Tiller Engine + Selesnya Sanctuary
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 47 | Commander: legal | Mana needed: {1}
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 46 | Commander: legal | Mana needed: {1}
 Produces: Infinite green mana; Infinite white mana; Infinite landfall triggers
 Start: Patron of the Moon (battlefield); Tiller Engine (battlefield); Selesnya Sanctuary (hand)
 Steps: Pay {1} to activate Patron of the Moon, putting Selesnya Sanctuary from your hand onto the battlefield.
@@ -6222,7 +6241,7 @@ Steps: Declare your commander as an attacker.
 
 ## Combo 297-4969
 Cards: Rafiq of the Many + Belt of Giant Strength
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 800 | Commander: legal
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 810 | Commander: legal
 Produces: Target opponent loses the game
 Start: Rafiq of the Many (battlefield); Belt of Giant Strength (battlefield)
 Prerequisites: Belt of Giant Strength attached to your commander.
@@ -6954,7 +6973,7 @@ Steps: Cast Planar Incision by paying its mana cost, blinking Abdel Adrian.
 
 ## Combo 372-673-4823
 Cards: Abdel Adrian, Gorion's Ward + Planar Incision + Timeless Witness
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 85 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 86 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature LTB; Infinite creature ETB; Infinite storm count; Infinite blinking of nonland permanents; Infinite magecraft triggers
 Start: Abdel Adrian, Gorion's Ward (battlefield); Planar Incision (hand); Timeless Witness (exile)
 Prerequisites: You have any number of other nonland permanents that enter the battlefield untapped, and that can collectively tap to produce enough mana to cast Planar Incision exiled by Abdel Adrian.
@@ -7016,7 +7035,7 @@ Steps: Cast Ghostly Flicker by paying its mana cost, blinking Abdel Adrian.
 
 ## Combo 372-864-2417
 Cards: Abdel Adrian, Gorion's Ward + Eternal Witness + Siren's Ruse
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 30 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 31 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature LTB; Infinite creature ETB; Infinite storm count; Infinite blinking of nonland permanents; Infinite magecraft triggers
 Start: Abdel Adrian, Gorion's Ward (battlefield); Eternal Witness (exile); Siren's Ruse (hand)
 Prerequisites: You have any number of other nonland permanents that enter the battlefield untapped, and that can collectively tap to produce enough mana to cast Siren's Ruse exiled by Abdel Adrian.
@@ -7060,7 +7079,7 @@ Steps: Cast Displace by paying its mana cost, blinking Abdel Adrian.
 
 ## Combo 372-864-4598
 Cards: Abdel Adrian, Gorion's Ward + Eternal Witness + Essence Flux
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 830 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 840 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature LTB; Infinite creature ETB; Infinite storm count; Infinite blinking of nonland permanents; Infinite magecraft triggers
 Start: Abdel Adrian, Gorion's Ward (battlefield); Eternal Witness (exile); Essence Flux (hand)
 Prerequisites: You have any number of other nonland permanents that enter the battlefield untapped, and that can collectively tap to produce enough mana to cast Essence Flux exiled by Abdel Adrian.
@@ -7249,7 +7268,7 @@ Steps: Cast Momentary Blink by paying its mana cost, blinking Abdel Adrian.
 
 ## Combo 372-1621-3086
 Cards: Abdel Adrian, Gorion's Ward + Wispweaver Angel + Lagrella, the Magpie
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 35 | Commander: legal | Mana needed: {4}{W} plus enough mana to pay for command tax, if applicable
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 34 | Commander: legal | Mana needed: {4}{W} plus enough mana to pay for command tax, if applicable
 Produces: Infinite creature tokens; Infinite creature LTB; Infinite creature ETB; Infinite blinking of nonland permanents
 Start: Abdel Adrian, Gorion's Ward (hand); Wispweaver Angel (exile); Lagrella, the Magpie (battlefield)
 Prerequisites: Wispweaver Angel exiled by Lagrella
@@ -7432,7 +7451,7 @@ Steps: Cast Siren's Ruse by paying its mana cost, blinking Abdel Adrian.
 
 ## Combo 372-2417-4823
 Cards: Abdel Adrian, Gorion's Ward + Siren's Ruse + Timeless Witness
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 20 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 21 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature LTB; Infinite creature ETB; Infinite storm count; Infinite blinking of nonland permanents; Infinite magecraft triggers
 Start: Abdel Adrian, Gorion's Ward (battlefield); Siren's Ruse (hand); Timeless Witness (exile)
 Prerequisites: You have any number of other nonland permanents that enter the battlefield untapped, and that can collectively tap to produce enough mana to cast Siren's Ruse exiled by Abdel Adrian.
@@ -8160,7 +8179,7 @@ Steps: Activate Blasting Station by tapping it and sacrificing an Angel.
 
 ## Combo 413-3086-3175
 Cards: Lagrella, the Magpie + Sun Titan + Blasting Station
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 16 | Commander: legal | Mana needed: {G}{W}{U} plus enough mana to pay for commander tax, if applicable
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 18 | Commander: legal | Mana needed: {G}{W}{U} plus enough mana to pay for commander tax, if applicable
 Produces: Infinite damage; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Lagrella, the Magpie (hand, command zone); Sun Titan (battlefield); Blasting Station (battlefield)
 Steps: Cast Lagrella by paying {G}{W}{U} and commander tax, if applicable.
@@ -8214,7 +8233,7 @@ Notes: You can return all nonland permanents in your graveyard and library to th
 
 ## Combo 413-4186-6566--196
 Cards: Blasting Station + Scurry Oak + Yuna, Grand Summoner
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 5 | Commander: legal
 Produces: Infinite damage; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Requires: Gives +1/+1 counter to creatures that enter (battlefield)
 Start: Blasting Station (battlefield); Scurry Oak (hand); Yuna, Grand Summoner (battlefield)
@@ -8248,7 +8267,7 @@ Notes: One of the {0} cost artifacts must be in your hand with the other on the 
 
 ## Combo 413-6566--5--195
 Cards: Blasting Station + Yuna, Grand Summoner
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 39 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 40 | Commander: legal
 Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Requires: 2x Persist Creature (battlefield)
 Requires: Increases +1/+1 Counter Placement but not -1/-1 (battlefield)
@@ -9920,7 +9939,7 @@ Steps: Draw a card.
 
 ## Combo 444-2428
 Cards: Drogskol Reaver + Horizon Chimera
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 920 | Commander: legal
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 930 | Commander: legal
 Produces: Infinite card draw; Infinite lifegain; Near-infinite lifegain; Infinite lifegain triggers; Near-infinite lifegain triggers; Infinite draw triggers
 Start: Drogskol Reaver (battlefield); Horizon Chimera (battlefield)
 Prerequisites: A way to draw a card or gain life.
@@ -10346,7 +10365,7 @@ Steps: Cast Chord of Calling by paying at most {3}{G}{G}{G}, searching your libr
 
 ## Combo 465-3086-3742
 Cards: Wormfang Drake + Lagrella, the Magpie + Phantom Steed
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 94 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 96 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
 Produces: Infinite creature ETB; Infinite creature LTB
 Start: Wormfang Drake (hand, battlefield, exile: Exiled by the creature on the battlefield); Lagrella, the Magpie (hand, battlefield, exile: Exiled by the creature on the battlefield); Phantom Steed (hand, battlefield, exile: Exiled by the creature on the battlefield)
 Prerequisites: Phantom Steed must be exiled by Lagrella, and Wormfang Drake must begin in hand. (This starting order is not fixed, and their initial positions may be interchanged as necessary.)
@@ -10736,7 +10755,7 @@ Steps: Gain life in any way.
 
 ## Combo 476-1636
 Cards: Questing Phelddagrif + Intruder Alarm
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 1400 | Commander: legal
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 1500 | Commander: legal
 Produces: Infinite mana creatures you control can produce; Infinite untap of creatures; Infinite creature tokens for any number of opponents; Infinite creature ETB for any number of opponents
 Start: Questing Phelddagrif (battlefield); Intruder Alarm (battlefield)
 Prerequisites: You control a creature that can tap to produce at least {G}.
@@ -11474,7 +11493,7 @@ Notes: Once you have drawn your library, you may instead forego activating Selva
 
 ## Combo 512-527-1432
 Cards: Halo Fountain + Selvala, Heart of the Wilds + Ioreth of the Healing House
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 32 | Commander: legal | Mana needed: {G}
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 31 | Commander: legal | Mana needed: {G}
 Produces: Infinite card draw; Near-infinite creature tokens; Infinite draw triggers; Near-infinite creature ETB
 Start: Halo Fountain (battlefield); Selvala, Heart of the Wilds (battlefield); Ioreth of the Healing House (battlefield)
 Prerequisites: Selvala and Ioreth of the Healing House do not have summoning sickness.
@@ -12257,7 +12276,7 @@ Steps: Activate two lands by tapping them, adding at least {W}{W}.
 
 ## Combo 512-1432-3990
 Cards: Halo Fountain + Ioreth of the Healing House + Incubation Druid
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 57 | Commander: legal
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 56 | Commander: legal
 Produces: Infinite card draw; Near-infinite creature tokens; Infinite draw triggers; Near-infinite creature ETB
 Start: Halo Fountain (battlefield); Ioreth of the Healing House (battlefield); Incubation Druid (battlefield: with a +1/+1 counter on it)
 Prerequisites: You control a land that can tap to produce {W}.
@@ -12297,7 +12316,7 @@ Notes: Once you have drawn your library, you may instead forego activating Accom
 
 ## Combo 512-1432-5457
 Cards: Halo Fountain + Ioreth of the Healing House + Selvala, Eager Trailblazer
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 63 | Commander: legal
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 62 | Commander: legal
 Produces: Infinite card draw; Near-infinite creature tokens; Infinite draw triggers; Near-infinite creature ETB
 Start: Halo Fountain (battlefield); Ioreth of the Healing House (battlefield); Selvala, Eager Trailblazer (battlefield)
 Prerequisites: Selvala and Ioreth of the Healing House do not have summoning sickness.
@@ -13371,7 +13390,7 @@ Steps: Activate two lands by tapping them, adding at least {W}{W}.
 
 ## Combo 512-3990-4091
 Cards: Halo Fountain + Incubation Druid + Aphetto Alchemist
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 16 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 17 | Commander: legal
 Produces: Infinite card draw; Near-infinite creature tokens; Infinite draw triggers; Near-infinite creature ETB
 Start: Halo Fountain (battlefield); Incubation Druid (battlefield: with a +1/+1 counter on it); Aphetto Alchemist (battlefield)
 Prerequisites: You control a land that can tap to produce {W}.
@@ -14655,6 +14674,21 @@ Steps: Activate Murasa Rootgrazer's second ability by tapping it, returning Phyr
   Repeat.
   If you control another nontoken creature without summoning sickness, this combo nets infinite mana creatures you control can produce.
 
+## Combo 539-1268-6217-7803
+Cards: Azor's Elocutors + Brad Boimler, Eager Ensign + Ashaya, Soul of the Wild + Crab Umbra
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Win the game
+Start: Azor's Elocutors (battlefield); Brad Boimler, Eager Ensign (battlefield); Ashaya, Soul of the Wild (battlefield); Crab Umbra (battlefield)
+Prerequisites: Crab Umbra is attached to Brad Boimler.
+  Brad Boimler must not have summoning sickness.
+  You have or can generate enough mana to untap Brad (3-X) times, where X is the number of filibuster counters on Azor's Elocutors.
+Steps: At the beginning of your upkeep, Azor's Elocutors triggers.
+  Activate Brad Boimler by tapping it through Ashaya, adding {G}.
+  Brad Boimler triggers, increasing the number of counters your permanents will receive this turn by 1.
+  Activate Crab Umbra by paying {2}{U}, untapping Brad Boimler.
+  Repeat from step 2 until Brad Boimler has been tapped four times. (This can be reduced if the Elocutors began with counters already.)
+  Resolve the Azor's Elocutors trigger, putting five or more filibuster counters on it and causing you to win the game.
+
 ## Combo 539-1308-2416-3899-4552
 Cards: Ashaya, Soul of the Wild + Blossoming Tortoise + Spawning Pit + Anointed Procession + Rise and Shine
 Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{U}
@@ -14872,7 +14906,7 @@ Steps: Activate Murasa Rootgrazer's second ability by tapping it, returning Memn
 
 ## Combo 539-1636-2244
 Cards: Ashaya, Soul of the Wild + Ruin Ghost + Intruder Alarm
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 12 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 13 | Commander: legal
 Produces: Infinite mana creatures you control can produce; Infinite untap of creatures; Infinite creature ETB; Infinite landfall triggers; Infinite creature LTB
 Start: Ashaya, Soul of the Wild (battlefield); Ruin Ghost (battlefield); Intruder Alarm (battlefield)
 Prerequisites: You control a creature that can tap to produce at least {W}.
@@ -14969,6 +15003,35 @@ Prerequisites: You control a nontoken creature with haste.
 Steps: Acitvate the creature with haste by tapping it, adding {G}.
   Activate Emiel by paying {1}, blinking the creature with haste.
   Repeat.
+
+## Combo 539-1995-6217-7803
+Cards: Azor's Elocutors + Brad Boimler, Eager Ensign + Ashaya, Soul of the Wild + Gauntlets of Light
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Win the game
+Start: Azor's Elocutors (battlefield); Brad Boimler, Eager Ensign (battlefield); Ashaya, Soul of the Wild (battlefield); Gauntlets of Light (battlefield)
+Prerequisites: Gauntlets of Light is attached to Brad Boimler.
+  Brad Boimler must not have summoning sickness.
+  You have or can generate enough mana to untap Brad (3-X) times, where X is the number of filibuster counters on Azor's Elocutors.
+Steps: At the beginning of your upkeep, Azor's Elocutors triggers.
+  Activate Brad Boimler by tapping it through Ashaya, adding {G}.
+  Brad Boimler triggers, increasing the number of counters your permanents will receive this turn by 1.
+  Activate Gauntlets of Light by paying {2}{W}, untapping Brad Boimler.
+  Repeat from step 2 until Brad Boimler has been tapped four times. (This can be reduced if the Elocutors began with counters already.)
+  Resolve the Azor's Elocutors trigger, putting five or more filibuster counters on it and causing you to win the game.
+
+## Combo 539-2024-6217-7803
+Cards: Azor's Elocutors + Brad Boimler, Eager Ensign + Ashaya, Soul of the Wild + Seedcradle Witch
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Win the game
+Start: Azor's Elocutors (battlefield); Brad Boimler, Eager Ensign (battlefield); Ashaya, Soul of the Wild (battlefield); Seedcradle Witch (battlefield)
+Prerequisites: Brad Boimler must not have summoning sickness.
+  You have or can generate enough mana to untap Brad (3-X) times, where X is the number of filibuster counters on Azor's Elocutors.
+Steps: At the beginning of your upkeep, Azor's Elocutors triggers.
+  Activate Brad Boimler by tapping it through Ashaya, adding {G}.
+  Brad Boimler triggers, increasing the number of counters your permanents will receive this turn by 1.
+  Activate Seedcradle Witch by paying {2}{G}{W}, giving Brad Boimler +3/+3 until end of turn and untapping that creature.
+  Repeat from step 2 until Brad Boimler has been tapped four times. (This can be reduced if the Elocutors began with counters already.)
+  Resolve the Azor's Elocutors trigger, putting five or more filibuster counters on it and causing you to win the game.
 
 ## Combo 539-2034-3821-4679-6023
 Cards: Yenna, Redtooth Regent + Ashaya, Soul of the Wild + Peregrine Drake + Ashnod's Altar + Secret Arcade // Dusty Parlor
@@ -15089,6 +15152,21 @@ Steps: Animate Spawning Pit using Rise and Shine.
   Activate Spawning Pit's first ability twice by sacrificing the creature tokens, putting two charge counters on it.
   Repeat from step 2.
 
+## Combo 539-2645-6217-7803
+Cards: Azor's Elocutors + Brad Boimler, Eager Ensign + Ashaya, Soul of the Wild + Staff of Domination
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Win the game
+Start: Azor's Elocutors (battlefield); Brad Boimler, Eager Ensign (battlefield); Ashaya, Soul of the Wild (battlefield); Staff of Domination (battlefield)
+Prerequisites: Brad Boimler must not have summoning sickness.
+  You have or can generate enough mana to untap Brad (3-X) times, where X is the number of filibuster counters on Azor's Elocutors.
+Steps: At the beginning of your upkeep, Azor's Elocutors triggers.
+  Activate Brad Boimler by tapping it through Ashaya, adding {G}.
+  Brad Boimler triggers, increasing the number of counters your permanents will receive this turn by 1.
+  If Staff of Domination is tapped, activate it by paying {1} to untap it.
+  Activate Staff of Domination by paying {3} and tapping it, untapping Brad Boimler.
+  Repeat from step 2 until Brad Boimler has been tapped four times. (This can be reduced if the Elocutors began with counters already.)
+  Resolve the Azor's Elocutors trigger, putting five or more filibuster counters on it and causing you to win the game.
+
 ## Combo 539-2734-3334-3899-4552
 Cards: Ashaya, Soul of the Wild + Blossoming Tortoise + Spawning Pit + Cyberdrive Awakener + Lae'zel, Vlaakith's Champion
 Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {5}{U}
@@ -15149,6 +15227,21 @@ Steps: Animate Spawning Pit using Cyberdrive Awakener.
   Activate Spawning Pit's second ability by removing two charge counters from it, creating two creature tokens.
   Activate Spawning Pit's first ability twice by sacrificing the creature tokens, putting two charge counters on it.
   Repeat from step 2.
+
+## Combo 539-2816-6217-7803
+Cards: Azor's Elocutors + Brad Boimler, Eager Ensign + Ashaya, Soul of the Wild + Umbral Mantle
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Win the game
+Start: Azor's Elocutors (battlefield); Brad Boimler, Eager Ensign (battlefield); Ashaya, Soul of the Wild (battlefield); Umbral Mantle (battlefield)
+Prerequisites: Umbral Mantle is attached to Brad Boimler.
+  Brad Boimler must not have summoning sickness.
+  You have or can generate enough mana to untap Brad (3-X) times, where X is the number of filibuster counters on Azor's Elocutors.
+Steps: At the beginning of your upkeep, Azor's Elocutors triggers.
+  Activate Brad Boimler by tapping it through Ashaya, adding {G}.
+  Brad Boimler triggers, increasing the number of counters your permanents will receive this turn by 1.
+  Activate the ability granted through Umbral Mantle by paying {3} and untapping Brad Boimler, giving that creature +2/+2 until end of turn.
+  Repeat from step 2 until Brad Boimler has been tapped four times. (This can be reduced if the Elocutors began with counters already.)
+  Resolve the Azor's Elocutors trigger, putting five or more filibuster counters on it and causing you to win the game.
 
 ## Combo 539-3007-3899-4552-7824
 Cards: Ashaya, Soul of the Wild + Blossoming Tortoise + Spawning Pit + Toymaker + Bard, King of Dale
@@ -15789,6 +15882,64 @@ Steps: Acitvate the creature with haste by tapping it, adding {G}.
   Activate Emiel by paying {1}, blinking the creature with haste.
   Repeat.
 
+## Combo 539-4896-6217-7803
+Cards: Azor's Elocutors + Brad Boimler, Eager Ensign + Ashaya, Soul of the Wild + High Alert
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Win the game
+Start: Azor's Elocutors (battlefield); Brad Boimler, Eager Ensign (battlefield); Ashaya, Soul of the Wild (battlefield); High Alert (battlefield)
+Prerequisites: Brad Boimler must not have summoning sickness.
+  You have or can generate enough mana to untap Brad (3-X) times, where X is the number of filibuster counters on Azor's Elocutors.
+Steps: At the beginning of your upkeep, Azor's Elocutors triggers.
+  Activate Brad Boimler by tapping it through Ashaya, adding {G}.
+  Brad Boimler triggers, increasing the number of counters your permanents will receive this turn by 1.
+  Activate High Alert by paying {2}{U}{W}, untapping Brad Boimler.
+  Repeat from step 2 until Brad Boimler has been tapped four times. (This can be reduced if the Elocutors began with counters already.)
+  Resolve the Azor's Elocutors trigger, putting five or more filibuster counters on it and causing you to win the game.
+
+## Combo 539-5090-6217-7803
+Cards: Azor's Elocutors + Brad Boimler, Eager Ensign + Ashaya, Soul of the Wild + Singing Bell Strike
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Win the game
+Start: Azor's Elocutors (battlefield); Brad Boimler, Eager Ensign (battlefield); Ashaya, Soul of the Wild (battlefield); Singing Bell Strike (battlefield)
+Prerequisites: Singing Bell Strike is attached to Brad Boimler.
+  Brad Boimler must not have summoning sickness.
+  You have or can generate enough mana to untap Brad (3-X) times, where X is the number of filibuster counters on Azor's Elocutors.
+Steps: At the beginning of your upkeep, Azor's Elocutors triggers.
+  Activate Brad Boimler by tapping it through Ashaya, adding {G}.
+  Brad Boimler triggers, increasing the number of counters your permanents will receive this turn by 1.
+  Activate Brad Boimler by paying {6} through Singing Bell Strike, untapping it.
+  Repeat from step 2 until Brad Boimler has been tapped four times. (This can be reduced if the Elocutors began with counters already.)
+  Resolve the Azor's Elocutors trigger, putting five or more filibuster counters on it and causing you to win the game.
+
+## Combo 539-6217-7500-7803
+Cards: Azor's Elocutors + Brad Boimler, Eager Ensign + Ashaya, Soul of the Wild + Ringing Strike Mastery
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Win the game
+Start: Azor's Elocutors (battlefield); Brad Boimler, Eager Ensign (battlefield); Ashaya, Soul of the Wild (battlefield); Ringing Strike Mastery (battlefield)
+Prerequisites: Ringing Strike Mastery is attached to Brad Boimler.
+  Brad Boimler must not have summoning sickness.
+  You have or can generate enough mana to untap Brad (3-X) times, where X is the number of filibuster counters on Azor's Elocutors.
+Steps: At the beginning of your upkeep, Azor's Elocutors triggers.
+  Activate Brad Boimler by tapping it through Ashaya, adding {G}.
+  Brad Boimler triggers, increasing the number of counters your permanents will receive this turn by 1.
+  Activate Brad Boimler by paying {5} through Ringing Strike Mastery, untapping it.
+  Repeat from step 2 until Brad Boimler has been tapped four times. (This can be reduced if the Elocutors began with counters already.)
+  Resolve the Azor's Elocutors trigger, putting five or more filibuster counters on it and causing you to win the game.
+
+## Combo 539-6217-7803-8260
+Cards: Azor's Elocutors + Brad Boimler, Eager Ensign + Ashaya, Soul of the Wild + Hapatra, the Desert Frost
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Win the game
+Start: Azor's Elocutors (battlefield); Brad Boimler, Eager Ensign (battlefield); Ashaya, Soul of the Wild (battlefield); Hapatra, the Desert Frost (battlefield)
+Prerequisites: Brad Boimler must not have summoning sickness.
+  You have or can generate enough mana to untap Brad (3-X) times, where X is the number of filibuster counters on Azor's Elocutors.
+Steps: At the beginning of your upkeep, Azor's Elocutors triggers.
+  Activate Brad Boimler by tapping it through Ashaya, adding {G}.
+  Brad Boimler triggers, increasing the number of counters your permanents will receive this turn by 1.
+  Activate Hapatra by paying {2}{U}, untapping Brad Boimler.
+  Repeat from step 2 until Brad Boimler has been tapped four times. (This can be reduced if the Elocutors began with counters already.)
+  Resolve the Azor's Elocutors trigger, putting five or more filibuster counters on it and causing you to win the game.
+
 ## Combo 544-1176
 Cards: Estrid, the Masked + Sanctum of Eternity
 Color identity: GWU | Bracket: 3+ (Powerful) | Popularity: 440 | Commander: legal | Mana needed: {5}{G}{W}{U}
@@ -15898,7 +16049,7 @@ Steps: During the opponent's end step immediately before your turn, cast Approac
 
 ## Combo 553-4586
 Cards: Endless Detour + Approach of the Second Sun
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 550 | Commander: legal | Mana needed: {12}{G}{W}{W}{W}{U}
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 540 | Commander: legal | Mana needed: {12}{G}{W}{W}{W}{U}
 Produces: Win the game
 Start: Endless Detour (hand); Approach of the Second Sun (hand)
 Prerequisites: You have a way to draw a card.
@@ -16282,7 +16433,7 @@ Steps: Activate Faeburrow Elder by tapping it, adding at least {G}{W}{U}.
 
 ## Combo 570-1418-2608--108
 Cards: Derevi, Empyrial Tactician + Faeburrow Elder + Virtue of Knowledge // Vantress Visions
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 70 | Commander: legal | Mana needed: {1}
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 69 | Commander: legal | Mana needed: {1}
 Produces: Infinite green mana; Infinite blue mana; Infinite mana permanents you control can produce; Infinite white mana; Infinite untap of permanents you control; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Requires: Card That Copies a Creature (battlefield)
 Start: Derevi, Empyrial Tactician (command zone: must be your commander); Faeburrow Elder (battlefield: without summoning sickness); Virtue of Knowledge // Vantress Visions (battlefield)
@@ -16316,7 +16467,7 @@ Notes: Once you have infinite mana, you may untap any permanent(s) using Derevi'
 
 ## Combo 570-1978-2750
 Cards: Voltaic Construct + Faeburrow Elder + Memnarch
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 1 | Commander: legal | Mana needed: {1}{U}{U}
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 2 | Commander: legal | Mana needed: {1}{U}{U}
 Produces: Infinite mana of colors among permanents you control; Infinite untap of artifact creatures you control
 Start: Voltaic Construct (battlefield); Faeburrow Elder (battlefield: without summoning sickness); Memnarch (battlefield)
 Steps: Cause Faeburrow Elder to become an artifact using Memnarch.
@@ -16469,7 +16620,7 @@ Notes: Once you have infinite mana, you may untap any other permanent(s) using D
 
 ## Combo 570-2608-5334--108
 Cards: Derevi, Empyrial Tactician + Faeburrow Elder + Roaming Throne
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 240 | Commander: legal | Mana needed: {1}
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 250 | Commander: legal | Mana needed: {1}
 Produces: Infinite green mana; Infinite blue mana; Infinite mana permanents you control can produce; Infinite white mana; Infinite untap of permanents you control; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Requires: Card That Copies a Creature (battlefield)
 Start: Derevi, Empyrial Tactician (command zone: must be your commander); Faeburrow Elder (battlefield: without summoning sickness); Roaming Throne (battlefield: with "Bird" or "Wizard" chosen)
@@ -17959,7 +18110,7 @@ Steps: Activate Saurian Explorer by paying {6}, creating eight tapped New Planet
 
 ## Combo 654-1409-2895-3147
 Cards: Uro, Titan of Nature's Wrath + Deadeye Navigator + Amulet of Vigor + Azorius Chancery
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 18 | Commander: legal | Mana needed: {1}{G}{U} plus enough mana to pay for commander tax, if applicable
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 17 | Commander: legal | Mana needed: {1}{G}{U} plus enough mana to pay for commander tax, if applicable
 Produces: Infinite card draw; Near-infinite lifegain; Near-infinite lifegain triggers; Infinite draw triggers; Near-infinite creature ETB; Near-infinite landfall triggers; Near-infinite creature LTB
 Start: Uro, Titan of Nature's Wrath (hand); Deadeye Navigator (battlefield); Amulet of Vigor (battlefield); Azorius Chancery (hand)
 Steps: Cast Uro by paying {1}{G}{U}
@@ -18263,7 +18414,7 @@ Steps: Activate Saurian Explorer by paying {6}, creating eight tapped New Planet
 
 ## Combo 654-4499-7894
 Cards: Gandalf, Shadow's Foe + Amulet of Vigor + Emiel the Blessed
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 10 | Commander: legal | Mana needed: {3}
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 11 | Commander: legal | Mana needed: {3}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite landfall triggers
 Start: Gandalf, Shadow's Foe (battlefield); Amulet of Vigor (battlefield); Emiel the Blessed (battlefield)
 Prerequisites: You control up to three lands that can collectively tap to produce at least {3}.
@@ -19461,7 +19612,7 @@ Steps: Activate Perilous Forays by paying {1} and sacrificing a creature you con
 
 ## Combo 730-1174-1479
 Cards: Kodama of the East Tree + Oboro Breezecaller + Emeria Angel
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 20 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 19 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Oboro Breezecaller (battlefield); Emeria Angel (battlefield)
 Prerequisites: You are able to play a land this turn.
@@ -19563,7 +19714,7 @@ Steps: Play Petrified Field.
 
 ## Combo 730-3510-5929
 Cards: Life and Limb + Emeria Angel + Leyline of Transformation
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Life and Limb (battlefield); Emeria Angel (battlefield); Leyline of Transformation (battlefield)
 Prerequisites: You can cause a creature or land to enter under your control.
@@ -19704,7 +19855,7 @@ Steps: Cast Shrieking Drake by paying one mana.
 
 ## Combo 751-1362-3314-3875
 Cards: Chulane, Teller of Tales + Shrieking Drake + Oboro, Palace in the Clouds + Tireless Provisioner
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 520 | Commander: legal | Mana needed: {U}
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 510 | Commander: legal | Mana needed: {U}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite landfall triggers; Near-infinite storm count
 Start: Chulane, Teller of Tales (battlefield); Shrieking Drake (hand); Oboro, Palace in the Clouds (hand); Tireless Provisioner (battlefield)
 Steps: Cast Shrieking Drake by paying one mana.
@@ -19839,7 +19990,7 @@ Steps: Cast Shrieking Drake by paying one mana.
 
 ## Combo 751-2757-3314
 Cards: Shrieking Drake + Earthcraft + Chulane, Teller of Tales
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 670 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 680 | Commander: legal
 Produces: Infinite card draw; Put all lands from your hand and library onto the battlefield; Infinite creature ETB; Infinite creature LTB; Infinite storm count; Near-infinite creature ETB; Near-infinite landfall triggers; Near-infinite creature LTB; Near-infinite storm count
 Start: Shrieking Drake (hand); Earthcraft (battlefield); Chulane, Teller of Tales (battlefield)
 Prerequisites: You control a basic Island.
@@ -19964,7 +20115,7 @@ Steps: Activate a land by tapping it, adding {U}.
 
 ## Combo 751-3314-5033
 Cards: Chulane, Teller of Tales + Storm Cauldron + Shrieking Drake
-Color identity: GWU | Bracket: 4+ (Ruthless) | Popularity: 29 | Commander: legal
+Color identity: GWU | Bracket: 4+ (Ruthless) | Popularity: 28 | Commander: legal
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite creature ETB; Near-infinite landfall triggers; Near-infinite creature LTB; Near-infinite storm count
 Start: Chulane, Teller of Tales (battlefield); Storm Cauldron (battlefield); Shrieking Drake (hand)
 Prerequisites: You control a basic Island.
@@ -20033,7 +20184,7 @@ Steps: Activate Pristine Angel by tapping it, adding {U}.
 
 ## Combo 751-4682-5943
 Cards: Ms. Bumbleflower + Shrieking Drake + Smothering Tithe
-Color identity: GWU | Bracket: 3+ (Powerful) | Popularity: 3200 | Commander: legal | Mana needed: {U}
+Color identity: GWU | Bracket: 3+ (Powerful) | Popularity: 3300 | Commander: legal | Mana needed: {U}
 Produces: Near-infinite +1/+1 counters on creatures you control; Near-infinite creature ETB; Near-infinite storm count; Near-infinite creature LTB; Infinite card draw for opponents; Infinite draw triggers for each opponent
 Start: Ms. Bumbleflower (battlefield); Shrieking Drake (hand); Smothering Tithe (battlefield)
 Prerequisites: An opponent cannot pay for Smothering Tithe's trigger.
@@ -20059,7 +20210,7 @@ Steps: Cast Shrieking Drake by paying {E} due to Primal Prayers, if able, or by 
 
 ## Combo 751-5943-7426
 Cards: Ms. Bumbleflower + Shrieking Drake + Berta, Wise Extrapolator
-Color identity: GWU | Bracket: 2-3+ (Oddball) | Popularity: 320 | Commander: legal | Mana needed: {U}
+Color identity: GWU | Bracket: 2-3+ (Oddball) | Popularity: 330 | Commander: legal | Mana needed: {U}
 Produces: Near-infinite +1/+1 counters on a creature; Infinite card draw for opponents; Infinite draw triggers for each opponent; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite storm count
 Start: Ms. Bumbleflower (battlefield); Shrieking Drake (hand); Berta, Wise Extrapolator (battlefield)
 Prerequisites: An opponent cannot pay for Smothering Tithe's trigger.
@@ -20525,7 +20676,7 @@ Steps: Activate Patron of the Moon by paying {1}, putting Selesnya Sanctuary fro
 
 ## Combo 774-907-3470
 Cards: Patron of the Moon + Selesnya Sanctuary + Lotus Cobra
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 300 | Commander: legal | Mana needed: {1}
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 310 | Commander: legal | Mana needed: {1}
 Produces: Infinite landfall triggers
 Start: Patron of the Moon (battlefield); Selesnya Sanctuary (hand); Lotus Cobra (battlefield)
 Steps: Activate Patron of the Moon by paying {1}, putting Selesnya Sanctuary from your hand onto the battlefield tapped.
@@ -20660,7 +20811,7 @@ Steps: Activate Jewel Thief by paying {1}{U}, blinking it.
 
 ## Combo 775-1409-1770
 Cards: Deadeye Navigator + Jewel Thief + Elesh Norn, Mother of Machines
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 12 | Commander: legal | Mana needed: {1}{U}
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 11 | Commander: legal | Mana needed: {1}{U}
 Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB
 Start: Deadeye Navigator (battlefield: is paired with Jewel Thief); Jewel Thief (battlefield); Elesh Norn, Mother of Machines (battlefield)
 Steps: Activate Jewel Thief by paying {1}{U}, blinking it.
@@ -21020,7 +21171,7 @@ Steps: Activate Sensei's Divining Top's second ability by tapping it, causing yo
 
 ## Combo 777-4934-5078
 Cards: Amareth, the Lustrous + Sensei's Divining Top + Foundry Inspector
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 79 | Commander: legal
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 81 | Commander: legal
 Produces: Infinite card draw; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite storm count; Infinite draw triggers
 Start: Amareth, the Lustrous (battlefield); Sensei's Divining Top (hand); Foundry Inspector (battlefield)
 Steps: Cast Sensei's Divining Top by paying {0}.
@@ -21411,7 +21562,7 @@ Steps: Play Selesnya Sanctuary.
 
 ## Combo 804-1459-4499
 Cards: Galadriel, Light of Valinor + Emiel the Blessed + Sakashima the Impostor
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 340 | Commander: legal | Mana needed: {3}
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 350 | Commander: legal | Mana needed: {3}
 Produces: Infinite creature ETB; Infinite creature LTB
 Start: Galadriel, Light of Valinor (battlefield); Emiel the Blessed (battlefield); Sakashima the Impostor (battlefield)
 Steps: Activate Emiel the Blessed by paying {3}, blinking Sakashima the Impostor. Choose to have Sakashima the Impostor enter as a copy of Galadriel.
@@ -21832,7 +21983,7 @@ Steps: Activate Rex using Overgrown Battlement's ability by tapping it, adding a
 
 ## Combo 850-2608-4499
 Cards: Derevi, Empyrial Tactician + Emiel the Blessed + Overgrown Battlement
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 25 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 26 | Commander: legal
 Produces: Infinite green mana; Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite creature LTB; Infinite creature ETB; Infinite blinking
 Start: Derevi, Empyrial Tactician (battlefield); Emiel the Blessed (battlefield); Overgrown Battlement (battlefield)
 Prerequisites: Overgrown Battlement does not have summoning sickness. You control at least three creatures with defender.
@@ -22034,7 +22185,7 @@ Steps: Activate Saurian Explorer by paying {6}, creating eight untapped New Plan
 
 ## Combo 851-1308-3209-4772
 Cards: Sprout Swarm + Adrix and Nev, Twincasters + Anointed Procession + Doubling Season
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 36 | Commander: legal | Mana needed: {4}{G}
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 37 | Commander: legal | Mana needed: {4}{G}
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite magecraft triggers; Infinite storm count
 Start: Sprout Swarm (hand); Adrix and Nev, Twincasters (battlefield); Anointed Procession (battlefield); Doubling Season (battlefield)
 Steps: Cast Sprout Swarm with buyback for {4}{G}, creating eight 1/1 green Saproling token.
@@ -23619,7 +23770,7 @@ Steps: With Soulherder and a creature based spell recursion effect on the battle
 
 ## Combo 864-2103-2963
 Cards: Teleportation Circle + Eternal Witness + Capture of Jingzhou
-Color identity: GWU | Bracket: 4+ (Ruthless) | Popularity: 84 | Commander: legal | Mana needed: {3}{U}{U} each turn
+Color identity: GWU | Bracket: 4+ (Ruthless) | Popularity: 83 | Commander: legal | Mana needed: {3}{U}{U} each turn
 Produces: Infinite turns; Lock
 Start: Teleportation Circle (battlefield); Eternal Witness (battlefield); Capture of Jingzhou (hand)
 Steps: Cast Capture of Jingzhou by paying {3}{U}{U}, causing you to take an extra turn after this one.
@@ -23699,7 +23850,7 @@ Steps: Cast Temporal Manipulation by paying {3}{U}{U}, causing you to take an ex
 
 ## Combo 864-2104-7370
 Cards: Kykar, Zephyr Awakener + Eternal Witness + Temporal Manipulation
-Color identity: GWU | Bracket: 4+ (Ruthless) | Popularity: 7 | Commander: legal | Mana needed: {3}{U}{U} each turn
+Color identity: GWU | Bracket: 4+ (Ruthless) | Popularity: 6 | Commander: legal | Mana needed: {3}{U}{U} each turn
 Produces: Infinite turns; Lock
 Start: Kykar, Zephyr Awakener (battlefield); Eternal Witness (battlefield); Temporal Manipulation (hand)
 Steps: Cast Temporal Manipulation by paying its mana cost.
@@ -23731,7 +23882,7 @@ Steps: With Soulherder and a creature based spell recursion effect on the battle
 
 ## Combo 864-2334-4872
 Cards: Soulherder + Eternal Witness + Time Warp
-Color identity: GWU | Bracket: 4+ (Ruthless) | Popularity: 530 | Commander: legal | Mana needed: {3}{U}{U} each turn
+Color identity: GWU | Bracket: 4+ (Ruthless) | Popularity: 520 | Commander: legal | Mana needed: {3}{U}{U} each turn
 Produces: Infinite turns; Lock
 Start: Soulherder (battlefield); Eternal Witness (battlefield); Time Warp (hand)
 Steps: With Soulherder and a creature based spell recursion effect on the battlefield, cast the extra turn spell.
@@ -23773,7 +23924,7 @@ Steps: Cast Walk the Aeons by paying {4}{U}{U}, causing you to take an extra tur
 
 ## Combo 864-2963-4872
 Cards: Teleportation Circle + Eternal Witness + Time Warp
-Color identity: GWU | Bracket: 4+ (Ruthless) | Popularity: 420 | Commander: legal | Mana needed: {3}{U}{U} each turn
+Color identity: GWU | Bracket: 4+ (Ruthless) | Popularity: 410 | Commander: legal | Mana needed: {3}{U}{U} each turn
 Produces: Infinite turns; Lock
 Start: Teleportation Circle (battlefield); Eternal Witness (battlefield); Time Warp (hand)
 Steps: Cast Time Warp by paying {3}{U}{U}, causing you to take an extra turn after this one.
@@ -23881,7 +24032,7 @@ Steps: Cast Time Warp by paying {3}{U}{U}, causing you to take an extra turn aft
 
 ## Combo 864-4872-7370
 Cards: Kykar, Zephyr Awakener + Eternal Witness + Time Warp
-Color identity: GWU | Bracket: 4+ (Ruthless) | Popularity: 8 | Commander: legal | Mana needed: {3}{U}{U} each turn
+Color identity: GWU | Bracket: 4+ (Ruthless) | Popularity: 7 | Commander: legal | Mana needed: {3}{U}{U} each turn
 Produces: Infinite turns; Lock
 Start: Kykar, Zephyr Awakener (battlefield); Eternal Witness (battlefield); Time Warp (hand)
 Steps: Cast Time Warp by paying its mana cost.
@@ -23893,7 +24044,7 @@ Steps: Cast Time Warp by paying its mana cost.
 
 ## Combo 872-907-7857
 Cards: Scaled Herbalist + Selesnya Sanctuary + Elven Raft-Steerer
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 88 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 90 | Commander: legal
 Produces: Infinite landfall triggers
 Start: Scaled Herbalist (battlefield: without summoning sickness); Selesnya Sanctuary (hand); Elven Raft-Steerer (battlefield)
 Steps: Activate Scaled Herbalist by tapping it, putting Selesnya Sanctuary from your hand onto the battlefield.
@@ -23904,7 +24055,7 @@ Steps: Activate Scaled Herbalist by tapping it, putting Selesnya Sanctuary from 
 
 ## Combo 872-3147-7857
 Cards: Scaled Herbalist + Azorius Chancery + Elven Raft-Steerer
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 77 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 80 | Commander: legal
 Produces: Infinite landfall triggers
 Start: Scaled Herbalist (battlefield: without summoning sickness); Azorius Chancery (hand); Elven Raft-Steerer (battlefield)
 Steps: Activate Scaled Herbalist by tapping it, putting Azorius Chancery from your hand onto the battlefield.
@@ -24258,7 +24409,7 @@ Steps: Activate Lightning Greaves's equip ability by paying {0}, targeting anoth
 
 ## Combo 876-5983-7070
 Cards: Monk Gyatso + Lightning Greaves + Snapping Voidcraw
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 15 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 16 | Commander: legal
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite storm count
 Start: Monk Gyatso (battlefield); Lightning Greaves (battlefield); Snapping Voidcraw (battlefield)
 Steps: Activate Lightning Greaves' equip ability by paying {0}, targeting Snapping Voidcraw.
@@ -24318,7 +24469,7 @@ Steps: Activate Perilous Forays by paying {1} and sacrificing a creature you con
 
 ## Combo 880-8338-8345
 Cards: Perilous Forays + Shuttlecraft Galileo + Warp Speed
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {1}
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal | Mana needed: {1}
 Produces: Put all lands with a basic land type from your library onto the battlefield tapped
 Start: Perilous Forays (battlefield); Shuttlecraft Galileo (battlefield); Warp Speed (battlefield)
 Prerequisites: You control at least one additional creature.
@@ -24437,7 +24588,7 @@ Steps: Play Selesnya Sanctuary
 
 ## Combo 907-1257-7857
 Cards: Selesnya Sanctuary + Walking Atlas + Elven Raft-Steerer
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 97 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 99 | Commander: legal
 Produces: Infinite landfall triggers
 Start: Selesnya Sanctuary (hand); Walking Atlas (battlefield: without summoning sickness); Elven Raft-Steerer (battlefield)
 Steps: Activate Walking Atlas by tapping it, putting Selesnya Sanctuary from your hand onto the battlefield.
@@ -24641,7 +24792,7 @@ Steps: Play Selesnya Sanctuary.
 
 ## Combo 907-1479-7893
 Cards: Kodama of the East Tree + Selesnya Sanctuary + Thranduil, Sindarin Liege // Silvan Rally
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 19 | Commander: legal
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 20 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Selesnya Sanctuary (hand); Thranduil, Sindarin Liege // Silvan Rally (battlefield)
 Steps: Play Selesnya Sanctuary.
@@ -24706,7 +24857,7 @@ Steps: Activate Selesnya Sanctuary and up to three other lands by tapping them, 
 
 ## Combo 907-1993-7857
 Cards: Selesnya Sanctuary + Budoka Gardener // Dokai, Weaver of Life + Elven Raft-Steerer
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 30 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 32 | Commander: legal
 Produces: Infinite landfall triggers
 Start: Selesnya Sanctuary (hand); Budoka Gardener // Dokai, Weaver of Life (battlefield: without summoning sickness); Elven Raft-Steerer (battlefield)
 Prerequisites: You control eight or fewer lands.
@@ -24746,7 +24897,7 @@ Steps: Activate Selesnya Sanctuary and another land by tapping them, adding at l
 
 ## Combo 907-2248-7857
 Cards: Selesnya Sanctuary + Skyshroud Ranger + Elven Raft-Steerer
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 82 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 85 | Commander: legal
 Produces: Infinite landfall triggers
 Start: Selesnya Sanctuary (hand); Skyshroud Ranger (battlefield: without summoning sickness); Elven Raft-Steerer (battlefield)
 Steps: Activate Skyshroud Ranger by tapping it, putting Selesnya Sanctuary from your hand onto the battlefield.
@@ -24821,7 +24972,7 @@ Steps: Cast Animate Land by paying {G}, causing Selesnya Sanctuary to become a c
 
 ## Combo 907-3177-7857
 Cards: Selesnya Sanctuary + Sakura-Tribe Scout + Elven Raft-Steerer
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 140 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 150 | Commander: legal
 Produces: Infinite landfall triggers
 Start: Selesnya Sanctuary (hand); Sakura-Tribe Scout (battlefield: without summoning sickness); Elven Raft-Steerer (battlefield)
 Steps: Activate Sakura-Tribe Scout by tapping it, putting Selesnya Sanctuary from your hand onto the battlefield.
@@ -24832,7 +24983,7 @@ Steps: Activate Sakura-Tribe Scout by tapping it, putting Selesnya Sanctuary fro
 
 ## Combo 907-4572-5702-8345
 Cards: Springheart Nantuko + Selesnya Sanctuary + Dryad of the Ilysian Grove + Warp Speed
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 11 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 13 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Springheart Nantuko (battlefield: attached to Dryad of the Ilysian Grove); Selesnya Sanctuary (hand); Dryad of the Ilysian Grove (battlefield); Warp Speed (battlefield)
 Prerequisites: You are able to play a land this turn
@@ -24845,7 +24996,7 @@ Steps: Play Selesnya Sanctuary. When it enters untapped due to Warp Speed, Seles
 
 ## Combo 907-5449-5702-8345
 Cards: Springheart Nantuko + Selesnya Sanctuary + Oracle of Mul Daya + Warp Speed
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 11 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 12 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Springheart Nantuko (battlefield: attached to Oracle of Mul Daya); Selesnya Sanctuary (hand); Oracle of Mul Daya (battlefield); Warp Speed (battlefield)
 Prerequisites: You are able to play a land this turn
@@ -25689,7 +25840,7 @@ Steps: Activate Krark-Clan Ironworks by sacrificing Myr Battlesphere, adding {C}
 
 ## Combo 1030-2034-2198
 Cards: Othelm, Sigardian Outcast + Ashnod's Altar + Deceiver Exarch
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 17 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 18 | Commander: legal
 Produces: Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Othelm, Sigardian Outcast (battlefield); Ashnod's Altar (battlefield); Deceiver Exarch (battlefield)
 Prerequisites: Othelm does not have summoning sickness.
@@ -25711,7 +25862,7 @@ Steps: Activate Ashnod's Altar by sacrificing Bounding Krasis, adding {C}{C}.
 
 ## Combo 1030-2034-2608
 Cards: Derevi, Empyrial Tactician + Othelm, Sigardian Outcast + Ashnod's Altar
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 20 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 21 | Commander: legal
 Produces: Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Derevi, Empyrial Tactician (battlefield); Othelm, Sigardian Outcast (battlefield); Ashnod's Altar (battlefield)
 Prerequisites: Othelm does not have summoning sickness.
@@ -26446,7 +26597,7 @@ Steps: Activate Ajani Steadfast's second loyalty ability by removing two loyalty
 
 ## Combo 1095-2247-3516-4772
 Cards: Teferi, Master of Time + Ajani Steadfast + Ajani, the Greathearted + Doubling Season
-Color identity: GWU | Bracket: 4+ (Ruthless) | Popularity: 830 | Commander: legal
+Color identity: GWU | Bracket: 4+ (Ruthless) | Popularity: 840 | Commander: legal
 Produces: Infinite turns; Lock
 Start: Teferi, Master of Time (battlefield); Ajani Steadfast (battlefield); Ajani, the Greathearted (battlefield); Doubling Season (battlefield)
 Prerequisites: Teferi has at least seven loyalty counters on it.
@@ -26682,7 +26833,7 @@ Steps: Activate Avatar Kyoshi by tapping it, adding at least {W}{W}{W}{W}{W}.
 
 ## Combo 1127-3152-7203
 Cards: Chakram Retriever + Blinking Spirit + Brigid, Clachan's Heart // Brigid, Doun's Mind
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 9 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 10 | Commander: legal
 Produces: Infinite green mana; Infinite white mana; Infinite creature ETB; Infinite creature LTB; Infinite storm count
 Start: Chakram Retriever (battlefield); Blinking Spirit (battlefield); Brigid, Clachan's Heart // Brigid, Doun's Mind (battlefield: without summoning sickness)
 Prerequisites: You control at least two other creatures
@@ -28579,6 +28730,143 @@ Steps: Deal combat damage using Medomai, triggering its ability, causing you to 
   At the beginning of your end step, Roon of the Hidden Realm triggers, returning The Wondrous Wasp from exile to the battlefield.
   Repeat from step 3.
 
+## Combo 1268-1424-6217-7803
+Cards: Azor's Elocutors + Brad Boimler, Eager Ensign + Crab Umbra + Presence of Gond
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Win the game
+Start: Azor's Elocutors (battlefield); Brad Boimler, Eager Ensign (battlefield); Crab Umbra (battlefield); Presence of Gond (battlefield)
+Prerequisites: Presence of Gond and Crab Umbra are attached to Brad Boimler.
+  Brad Boimler must not have summoning sickness.
+  You have or can generate enough mana to untap Brad (3-X) times, where X is the number of filibuster counters on Azor's Elocutors.
+Steps: At the beginning of your upkeep, Azor's Elocutors triggers.
+  Activate Brad Boimler by tapping it through Presence of Gond.
+  Brad Boimler triggers, increasing the number of counters your permanents will receive this turn by 1.
+  Resolve each Presence of Gond ability, creating that many 1/1 green Elf Warrior creature tokens.
+  Activate Crab Umbra by paying {2}{U}, untapping Brad Boimler.
+  Repeat from step 2 until Brad Boimler has been tapped four times. (This can be reduced if the Elocutors began with counters already.)
+  Resolve the Azor's Elocutors trigger, putting five or more filibuster counters on it and causing you to win the game.
+
+## Combo 1268-2033-6217-7803
+Cards: Azor's Elocutors + Brad Boimler, Eager Ensign + Crab Umbra + Citanul Hierophants
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Win the game
+Start: Azor's Elocutors (battlefield); Brad Boimler, Eager Ensign (battlefield); Crab Umbra (battlefield); Citanul Hierophants (battlefield)
+Prerequisites: Crab Umbra is attached to Brad Boimler.
+  Brad Boimler must not have summoning sickness.
+  You have or can generate enough mana to untap Brad (3-X) times, where X is the number of filibuster counters on Azor's Elocutors.
+Steps: At the beginning of your upkeep, Azor's Elocutors triggers.
+  Activate Brad Boimler by tapping it through Citanul Hierophants, adding {G}, adding {G}.
+  Brad Boimler triggers, increasing the number of counters your permanents will receive this turn by 1.
+  Activate Crab Umbra by paying {2}{U}, untapping Brad Boimler.
+  Repeat from step 2 until Brad Boimler has been tapped four times. (This can be reduced if the Elocutors began with counters already.)
+  Resolve the Azor's Elocutors trigger, putting five or more filibuster counters on it and causing you to win the game.
+
+## Combo 1268-2113-6217-7803
+Cards: Azor's Elocutors + Brad Boimler, Eager Ensign + Crab Umbra + Karametra's Favor
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Win the game
+Start: Azor's Elocutors (battlefield); Brad Boimler, Eager Ensign (battlefield); Crab Umbra (battlefield); Karametra's Favor (battlefield)
+Prerequisites: Karametra's Favor and Crab Umbra are attached to Brad Boimler.
+  Brad Boimler must not have summoning sickness.
+  You have or can generate enough mana to untap Brad (3-X) times, where X is the number of filibuster counters on Azor's Elocutors.
+Steps: At the beginning of your upkeep, Azor's Elocutors triggers.
+  Activate Brad Boimler by tapping it through Karametra's Favor, adding one mana of any color.
+  Brad Boimler triggers, increasing the number of counters your permanents will receive this turn by 1.
+  Activate Crab Umbra by paying {2}{U}, untapping Brad Boimler.
+  Repeat from step 2 until Brad Boimler has been tapped four times. (This can be reduced if the Elocutors began with counters already.)
+  Resolve the Azor's Elocutors trigger, putting five or more filibuster counters on it and causing you to win the game.
+
+## Combo 1268-2284-6217-7803
+Cards: Azor's Elocutors + Brad Boimler, Eager Ensign + Crab Umbra + Glare of Subdual
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Win the game
+Start: Azor's Elocutors (battlefield); Brad Boimler, Eager Ensign (battlefield); Crab Umbra (battlefield); Glare of Subdual (battlefield)
+Prerequisites: Crab Umbra is attached to Brad Boimler.
+  You have or can generate enough mana to untap Brad (3-X) times, where X is the number of filibuster counters on Azor's Elocutors.
+Steps: At the beginning of your upkeep, Azor's Elocutors triggers.
+  Activate Glare of Subdual by tapping Brad Boimler, targeting an artifact or creature with each activation.
+  Brad Boimler triggers, increasing the number of counters your permanents will receive this turn by 1.
+  Resolve each Glare of Subdual ability, tapping the targeted permanents if they are still untapped.
+  Activate Crab Umbra by paying {2}{U}, untapping Brad Boimler.
+  Repeat from step 2 until Brad Boimler has been tapped four times. (This can be reduced if the Elocutors began with counters already.)
+  Resolve the Azor's Elocutors trigger, putting five or more filibuster counters on it and causing you to win the game.
+
+## Combo 1268-2757-6217-7803
+Cards: Azor's Elocutors + Brad Boimler, Eager Ensign + Crab Umbra + Earthcraft
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Win the game
+Start: Azor's Elocutors (battlefield); Brad Boimler, Eager Ensign (battlefield); Crab Umbra (battlefield); Earthcraft (battlefield)
+Prerequisites: Crab Umbra is attached to Brad Boimler.
+  You have or can generate enough mana to untap Brad (3-X) times, where X is the number of filibuster counters on Azor's Elocutors.
+Steps: At the beginning of your upkeep, Azor's Elocutors triggers.
+  Activate Earthcraft by tapping Brad Boimler, targeting a basic land with each activation.
+  Brad Boimler triggers, increasing the number of counters your permanents will receive this turn by 1.
+  Resolve an Earthcraft ability, untapping a basic land.
+  Activate that basic land by tapping it, adding one mana. Repeat this process for each Earthcraft ability.
+  Activate Crab Umbra by paying {2}{U}, untapping Brad Boimler.
+  Repeat from step 2 until Brad Boimler has been tapped four times. (This can be reduced if the Elocutors began with counters already.)
+  Resolve the Azor's Elocutors trigger, putting five or more filibuster counters on it and causing you to win the game.
+
+## Combo 1268-3286-6217-7803
+Cards: Azor's Elocutors + Brad Boimler, Eager Ensign + Crab Umbra + Inga and Esika
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Win the game
+Start: Azor's Elocutors (battlefield); Brad Boimler, Eager Ensign (battlefield); Crab Umbra (battlefield); Inga and Esika (battlefield)
+Prerequisites: Crab Umbra is attached to Brad Boimler.
+  Brad Boimler must not have summoning sickness.
+  You have or can generate enough mana to untap Brad (3-X) times, where X is the number of filibuster counters on Azor's Elocutors.
+Steps: At the beginning of your upkeep, Azor's Elocutors triggers.
+  Activate Brad Boimlerby tapping it through Inga and Esika.
+  Brad Boimler triggers, increasing the number of counters your permanents will receive this turn by 1.
+  Activate Crab Umbra by paying {2}{U}, untapping Brad Boimler.
+  Repeat from step 2 until Brad Boimler has been tapped four times. (This can be reduced if the Elocutors began with counters already.)
+  Resolve the Azor's Elocutors trigger, putting five or more filibuster counters on it and causing you to win the game.
+
+## Combo 1268-3755-6217-7803
+Cards: Azor's Elocutors + Brad Boimler, Eager Ensign + Crab Umbra + Elven Chorus
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Win the game
+Start: Azor's Elocutors (battlefield); Brad Boimler, Eager Ensign (battlefield); Crab Umbra (battlefield); Elven Chorus (battlefield)
+Prerequisites: Crab Umbra is attached to Brad Boimler.
+  Brad Boimler must not have summoning sickness.
+  You have or can generate enough mana to untap Brad (3-X) times, where X is the number of filibuster counters on Azor's Elocutors.
+Steps: At the beginning of your upkeep, Azor's Elocutors triggers.
+  Activate Brad Boimler by tapping it through Elven Chorus, adding one mana of any color.
+  Brad Boimler triggers, increasing the number of counters your permanents will receive this turn by 1.
+  Activate Crab Umbra by paying {2}{U}, untapping Brad Boimler.
+  Repeat from step 2 until Brad Boimler has been tapped four times. (This can be reduced if the Elocutors began with counters already.)
+  Resolve the Azor's Elocutors trigger, putting five or more filibuster counters on it and causing you to win the game.
+
+## Combo 1268-4289-6217-7803
+Cards: Azor's Elocutors + Brad Boimler, Eager Ensign + Crab Umbra + Cryptolith Rite
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Win the game
+Start: Azor's Elocutors (battlefield); Brad Boimler, Eager Ensign (battlefield); Crab Umbra (battlefield); Cryptolith Rite (battlefield)
+Prerequisites: Crab Umbra is attached to Brad Boimler.
+  Brad Boimler must not have summoning sickness.
+  You have or can generate enough mana to untap Brad (3-X) times, where X is the number of filibuster counters on Azor's Elocutors.
+Steps: At the beginning of your upkeep, Azor's Elocutors triggers.
+  Activate Brad Boimler by tapping it through Cryptolith Rite, adding one mana of any color.
+  Brad Boimler triggers, increasing the number of counters your permanents will receive this turn by 1.
+  Activate Crab Umbra by paying {2}{U}, untapping Brad Boimler.
+  Repeat from step 2 until Brad Boimler has been tapped four times. (This can be reduced if the Elocutors began with counters already.)
+  Resolve the Azor's Elocutors trigger, putting five or more filibuster counters on it and causing you to win the game.
+
+## Combo 1268-5268-6217-7803
+Cards: Azor's Elocutors + Brad Boimler, Eager Ensign + Crab Umbra + Utopia Vow
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Win the game
+Start: Azor's Elocutors (battlefield); Brad Boimler, Eager Ensign (battlefield); Crab Umbra (battlefield); Utopia Vow (battlefield)
+Prerequisites: Utopia Vow and Crab Umbra are attached to Brad Boimler.
+  Brad Boimler must not have summoning sickness.
+  You have or can generate enough mana to untap Brad (3-X) times, where X is the number of filibuster counters on Azor's Elocutors.
+Steps: At the beginning of your upkeep, Azor's Elocutors triggers.
+  Activate Brad Boimler by tapping it through Utopia Vow, adding one mana of any color.
+  Brad Boimler triggers, increasing the number of counters your permanents will receive this turn by 1.
+  Activate Crab Umbra by paying {2}{U}, untapping Brad Boimler.
+  Repeat from step 2 until Brad Boimler has been tapped four times. (This can be reduced if the Elocutors began with counters already.)
+  Resolve the Azor's Elocutors trigger, putting five or more filibuster counters on it and causing you to win the game.
+
 ## Combo 1268-5457
 Cards: Crab Umbra + Selvala, Eager Trailblazer
 Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 38 | Commander: legal
@@ -28588,6 +28876,81 @@ Prerequisites: You control at least four creatures with different powers.
 Steps: Activate Selvala by tapping it, adding at least {U}{U}{U}{U}.
   Activate Crab Umbra by paying {2}{U}, untapping Selvala.
   Repeat.
+
+## Combo 1268-6006-6217-7803
+Cards: Azor's Elocutors + Brad Boimler, Eager Ensign + Crab Umbra + Enduring Vitality
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Win the game
+Start: Azor's Elocutors (battlefield); Brad Boimler, Eager Ensign (battlefield); Crab Umbra (battlefield); Enduring Vitality (battlefield)
+Prerequisites: Crab Umbra is attached to Brad Boimler.
+  Brad Boimler must not have summoning sickness.
+  You have or can generate enough mana to untap Brad (3-X) times, where X is the number of filibuster counters on Azor's Elocutors.
+Steps: At the beginning of your upkeep, Azor's Elocutors triggers.
+  Activate Brad Boimler by tapping it through Enduring Vitality, adding one mana of any color.
+  Brad Boimler triggers, increasing the number of counters your permanents will receive this turn by 1.
+  Activate Crab Umbra by paying {2}{U}, untapping Brad Boimler.
+  Repeat from step 2 until Brad Boimler has been tapped four times. (This can be reduced if the Elocutors began with counters already.)
+  Resolve the Azor's Elocutors trigger, putting five or more filibuster counters on it and causing you to win the game.
+
+## Combo 1268-6217-6236-7803
+Cards: Azor's Elocutors + Brad Boimler, Eager Ensign + Crab Umbra + Bramblesnap
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Win the game
+Start: Azor's Elocutors (battlefield); Brad Boimler, Eager Ensign (battlefield); Crab Umbra (battlefield); Bramblesnap (battlefield)
+Prerequisites: Crab Umbra is attached to Brad Boimler.
+  You have or can generate enough mana to untap Brad (3-X) times, where X is the number of filibuster counters on Azor's Elocutors.
+Steps: At the beginning of your upkeep, Azor's Elocutors triggers.
+  Activate Bramblesnap by tapping Brad Boimler.
+  Brad Boimler triggers, increasing the number of counters your permanents will receive this turn by 1.
+  Resolve each Bramblesnap ability, giving it +1/+1 until end of turn that many times.
+  Activate Crab Umbra by paying {2}{U}, untapping Brad Boimler.
+  Repeat from step 2 until Brad Boimler has been tapped four times. (This can be reduced if the Elocutors began with counters already.)
+  Resolve the Azor's Elocutors trigger, putting five or more filibuster counters on it and causing you to win the game.
+
+## Combo 1268-6217-6239-7803
+Cards: Azor's Elocutors + Brad Boimler, Eager Ensign + Crab Umbra + Llanowar Behemoth
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Win the game
+Start: Azor's Elocutors (battlefield); Brad Boimler, Eager Ensign (battlefield); Crab Umbra (battlefield); Llanowar Behemoth (battlefield)
+Prerequisites: Crab Umbra is attached to Brad Boimler.
+  You have or can generate enough mana to untap Brad (3-X) times, where X is the number of filibuster counters on Azor's Elocutors.
+Steps: At the beginning of your upkeep, Azor's Elocutors triggers.
+  Activate Llanowar Behemoth by tapping Brad Boimler.
+  Brad Boimler triggers, increasing the number of counters your permanents will receive this turn by 1.
+  Resolve each Llanowar Behemoth ability, giving it +1/+1 that many times until end of turn.
+  Activate Crab Umbra by paying {2}{U}, untapping Brad Boimler.
+  Repeat from step 2 until Brad Boimler has been tapped four times. (This can be reduced if the Elocutors began with counters already.)
+  Resolve the Azor's Elocutors trigger, putting five or more filibuster counters on it and causing you to win the game.
+
+## Combo 1268-6217-6240-7803
+Cards: Azor's Elocutors + Brad Boimler, Eager Ensign + Crab Umbra + Topan Ascetic
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Win the game
+Start: Azor's Elocutors (battlefield); Brad Boimler, Eager Ensign (battlefield); Crab Umbra (battlefield); Topan Ascetic (battlefield)
+Prerequisites: Crab Umbra is attached to Brad Boimler.
+  You have or can generate enough mana to untap Brad (3-X) times, where X is the number of filibuster counters on Azor's Elocutors.
+Steps: At the beginning of your upkeep, Azor's Elocutors triggers.
+  Activate Topan Ascetic by tapping Brad Boimler.
+  Brad Boimler triggers, increasing the number of counters your permanents will receive this turn by 1.
+  Resolve each Topan Ascetic ability, giving it +1/+1 until end of turn that many times.
+  Activate Crab Umbra by paying {2}{U}, untapping Brad Boimler.
+  Repeat from step 2 until Brad Boimler has been tapped four times. (This can be reduced if the Elocutors began with counters already.)
+  Resolve the Azor's Elocutors trigger, putting five or more filibuster counters on it and causing you to win the game.
+
+## Combo 1268-6217-6723-7803
+Cards: Azor's Elocutors + Brad Boimler, Eager Ensign + Crab Umbra + A Realm Reborn
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Win the game
+Start: Azor's Elocutors (battlefield); Brad Boimler, Eager Ensign (battlefield); Crab Umbra (battlefield); A Realm Reborn (battlefield)
+Prerequisites: Crab Umbra is attached to Brad Boimler.
+  Brad Boimler must not have summoning sickness.
+  You have or can generate enough mana to untap Brad (3-X) times, where X is the number of filibuster counters on Azor's Elocutors.
+Steps: At the beginning of your upkeep, Azor's Elocutors triggers.
+  Activate Brad Boimler by tapping it through A Realm Reborn, adding one mana of any color.
+  Brad Boimler triggers, increasing the number of counters your permanents will receive this turn by 1.
+  Activate Crab Umbra by paying {2}{U}, untapping Brad Boimler.
+  Repeat from step 2 until Brad Boimler has been tapped four times. (This can be reduced if the Elocutors began with counters already.)
+  Resolve the Azor's Elocutors trigger, putting five or more filibuster counters on it and causing you to win the game.
 
 ## Combo 1270-1744-3487-5770
 Cards: Architect of the Untamed + Aetherstorm Roc + Rite of Replication + Ojer Taq, Deepest Foundation // Temple of Civilization
@@ -28861,7 +29224,7 @@ Steps: Tap Chromatic Orrery for 5 {C}.
 
 ## Combo 1283-2198-4499
 Cards: Chromatic Orrery + Emiel the Blessed + Deceiver Exarch
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 44 | Commander: legal
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 45 | Commander: legal
 Produces: Infinite card draw; Infinite colored mana; Infinite colorless mana; Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite blinking; Infinite draw triggers; Infinite creature ETB; Infinite creature LTB
 Start: Chromatic Orrery (battlefield); Emiel the Blessed (battlefield); Deceiver Exarch (battlefield)
 Steps: Activate Chromatic Orrery's first ability by tapping it, adding {5}.
@@ -28961,6 +29324,22 @@ Steps: Activate Emmara by tapping it, targeting any target.
   When the Human Warrior enters the battlefield, Intruder Alarm triggers, untapping all creatures.
   Resolve the Emmara ability from step 1, dealing 1 damage to any target.
   Repeat.
+
+## Combo 1284-2024-6217-7803
+Cards: Azor's Elocutors + Brad Boimler, Eager Ensign + Viridian Longbow + Seedcradle Witch
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Win the game
+Start: Azor's Elocutors (battlefield); Brad Boimler, Eager Ensign (battlefield); Viridian Longbow (battlefield); Seedcradle Witch (battlefield)
+Prerequisites: Viridian Longbow is attached to Brad Boimler.
+  Brad Boimler must not have summoning sickness.
+  You have or can generate enough mana to untap Brad (3-X) times, where X is the number of filibuster counters on Azor's Elocutors.
+Steps: At the beginning of your upkeep, Azor's Elocutors triggers.
+  Activate Brad Boimler by tapping it through Viridian Longbow, choosing any legal target.
+  Brad Boimler triggers, increasing the number of counters your permanents will receive this turn by 1.
+  Resolve each Viridian Longbow ability, dealing 1 damage to each permanent or player for each time it was targeted.
+  Activate Seedcradle Witch by paying {2}{G}{W}, giving Brad Boimler +3/+3 until end of turn and untapping that creature.
+  Repeat from step 2 until Brad Boimler has been tapped four times. (This can be reduced if the Elocutors began with counters already.)
+  Resolve the Azor's Elocutors trigger, putting five or more filibuster counters on it and causing you to win the game.
 
 ## Combo 1284-4067-5467
 Cards: Wylie Duke, Atiin Hero + Mind Over Matter + Viridian Longbow
@@ -30256,7 +30635,7 @@ Steps: Play Oboro, Palace in the Clouds.
 
 ## Combo 1362-1479-2374
 Cards: Kodama of the East Tree + Oboro, Palace in the Clouds + Maja, Bretagard Protector
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 24 | Commander: legal
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 25 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Oboro, Palace in the Clouds (hand); Maja, Bretagard Protector (battlefield)
 Steps: Play Oboro, Palace in the Clouds.
@@ -30286,7 +30665,7 @@ Steps: Play Oboro, Palace in the Clouds.
 
 ## Combo 1362-1479-3678
 Cards: Kodama of the East Tree + Oboro, Palace in the Clouds + Retreat to Emeria
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 46 | Commander: legal
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 47 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Oboro, Palace in the Clouds (hand); Retreat to Emeria (battlefield)
 Steps: Play Oboro, Palace in the Clouds.
@@ -30430,7 +30809,7 @@ Steps: Cast Touch of Vitae by paying {2}{G}, targeting Selvala.
 
 ## Combo 1376-1909-2900-3314
 Cards: Chulane, Teller of Tales + Quirion Ranger + Wirewood Symbiote + Priest of Titania
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 210 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 200 | Commander: legal
 Produces: Infinite card draw; Near-infinite green mana; Put all lands from your hand and library onto the battlefield; Infinite draw triggers; Near-infinite creature ETB; Near-infinite landfall triggers; Near-infinite creature LTB; Near-infinite storm count
 Start: Chulane, Teller of Tales (battlefield); Quirion Ranger (battlefield); Wirewood Symbiote (battlefield); Priest of Titania (battlefield)
 Prerequisites: Chulane and Priest of Titania do not have summoning sickness.
@@ -30895,7 +31274,7 @@ Steps: Activate Kwia by paying {1}{U}, blinking it.
 
 ## Combo 1409-2895-3147-5478
 Cards: Uro, Titan of Nature's Wrath + Deadeye Navigator + Azorius Chancery + Spelunking
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 27 | Commander: legal | Mana needed: {1}{G}{U} plus enough mana to pay for commander tax, if applicable
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 28 | Commander: legal | Mana needed: {1}{G}{U} plus enough mana to pay for commander tax, if applicable
 Produces: Infinite card draw; Near-infinite lifegain; Near-infinite lifegain triggers; Infinite draw triggers; Near-infinite creature ETB; Near-infinite landfall triggers; Near-infinite creature LTB
 Start: Uro, Titan of Nature's Wrath (hand); Deadeye Navigator (battlefield); Azorius Chancery (hand); Spelunking (battlefield)
 Steps: Cast Uro by paying {1}{G}{U}
@@ -31148,400 +31527,3 @@ Steps: Activate Kwia by paying {1}{U}, blinking it.
   Kwia triggers, creating a Lotus token.
   Activate the Lotus by tapping and sacrificing it, adding {U}{U}{U}.
   Repeat.
-
-## Combo 1409-5870-8160
-Cards: Kwia Vigorbloom + Deadeye Navigator + Guide of Souls
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 1 | Commander: legal | Mana needed: {1}{U}
-Produces: Infinite lifegain; Infinite colored mana; Infinite lifegain triggers; Infinite Lotus tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite energy counters; Infinite blinking
-Start: Kwia Vigorbloom (battlefield); Deadeye Navigator (battlefield: is paired with Kwia); Guide of Souls (battlefield)
-Steps: Activate Kwia by paying {1}{U}, blinking it.
-  When Kwia enters, Deadeye Navigator's soulbond ability and Guide of Souls trigger.
-  Resolve the Deadeye Navigator trigger, repairing it and Kwia.
-  Resolve the Guide of Souls trigger, causing you to gain 1 life and get {E}.
-  Kwia triggers, creating a Lotus token.
-  Activate the Lotus by tapping and sacrificing it, adding {U}{U}{U}.
-  Repeat.
-
-## Combo 1409-6097-8160
-Cards: Kwia Vigorbloom + Deadeye Navigator + Hinterland Sanctifier
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {1}{U}
-Produces: Infinite lifegain; Infinite colored mana; Infinite lifegain triggers; Infinite Lotus tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite blinking
-Start: Kwia Vigorbloom (battlefield); Deadeye Navigator (battlefield: is paired with Kwia); Hinterland Sanctifier (battlefield)
-Steps: Activate Kwia by paying {1}{U}, blinking it.
-  When Kwia enters, Deadeye Navigator's soulbond ability and Hinterland Sanctifier trigger.
-  Resolve the Deadeye Navigator trigger, repairing it and Kwia.
-  Resolve the Hinterland Sanctifier trigger, causing you to gain 1 life.
-  Kwia triggers, creating a Lotus token.
-  Activate the Lotus by tapping and sacrificing it, adding {U}{U}{U}.
-  Repeat.
-
-## Combo 1409-6719-8160
-Cards: Kwia Vigorbloom + Deadeye Navigator + Dazzling Angel
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {1}{U}
-Produces: Infinite lifegain; Infinite colored mana; Infinite lifegain triggers; Infinite Lotus tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite blinking
-Start: Kwia Vigorbloom (battlefield); Deadeye Navigator (battlefield: is paired with Kwia); Dazzling Angel (battlefield)
-Steps: Activate Kwia by paying {1}{U}, blinking it.
-  When Kwia enters, Deadeye Navigator's soulbond ability and Dazzling Angel trigger.
-  Resolve the Deadeye Navigator trigger, repairing it and Kwia.
-  Resolve the Dazzling Angel trigger, causing you to gain 1 life.
-  Kwia triggers, creating a Lotus token.
-  Activate the Lotus by tapping and sacrificing it, adding {U}{U}{U}.
-  Repeat.
-
-## Combo 1409-6720-8160
-Cards: Kwia Vigorbloom + Deadeye Navigator + Case of the Uneaten Feast
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {1}{U}
-Produces: Infinite lifegain; Infinite colored mana; Infinite lifegain triggers; Infinite Lotus tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite blinking
-Start: Kwia Vigorbloom (battlefield); Deadeye Navigator (battlefield: is paired with Kwia); Case of the Uneaten Feast (battlefield)
-Steps: Activate Kwia by paying {1}{U}, blinking it.
-  When Kwia enters, Deadeye Navigator's soulbond ability and Case of the Uneaten Feast trigger.
-  Resolve the Deadeye Navigator trigger, repairing it and Kwia.
-  Resolve the Case of the Uneaten Feast trigger, causing you to gain 1 life.
-  Kwia triggers, creating a Lotus token.
-  Activate the Lotus by tapping and sacrificing it, adding {U}{U}{U}.
-  Repeat.
-
-## Combo 1409-6723-7393
-Cards: Niko, Light of Hope + Deadeye Navigator + A Realm Reborn
-Color identity: GWU | Bracket: 2-3+ (Oddball) | Popularity: 1 | Commander: legal | Mana needed: {1}{U}
-Produces: Infinite tapped artifact tokens; Infinite artifact ETB; Infinite creature ETB; Infinite creature LTB; Infinite tapped Shard tokens
-Start: Niko, Light of Hope (battlefield); Deadeye Navigator (battlefield: is paired with Niko); A Realm Reborn (battlefield)
-Steps: Activate Niko by paying {1}{U}, blinking it.
-  When Niko enters, it and Deadeye Navigator's soulbond ability triggers.
-  Resolve the Niko trigger, creating two Shard tokens.
-  Resolve the Deadeye Navigator trigger, repairing it and Niko.
-  Activate the Shards by tapping them, adding {1}{U}.
-  Repeat.
-
-## Combo 1409-6752-8160
-Cards: Kwia Vigorbloom + Deadeye Navigator + Haliya, Guided by Light
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {1}{U}
-Produces: Infinite lifegain; Infinite colored mana; Infinite lifegain triggers; Infinite Lotus tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite blinking
-Start: Kwia Vigorbloom (battlefield); Deadeye Navigator (battlefield: is paired with Kwia); Haliya, Guided by Light (battlefield)
-Steps: Activate Kwia by paying {1}{U}, blinking it.
-  When Kwia enters, Deadeye Navigator's soulbond ability and Haliya trigger.
-  Resolve the Deadeye Navigator trigger, repairing it and Kwia.
-  Resolve the Haliya trigger, causing you to gain 1 life.
-  Kwia triggers, creating a Lotus token.
-  Activate the Lotus by tapping and sacrificing it, adding {U}{U}{U}.
-  Repeat.
-
-## Combo 1409-6823-8160
-Cards: Kwia Vigorbloom + Deadeye Navigator + Aunt May
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {1}{U}
-Produces: Infinite lifegain; Infinite colored mana; Infinite lifegain triggers; Infinite Lotus tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite blinking
-Start: Kwia Vigorbloom (battlefield); Deadeye Navigator (battlefield: is paired with Kwia); Aunt May (battlefield)
-Steps: Activate Kwia by paying {1}{U}, blinking it.
-  When Kwia enters, Deadeye Navigator's soulbond ability and Aunt May trigger.
-  Resolve the Deadeye Navigator trigger, repairing it and Kwia.
-  Resolve the Aunt May trigger, causing you to gain 1 life.
-  Kwia triggers, creating a Lotus token.
-  Activate the Lotus by tapping and sacrificing it, adding {U}{U}{U}.
-  Repeat.
-
-## Combo 1409-7173-8160
-Cards: Kwia Vigorbloom + Deadeye Navigator + Virulent Emissary
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 1 | Commander: legal | Mana needed: {1}{U}
-Produces: Infinite lifegain; Infinite colored mana; Infinite lifegain triggers; Infinite Lotus tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite blinking
-Start: Kwia Vigorbloom (battlefield); Deadeye Navigator (battlefield: is paired with Kwia); Virulent Emissary (battlefield)
-Steps: Activate Kwia by paying {1}{U}, blinking it.
-  When Kwia enters, Deadeye Navigator's soulbond ability and Virulent Emissary trigger.
-  Resolve the Deadeye Navigator trigger, repairing it and Kwia.
-  Resolve the Virulent Emissary trigger, causing you to gain 1 life.
-  Kwia triggers, creating a Lotus token.
-  Activate the Lotus by tapping and sacrificing it, adding {U}{U}{U}.
-  Repeat.
-
-## Combo 1409-7818-8160
-Cards: Kwia Vigorbloom + Deadeye Navigator + Liliana the Faultless
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 2 | Commander: legal | Mana needed: {1}{U}
-Produces: Infinite lifegain; Infinite colored mana; Infinite lifegain triggers; Infinite Lotus tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite blinking
-Start: Kwia Vigorbloom (battlefield); Deadeye Navigator (battlefield: is paired with Kwia); Liliana the Faultless (battlefield)
-Steps: Activate Kwia by paying {1}{U}, blinking it.
-  When Kwia enters, Deadeye Navigator's soulbond ability and Liliana the Faultless trigger.
-  Resolve the Deadeye Navigator trigger, repairing it and Kwia.
-  Resolve the Liliana the Faultless trigger, causing you to gain 1 life.
-  Kwia triggers, creating a Lotus token.
-  Activate the Lotus by tapping and sacrificing it, adding {U}{U}{U}.
-  Repeat.
-
-## Combo 1414-1482-5660-5943
-Cards: Ms. Bumbleflower + Evolution Witness + Jeweled Lotus + Lotus Petal
-Color identity: GWU | Bracket: none (not legal) | Popularity: 0 | Commander: not legal
-Produces: Infinite colored mana; Infinite card draw for any number of opponents; Infinite colored mana that can only be spent to cast your commander; Infinite +1/+1 counters on a creature; Infinite storm count; Infinite draw triggers for any number of opponents
-Start: Ms. Bumbleflower (battlefield); Evolution Witness (battlefield); Jeweled Lotus (hand, graveyard); Lotus Petal (hand, graveyard)
-Prerequisites: One of the self-sacrificing artifacts must be in your hand, with the other in your graveyard.
-Steps: Cast the self-sacrificing artifact in your hand by paying {0}.
-  Ms. Bumbleflower triggers, causing an opponent to draw a card, and then putting a +1/+1 counter on Evolution Witness.
-  Evolution Witness triggers, returning the self-sacrificing artifact from your graveyard to your hand.
-  Activate the self-sacrificing artifact cast in step 1 by sacrificing it, and paying other costs if necessary.
-  Repeat.
-
-## Combo 1414-1482-5660-8181-8449
-Cards: Denzilore Fatehold + Artificer's Assistant + Evolution Witness + Jeweled Lotus + Lotus Petal
-Color identity: GWU | Bracket: none (not legal) | Popularity: 0 | Commander: not legal
-Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite colored mana that can only be spent to cast your commander; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite scry 1; Infinite storm count
-Start: Denzilore Fatehold (battlefield); Artificer's Assistant (battlefield); Evolution Witness (battlefield); Jeweled Lotus (hand); Lotus Petal (graveyard)
-Steps: Cast Jeweled Lotus by paying {0}
-  Artificer's Assistant triggers, causing you to scry 1.
-  Denzilore triggers, putting a +1/+1 counter on each creature you control.
-  Evolution Witness triggers, returning Lotus Petal from your graveyard to your hand.
-  Resolve the Jeweled Lotus spell
-  Activate Jeweled Lotus by tapping and sacrificing it, adding three mana of any one color that can only be spent to cast your commander.
-  Cast Lotus Petal by paying {0}
-  Artificer's Assistant triggers, causing you to scry 1.
-  Denzilore triggers, putting a +1/+1 counter on each creature you control.
-  Evolution Witness triggers, returning Jeweled Lotus from your graveyard to your hand.
-  Resolve the Lotus Petal spell
-  Activate Lotus Petal by tapping and sacrificing it, adding one mana of any color.
-  Repeat
-
-## Combo 1414-1492-5660-5943
-Cards: Ms. Bumbleflower + Evolution Witness + Lotus Petal + Welding Jar
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 30 | Commander: legal
-Produces: Infinite colored mana; Infinite card draw for any number of opponents; Infinite +1/+1 counters on a creature; Infinite storm count; Infinite draw triggers for any number of opponents
-Start: Ms. Bumbleflower (battlefield); Evolution Witness (battlefield); Lotus Petal (hand, graveyard); Welding Jar (hand, graveyard)
-Prerequisites: There is at least one additional artifact on the battlefield.
-  One of the self-sacrificing artifacts must be in your hand, with the other in your graveyard.
-Steps: Cast the self-sacrificing artifact in your hand by paying {0}.
-  Ms. Bumbleflower triggers, causing an opponent to draw a card, and then putting a +1/+1 counter on Evolution Witness.
-  Evolution Witness triggers, returning the self-sacrificing artifact from your graveyard to your hand.
-  Activate the self-sacrificing artifact cast in step 1 by sacrificing it, and paying other costs if necessary.
-  Repeat.
-
-## Combo 1414-1492-5660-8181-8449
-Cards: Denzilore Fatehold + Artificer's Assistant + Evolution Witness + Lotus Petal + Welding Jar
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite scry 1; Infinite storm count
-Start: Denzilore Fatehold (battlefield); Artificer's Assistant (battlefield); Evolution Witness (battlefield); Lotus Petal (hand); Welding Jar (graveyard)
-Prerequisites: There is at least one additional artifact on the battlefield.
-Steps: Cast Lotus Petal by paying {0}
-  Artificer's Assistant triggers, causing you to scry 1.
-  Denzilore triggers, putting a +1/+1 counter on each creature you control.
-  Evolution Witness triggers, returning Welding Jar from your graveyard to your hand.
-  Resolve the Lotus Petal spell
-  Activate Lotus Petal by tapping and sacrificing it, adding one mana of any color.
-  Cast Welding Jar by paying {0}
-  Artificer's Assistant triggers, causing you to scry 1.
-  Denzilore triggers, putting a +1/+1 counter on each creature you control.
-  Evolution Witness triggers, returning Lotus Petal from your graveyard to your hand.
-  Resolve the Welding Jar spell
-  Activate Welding Jar by sacrificing it, regenerating target artifact.
-  Repeat
-
-## Combo 1414-1912-2055
-Cards: Biomancer's Familiar + Auriok Salvagers + Lotus Petal
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 140 | Commander: legal
-Produces: Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite storm count
-Start: Biomancer's Familiar (battlefield); Auriok Salvagers (battlefield); Lotus Petal (battlefield)
-Steps: Tap Lotus Petal, sacrificing it to add {W}.
-  Pay {W} to Auriok Salvager, returning Lotus Petal from your graveyard to your hand.
-  Cast Lotus Petal.
-  Repeat.
-
-## Combo 1414-2051-4668-4970-5751
-Cards: Six + Chromatic Sphere + Life from the Loam + Lotus Petal + Heliod, the Radiant Dawn // Heliod, the Warped Eclipse
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}
-Produces: Infinite self-mill; Near-infinite magecraft triggers; Near-infinite self-discard triggers; Near-infinite storm count
-Start: Six (battlefield); Chromatic Sphere (graveyard); Life from the Loam (hand); Lotus Petal (graveyard); Heliod, the Radiant Dawn // Heliod, the Warped Eclipse (battlefield)
-Prerequisites: You have at least two land cards in your hand.
-  Opponents have drawn at least one card this turn.
-Steps: Cast Lotus Petal from your graveyard for its retrace cost by paying {0} and discarding a land card.
-  Cast Chromatic Sphere from your graveyard for its retrace cost by paying {0} and discarding a land card.
-  Activate Lotus Petal by tapping and sacrificing it, adding {G}.
-  Cast Life from the Loam by paying {G}, returning at least two land cards from your graveyard to your hand.
-  Activate Chromatic Sphere by paying {1}, tapping and sacrificing it, adding {1} and causing you to mill three cards and return Life from the Loam from your graveyard to your hand.
-  Repeat.
-
-## Combo 1414-2478-5660-5943
-Cards: Ms. Bumbleflower + Evolution Witness + Mishra's Bauble + Lotus Petal
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 400 | Commander: legal
-Produces: Infinite colored mana; Infinite card draw at the beginning of the next upkeep; Infinite card draw for any number of opponents; Infinite +1/+1 counters on a creature; Infinite storm count; Infinite draw triggers for any number of opponents; Infinite draw triggers at the beginning of the next upkeep
-Start: Ms. Bumbleflower (battlefield); Evolution Witness (battlefield); Mishra's Bauble (hand, graveyard); Lotus Petal (hand, graveyard)
-Prerequisites: One of the self-sacrificing artifacts must be in your hand, with the other in your graveyard.
-Steps: Cast the self-sacrificing artifact in your hand by paying {0}.
-  Ms. Bumbleflower triggers, causing an opponent to draw a card, and then putting a +1/+1 counter on Evolution Witness.
-  Evolution Witness triggers, returning the self-sacrificing artifact from your graveyard to your hand.
-  Activate the self-sacrificing artifact cast in step 1 by sacrificing it, and paying other costs if necessary.
-  Repeat.
-
-## Combo 1414-2478-5660-8181-8449
-Cards: Denzilore Fatehold + Artificer's Assistant + Evolution Witness + Mishra's Bauble + Lotus Petal
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite +1/+1 counters on creatures you control; Infinite card draw at the beginning of the next upkeep; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite draw triggers at the beginning of the next upkeep; Infinite scry 1; Infinite storm count
-Start: Denzilore Fatehold (battlefield); Artificer's Assistant (battlefield); Evolution Witness (battlefield); Mishra's Bauble (hand); Lotus Petal (graveyard)
-Steps: Cast Mishra's Bauble by paying {0}
-  Artificer's Assistant triggers, causing you to scry 1.
-  Denzilore triggers, putting a +1/+1 counter on each creature you control.
-  Evolution Witness triggers, returning Lotus Petal from your graveyard to your hand.
-  Resolve the Mishra's Bauble spell
-  Activate Mishra's Bauble by tapping and sacrificing it, looking at the top card of target player's library and creating a delayed triggered ability.
-  Cast Lotus Petal by paying {0}
-  Artificer's Assistant triggers, causing you to scry 1.
-  Denzilore triggers, putting a +1/+1 counter on each creature you control.
-  Evolution Witness triggers, returning Mishra's Bauble from your graveyard to your hand.
-  Resolve the Lotus Petal spell
-  Activate Lotus Petal by tapping and sacrificing it, adding one mana of any color.
-  Repeat
-
-## Combo 1414-3200-5660-5943
-Cards: Ms. Bumbleflower + Evolution Witness + Urza's Bauble + Lotus Petal
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 260 | Commander: legal
-Produces: Infinite colored mana; Infinite card draw at the beginning of the next upkeep; Infinite card draw for any number of opponents; Infinite +1/+1 counters on a creature; Infinite storm count; Infinite draw triggers for any number of opponents; Infinite draw triggers at the beginning of the next upkeep
-Start: Ms. Bumbleflower (battlefield); Evolution Witness (battlefield); Urza's Bauble (hand, graveyard); Lotus Petal (hand, graveyard)
-Prerequisites: One of the self-sacrificing artifacts must be in your hand, with the other in your graveyard.
-Steps: Cast the self-sacrificing artifact in your hand by paying {0}.
-  Ms. Bumbleflower triggers, causing an opponent to draw a card, and then putting a +1/+1 counter on Evolution Witness.
-  Evolution Witness triggers, returning the self-sacrificing artifact from your graveyard to your hand.
-  Activate the self-sacrificing artifact cast in step 1 by sacrificing it, and paying other costs if necessary.
-  Repeat.
-
-## Combo 1414-3200-5660-8181-8449
-Cards: Denzilore Fatehold + Artificer's Assistant + Evolution Witness + Urza's Bauble + Lotus Petal
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite +1/+1 counters on creatures you control; Infinite card draw at the beginning of the next upkeep; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite draw triggers at the beginning of the next upkeep; Infinite scry 1; Infinite storm count
-Start: Denzilore Fatehold (battlefield); Artificer's Assistant (battlefield); Evolution Witness (battlefield); Urza's Bauble (hand); Lotus Petal (graveyard)
-Steps: Cast Urza's Bauble by paying {0}
-  Artificer's Assistant triggers, causing you to scry 1.
-  Denzilore triggers, putting a +1/+1 counter on each creature you control.
-  Evolution Witness triggers, returning Lotus Petal from your graveyard to your hand.
-  Resolve the Urza's Bauble spell
-  Activate Urza's Bauble by tapping and sacrificing it, looking at a random card in target player's hand and creating a delayed triggered ability.
-  Cast Lotus Petal by paying {0}
-  Artificer's Assistant triggers, causing you to scry 1.
-  Denzilore triggers, putting a +1/+1 counter on each creature you control.
-  Evolution Witness triggers, returning Urza's Bauble from your graveyard to your hand.
-  Resolve the Lotus Petal spell
-  Activate Lotus Petal by tapping and sacrificing it, adding one mana of any color.
-  Repeat
-
-## Combo 1414-3518-5660-8181-8449
-Cards: Denzilore Fatehold + Artificer's Assistant + Evolution Witness + Lotus Petal + Lion's Eye Diamond
-Color identity: GWU | Bracket: 3+ (Powerful) | Popularity: 0 | Commander: legal
-Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite scry 1; Infinite storm count
-Start: Denzilore Fatehold (battlefield); Artificer's Assistant (battlefield); Evolution Witness (battlefield); Lotus Petal (hand); Lion's Eye Diamond (graveyard)
-Steps: Cast Lotus Petal by paying {0}
-  Artificer's Assistant triggers, causing you to scry 1.
-  Denzilore triggers, putting a +1/+1 counter on each creature you control.
-  Evolution Witness triggers, returning Lion's Eye Diamond from your graveyard to your hand.
-  Resolve the Lotus Petal spell
-  Activate Lotus Petal by tapping and sacrificing it, adding one mana of any color.
-  Cast Lion's Eye Diamond by paying {0}
-  Artificer's Assistant triggers, causing you to scry 1.
-  Denzilore triggers, putting a +1/+1 counter on each creature you control.
-  Evolution Witness triggers, returning Lotus Petal from your graveyard to your hand.
-  Resolve the Lion's Eye Diamond spell
-  Activate Lion's Eye Diamond by sacrificing it and discarding your hand, adding three mana of any one color.
-  Repeat
-
-## Combo 1414-4211-5660-5943
-Cards: Ms. Bumbleflower + Evolution Witness + Lotus Petal + Tormod's Crypt
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 190 | Commander: legal
-Produces: Infinite colored mana; Infinite card draw for any number of opponents; Infinite +1/+1 counters on a creature; Infinite storm count; Infinite draw triggers for any number of opponents
-Start: Ms. Bumbleflower (battlefield); Evolution Witness (battlefield); Lotus Petal (hand, graveyard); Tormod's Crypt (hand, graveyard)
-Prerequisites: One of the self-sacrificing artifacts must be in your hand, with the other in your graveyard.
-Steps: Cast the self-sacrificing artifact in your hand by paying {0}.
-  Ms. Bumbleflower triggers, causing an opponent to draw a card, and then putting a +1/+1 counter on Evolution Witness.
-  Evolution Witness triggers, returning the self-sacrificing artifact from your graveyard to your hand.
-  Activate the self-sacrificing artifact cast in step 1 by sacrificing it, and paying other costs if necessary.
-  Repeat.
-
-## Combo 1414-4211-5660-8181-8449
-Cards: Denzilore Fatehold + Artificer's Assistant + Evolution Witness + Lotus Petal + Tormod's Crypt
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite scry 1; Infinite storm count
-Start: Denzilore Fatehold (battlefield); Artificer's Assistant (battlefield); Evolution Witness (battlefield); Lotus Petal (hand); Tormod's Crypt (graveyard)
-Steps: Cast Lotus Petal by paying {0}
-  Artificer's Assistant triggers, causing you to scry 1.
-  Denzilore triggers, putting a +1/+1 counter on each creature you control.
-  Evolution Witness triggers, returning Tormod's Crypt from your graveyard to your hand.
-  Resolve the Lotus Petal spell
-  Activate Lotus Petal by tapping and sacrificing it, adding one mana of any color.
-  Cast Tormod's Crypt by paying {0}
-  Artificer's Assistant triggers, causing you to scry 1.
-  Denzilore triggers, putting a +1/+1 counter on each creature you control.
-  Evolution Witness triggers, returning Lotus Petal from your graveyard to your hand.
-  Resolve the Tormod's Crypt spell
-  Activate Tormod's Crypt by tapping and sacrificing it, exiling target player's graveyard.
-  Repeat
-
-## Combo 1414-4708-5660-5943
-Cards: Ms. Bumbleflower + Evolution Witness + Lotus Petal + Dark Sphere
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 27 | Commander: legal
-Produces: Infinite colored mana; Infinite card draw for any number of opponents; Infinite +1/+1 counters on a creature; Infinite storm count; Infinite draw triggers for any number of opponents
-Start: Ms. Bumbleflower (battlefield); Evolution Witness (battlefield); Lotus Petal (hand, graveyard); Dark Sphere (hand, graveyard)
-Prerequisites: One of the self-sacrificing artifacts must be in your hand, with the other in your graveyard.
-Steps: Cast the self-sacrificing artifact in your hand by paying {0}.
-  Ms. Bumbleflower triggers, causing an opponent to draw a card, and then putting a +1/+1 counter on Evolution Witness.
-  Evolution Witness triggers, returning the self-sacrificing artifact from your graveyard to your hand.
-  Activate the self-sacrificing artifact cast in step 1 by sacrificing it, and paying other costs if necessary.
-  Repeat.
-
-## Combo 1414-4708-5660-8181-8449
-Cards: Denzilore Fatehold + Artificer's Assistant + Evolution Witness + Lotus Petal + Dark Sphere
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite scry 1; Infinite storm count
-Start: Denzilore Fatehold (battlefield); Artificer's Assistant (battlefield); Evolution Witness (battlefield); Lotus Petal (hand); Dark Sphere (graveyard)
-Steps: Cast Lotus Petal by paying {0}
-  Artificer's Assistant triggers, causing you to scry 1.
-  Denzilore triggers, putting a +1/+1 counter on each creature you control.
-  Evolution Witness triggers, returning Dark Sphere from your graveyard to your hand.
-  Resolve the Lotus Petal spell
-  Activate Lotus Petal by tapping and sacrificing it, adding one mana of any color.
-  Cast Dark Sphere by paying {0}
-  Artificer's Assistant triggers, causing you to scry 1.
-  Denzilore triggers, putting a +1/+1 counter on each creature you control.
-  Evolution Witness triggers, returning Lotus Petal from your graveyard to your hand.
-  Resolve the Dark Sphere spell
-  Activate Dark Sphere by tapping and sacrificing it, preventing half the damage done to you by a single source, rounded down.
-  Repeat
-
-## Combo 1414-4808-5660-8181-8449
-Cards: Denzilore Fatehold + Artificer's Assistant + Evolution Witness + Lotus Petal + Black Lotus
-Color identity: GWU | Bracket: none (not legal) | Popularity: 0 | Commander: not legal
-Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite scry 1; Infinite storm count
-Start: Denzilore Fatehold (battlefield); Artificer's Assistant (battlefield); Evolution Witness (battlefield); Lotus Petal (hand); Black Lotus (graveyard)
-Steps: Cast Lotus Petal by paying {0}
-  Artificer's Assistant triggers, causing you to scry 1.
-  Denzilore triggers, putting a +1/+1 counter on each creature you control.
-  Evolution Witness triggers, returning Black Lotus from your graveyard to your hand.
-  Resolve the Lotus Petal spell
-  Activate Lotus Petal by tapping and sacrificing it, adding one mana of any color.
-  Cast Black Lotus by paying {0}
-  Artificer's Assistant triggers, causing you to scry 1.
-  Denzilore triggers, putting a +1/+1 counter on each creature you control.
-  Evolution Witness triggers, returning Lotus Petal from your graveyard to your hand.
-  Resolve the Black Lotus spell
-  Activate Black Lotus by tapping and sacrificing it, adding three mana of any one color.
-  Repeat
-
-## Combo 1418-1887-3484-5391
-Cards: Decoction Module + Vorinclex, Monstrous Raider + Automated Assembly Line + Virtue of Knowledge // Vantress Visions
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal
-Produces: Infinite tapped creature tokens; Infinite energy counters; Infinite creature ETB
-Start: Decoction Module (battlefield); Vorinclex, Monstrous Raider (battlefield); Automated Assembly Line (battlefield); Virtue of Knowledge // Vantress Visions (battlefield)
-Prerequisites: You have at least three energy counters.
-Steps: Activate Automated Assembly Line by paying {E}{E}{E}, creating a tapped 3/3 Robot artifact creature token.
-  When the Robot enters the battlefield, Decoction Module triggers twice, causing you to get {E}{E}{E}{E}.
-  Repeat.
-
-## Combo 1418-2608-4605
-Cards: Derevi, Empyrial Tactician + Preston, the Vanisher + Virtue of Knowledge // Vantress Visions
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 41 | Commander: legal
-Produces: Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite creature LTB; Infinite creature ETB; Infinite death triggers
-Start: Derevi, Empyrial Tactician (command zone: must be your commander); Preston, the Vanisher (battlefield); Virtue of Knowledge // Vantress Visions (battlefield)
-Prerequisites: You control up to six permanents that can tap to produce at least {1}{G}{W}{U}.
-Steps: Activate up to six permanents by tapping them, adding at least {1}{G}{W}{U}.
-  Activate Derevi by paying {1}{G}{W}{U}, putting it onto the battlefield from the command zone.
-  When Derevi enters the battlefield, it and Preston trigger twice.
-  Resolve both Derevi triggers, untapping up to two permanents.
-  Resolve the first Preston trigger, creating a token copy of Derevi that is a 0/1 Illusion creature token.
-  Put the nontoken Derevi into your graveyard due to the legend rule, and choose to return it to the command zone from your graveyard.
-  When the Derevi token enters the battlefield, it triggers twice, untapping up to two permanents.
-  Resolve the second Preston trigger, creating a token copy of Derevi that is a 0/1 Illusion creature token.
-  Put either Derevi token into your graveyard due to the legend rule.
-  When the Derevi token enters the battlefield, it triggers twice, untapping up to two permanents.
-  Activate up to six permanents by tapping them, adding at least {1}{G}{W}{U}.
-  Activate Derevi by paying {1}{G}{W}{U}, putting it onto the battlefield from the command zone.
-  Put the remaining Derevi token into your graveyard due to the legend rule.
-  Repeat from step 3.

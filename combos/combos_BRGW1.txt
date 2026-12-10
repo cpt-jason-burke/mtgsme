@@ -11195,6 +11195,20 @@ Steps: Cast Chromatic Sphere from your graveyard by paying {1} and discarding a 
   Activate Chromatic Sphere by paying {1}, tapping and sacrificing it, adding {1} and causing you to mill two cards and return a land card from your graveyard to your hand.
   Repeat.
 
+## Combo 394-5256-5630-7435
+Cards: Moss-Pit Skeleton + Desecrated Tomb + Altar of Dementia + Hardened Academic
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on creatures you control; Infinite self-mill; Infinite creature ETB; Infinite creature LTB
+Start: Moss-Pit Skeleton (graveyard); Desecrated Tomb (battlefield); Altar of Dementia (battlefield); Hardened Academic (battlefield)
+Prerequisites: You have a way to put a +1/+1 counter on a creature you control.
+Steps: Put a +1/+1 counter on a creature you control.
+  When a +1/+1 counter is placed on a creature you control, Moss-Pit Skeleton's last ability triggers, returning itself from your graveyard to the top of your library.
+  Desecrated Tomb and Hardened Academic both trigger.
+  Resolve the Desecrated Tomb trigger, creating a 1/1 black Bat creature token with flying.
+  Activate Altar of Dementia by sacrificing a creature, returning Moss-Pit Skeleton to your graveyard by milling cards equal to the sacrificed creature's power.
+  Resolve the Hardened Academic trigger, putting a +1/+1 counter on target creature you control.
+  Repeat from step 2.
+
 ## Combo 397-567-5670
 Cards: Stimulus Package + Warren Soultrader + Soul's Attendant
 Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
@@ -14281,6 +14295,31 @@ Steps: Cast Burning-Tree Emissary by paying its mana cost.
   Repeat.
 Notes: Once Vish Kal has infinite +1/+1 counters, you may activate its last ability any number of times to reduce the toughnesses of any number of creatures to 0.
 
+## Combo 574-687-1657-5004
+Cards: Tayam, Luminous Enigma + Cathodion + Murderous Redcap + Vish Kal, Blood Arbiter
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {3}
+Produces: Infinite creature tokens; Infinite damage; Infinite self-mill; Infinite +1/+1 counters on a creature; Destroy all creatures opponents control; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Tayam, Luminous Enigma (battlefield); Cathodion (battlefield); Murderous Redcap (battlefield); Vish Kal, Blood Arbiter (battlefield)
+Prerequisites: There are at least three counters among creatures you control.
+Steps: Activate [Free Sacrifice Outlet]] by sacrificing Cathodion.
+  Cathodion triggers, adding {C}{C}{C}.
+  Resolve Vish Kal's ability, putting a number of +1/+1 counters on them equal to the sacrificed creature's power.
+  Activate Vish Kal by sacrificing Murderous Redcap.
+  Murderous Redcap's persist ability triggers, returning it to the battlefield with a -1/-1 counter and a vigilance counter.
+  When Murderous Redcap enters, it triggers, dealing damage equal to its power to any target.
+  Resolve Vish Kal's ability, putting a number of +1/+1 counters on them equal to the sacrificed creature's power.
+  Activate Tayam by paying {3}, removing a -1/-1 counter from Murderous Redcap and two +1/+1 counters from other creatures you control, causing yourself to mill three cards and return Cathodion from your graveyard to the battlefield.
+  Repeat.
+  Activate Tayam by paying {3} and removing three counters from creatures you control.
+  Holding priority, activate Vish Kal by sacrificing Cathodion.
+  When Cathodion dies, it triggers, adding {C}{C}{C}
+  Resolve the Vish Kal ability, putting three +1/+1 counters on it
+  Resolve the Tayam ability from step 1, causing you to mill three cards and return Cathodion from your graveyard to the battlefield with a vigilance counter on it.
+  Repeat.
+Notes: This combo works with any creature with persist or undying. This variant is listed separately because Murderous Redcap produces an additional infinite damage result.
+  Once Vish Kal has infinite +1/+1 counters, you may activate its last ability any number of times to reduce the toughnesses of any number of creatures to 0.
+  Removing the vigilance counter from Cathodion when activating Tayam allows Vish Kal to get infinite +1/+1 counters. You could instead perform steps 2 through 4 and then activate Tayam's ability removing three counters from Vish Kal, but this don't give Vish Kal infinite counters unless there's an anthem effect under your control. It does however negate both prerequisites.
+
 ## Combo 574-967-2097-3809-7087
 Cards: Prosper, Tome-Bound + Goldspan Dragon + Flameskull + Jolene, the Plunder Queen + Vish Kal, Blood Arbiter
 Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{R}{R}
@@ -15834,6 +15873,29 @@ Steps: Activate Kiki-Jiki by tapping it, creating a token copy of Changeling Tit
   Resolve the Shilgengar ability.
   Repeat.
 
+## Combo 619-1850-6701-6874
+Cards: Fastbond + Dormant Volcano + Szarel, Genesis Shepherd + Rabaroo Troop
+Color identity: BRGW | Bracket: none (not legal) | Popularity: 0 | Commander: not legal
+Produces: Infinite lifegain triggers; Infinite landfall triggers
+Start: Fastbond (battlefield); Dormant Volcano (graveyard); Szarel, Genesis Shepherd (battlefield); Rabaroo Troop (battlefield)
+Steps: Play Dormant Volcano from your graveyard, causing it, Rabaroo Troop, and Fastbond to trigger.
+  Resolve the Rabaroo Troop trigger, gaining 1 life and granting Rabaroo Troop flying until end of turn.
+  Resolve the Dormant Volcano trigger, sacrificing Dormant Volcano.
+  Resolve the Fastbond trigger, dealing 1 damage to you.
+  Repeat.
+
+## Combo 619-1850-6874-8344
+Cards: Fastbond + Dormant Volcano + Rabaroo Troop + Nog, Ambitious Cadet
+Color identity: BRGW | Bracket: none (not legal) | Popularity: 0 | Commander: not legal
+Produces: Infinite lifegain triggers; Infinite landfall triggers
+Start: Fastbond (battlefield); Dormant Volcano (graveyard); Rabaroo Troop (battlefield); Nog, Ambitious Cadet (battlefield)
+Prerequisites: Nog's second activated ability has been activated.
+Steps: Play Dormant Volcano from your graveyard, causing it, Rabaroo Troop, and Fastbond to trigger.
+  Resolve the Rabaroo Troop trigger, gaining 1 life and granting Rabaroo Troop flying until end of turn.
+  Resolve the Dormant Volcano trigger, sacrificing Dormant Volcano.
+  Resolve the Fastbond trigger, dealing 1 damage to you.
+  Repeat.
+
 ## Combo 620-1429-2099
 Cards: Yotian Dissident + Lesser Masticore + Sarcatog
 Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
@@ -16549,6 +16611,19 @@ Steps: Activate Tinder Wall by sacrificing it.
   When Tinder Wall enters, Daxos triggers, causing you to gain 1 life.
   Repeat.
 
+## Combo 678-801-8250
+Cards: Enduring Renewal + Scarland Thrinax + Impulsive Pilferer
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
+Start: Enduring Renewal (battlefield); Scarland Thrinax (battlefield); Impulsive Pilferer (battlefield)
+Steps: Activate Scarland Thrinax by sacrificing Impulsive Pilferer
+  When Impulsive Pilferer dies, it and Enduring Renewal trigger.
+  Resolve the Impulsive Pilferer trigger, creating a Treasure token. Then, activate the Treasure by tapping and sacrificing it, adding {R}
+  Resolve the Enduring Renewal trigger, returning Impulsive Pilferer from your graveyard to your hand
+  Resolve Scarland Thrinax's ability, putting a +1/+1 counter on it.
+  Cast Impulsive Pilferer by paying its mana cost
+  Repeat
+
 ## Combo 678-997-4192-5659-5753
 Cards: Disa the Restless + Enduring Renewal + Circling Vultures + Ashes of the Fallen + Woe Strider
 Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
@@ -16573,6 +16648,19 @@ Steps: Cast Burning-Tree Emissary by paying its mana cost.
   When Burning-Tree Emissary dies, Enduring Renewal triggers, returning Burning-Tree Emissary from your graveyard to your hand.
   Resolve the Woe Strider ability, causing you to scry 1.
   Repeat.
+
+## Combo 678-1202-8250
+Cards: Enduring Renewal + Scarland Thrinax + Myr Moonvessel
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
+Start: Enduring Renewal (battlefield); Scarland Thrinax (battlefield); Myr Moonvessel (battlefield)
+Steps: Activate Scarland Thrinax by sacrificing Myr Moonvessel
+  When Myr Moonvessel dies, it and Enduring Renewal trigger.
+  Resolve the Myr Moonvessel trigger, adding {C}
+  Resolve the Enduring Renewal trigger, returning Myr Moonvessel from your graveyard to your hand
+  Resolve Scarland Thrinax's ability, putting a +1/+1 counter on it.
+  Cast Myr Moonvessel by paying its mana cost
+  Repeat
 
 ## Combo 678-2034-2301-5130
 Cards: Realm-Scorcher Hellkite + Enduring Renewal + Ashnod's Altar + Abzan Ascendancy
@@ -16699,6 +16787,19 @@ Steps: Cast Burning-Tree Emissary by paying its mana cost.
   When Burning-Tree Emissary dies, Enduring Renewal triggers, returning Burning-Tree Emissary from your graveyard to your hand.
   Resolve the Bartolomé del Presidio ability, putting a +1/+1 counter on Bartolomé del Presidio.
   Repeat.
+
+## Combo 678-3621-8250
+Cards: Enduring Renewal + Scarland Thrinax + Su-Chi Cave Guard
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
+Start: Enduring Renewal (battlefield); Scarland Thrinax (battlefield); Su-Chi Cave Guard (battlefield)
+Steps: Activate Scarland Thrinax by sacrificing Su-Chi Cave Guard
+  When Su-Chi Cave Guard dies, it and Enduring Renewal trigger.
+  Resolve the Su-Chi Cave Guard trigger, adding eight {C}
+  Resolve the Enduring Renewal trigger, returning Su-Chi Cave Guard from your graveyard to your hand
+  Resolve Scarland Thrinax's ability, putting a +1/+1 counter on it.
+  Cast Su-Chi Cave Guard by paying its mana cost
+  Repeat
 
 ## Combo 678-3899-4192-5659-5753
 Cards: Disa the Restless + Enduring Renewal + Circling Vultures + Ashes of the Fallen + Spawning Pit
@@ -16895,6 +16996,19 @@ Steps: Discard Circling Vultures from your hand using its static ability.
   Resolve the Hammerhead ability
   Repeat.
 
+## Combo 678-4242-8250
+Cards: Enduring Renewal + Scarland Thrinax + Su-Chi
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
+Start: Enduring Renewal (battlefield); Scarland Thrinax (battlefield); Su-Chi (battlefield)
+Steps: Activate Scarland Thrinax by sacrificing Su-Chi
+  When Su-Chi dies, it and Enduring Renewal trigger.
+  Resolve the Su-Chi trigger, adding {C}{C}{C}{C}
+  Resolve the Enduring Renewal trigger, returning Su-Chi from your graveyard to your hand
+  Resolve Scarland Thrinax's ability, putting a +1/+1 counter on it.
+  Cast Su-Chi by paying its mana cost
+  Repeat
+
 ## Combo 678-4247-4939
 Cards: Enduring Renewal + Bloodthrone Vampire + Burning-Tree Emissary
 Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {R}{G}
@@ -17004,6 +17118,32 @@ Steps: Cast Burning-Tree Emissary by paying its mana cost.
   When Burning-Tree Emissary dies, Enduring Renewal triggers, returning Burning-Tree Emissary from your graveyard to your hand.
   Resolve the Scarland Thrinax ability, putting a +1/+1 counter on Scarland Thrinax.
   Repeat.
+
+## Combo 678-5004-8250
+Cards: Enduring Renewal + Scarland Thrinax + Cathodion
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
+Start: Enduring Renewal (battlefield); Scarland Thrinax (battlefield); Cathodion (battlefield)
+Steps: Activate Scarland Thrinax by sacrificing Cathodion
+  When Cathodion dies, it and Enduring Renewal trigger.
+  Resolve the Cathodion trigger, adding {C}{C}{C}
+  Resolve the Enduring Renewal trigger, returning Cathodion from your graveyard to your hand
+  Resolve Scarland Thrinax's ability, putting a +1/+1 counter on it.
+  Cast Cathodion by paying its mana cost
+  Repeat
+
+## Combo 678-5173-8250
+Cards: Enduring Renewal + Scarland Thrinax + Shambling Ghast
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
+Start: Enduring Renewal (battlefield); Scarland Thrinax (battlefield); Shambling Ghast (battlefield)
+Steps: Activate Scarland Thrinax by sacrificing Shambling Ghast
+  When Shambling Ghast dies, it and Enduring Renewal trigger.
+  Resolve the Shambling Ghast trigger, creating a Treasure token. Then, activate the Treasure by tapping and sacrificing it, adding {B}
+  Resolve the Enduring Renewal trigger, returning Shambling Ghast from your graveyard to your hand
+  Resolve Scarland Thrinax's ability, putting a +1/+1 counter on it.
+  Cast Shambling Ghast by paying its mana cost
+  Repeat
 
 ## Combo 678-5865-8250
 Cards: Enduring Renewal + Scarland Thrinax + Flamecache Gecko
@@ -17582,6 +17722,134 @@ Steps: Activate Tayam by paying {3} and removing three counters from creatures y
   Resolve the Extruder, putting a +1/+1 counter on a creature
   Resolve the Tayam ability from step 1, causing you to mill three cards and return Cathodion from your graveyard to the battlefield with a vigilance counter on it.
   Repeat.
+
+## Combo 687-1657-2438-5004
+Cards: Tayam, Luminous Enigma + Cathodion + Murderous Redcap + Carrion Feeder
+Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Produces: Infinite damage; Infinite self-mill; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Tayam, Luminous Enigma (battlefield); Cathodion (hand, battlefield, command zone, exile, graveyard, library); Murderous Redcap (battlefield); Carrion Feeder (battlefield)
+Steps: Activate [Free Sacrifice Outlet]] by sacrificing Cathodion.
+  Cathodion triggers, adding {C}{C}{C}.
+  Resolve the Carrion Feeder ability, putting a +1/+1 counter on it.
+  Activate Carrion Feeder by sacrificing Murderous Redcap.
+  Murderous Redcap's persist ability triggers, returning it to the battlefield with a -1/-1 counter and a vigilance counter.
+  When Murderous Redcap enters, it triggers, dealing damage equal to its power to any target.
+  Resolve the Carrion Feeder ability, putting a +1/+1 counter on it.
+  Activate Tayam by paying {3}, removing a -1/-1 counter from Murderous Redcap and two +1/+1 counters from other creatures you control, causing yourself to mill three cards and return Cathodion from your graveyard to the battlefield.
+  Repeat.
+Notes: This combo works with any creature with persist or undying. This variant is listed separately because Murderous Redcap produces an additional infinite damage result.
+
+## Combo 687-1657-2511-5004
+Cards: Tayam, Luminous Enigma + Cathodion + Murderous Redcap + Bloodflow Connoisseur
+Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Produces: Infinite damage; Infinite self-mill; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Tayam, Luminous Enigma (battlefield); Cathodion (hand, battlefield, command zone, exile, graveyard, library); Murderous Redcap (battlefield); Bloodflow Connoisseur (battlefield)
+Steps: Activate [Free Sacrifice Outlet]] by sacrificing Cathodion.
+  Cathodion triggers, adding {C}{C}{C}.
+  Resolve the Bloodflow Connoisseur ability, putting a +1/+1 counter on it.
+  Activate Bloodflow Connoisseur by sacrificing Murderous Redcap.
+  Murderous Redcap's persist ability triggers, returning it to the battlefield with a -1/-1 counter and a vigilance counter.
+  When Murderous Redcap enters, it triggers, dealing damage equal to its power to any target.
+  Resolve the Bloodflow Connoisseur ability, putting a +1/+1 counter on it.
+  Activate Tayam by paying {3}, removing a -1/-1 counter from Murderous Redcap and two +1/+1 counters from other creatures you control, causing yourself to mill three cards and return Cathodion from your graveyard to the battlefield.
+  Repeat.
+Notes: This combo works with any creature with persist or undying. This variant is listed separately because Murderous Redcap produces an additional infinite damage result.
+
+## Combo 687-1657-2921-5004
+Cards: Tayam, Luminous Enigma + Cathodion + Murderous Redcap + Bartolomé del Presidio
+Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Produces: Infinite damage; Infinite self-mill; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Tayam, Luminous Enigma (battlefield); Cathodion (hand, battlefield, command zone, exile, graveyard, library); Murderous Redcap (battlefield); Bartolomé del Presidio (battlefield)
+Steps: Activate [Free Sacrifice Outlet]] by sacrificing Cathodion.
+  Cathodion triggers, adding {C}{C}{C}.
+  Resolve the Bartolomé del Presidio ability, putting a +1/+1 counter on them.
+  Activate Bartolomé del Presidio by sacrificing Murderous Redcap.
+  Murderous Redcap's persist ability triggers, returning it to the battlefield with a -1/-1 counter and a vigilance counter.
+  When Murderous Redcap enters, it triggers, dealing damage equal to its power to any target.
+  Resolve the Bartolomé del Presidio ability, putting a +1/+1 counter on them.
+  Activate Tayam by paying {3}, removing a -1/-1 counter from Murderous Redcap and two +1/+1 counters from other creatures you control, causing yourself to mill three cards and return Cathodion from your graveyard to the battlefield.
+  Repeat.
+Notes: This combo works with any creature with persist or undying. This variant is listed separately because Murderous Redcap produces an additional infinite damage result.
+
+## Combo 687-1657-5004-6495
+Cards: Tayam, Luminous Enigma + Cathodion + Murderous Redcap + Evereth, Viceroy of Plunder
+Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Produces: Infinite damage; Infinite self-mill; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Tayam, Luminous Enigma (battlefield); Cathodion (hand, battlefield, command zone, exile, graveyard, library); Murderous Redcap (battlefield); Evereth, Viceroy of Plunder (battlefield)
+Steps: Activate [Free Sacrifice Outlet]] by sacrificing Cathodion.
+  Cathodion triggers, adding {C}{C}{C}.
+  Resolve the Evereth ability, putting a +1/+1 counter on them.
+  Activate Evereth by sacrificing Murderous Redcap.
+  Murderous Redcap's persist ability triggers, returning it to the battlefield with a -1/-1 counter and a vigilance counter.
+  When Murderous Redcap enters, it triggers, dealing damage equal to its power to any target.
+  Resolve the Evereth ability, putting a +1/+1 counter on them.
+  Activate Tayam by paying {3}, removing a -1/-1 counter from Murderous Redcap and two +1/+1 counters from other creatures you control, causing yourself to mill three cards and return Cathodion from your graveyard to the battlefield.
+  Repeat.
+Notes: This combo works with any creature with persist or undying. This variant is listed separately because Murderous Redcap produces an additional infinite damage result.
+
+## Combo 687-1657-5004-6797
+Cards: Tayam, Luminous Enigma + Cathodion + Murderous Redcap + Phantom Train
+Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Produces: Infinite damage; Infinite self-mill; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Tayam, Luminous Enigma (battlefield); Cathodion (hand, battlefield, command zone, exile, graveyard, library); Murderous Redcap (battlefield); Phantom Train (battlefield)
+Steps: Activate [Free Sacrifice Outlet]] by sacrificing Cathodion.
+  Cathodion triggers, adding {C}{C}{C}.
+  Resolve the Phantom Train ability, putting a +1/+1 counter on it and causing it to become a Spirit artifact creature in addition to its other types until end of turn.
+  Activate Phantom Train by sacrificing Murderous Redcap.
+  Murderous Redcap's persist ability triggers, returning it to the battlefield with a -1/-1 counter and a vigilance counter.
+  When Murderous Redcap enters, it triggers, dealing damage equal to its power to any target.
+  Resolve the Phantom Train ability, putting a +1/+1 counter on it and causing it to become a Spirit artifact creature in addition to its other types until end of turn.
+  Activate Tayam by paying {3}, removing a -1/-1 counter from Murderous Redcap and two +1/+1 counters from other creatures you control, causing yourself to mill three cards and return Cathodion from your graveyard to the battlefield.
+  Repeat.
+Notes: This combo works with any creature with persist or undying. This variant is listed separately because Murderous Redcap produces an additional infinite damage result.
+
+## Combo 687-1657-5004-8095
+Cards: Tayam, Luminous Enigma + Cathodion + Murderous Redcap + Hammerhead, Maggia Boss
+Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Produces: Infinite damage; Infinite self-mill; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Tayam, Luminous Enigma (battlefield); Cathodion (hand, battlefield, command zone, exile, graveyard, library); Murderous Redcap (battlefield); Hammerhead, Maggia Boss (battlefield)
+Steps: Activate [Free Sacrifice Outlet]] by sacrificing Cathodion.
+  Cathodion triggers, adding {C}{C}{C}.
+  Resolve the Hammerhead ability, putting a +1/+1 counter on it.
+  Activate Hammerhead by sacrificing Murderous Redcap.
+  Murderous Redcap's persist ability triggers, returning it to the battlefield with a -1/-1 counter and a vigilance counter.
+  When Murderous Redcap enters, it triggers, dealing damage equal to its power to any target.
+  Resolve the Hammerhead ability, putting a +1/+1 counter on it.
+  Activate Tayam by paying {3}, removing a -1/-1 counter from Murderous Redcap and two +1/+1 counters from other creatures you control, causing yourself to mill three cards and return Cathodion from your graveyard to the battlefield.
+  Repeat.
+Notes: This combo works with any creature with persist or undying. This variant is listed separately because Murderous Redcap produces an additional infinite damage result.
+
+## Combo 687-1657-5004-8249
+Cards: Tayam, Luminous Enigma + Cathodion + Murderous Redcap + Defiant Salvager
+Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Produces: Infinite damage; Infinite self-mill; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Tayam, Luminous Enigma (battlefield); Cathodion (hand, battlefield, command zone, exile, graveyard, library); Murderous Redcap (battlefield); Defiant Salvager (battlefield)
+Steps: Activate [Free Sacrifice Outlet]] by sacrificing Cathodion.
+  Cathodion triggers, adding {C}{C}{C}.
+  Resolve Defiant Salvager's ability, putting a +1/+1 counter on it.
+  Activate Defiant Salvager by sacrificing Murderous Redcap.
+  Murderous Redcap's persist ability triggers, returning it to the battlefield with a -1/-1 counter and a vigilance counter.
+  When Murderous Redcap enters, it triggers, dealing damage equal to its power to any target.
+  Resolve Defiant Salvager's ability, putting a +1/+1 counter on it.
+  Activate Tayam by paying {3}, removing a -1/-1 counter from Murderous Redcap and two +1/+1 counters from other creatures you control, causing yourself to mill three cards and return Cathodion from your graveyard to the battlefield.
+  Repeat.
+Notes: This combo works with any creature with persist or undying. This variant is listed separately because Murderous Redcap produces an additional infinite damage result.
+
+## Combo 687-1657-5004-8250
+Cards: Tayam, Luminous Enigma + Cathodion + Murderous Redcap + Scarland Thrinax
+Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Produces: Infinite damage; Infinite self-mill; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Tayam, Luminous Enigma (battlefield); Cathodion (hand, battlefield, command zone, exile, graveyard, library); Murderous Redcap (battlefield); Scarland Thrinax (battlefield)
+Steps: Activate [Free Sacrifice Outlet]] by sacrificing Cathodion.
+  Cathodion triggers, adding {C}{C}{C}.
+  Resolve Scarland Thrinax's ability, putting a +1/+1 counter on it.
+  Activate Scarland Thrinax by sacrificing Murderous Redcap.
+  Murderous Redcap's persist ability triggers, returning it to the battlefield with a -1/-1 counter and a vigilance counter.
+  When Murderous Redcap enters, it triggers, dealing damage equal to its power to any target.
+  Resolve Scarland Thrinax's ability, putting a +1/+1 counter on it.
+  Activate Tayam by paying {3}, removing a -1/-1 counter from Murderous Redcap and two +1/+1 counters from other creatures you control, causing yourself to mill three cards and return Cathodion from your graveyard to the battlefield.
+  Repeat.
+Notes: This combo works with any creature with persist or undying. This variant is listed separately because Murderous Redcap produces an additional infinite damage result.
 
 ## Combo 687-2034-3530-4613-8130
 Cards: Wall of Roots + Agatha's Soul Cauldron + Tayam, Luminous Enigma + Ashnod's Altar + Grim Initiate
@@ -18685,6 +18953,17 @@ Steps: Cast Chromatic Sphere from your graveyard by paying {0} and discarding Da
   Activate Chromatic Sphere by paying {1}, tapping and sacrificing it, adding {1} and causing you to mill two cards and return Dakmor Salvage from your graveyard to your hand.
   Repeat.
 
+## Combo 783-1850-6701-6874
+Cards: Fastbond + Jungle Basin + Szarel, Genesis Shepherd + Rabaroo Troop
+Color identity: BRGW | Bracket: none (not legal) | Popularity: 0 | Commander: not legal
+Produces: Infinite lifegain triggers; Infinite landfall triggers
+Start: Fastbond (battlefield); Jungle Basin (graveyard); Szarel, Genesis Shepherd (battlefield); Rabaroo Troop (battlefield)
+Steps: Play Jungle Basin from your graveyard, causing it, Rabaroo Troop, and Fastbond to trigger.
+  Resolve the Rabaroo Troop trigger, gaining 1 life and granting Rabaroo Troop flying until end of turn.
+  Resolve the Jungle Basin trigger, sacrificing Jungle Basin.
+  Resolve the Fastbond trigger, dealing 1 damage to you.
+  Repeat.
+
 ## Combo 789-2399-5147--129
 Cards: Colfenor, the Last Yew + Gutter Grime + Goblin Bombardment
 Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
@@ -18769,7 +19048,7 @@ Steps: Activate Shilgengar by sacrificing another nonland creature.
 
 ## Combo 809-1657-4419
 Cards: Murderous Redcap + Fanatical Devotion + Renata, Called to the Hunt
-Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 5 | Commander: legal
+Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 6 | Commander: legal
 Produces: Infinite damage; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Murderous Redcap (battlefield); Fanatical Devotion (battlefield); Renata, Called to the Hunt (battlefield)
 Steps: Sacrifice Murderous Redcap to Fanatical Devotion to regenerate a creature.
@@ -20944,7 +21223,7 @@ Steps: Activate Scaled Herbalist by tapping it, putting Orzhov Basilica from you
 
 ## Combo 878-1694-3059
 Cards: Ziatora, the Incinerator + Malignus + Gisela, Blade of Goldnight
-Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 2 | Commander: legal
+Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 3 | Commander: legal
 Produces: Near-infinite damage to one opponent; Target opponent loses the game
 Start: Ziatora, the Incinerator (battlefield); Malignus (battlefield); Gisela, Blade of Goldnight (battlefield)
 Steps: At the beginning of your end step, Ziatora triggers, causing you to sacrifice Malignus, then deal damage equal to twice Malignus' power to an opponent, and create three Treasure tokens.
@@ -21932,7 +22211,7 @@ Steps: Activate Satsuki by tapping it, putting a lore counter on There and Back 
 
 ## Combo 974-2816-3984-4417
 Cards: Satsuki, the Living Lore + There and Back Again + Hex Parasite + Umbral Mantle
-Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 6 | Commander: legal | Mana needed: {1}{B/P}, plus an additional {4}{B/P} available if you do not control a Smaug token
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 5 | Commander: legal | Mana needed: {1}{B/P}, plus an additional {4}{B/P} available if you do not control a Smaug token
 Produces: Infinite colored mana; Infinite Treasure tokens; Infinite mana nontoken creatures you control can produce; Infinite mana creatures you control can produce; Infinite artifact tokens; Infinitely large creature until end of turn; Infinite untap of nontoken creatures you control; Infinite power and toughness for certain creatures; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinitely powerful creature until end of turn; Infinite untap of creatures you control
 Start: Satsuki, the Living Lore (battlefield); There and Back Again (battlefield); Hex Parasite (battlefield); Umbral Mantle (battlefield)
 Prerequisites: There and Back Again has exactly two lore counters on it.
@@ -22808,6 +23087,18 @@ Steps: Cast Phyrexian Walker by paying {0}.
   Flickering Hound triggers, blinking Lurrus.
   Resolve the Phyrexian Walker spell. Then, activate Scarland Thrinax by sacrificing Phyrexian Walker, putting a +1/+1 counter on Scarland Thrinax
   Repeat.
+
+## Combo 1003-6643-8170-8250
+Cards: Edgar, Master Machinist + Flickering Hound + Phyrexian Walker + Scarland Thrinax
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite colorless mana; Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
+Start: Edgar, Master Machinist (battlefield); Flickering Hound (battlefield); Phyrexian Walker (battlefield); Scarland Thrinax (battlefield)
+Prerequisites: You haven't cast a spell using Edgar this turn if Phyrexian Walker is in your graveyard.
+Steps: Cast Phyrexian Walker either from your hand or graveyard by paying {0}.
+  Flickering Hound triggers, blinking Edgar.
+  Resolve the Phyrexian Walker spell.
+  Activate Scarland Thrinax by sacrificing Phyrexian Walker, putting a +1/+1 counter on Scarland Thrinax
+  Repeat
 
 ## Combo 1010-5226-6972
 Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Arcbound Prototype + Lithatog
@@ -27352,7 +27643,7 @@ Steps: Create a nonlegendary copy of Kodama of the East Tree using Cadric (this 
 
 ## Combo 1479-3257-3678
 Cards: Kodama of the East Tree + Rakdos Carnarium + Retreat to Emeria
-Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 52 | Commander: legal
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 54 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Rakdos Carnarium (hand); Retreat to Emeria (battlefield)
 Prerequisites: You are able to play a land this turn.
@@ -27457,7 +27748,7 @@ Steps: Play Orzhov Basilica.
 
 ## Combo 1479-3861-8293
 Cards: Kodama of the East Tree + Orzhov Basilica + Cleveland Booker, Empath
-Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 2 | Commander: legal
+Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 3 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Orzhov Basilica (hand); Cleveland Booker, Empath (battlefield)
 Steps: Play Orzhov Basilica.
@@ -28012,198 +28303,5 @@ Steps: Activate any number of lands by tapping them, adding an amount of mana.
   When Famished Worldsire enters with three +1/+1 counters on it for each land you sacrificed, it triggers. Returned Pastcaller also enters at the same time, triggering its ability.
   Resolve the Famished Worldsire trigger, looking at a number of cards from the top of your library and putting any number of land cards from among them onto the battlefield tapped.
   Resolve the Returned Pastcaller trigger, returning Faith's Reward from your graveyard to your hand.
-  Repeat.
-Notes: The starting cost can be reduced by the lands you control and can tap to start, as well as those in your graveyard.
-
-## Combo 1532-1809-6797-8110
-Cards: Famished Worldsire + Faith's Reward + Returned Pastcaller + Phantom Train
-Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {6}{W}{W} at most
-Produces: Infinite mana lands you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count; Put all lands from your library and graveyard onto the battlefield
-Start: Famished Worldsire (battlefield); Faith's Reward (hand); Returned Pastcaller (battlefield); Phantom Train (battlefield)
-Prerequisites: Lands you control that enter untapped plus land cards in your graveyard that were put there from the battlefield this turn and that enter untapped can collectively tap to produce at least {6}{W}{W}.
-Steps: Activate any number of lands by tapping them, adding an amount of mana.
-  Activate Phantom Train twice by sacrificing Famished Worldsire and Returned Pastcaller, twice putting a +1/+1 counter on Phantom Train and causing it to become a creature until end of turn
-  Cast Faith's Reward by paying {3}{W}, returning all permanents that were put into your graveyard from the battlefield this turn to the battlefield.
-  As Famished Worldsire enters, choose to sacrifice all lands you control
-  When Famished Worldsire enters with three +1/+1 counters on it for each land you sacrificed, it triggers. Returned Pastcaller also enters at the same time, triggering its ability.
-  Resolve the Famished Worldsire trigger, looking at a number of cards from the top of your library and putting any number of land cards from among them onto the battlefield tapped.
-  Resolve the Returned Pastcaller trigger, returning Faith's Reward from your graveyard to your hand.
-  Repeat.
-Notes: The starting cost can be reduced by the lands you control and can tap to start, as well as those in your graveyard.
-
-## Combo 1532-1809-6798-8110
-Cards: Famished Worldsire + Faith's Reward + Returned Pastcaller + Umbral Collar Zealot
-Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {6}{W}{W} at most
-Produces: Infinite mana lands you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count; Put all lands from your library and graveyard onto the battlefield
-Start: Famished Worldsire (battlefield); Faith's Reward (hand); Returned Pastcaller (battlefield); Umbral Collar Zealot (battlefield)
-Prerequisites: Lands you control that enter untapped plus land cards in your graveyard that were put there from the battlefield this turn and that enter untapped can collectively tap to produce at least {6}{W}{W}.
-Steps: Activate any number of lands by tapping them, adding an amount of mana.
-  Activate Umbral Collar Zealot twice by sacrificing Famished Worldsire and Returned Pastcaller, twice causing you to surveil 1
-  Cast Faith's Reward by paying {3}{W}, returning all permanents that were put into your graveyard from the battlefield this turn to the battlefield.
-  As Famished Worldsire enters, choose to sacrifice all lands you control
-  When Famished Worldsire enters with three +1/+1 counters on it for each land you sacrificed, it triggers. Returned Pastcaller also enters at the same time, triggering its ability.
-  Resolve the Famished Worldsire trigger, looking at a number of cards from the top of your library and putting any number of land cards from among them onto the battlefield tapped.
-  Resolve the Returned Pastcaller trigger, returning Faith's Reward from your graveyard to your hand.
-  Repeat.
-Notes: The starting cost can be reduced by the lands you control and can tap to start, as well as those in your graveyard.
-
-## Combo 1532-1809-8095-8110
-Cards: Famished Worldsire + Faith's Reward + Returned Pastcaller + Hammerhead, Maggia Boss
-Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {6}{W}{W} at most
-Produces: Infinite mana lands you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count; Put all lands from your library and graveyard onto the battlefield
-Start: Famished Worldsire (battlefield); Faith's Reward (hand); Returned Pastcaller (battlefield); Hammerhead, Maggia Boss (battlefield)
-Prerequisites: Lands you control that enter untapped plus land cards in your graveyard that were put there from the battlefield this turn and that enter untapped can collectively tap to produce at least {6}{W}{W}.
-Steps: Activate any number of lands by tapping them, adding an amount of mana.
-  Activate Hammerhead twice by sacrificing Famished Worldsire and Returned Pastcaller, twice putting a +1/+1 counter on Hammerhead
-  Cast Faith's Reward by paying {3}{W}, returning all permanents that were put into your graveyard from the battlefield this turn to the battlefield.
-  As Famished Worldsire enters, choose to sacrifice all lands you control
-  When Famished Worldsire enters with three +1/+1 counters on it for each land you sacrificed, it triggers. Returned Pastcaller also enters at the same time, triggering its ability.
-  Resolve the Famished Worldsire trigger, looking at a number of cards from the top of your library and putting any number of land cards from among them onto the battlefield tapped.
-  Resolve the Returned Pastcaller trigger, returning Faith's Reward from your graveyard to your hand.
-  Repeat.
-Notes: The starting cost can be reduced by the lands you control and can tap to start, as well as those in your graveyard.
-
-## Combo 1532-1809-8110-8227
-Cards: Famished Worldsire + Faith's Reward + Returned Pastcaller + Loot, the Anomaly
-Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {6}{W}{W} at most
-Produces: Infinite mana lands you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count; Put all lands from your library and graveyard onto the battlefield
-Start: Famished Worldsire (battlefield); Faith's Reward (hand); Returned Pastcaller (battlefield); Loot, the Anomaly (battlefield)
-Prerequisites: Lands you control that enter untapped plus land cards in your graveyard that were put there from the battlefield this turn and that enter untapped can collectively tap to produce at least {6}{W}{W}.
-  You have at least seven cards in your graveyard.
-Steps: Activate any number of lands by tapping them, adding an amount of mana.
-  Activate Loot twice by sacrificing Famished Worldsire and Returned Pastcaller, twice giving Loot -2/-0 until end of turn
-  Cast Faith's Reward by paying {3}{W}, returning all permanents that were put into your graveyard from the battlefield this turn to the battlefield.
-  As Famished Worldsire enters, choose to sacrifice all lands you control
-  When Famished Worldsire enters with three +1/+1 counters on it for each land you sacrificed, it triggers. Returned Pastcaller also enters at the same time, triggering its ability.
-  Resolve the Famished Worldsire trigger, looking at a number of cards from the top of your library and putting any number of land cards from among them onto the battlefield tapped.
-  Resolve the Returned Pastcaller trigger, returning Faith's Reward from your graveyard to your hand.
-  Repeat.
-Notes: The starting cost can be reduced by the lands you control and can tap to start, as well as those in your graveyard.
-
-## Combo 1532-1809-8110-8249
-Cards: Famished Worldsire + Faith's Reward + Returned Pastcaller + Defiant Salvager
-Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {6}{W}{W} at most
-Produces: Infinite mana lands you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count; Put all lands from your library and graveyard onto the battlefield
-Start: Famished Worldsire (battlefield); Faith's Reward (hand); Returned Pastcaller (battlefield); Defiant Salvager (battlefield)
-Prerequisites: Lands you control that enter untapped plus land cards in your graveyard that were put there from the battlefield this turn and that enter untapped can collectively tap to produce at least {6}{W}{W}.
-Steps: Activate any number of lands by tapping them, adding an amount of mana.
-  Activate Defiant Salvager twice by sacrificing Famished Worldsire and Returned Pastcaller, twice putting a +1/+1 counter on Defiant Salvager
-  Cast Faith's Reward by paying {3}{W}, returning all permanents that were put into your graveyard from the battlefield this turn to the battlefield.
-  As Famished Worldsire enters, choose to sacrifice all lands you control
-  When Famished Worldsire enters with three +1/+1 counters on it for each land you sacrificed, it triggers. Returned Pastcaller also enters at the same time, triggering its ability.
-  Resolve the Famished Worldsire trigger, looking at a number of cards from the top of your library and putting any number of land cards from among them onto the battlefield tapped.
-  Resolve the Returned Pastcaller trigger, returning Faith's Reward from your graveyard to your hand.
-  Repeat.
-Notes: The starting cost can be reduced by the lands you control and can tap to start, as well as those in your graveyard.
-
-## Combo 1532-1809-8110-8250
-Cards: Famished Worldsire + Faith's Reward + Returned Pastcaller + Scarland Thrinax
-Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {6}{W}{W} at most
-Produces: Infinite mana lands you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count; Put all lands from your library and graveyard onto the battlefield
-Start: Famished Worldsire (battlefield); Faith's Reward (hand); Returned Pastcaller (battlefield); Scarland Thrinax (battlefield)
-Prerequisites: Lands you control that enter untapped plus land cards in your graveyard that were put there from the battlefield this turn and that enter untapped can collectively tap to produce at least {6}{W}{W}.
-Steps: Activate any number of lands by tapping them, adding an amount of mana.
-  Activate Scarland Thrinax twice by sacrificing Famished Worldsire and Returned Pastcaller, twice putting a +1/+1 counter on Scarland Thrinax
-  Cast Faith's Reward by paying {3}{W}, returning all permanents that were put into your graveyard from the battlefield this turn to the battlefield.
-  As Famished Worldsire enters, choose to sacrifice all lands you control
-  When Famished Worldsire enters with three +1/+1 counters on it for each land you sacrificed, it triggers. Returned Pastcaller also enters at the same time, triggering its ability.
-  Resolve the Famished Worldsire trigger, looking at a number of cards from the top of your library and putting any number of land cards from among them onto the battlefield tapped.
-  Resolve the Returned Pastcaller trigger, returning Faith's Reward from your graveyard to your hand.
-  Repeat.
-Notes: The starting cost can be reduced by the lands you control and can tap to start, as well as those in your graveyard.
-
-## Combo 1532-2239-2292-8110
-Cards: Famished Worldsire + Faith's Reward + Ardent Elementalist + Viscera Seer
-Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {6}{W}{W} at most
-Produces: Infinite mana lands you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count; Put all lands from your library and graveyard onto the battlefield
-Start: Famished Worldsire (battlefield); Faith's Reward (hand); Ardent Elementalist (battlefield); Viscera Seer (battlefield)
-Prerequisites: Lands you control that enter untapped plus land cards in your graveyard that were put there from the battlefield this turn and that enter untapped can collectively tap to produce at least {6}{W}{W}.
-Steps: Activate any number of lands by tapping them, adding an amount of mana.
-  Activate Viscera Seer twice by sacrificing Famished Worldsire and Ardent Elementalist, twice causing you to scry 1
-  Cast Faith's Reward by paying {3}{W}, returning all permanents that were put into your graveyard from the battlefield this turn to the battlefield.
-  As Famished Worldsire enters, choose to sacrifice all lands you control
-  When Famished Worldsire enters with three +1/+1 counters on it for each land you sacrificed, it triggers. Ardent Elementalist also enters at the same time, triggering its ability.
-  Resolve the Famished Worldsire trigger, looking at a number of cards from the top of your library and putting any number of land cards from among them onto the battlefield tapped.
-  Resolve the Ardent Elementalist trigger, returning Faith's Reward from your graveyard to your hand.
-  Repeat.
-Notes: The starting cost can be reduced by the lands you control and can tap to start, as well as those in your graveyard.
-
-## Combo 1532-2239-2438-8110
-Cards: Famished Worldsire + Faith's Reward + Ardent Elementalist + Carrion Feeder
-Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {6}{W}{W} at most
-Produces: Infinite mana lands you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count; Put all lands from your library and graveyard onto the battlefield
-Start: Famished Worldsire (battlefield); Faith's Reward (hand); Ardent Elementalist (battlefield); Carrion Feeder (battlefield)
-Prerequisites: Lands you control that enter untapped plus land cards in your graveyard that were put there from the battlefield this turn and that enter untapped can collectively tap to produce at least {6}{W}{W}.
-Steps: Activate any number of lands by tapping them, adding an amount of mana.
-  Activate Carrion Feeder twice by sacrificing Famished Worldsire and Ardent Elementalist, twice putting a +1/+1 counter on Carrion Feeder
-  Cast Faith's Reward by paying {3}{W}, returning all permanents that were put into your graveyard from the battlefield this turn to the battlefield.
-  As Famished Worldsire enters, choose to sacrifice all lands you control
-  When Famished Worldsire enters with three +1/+1 counters on it for each land you sacrificed, it triggers. Ardent Elementalist also enters at the same time, triggering its ability.
-  Resolve the Famished Worldsire trigger, looking at a number of cards from the top of your library and putting any number of land cards from among them onto the battlefield tapped.
-  Resolve the Ardent Elementalist trigger, returning Faith's Reward from your graveyard to your hand.
-  Repeat.
-Notes: The starting cost can be reduced by the lands you control and can tap to start, as well as those in your graveyard.
-
-## Combo 1532-2239-2511-8110
-Cards: Famished Worldsire + Faith's Reward + Ardent Elementalist + Bloodflow Connoisseur
-Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {6}{W}{W} at most
-Produces: Infinite mana lands you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count; Put all lands from your library and graveyard onto the battlefield
-Start: Famished Worldsire (battlefield); Faith's Reward (hand); Ardent Elementalist (battlefield); Bloodflow Connoisseur (battlefield)
-Prerequisites: Lands you control that enter untapped plus land cards in your graveyard that were put there from the battlefield this turn and that enter untapped can collectively tap to produce at least {6}{W}{W}.
-Steps: Activate any number of lands by tapping them, adding an amount of mana.
-  Activate Bloodflow Connoisseur twice by sacrificing Famished Worldsire and Ardent Elementalist, twice putting a +1/+1 counter on Bloodflow Connoisseur
-  Cast Faith's Reward by paying {3}{W}, returning all permanents that were put into your graveyard from the battlefield this turn to the battlefield.
-  As Famished Worldsire enters, choose to sacrifice all lands you control
-  When Famished Worldsire enters with three +1/+1 counters on it for each land you sacrificed, it triggers. Ardent Elementalist also enters at the same time, triggering its ability.
-  Resolve the Famished Worldsire trigger, looking at a number of cards from the top of your library and putting any number of land cards from among them onto the battlefield tapped.
-  Resolve the Ardent Elementalist trigger, returning Faith's Reward from your graveyard to your hand.
-  Repeat.
-Notes: The starting cost can be reduced by the lands you control and can tap to start, as well as those in your graveyard.
-
-## Combo 1532-2239-2921-8110
-Cards: Famished Worldsire + Faith's Reward + Ardent Elementalist + Bartolomé del Presidio
-Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {6}{W}{W} at most
-Produces: Infinite mana lands you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count; Put all lands from your library and graveyard onto the battlefield
-Start: Famished Worldsire (battlefield); Faith's Reward (hand); Ardent Elementalist (battlefield); Bartolomé del Presidio (battlefield)
-Prerequisites: Lands you control that enter untapped plus land cards in your graveyard that were put there from the battlefield this turn and that enter untapped can collectively tap to produce at least {6}{W}{W}.
-Steps: Activate any number of lands by tapping them, adding an amount of mana.
-  Activate Bartolomé del Presidio twice by sacrificing Famished Worldsire and Ardent Elementalist, twice putting a +1/+1 counter on Bartolomé del Presidio
-  Cast Faith's Reward by paying {3}{W}, returning all permanents that were put into your graveyard from the battlefield this turn to the battlefield.
-  As Famished Worldsire enters, choose to sacrifice all lands you control
-  When Famished Worldsire enters with three +1/+1 counters on it for each land you sacrificed, it triggers. Ardent Elementalist also enters at the same time, triggering its ability.
-  Resolve the Famished Worldsire trigger, looking at a number of cards from the top of your library and putting any number of land cards from among them onto the battlefield tapped.
-  Resolve the Ardent Elementalist trigger, returning Faith's Reward from your graveyard to your hand.
-  Repeat.
-Notes: The starting cost can be reduced by the lands you control and can tap to start, as well as those in your graveyard.
-
-## Combo 1532-2239-3967-8110
-Cards: Famished Worldsire + Faith's Reward + Ardent Elementalist + Yahenni, Undying Partisan
-Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {6}{W}{W} at most
-Produces: Infinite mana lands you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count; Put all lands from your library and graveyard onto the battlefield
-Start: Famished Worldsire (battlefield); Faith's Reward (hand); Ardent Elementalist (battlefield); Yahenni, Undying Partisan (battlefield)
-Prerequisites: Lands you control that enter untapped plus land cards in your graveyard that were put there from the battlefield this turn and that enter untapped can collectively tap to produce at least {6}{W}{W}.
-Steps: Activate any number of lands by tapping them, adding an amount of mana.
-  Activate Yahenni twice by sacrificing Famished Worldsire and Ardent Elementalist, twice giving Yahenni indestructible until end of turn
-  Cast Faith's Reward by paying {3}{W}, returning all permanents that were put into your graveyard from the battlefield this turn to the battlefield.
-  As Famished Worldsire enters, choose to sacrifice all lands you control
-  When Famished Worldsire enters with three +1/+1 counters on it for each land you sacrificed, it triggers. Ardent Elementalist also enters at the same time, triggering its ability.
-  Resolve the Famished Worldsire trigger, looking at a number of cards from the top of your library and putting any number of land cards from among them onto the battlefield tapped.
-  Resolve the Ardent Elementalist trigger, returning Faith's Reward from your graveyard to your hand.
-  Repeat.
-Notes: The starting cost can be reduced by the lands you control and can tap to start, as well as those in your graveyard.
-
-## Combo 1532-2239-4247-8110
-Cards: Famished Worldsire + Faith's Reward + Ardent Elementalist + Bloodthrone Vampire
-Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {6}{W}{W} at most
-Produces: Infinite mana lands you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count; Put all lands from your library and graveyard onto the battlefield
-Start: Famished Worldsire (battlefield); Faith's Reward (hand); Ardent Elementalist (battlefield); Bloodthrone Vampire (battlefield)
-Prerequisites: Lands you control that enter untapped plus land cards in your graveyard that were put there from the battlefield this turn and that enter untapped can collectively tap to produce at least {6}{W}{W}.
-Steps: Activate any number of lands by tapping them, adding an amount of mana.
-  Activate Bloodthrone Vampire twice by sacrificing Famished Worldsire and Ardent Elementalist, twice giving Bloodthrone Vampire +2/+2 until end of turn
-  Cast Faith's Reward by paying {3}{W}, returning all permanents that were put into your graveyard from the battlefield this turn to the battlefield.
-  As Famished Worldsire enters, choose to sacrifice all lands you control
-  When Famished Worldsire enters with three +1/+1 counters on it for each land you sacrificed, it triggers. Ardent Elementalist also enters at the same time, triggering its ability.
-  Resolve the Famished Worldsire trigger, looking at a number of cards from the top of your library and putting any number of land cards from among them onto the battlefield tapped.
-  Resolve the Ardent Elementalist trigger, returning Faith's Reward from your graveyard to your hand.
   Repeat.
 Notes: The starting cost can be reduced by the lands you control and can tap to start, as well as those in your graveyard.

@@ -1,3 +1,33 @@
+## Combo 864-5531-5694-6664-8110
+Cards: Lumra, Bellow of the Woods + Famished Worldsire + Eldrazi Confluence + Eternal Witness + The Wandering Minstrel
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite colorless mana; Infinite creature tokens; Infinite mana lands you control can produce; Infinite self-mill; Put all land cards from your library and graveyard onto the battlefield; Infinite blinking; Infinite blinking of nonland permanents; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count; Reduce the toughness of creatures opponents control to 0
+Start: Lumra, Bellow of the Woods (battlefield); Famished Worldsire (battlefield); Eldrazi Confluence (hand); Eternal Witness (battlefield); The Wandering Minstrel (battlefield)
+Prerequisites: Lands you control can tap to produce at least {2}{C}{C}.
+Steps: Activate any number of lands by tapping them, adding at least {2}{C}{C}.
+  Cast Eldrazi Confluence by paying {2}{C}{C}, selecting its second mode three times, blinking Lumra, Eternal Witness and Famished Worldsire.
+  As Famished Worldsire enters, choose to sacrifice at least the lands tapped for mana in step 1, causing Famished Worldsire to then enter with three +1/+1 counters for each land sacrificed.
+  When Lumra, Eternal Witness and Famished Worldsire enter, they each trigger.
+  Resolve the Lumra trigger, causing you to mill four cards and return all land cards from your graveyard to the battlefield untapped due to The Wandering Minstrel.
+  Resolve the Eternal Witness trigger, returning Eldrazi Confluence from your graveyard to your hand.
+  Resolve the Famished Worldsire trigger, causing you to look at some cards from the top of your library and put any land cards from among them onto the battlefield untapped due to The Wandering Minstrel.
+  Repeat.
+Notes: If you can generate infinite {C} once you have all the lands on the battlefield, you can forego blinking Lumra and Famished Worldsire, and instead elect to blink Eternal Witness and choose any two other modes from Eldrazi Confluence. This can allow you to blink other creatures, create infinite Eldrazi Spawn tokens and/or reduce any number of creatures' toughness to 0.
+
+## Combo 876-956-3492-3609
+Cards: Bringer of the White Dawn + Coretapper + Magistrate's Scepter + Lightning Greaves
+Color identity: WUBRG | Bracket: 4+ (Ruthless) | Popularity: 0 | Commander: legal | Mana needed: {2} each turn
+Produces: Infinite turns; Lock
+Start: Bringer of the White Dawn (battlefield); Coretapper (battlefield); Magistrate's Scepter (battlefield); Lightning Greaves (battlefield)
+Prerequisites: Lightning Greaves attached to Coretapper.
+Steps: Activate Coretapper's first ability by tapping it, putting a charge counter on Magistrate's Scepter.
+  Activate Coretapper's second ability by sacrificing it, putting two charge counters on Magistrate's Scepter.
+  Activate Magistrate's Scepter's second ability by tapping it and removing three charge counters from it, causing you to take an extra turn after this one.
+  Move to your next turn.
+  At the beginning of your upkeep, Bringer of the White Dawn triggers, returning Coretapper from your graveyard to the battlefield.
+  Activate Lightning Greaves' equip ability by paying {0}, attaching it to Coretapper.
+  Repeat.
+
 ## Combo 876-1171-1409
 Cards: Garth One-Eye + Deadeye Navigator + Lightning Greaves
 Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 680 | Commander: legal | Mana needed: {1}{U}
@@ -605,7 +635,7 @@ Steps: Cast Ebondeath from your graveyard by paying {0}.
 
 ## Combo 877-2273-2440-4254
 Cards: Morophon, the Boundless + Sliver Overlord + Jodah, Archmage Eternal + Mana Echoes
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 94 | Commander: legal | Mana needed: {3}, plus an additional {1} available if you do not control another Sliver
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 95 | Commander: legal | Mana needed: {3}, plus an additional {1} available if you do not control another Sliver
 Produces: Cast all Sliver creature cards in your hand and library; Near-infinite colorless mana
 Start: Morophon, the Boundless (battlefield); Sliver Overlord (battlefield); Jodah, Archmage Eternal (battlefield); Mana Echoes (battlefield)
 Prerequisites: "Sliver" chosen with Morophon.
@@ -1348,7 +1378,7 @@ Steps: Cast Sparkcaster by paying {0}.
 
 ## Combo 877-4254-6844
 Cards: Morophon, the Boundless + Jodah, Archmage Eternal + Spider-Man 2099, Miguel O'Hara
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 33 | Commander: legal
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 34 | Commander: legal
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite storm count
 Start: Morophon, the Boundless (battlefield: with "Spider", "Human" or "Hero" chosen); Jodah, Archmage Eternal (battlefield); Spider-Man 2099, Miguel O'Hara (hand)
 Steps: Cast Spider-Man 2099 by paying {0}.
@@ -1357,7 +1387,7 @@ Steps: Cast Spider-Man 2099 by paying {0}.
 
 ## Combo 877-4254-6845
 Cards: Morophon, the Boundless + Jodah, Archmage Eternal + Spider-Byte, Web Warden
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 19 | Commander: legal
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 20 | Commander: legal
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite storm count
 Start: Morophon, the Boundless (battlefield: with "Spider", "Avatar" or "Hero" chosen); Jodah, Archmage Eternal (battlefield); Spider-Byte, Web Warden (hand)
 Steps: Cast Spider-Byte by paying {0}.
@@ -1601,7 +1631,7 @@ Steps: Activate Perilous Forays by paying {1} and sacrificing a creature you con
 
 ## Combo 880-2692-6664
 Cards: Perilous Forays + Felidar Retreat + The Wandering Minstrel
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 62 | Commander: legal | Mana needed: {1}
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 61 | Commander: legal | Mana needed: {1}
 Produces: Put all lands with a basic land type from your library onto the battlefield tapped
 Start: Perilous Forays (battlefield); Felidar Retreat (battlefield); The Wandering Minstrel (battlefield)
 Prerequisites: You control at least one additional creature.
@@ -1623,7 +1653,7 @@ Steps: Activate Perilous Forays by paying {1} and sacrificing a creature you con
 
 ## Combo 880-2907-6664
 Cards: Perilous Forays + Scute Swarm + The Wandering Minstrel
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 87 | Commander: legal | Mana needed: {1}
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 86 | Commander: legal | Mana needed: {1}
 Produces: Near-infinite creature tokens; Near-infinite creature ETB; Put all lands with a basic land type from your library onto the battlefield tapped
 Start: Perilous Forays (battlefield); Scute Swarm (battlefield); The Wandering Minstrel (battlefield)
 Prerequisites: You control at least one additional creature.
@@ -1634,7 +1664,7 @@ Steps: Activate Perilous Forays by paying {1} and sacrificing a creature you con
 
 ## Combo 880-3534-6664
 Cards: Perilous Forays + Field of the Dead + The Wandering Minstrel
-Color identity: WUBRG | Bracket: 3+ (Powerful) | Popularity: 35 | Commander: legal | Mana needed: {1}
+Color identity: WUBRG | Bracket: 3+ (Powerful) | Popularity: 34 | Commander: legal | Mana needed: {1}
 Produces: Put all lands with a basic land type from your library onto the battlefield tapped
 Start: Perilous Forays (battlefield); Field of the Dead (battlefield); The Wandering Minstrel (battlefield)
 Prerequisites: You control seven or more lands with different names.
@@ -1701,7 +1731,7 @@ Steps: Activate Perilous Forays by paying {1} and sacrificing a creature you con
 
 ## Combo 880-4862-6664
 Cards: Perilous Forays + Omnath, Locus of Rage + The Wandering Minstrel
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 73 | Commander: legal | Mana needed: {1}
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 72 | Commander: legal | Mana needed: {1}
 Produces: Near-infinite damage; Put all lands with a basic land type from your library onto the battlefield tapped
 Start: Perilous Forays (battlefield); Omnath, Locus of Rage (battlefield); The Wandering Minstrel (battlefield)
 Prerequisites: You control at least one additional creature.
@@ -1712,7 +1742,7 @@ Steps: Activate Perilous Forays by paying {1} and sacrificing a creature you con
 
 ## Combo 880-5671-6664
 Cards: Perilous Forays + The Necrobloom + The Wandering Minstrel
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 30 | Commander: legal | Mana needed: {1}
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 29 | Commander: legal | Mana needed: {1}
 Produces: Put all lands with a basic land type from your library onto the battlefield tapped
 Start: Perilous Forays (battlefield); The Necrobloom (battlefield); The Wandering Minstrel (battlefield)
 Prerequisites: You control at least one additional creature.
@@ -1767,7 +1797,7 @@ Steps: Activate Perilous Forays by paying {1} and sacrificing a creature you con
 
 ## Combo 880-6662-6664
 Cards: Perilous Forays + Chocobo Racetrack + The Wandering Minstrel
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 45 | Commander: legal | Mana needed: {1}
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 44 | Commander: legal | Mana needed: {1}
 Produces: Put all lands with a basic land type from your library onto the battlefield tapped
 Start: Perilous Forays (battlefield); Chocobo Racetrack (battlefield); The Wandering Minstrel (battlefield)
 Prerequisites: You control at least one additional creature.
@@ -3487,7 +3517,7 @@ Notes: Once you have infinite Black Lotus tokens, you may sacrifice them for inf
 
 ## Combo 969-1171-1409
 Cards: Garth One-Eye + Deadeye Navigator + Fervor
-Color identity: WUBRG | Bracket: 3-4+ (Spicy) | Popularity: 230 | Commander: legal
+Color identity: WUBRG | Bracket: 3-4+ (Spicy) | Popularity: 240 | Commander: legal
 Produces: Infinite card draw for any number of players; Infinite casts of all spells permitted by Garth One-Eye; Infinite colored mana; Infinite creature tokens with haste; Infinite copies of a specific artifact; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite blinking; Infinite draw triggers for any number of players; Infinite magecraft triggers; Infinite storm count; Infinitely powerful creature until end of turn; Return all cards from your graveyard to your hand
 Start: Garth One-Eye (battlefield); Deadeye Navigator (battlefield: is paired with Garth One-Eye ); Fervor (battlefield)
 Steps: Activate Garth One-Eye by tapping it, casting a copy of Black Lotus by paying {0}.
@@ -3523,7 +3553,7 @@ Steps: Activate Hardened Tactician by paying {1} and sacrificing a token.
 
 ## Combo 969-1719-5921-5970
 Cards: Marina Vendrell + Mirror Room // Fractured Realm + Fervor + Vizier of Tumbling Sands
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 5 | Commander: legal
 Produces: Infinite tapped creature tokens; Infinite creature ETB
 Start: Marina Vendrell (battlefield); Mirror Room // Fractured Realm (battlefield: with Mirror Room locked and Fractured Realm unlocked); Fervor (battlefield); Vizier of Tumbling Sands (battlefield: without summoning sickness)
 Steps: Activate Marina by tapping it, unlocking Mirror Room.
@@ -3559,7 +3589,7 @@ Steps: If Enduring Vitality is not a creature, activate Zur by paying {1}{W}, ca
 
 ## Combo 969-2085-5921-5970
 Cards: Marina Vendrell + Mirror Room // Fractured Realm + Fervor + Kelpie Guide
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal
 Produces: Infinite tapped creature tokens; Infinite creature ETB
 Start: Marina Vendrell (battlefield); Mirror Room // Fractured Realm (battlefield: with Mirror Room locked and Fractured Realm unlocked); Fervor (battlefield); Kelpie Guide (battlefield: without summoning sickness)
 Steps: Activate Marina by tapping it, unlocking Mirror Room.
@@ -3941,7 +3971,7 @@ Steps: Activate Satsuki by tapping it, putting a lore counter on There and Back 
 
 ## Combo 974-3984-4222-4417
 Cards: Satsuki, the Living Lore + There and Back Again + Hex Parasite + Freed from the Real
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 120 | Commander: legal | Mana needed: {1}{B/P}, plus an additional {1}{U}{B/P} available if you do not control a Smaug token
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 110 | Commander: legal | Mana needed: {1}{B/P}, plus an additional {1}{U}{B/P} available if you do not control a Smaug token
 Produces: Infinite colored mana; Infinite Treasure tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinitely powerful creature until end of turn
 Start: Satsuki, the Living Lore (battlefield); There and Back Again (battlefield); Hex Parasite (battlefield); Freed from the Real (battlefield)
 Prerequisites: There and Back Again has exactly two lore counters on it.
@@ -5981,7 +6011,7 @@ Notes: Once you have infinite Black Lotus tokens, you may sacrifice them for inf
 
 ## Combo 1170-1171-4927
 Cards: Garth One-Eye + Displacer Kitten + Tyvar, Jubilant Brawler
-Color identity: WUBRG | Bracket: 3-4+ (Spicy) | Popularity: 620 | Commander: legal
+Color identity: WUBRG | Bracket: 3-4+ (Spicy) | Popularity: 630 | Commander: legal
 Produces: Infinite colored mana; Infinite card draw for any number of players; Infinite casts of all spells created by Garth One-Eye except Shivan Dragon; Infinite copies of a specific artifact; Infinite artifact ETB; Infinite storm count; Infinite magecraft triggers; Infinite draw triggers for any number of players
 Start: Garth One-Eye (battlefield); Displacer Kitten (battlefield); Tyvar, Jubilant Brawler (battlefield)
 Steps: Activate Garth One-Eye by tapping it, causing you to pay {0} to cast a copy of Black Lotus without paying its mana cost.
@@ -7506,7 +7536,7 @@ Steps: Activate Quicksilver Elemental's ability by paying {U}, targeting Garth O
 
 ## Combo 1171-1409-1753
 Cards: Garth One-Eye + Deadeye Navigator + Samut, Voice of Dissent
-Color identity: WUBRG | Bracket: 3-4+ (Spicy) | Popularity: 260 | Commander: legal
+Color identity: WUBRG | Bracket: 3-4+ (Spicy) | Popularity: 270 | Commander: legal
 Produces: Infinite card draw for any number of players; Infinite casts of all spells permitted by Garth One-Eye; Infinite colored mana; Infinite creature tokens with haste; Infinite copies of a specific artifact; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite blinking; Infinite draw triggers for any number of players; Infinite magecraft triggers; Infinite storm count; Infinitely powerful creature until end of turn; Return all cards from your graveyard to your hand
 Start: Garth One-Eye (battlefield); Deadeye Navigator (battlefield: is paired with Garth One-Eye ); Samut, Voice of Dissent (battlefield)
 Steps: Activate Garth One-Eye by tapping it, casting a copy of Black Lotus by paying {0}.
@@ -7550,7 +7580,7 @@ Steps: Activate Garth One-Eye by tapping it, casting a copy of Black Lotus by pa
 
 ## Combo 1171-1409-2936
 Cards: Garth One-Eye + Deadeye Navigator + Bloodsworn Steward
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 16 | Commander: legal
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 17 | Commander: legal
 Produces: Infinite card draw; Infinite colored mana; Infinite creature tokens; Infinite creature ETB; Infinite creature LTB; Infinite storm count; Infinite blinking
 Start: Garth One-Eye (battlefield); Deadeye Navigator (battlefield); Bloodsworn Steward (battlefield)
 Prerequisites: Deadeye Navigator is paired with Garth.
@@ -7585,7 +7615,7 @@ Steps: Activate Garth One-Eye by tapping it, casting a copy of Black Lotus by pa
 
 ## Combo 1171-1409-4068
 Cards: Garth One-Eye + Deadeye Navigator + Anger
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 450 | Commander: legal
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 460 | Commander: legal
 Produces: Infinite colored mana; Infinite creature tokens with haste; Infinite card draw for any number of players; Infinite casts of all spells permitted by Garth One-Eye; Infinite copies of a specific artifact; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite storm count; Infinite blinking; Infinite draw triggers for any number of players; Infinite magecraft triggers; Infinitely powerful creature until end of turn; Return all cards from your graveyard to your hand
 Start: Garth One-Eye (battlefield); Deadeye Navigator (battlefield: is paired with Garth One-Eye ); Anger (graveyard)
 Prerequisites: You control at least one Mountain.
@@ -7641,7 +7671,7 @@ Steps: Activate Garth One-Eye by tapping it, casting a copy of Black Lotus by pa
 
 ## Combo 1171-1409-4885
 Cards: Garth One-Eye + Deadeye Navigator + Tuktuk Rubblefort
-Color identity: WUBRG | Bracket: 3-4+ (Spicy) | Popularity: 73 | Commander: legal
+Color identity: WUBRG | Bracket: 3-4+ (Spicy) | Popularity: 74 | Commander: legal
 Produces: Infinite card draw for any number of players; Infinite casts of all spells permitted by Garth One-Eye; Infinite colored mana; Infinite creature tokens with haste; Infinite copies of a specific artifact; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite blinking; Infinite draw triggers for any number of players; Infinite magecraft triggers; Infinite storm count; Infinitely powerful creature until end of turn; Return all cards from your graveyard to your hand
 Start: Garth One-Eye (battlefield); Deadeye Navigator (battlefield: is paired with Garth One-Eye ); Tuktuk Rubblefort (battlefield)
 Steps: Activate Garth One-Eye by tapping it, casting a copy of Black Lotus by paying {0}.
@@ -8856,6 +8886,21 @@ Steps: Activate Jan Jansen's first ability by tapping it and sacrificing an arti
   Repeat.
 Notes: Once you have infinite mana and Treasure tokens, you can use Jan Jansen's second ability, paired with untapping it, infinitely to get infinite Construct tokens.
 
+## Combo 1268-2158-6217-7803
+Cards: Azor's Elocutors + Brad Boimler, Eager Ensign + Crab Umbra + Esika, God of the Tree // The Prismatic Bridge
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Win the game
+Start: Azor's Elocutors (battlefield); Brad Boimler, Eager Ensign (battlefield); Crab Umbra (battlefield); Esika, God of the Tree // The Prismatic Bridge (battlefield)
+Prerequisites: Crab Umbra is attached to Brad Boimler.
+  Brad Boimler must not have summoning sickness.
+  You have or can generate enough mana to untap Brad (3-X) times, where X is the number of filibuster counters on Azor's Elocutors.
+Steps: At the beginning of your upkeep, Azor's Elocutors triggers.
+  Activate Brad Boimler by tapping it through Esika, adding one mana of any color.
+  Brad Boimler triggers, increasing the number of counters your permanents will receive this turn by 1.
+  Activate Crab Umbra by paying {2}{U}, untapping Brad Boimler.
+  Repeat from step 2 until Brad Boimler has been tapped four times. (This can be reduced if the Elocutors began with counters already.)
+  Resolve the Azor's Elocutors trigger, putting five or more filibuster counters on it and causing you to win the game.
+
 ## Combo 1268-4050-7026
 Cards: Hei Bai, Forest Guardian + Phyrexian Altar + Crab Umbra
 Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {W}{U}{B}{R}{G}
@@ -9158,7 +9203,7 @@ Steps: Activate Trazyn using Chromatic Orrery's ability by tapping it, adding {C
 
 ## Combo 1283-4762-7394
 Cards: Azlask, the Swelling Scourge + Devoted Druid + Chromatic Orrery
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 5 | Commander: legal | Mana needed: {5}
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 6 | Commander: legal | Mana needed: {5}
 Produces: Infinite colored mana; Infinitely large creatures you control until end of turn
 Start: Azlask, the Swelling Scourge (battlefield); Devoted Druid (battlefield: without summoning sickness); Chromatic Orrery (battlefield)
 Prerequisites: You have six or more experience counters.
@@ -9227,7 +9272,7 @@ Steps: Activate Terra, Magical Adept by paying {4}{R}{G} and tapping it, causing
 
 ## Combo 1305-1879-6575
 Cards: Terra, Magical Adept // Esper Terra + Barbara Wright + Rising of the Day
-Color identity: WUBRG | Bracket: 3-4+ (Spicy) | Popularity: 140 | Commander: legal | Mana needed: {4}{R}{G}
+Color identity: WUBRG | Bracket: 3-4+ (Spicy) | Popularity: 150 | Commander: legal | Mana needed: {4}{R}{G}
 Produces: Infinite colored mana; Infinite self-mill; Infinite creature LTB; Infinite creature ETB
 Start: Terra, Magical Adept // Esper Terra (battlefield); Barbara Wright (battlefield); Rising of the Day (battlefield)
 Steps: Activate Terra, Magical Adept by paying {4}{R}{G} and tapping it, causing you to exile it and return it to the battlefield as Esper Terra.
@@ -9307,7 +9352,7 @@ Steps: Activate Terra, Magical Adept by paying {4}{R}{G} and tapping it, causing
 
 ## Combo 1305-4742-6575
 Cards: Terra, Magical Adept // Esper Terra + Barbara Wright + Nahiri's Resolve
-Color identity: WUBRG | Bracket: 3-4+ (Spicy) | Popularity: 36 | Commander: legal | Mana needed: {4}{R}{G}
+Color identity: WUBRG | Bracket: 3-4+ (Spicy) | Popularity: 37 | Commander: legal | Mana needed: {4}{R}{G}
 Produces: Infinite colored mana; Infinite self-mill; Infinite creature ETB; Infinite creature LTB
 Start: Terra, Magical Adept // Esper Terra (battlefield); Barbara Wright (battlefield); Nahiri's Resolve (battlefield)
 Steps: Activate Terra, Magical Adept by paying {4}{R}{G} and tapping it, causing you to exile it and return it to the battlefield as Esper Terra.
@@ -9351,7 +9396,7 @@ Steps: Activate Terra, Magical Adept by paying {4}{R}{G} and tapping it, causing
 
 ## Combo 1305-5223-6575
 Cards: Terra, Magical Adept // Esper Terra + Barbara Wright + Fires of Yavimaya
-Color identity: WUBRG | Bracket: 3-4+ (Spicy) | Popularity: 71 | Commander: legal | Mana needed: {4}{R}{G}
+Color identity: WUBRG | Bracket: 3-4+ (Spicy) | Popularity: 72 | Commander: legal | Mana needed: {4}{R}{G}
 Produces: Infinite colored mana; Infinite self-mill; Infinite creature LTB; Infinite creature ETB
 Start: Terra, Magical Adept // Esper Terra (battlefield); Barbara Wright (battlefield); Fires of Yavimaya (battlefield)
 Steps: Activate Terra, Magical Adept by paying {4}{R}{G} and tapping it, causing you to exile it and return it to the battlefield as Esper Terra.
@@ -9384,7 +9429,7 @@ Steps: Activate Terra, Magical Adept by paying {4}{R}{G} and tapping it, causing
 
 ## Combo 1305-6575-6633
 Cards: Terra, Magical Adept // Esper Terra + Barbara Wright + The Fire Crystal
-Color identity: WUBRG | Bracket: 3-4+ (Spicy) | Popularity: 91 | Commander: legal | Mana needed: {4}{R}{G}
+Color identity: WUBRG | Bracket: 3-4+ (Spicy) | Popularity: 92 | Commander: legal | Mana needed: {4}{R}{G}
 Produces: Infinite colored mana; Infinite self-mill; Infinite creature LTB; Infinite creature ETB
 Start: Terra, Magical Adept // Esper Terra (battlefield); Barbara Wright (battlefield); The Fire Crystal (battlefield)
 Steps: Activate Terra, Magical Adept by paying {4}{R}{G} and tapping it, causing you to exile it and return it to the battlefield as Esper Terra.
@@ -9753,7 +9798,7 @@ Steps: Activate Saurian Explorer by paying {6}, creating eight untapped New Plan
 
 ## Combo 1308-3129-4682-5140
 Cards: Kenrith, the Returned King + Smothering Tithe + Anointed Procession + Primal Vigor
-Color identity: WUBRG | Bracket: 3+ (Powerful) | Popularity: 64 | Commander: legal | Mana needed: {3}{U}
+Color identity: WUBRG | Bracket: 3+ (Powerful) | Popularity: 65 | Commander: legal | Mana needed: {3}{U}
 Produces: Infinite card draw for any number of opponents; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Infinite draw triggers for any number of opponents
 Start: Kenrith, the Returned King (battlefield); Smothering Tithe (battlefield); Anointed Procession (battlefield); Primal Vigor (battlefield)
 Prerequisites: An opponent cannot pay for Smothering Tithe's trigger.
@@ -9801,7 +9846,7 @@ Steps: Activate Saurian Explorer by paying {6}, creating eight untapped New Plan
 
 ## Combo 1308-3809-4682-5140
 Cards: Kenrith, the Returned King + Smothering Tithe + Goldspan Dragon + Anointed Procession
-Color identity: WUBRG | Bracket: 3+ (Powerful) | Popularity: 78 | Commander: legal | Mana needed: {3}{U}
+Color identity: WUBRG | Bracket: 3+ (Powerful) | Popularity: 79 | Commander: legal | Mana needed: {3}{U}
 Produces: Infinite card draw for any number of opponents; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Infinite draw triggers for any number of opponents
 Start: Kenrith, the Returned King (battlefield); Smothering Tithe (battlefield); Goldspan Dragon (battlefield); Anointed Procession (battlefield)
 Prerequisites: An opponent cannot pay for Smothering Tithe's trigger.
@@ -10037,7 +10082,7 @@ Notes: Eventually the opponent will lose the game due to drawing from an empty l
 
 ## Combo 1308-4682-7132
 Cards: Super-Skrull + Smothering Tithe + Anointed Procession
-Color identity: WUBRG | Bracket: 3+ (Powerful) | Popularity: 46 | Commander: legal | Mana needed: {5}{U}
+Color identity: WUBRG | Bracket: 3+ (Powerful) | Popularity: 47 | Commander: legal | Mana needed: {5}{U}
 Produces: Infinite card draw for any number of opponents; Near-infinite Treasure tokens; Near-infinite card draw; Near-infinite colored mana; Near-infinite creature tokens; Near-infinitely large creature until end of turn; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Infinite draw triggers for any number of opponents; Near-infinite creature ETB; Near-infinite draw triggers
 Start: Super-Skrull (battlefield); Smothering Tithe (battlefield); Anointed Procession (battlefield)
 Prerequisites: An opponent cannot pay for Smothering Tithe's trigger more than once.
@@ -10254,9 +10299,22 @@ Steps: Activate each untapped land you control by tapping it, adding mana.
   Cast Aftermath Analyst by paying {3}{G}.
   Aftermath Analyst enters, triggering itself, causing you to mill three cards.
 
+## Combo 1315-2713-3297-8344
+Cards: Nog, Ambitious Cadet + Artificial Evolution + Zuran Orb + Zirda, the Dawnwaker
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite lifegain; Infinite lifegain triggers; Infinite landfall triggers
+Start: Nog, Ambitious Cadet (battlefield); Artificial Evolution (hand); Zuran Orb (battlefield); Zirda, the Dawnwaker (battlefield)
+Prerequisites: Nog is a Scout.
+Steps: Cast Artificial Evolution by paying {U}, changing each instance of "Officer" in Nog's text to "Scout."
+  Activate a land by tapping it, adding at least one mana.
+  Activate Nog's third ability by paying at most {1} through the reduction from Zirda, allowing you to play an additional land this turn.
+  Activate Zuran Orb by sacrificing the land, causing you to gain 2 life.
+  Replay the land from your graveyard through the permission granted by Nog.
+  Repeat from Step 2.
+
 ## Combo 1315-3293-5721-6664
 Cards: Emeria Shepherd + Aftermath Analyst + Zuran Orb + The Wandering Minstrel
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 27 | Commander: legal
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 26 | Commander: legal
 Produces: Infinite lifegain; Infinite lifegain triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers; Return all nonland permanents from your graveyard to the battlefield
 Start: Emeria Shepherd (battlefield); Aftermath Analyst (battlefield); Zuran Orb (battlefield); The Wandering Minstrel (battlefield)
 Prerequisites: Lands you control can tap to produce at least {3}{G}.
@@ -10475,7 +10533,7 @@ Steps: Activate Kaya's second loyalty ability by removing two loyalty counters f
 
 ## Combo 1322-4153-6575--136
 Cards: Terra, Magical Adept // Esper Terra + Resourceful Defense + Concordant Crossroads
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 10 | Commander: legal | Mana needed: {4}{R}{G}
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 11 | Commander: legal | Mana needed: {4}{R}{G}
 Produces: Infinite colored mana; Infinite self-mill; Infinite creature LTB; Infinite creature ETB; Infinite token copies of nonlegendary enchantments you control
 Requires: Nonlegendary Saga (battlefield)
 Start: Terra, Magical Adept // Esper Terra (battlefield); Resourceful Defense (battlefield); Concordant Crossroads (battlefield)
@@ -10564,7 +10622,7 @@ Steps: Activate Terra, Magical Adept by paying {4}{R}{G} and tapping it, exiling
 
 ## Combo 1322-6575-6685
 Cards: Terra, Magical Adept // Esper Terra + Mesmerizing Dose + Concordant Crossroads
-Color identity: WUBRG | Bracket: 3-4+ (Spicy) | Popularity: 28 | Commander: legal | Mana needed: {4}{R}{G}
+Color identity: WUBRG | Bracket: 3-4+ (Spicy) | Popularity: 29 | Commander: legal | Mana needed: {4}{R}{G}
 Produces: Infinite colored mana; Infinite self-mill; Infinite proliferate; Infinite creature LTB; Infinite creature ETB
 Start: Terra, Magical Adept // Esper Terra (battlefield); Mesmerizing Dose (battlefield: attached to any creature except Terra); Concordant Crossroads (battlefield)
 Steps: Activate Terra, Magical Adept by paying {4}{R}{G} and tapping it, exiling it and returning it to the battlefield as Esper Terra.
@@ -12353,7 +12411,7 @@ Steps: Play Izzet Boilerworks.
 
 ## Combo 1479-3861-6517
 Cards: Kodama of the East Tree + Orzhov Basilica + Dragonback Assault
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 53 | Commander: legal
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 54 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Orzhov Basilica (hand); Dragonback Assault (battlefield)
 Prerequisites: You are able to play a land this turn.
@@ -12887,7 +12945,7 @@ Notes: Once you have infinite Treasures, you may use them to activate Magda's ab
 
 ## Combo 1486-2158-3525
 Cards: Magda, Brazen Outlaw + Pemmin's Aura + Esika, God of the Tree // The Prismatic Bridge
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 45 | Commander: legal
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 46 | Commander: legal
 Produces: Infinite colored mana; Infinite Treasure tokens; Put all artifact cards and a subset of creature cards from your library onto the battlefield; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers
 Start: Magda, Brazen Outlaw (battlefield); Pemmin's Aura (battlefield); Esika, God of the Tree // The Prismatic Bridge (battlefield)
 Prerequisites: Pemmin's Aura attached to Magda.
@@ -12900,7 +12958,7 @@ Steps: Activate Magda by tapping it, adding {U}.
 
 ## Combo 1486-2158-4222
 Cards: Magda, Brazen Outlaw + Freed from the Real + Esika, God of the Tree // The Prismatic Bridge
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 87 | Commander: legal
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 88 | Commander: legal
 Produces: Infinite colored mana; Infinite Treasure tokens; Put all artifact cards and a subset of creature cards from your library onto the battlefield; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers
 Start: Magda, Brazen Outlaw (battlefield); Freed from the Real (battlefield); Esika, God of the Tree // The Prismatic Bridge (battlefield)
 Prerequisites: Freed from the Real attached to Magda.
@@ -12963,7 +13021,7 @@ Steps: Activate the creature with saddle's saddle ability by tapping Battered Go
 
 ## Combo 1486-4091-4452
 Cards: Magda, Brazen Outlaw + Aphetto Alchemist + Rukarumel, Biologist
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 46 | Commander: legal
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 45 | Commander: legal
 Produces: Infinite colored mana; Infinite Treasure tokens; Put all artifact cards and a subset of creature cards from your library onto the battlefield; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers
 Start: Magda, Brazen Outlaw (battlefield); Aphetto Alchemist (battlefield); Rukarumel, Biologist (battlefield)
 Prerequisites: Aphetto Alchemist does not have summoning sickness.
@@ -13094,7 +13152,7 @@ Steps: Activate Order of Whiteclay by tapping it, adding {W} that can only be sp
 
 ## Combo 1497-2092-5140
 Cards: Kenrith, the Returned King + Agatha of the Vile Cauldron + Wild Cantor
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 34 | Commander: legal | Mana needed: {B}
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 35 | Commander: legal | Mana needed: {B}
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Kenrith, the Returned King (battlefield); Agatha of the Vile Cauldron (battlefield: with power 4 or greater); Wild Cantor (graveyard)
 Steps: Activate Kenrith's fifth ability by paying {B} due to Agatha, returning Wild Cantor from your graveyard to the battlefield.
@@ -15857,7 +15915,7 @@ Steps: Activate Mystic Sanctuary and two Plains by tapping them, adding at least
 
 ## Combo 1647-1912-3371
 Cards: Codie, Vociferous Codex + Galvanic Alchemist + Biomancer's Familiar
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 15 | Commander: legal | Mana needed: {2}
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 14 | Commander: legal | Mana needed: {2}
 Produces: Infinite black mana; Infinite green mana; Infinite red mana; Infinite white mana; Cast a subset of spells in your library
 Start: Codie, Vociferous Codex (battlefield); Galvanic Alchemist (battlefield); Biomancer's Familiar (battlefield)
 Prerequisites: Codie does not have summoning sickness.
@@ -15890,7 +15948,7 @@ Steps: Activate Codie by paying {4} and tapping it, adding {W}{U}{B}{R}{G}.
 
 ## Combo 1647-3371-4893
 Cards: Codie, Vociferous Codex + Galvanic Alchemist + Training Grounds
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 14 | Commander: legal | Mana needed: {2}
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 13 | Commander: legal | Mana needed: {2}
 Produces: Infinite black mana; Infinite green mana; Infinite red mana; Infinite white mana; Cast a subset of spells in your library
 Start: Codie, Vociferous Codex (battlefield); Galvanic Alchemist (battlefield); Training Grounds (battlefield)
 Prerequisites: Codie does not have summoning sickness.
@@ -16077,6 +16135,20 @@ Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card 
   Activate the token by tapping and sacrificing it, adding {1}.
   Repeat.
 
+## Combo 1669-2092-3297-8344
+Cards: Nog, Ambitious Cadet + Artificial Evolution + Thaumatog + Agatha of the Vile Cauldron
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinitely large creature until end of turn; Infinite landfall triggers
+Start: Nog, Ambitious Cadet (battlefield); Artificial Evolution (hand); Thaumatog (battlefield); Agatha of the Vile Cauldron (battlefield)
+Prerequisites: Nog is a Scout.
+  Agatha's power is at least 2.
+Steps: Cast Artificial Evolution by paying {U}, changing each instance of "Officer" in Nog's text to "Scout."
+  Activate a land by tapping it, adding at least one mana.
+  Activate Nog's third ability by paying at most {1} through the reduction from Agatha of the Vile Cauldron, allowing you to play an additional land this turn.
+  Activate Thaumatog by sacrificing the land, giving Thaumatog +1/+1 until end of turn.
+  Replay the land from your graveyard through the permission granted by Nog.
+  Repeat from Step 2.
+
 ## Combo 1669-2366-4452-6879
 Cards: Haru, Hidden Talent + Dryad Arbor + Thaumatog + Rukarumel, Biologist
 Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
@@ -16091,6 +16163,19 @@ Steps: Play Dryad Arbor.
   When Dryad Arbor enters as an Ally due to Rukarumel, Haru triggers, earthbending Dryad Arbor.
   Resolve the Thaumatog ability.
   Repeat from step 3.
+
+## Combo 1669-2713-3297-8344
+Cards: Nog, Ambitious Cadet + Artificial Evolution + Thaumatog + Zirda, the Dawnwaker
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinitely large creature until end of turn; Infinite landfall triggers
+Start: Nog, Ambitious Cadet (battlefield); Artificial Evolution (hand); Thaumatog (battlefield); Zirda, the Dawnwaker (battlefield)
+Prerequisites: Nog is a Scout.
+Steps: Cast Artificial Evolution by paying {U}, changing each instance of "Officer" in Nog's text to "Scout."
+  Activate a land by tapping it, adding at least one mana.
+  Activate Nog's third ability by paying at most {1} through the reduction from Zirda, allowing you to play an additional land this turn.
+  Activate Thaumatog by sacrificing the land, giving Thaumatog +1/+1 until end of turn.
+  Replay the land from your graveyard through the permission granted by Nog.
+  Repeat from Step 2.
 
 ## Combo 1669-3293-5721-6664
 Cards: Emeria Shepherd + Aftermath Analyst + Thaumatog + The Wandering Minstrel
@@ -16459,7 +16544,7 @@ Steps: Activate Silver Queen by paying {1}, creating a 1/1 Sliver creature token
 
 ## Combo 1700-4385-4587-4893
 Cards: Sliver Queen + Reflex Sliver + Gemhide Sliver + Training Grounds
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 290 | Commander: legal
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 300 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB
 Start: Sliver Queen (battlefield); Reflex Sliver (battlefield); Gemhide Sliver (battlefield); Training Grounds (battlefield)
 Steps: All slivers have haste.
@@ -16658,7 +16743,7 @@ Notes: If you have at least {2}{R} in your mana pool on a particular iteration, 
 
 ## Combo 1718-2510-7182-7252
 Cards: Ashling, the Limitless + Catalyst Elemental + Grave Sifter + Semblance Anvil
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 130 | Commander: legal
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 140 | Commander: legal
 Produces: Infinite red mana; Infinite creature tokens with haste; Infinite creature sacrifice triggers; Infinite storm count; Each opponent returns all creature cards from their graveyard to their hand; Infinite creature ETB; Infinite creature LTB; Infinite death triggers
 Start: Ashling, the Limitless (battlefield); Catalyst Elemental (graveyard); Grave Sifter (hand); Semblance Anvil (battlefield)
 Prerequisites: There is a creature card exiled with Semblance Anvil.
@@ -16695,7 +16780,7 @@ Notes: If you have at least {2}{R} in your mana pool on a particular iteration, 
 
 ## Combo 1718-3168-6072-7182
 Cards: Ashling, the Limitless + Catalyst Elemental + Urza's Incubator + Graveshifter
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 160 | Commander: legal
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 170 | Commander: legal
 Produces: Infinite creature tokens with haste; Infinite red mana; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite storm count
 Start: Ashling, the Limitless (battlefield); Catalyst Elemental (graveyard); Urza's Incubator (battlefield: with "Elemental" chosen); Graveshifter (hand)
 Steps: Cast Graveshifter for its evoke cost by paying {2} due to Urza's Incubator.
@@ -16731,7 +16816,7 @@ Notes: If you have at least {2}{R} in your mana pool on a particular iteration, 
 
 ## Combo 1718-4477-4924-7182
 Cards: Ashling, the Limitless + Catalyst Elemental + Greenwarden of Murasa + Heartless Summoning
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 240 | Commander: legal
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 250 | Commander: legal
 Produces: Infinite creature tokens with haste; Infinite red mana; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite storm count
 Start: Ashling, the Limitless (battlefield); Catalyst Elemental (graveyard); Greenwarden of Murasa (hand); Heartless Summoning (battlefield)
 Steps: Cast Greenwarden of Murasa for its evoke cost by paying {2} due to Heartless Summoning.
@@ -16966,7 +17051,7 @@ Steps: Activate Marina by tapping it, unlocking Mirror Room.
 
 ## Combo 1719-5295-5921-5970
 Cards: Marina Vendrell + Mirror Room // Fractured Realm + Vizier of Tumbling Sands + Thousand-Year Elixir
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 61 | Commander: legal
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 62 | Commander: legal
 Produces: Infinite tapped creature tokens; Infinite creature ETB
 Start: Marina Vendrell (battlefield); Mirror Room // Fractured Realm (battlefield: with Mirror Room locked and Fractured Realm unlocked); Vizier of Tumbling Sands (battlefield: without summoning sickness); Thousand-Year Elixir (battlefield)
 Steps: Activate Marina by tapping it, unlocking Mirror Room.
@@ -18441,7 +18526,7 @@ Steps: Activate Marina by tapping it, unlocking Mirror Room.
 
 ## Combo 1849-4153-6575--136
 Cards: Terra, Magical Adept // Esper Terra + Resourceful Defense + Mass Hysteria
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 16 | Commander: legal | Mana needed: {4}{R}{G}
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 17 | Commander: legal | Mana needed: {4}{R}{G}
 Produces: Infinite colored mana; Infinite self-mill; Infinite creature LTB; Infinite creature ETB; Infinite token copies of nonlegendary enchantments you control
 Requires: Nonlegendary Saga (battlefield)
 Start: Terra, Magical Adept // Esper Terra (battlefield); Resourceful Defense (battlefield); Mass Hysteria (battlefield)
@@ -18530,7 +18615,7 @@ Steps: Activate Terra, Magical Adept by paying {4}{R}{G} and tapping it, exiling
 
 ## Combo 1849-6575-6685
 Cards: Terra, Magical Adept // Esper Terra + Mesmerizing Dose + Mass Hysteria
-Color identity: WUBRG | Bracket: 3-4+ (Spicy) | Popularity: 34 | Commander: legal | Mana needed: {4}{R}{G}
+Color identity: WUBRG | Bracket: 3-4+ (Spicy) | Popularity: 35 | Commander: legal | Mana needed: {4}{R}{G}
 Produces: Infinite colored mana; Infinite self-mill; Infinite proliferate; Infinite creature LTB; Infinite creature ETB
 Start: Terra, Magical Adept // Esper Terra (battlefield); Mesmerizing Dose (battlefield: attached to any creature except Terra); Mass Hysteria (battlefield)
 Steps: Activate Terra, Magical Adept by paying {4}{R}{G} and tapping it, exiling it and returning it to the battlefield as Esper Terra.
@@ -18539,6 +18624,253 @@ Steps: Activate Terra, Magical Adept by paying {4}{R}{G} and tapping it, exiling
   Repeat from step 2 two additional times, from Esper Terra's second and third chapter abilities triggering.
   Esper Terra's fourth chapter ability triggers, causing you to add {W}{W}{U}{U}{B}{B}{R}{R}{G}{G}, and then exile Esper Terra and return it to the battlefield as Terra, Magical Adept.
   When Terra, Magical Adept enters the battlefield, it triggers, causing you to mill five cards and return up to one enchantment card from among them from your graveyard to your hand.
+  Repeat.
+
+## Combo 1850-1863-6874-6902
+Cards: Fastbond + Perennial Behemoth + Rabaroo Troop + Crosis's Catacombs
+Color identity: WUBRG | Bracket: none (not legal) | Popularity: 0 | Commander: not legal
+Produces: Infinite lifegain triggers; Infinite landfall triggers
+Start: Fastbond (battlefield); Perennial Behemoth (battlefield); Rabaroo Troop (battlefield); Crosis's Catacombs (graveyard)
+Steps: Play Crosis's Catacombs from your graveyard, causing it, Rabaroo Troop, and Fastbond to trigger.
+  Resolve the Rabaroo Troop trigger, gaining 1 life and granting Rabaroo Troop flying until end of turn.
+  Resolve the Crosis's Catacombs trigger, sacrificing that land.
+  Resolve the Fastbond trigger, dealing 1 damage to you.
+  Repeat.
+
+## Combo 1850-2573-6874-6902
+Cards: Fastbond + Crucible of Worlds + Rabaroo Troop + Crosis's Catacombs
+Color identity: WUBRG | Bracket: none (not legal) | Popularity: 0 | Commander: not legal
+Produces: Infinite lifegain triggers; Infinite landfall triggers
+Start: Fastbond (battlefield); Crucible of Worlds (battlefield); Rabaroo Troop (battlefield); Crosis's Catacombs (graveyard)
+Steps: Play Crosis's Catacombs from your graveyard, causing it, Rabaroo Troop, and Fastbond to trigger.
+  Resolve the Rabaroo Troop trigger, gaining 1 life and granting Rabaroo Troop flying until end of turn.
+  Resolve the Crosis's Catacombs trigger, sacrificing that land.
+  Resolve the Fastbond trigger, dealing 1 damage to you.
+  Repeat.
+
+## Combo 1850-3230-6701-6874
+Cards: Fastbond + Coral Atoll + Szarel, Genesis Shepherd + Rabaroo Troop
+Color identity: WUBRG | Bracket: none (not legal) | Popularity: 0 | Commander: not legal
+Produces: Infinite lifegain triggers; Infinite landfall triggers
+Start: Fastbond (battlefield); Coral Atoll (graveyard); Szarel, Genesis Shepherd (battlefield); Rabaroo Troop (battlefield)
+Steps: Play Coral Atoll from your graveyard, causing it, Rabaroo Troop, and Fastbond to trigger.
+  Resolve the Rabaroo Troop trigger, gaining 1 life and granting Rabaroo Troop flying until end of turn.
+  Resolve the Coral Atoll trigger, sacrificing Coral Atoll.
+  Resolve the Fastbond trigger, dealing 1 damage to you.
+  Repeat.
+
+## Combo 1850-4054-6701-6904
+Cards: Fastbond + Primeval Bounty + Szarel, Genesis Shepherd + Dromar's Cavern
+Color identity: WUBRG | Bracket: none (not legal) | Popularity: 0 | Commander: not legal
+Produces: Infinite lifegain triggers; Infinite landfall triggers
+Start: Fastbond (battlefield); Primeval Bounty (battlefield); Szarel, Genesis Shepherd (battlefield); Dromar's Cavern (graveyard)
+Steps: Play Dromar's Cavern from your graveyard, causing it, Primeval Bounty, and Fastbond to trigger.
+  Resolve the Primeval Bounty trigger, gaining 3 life.
+  Resolve the Dromar's Cavern trigger, sacrificing that land.
+  Resolve the Fastbond trigger, dealing 1 damage to you.
+  Repeat.
+
+## Combo 1850-4054-6701-6906
+Cards: Fastbond + Primeval Bounty + Szarel, Genesis Shepherd + Treva's Ruins
+Color identity: WUBRG | Bracket: none (not legal) | Popularity: 0 | Commander: not legal
+Produces: Infinite lifegain triggers; Infinite landfall triggers
+Start: Fastbond (battlefield); Primeval Bounty (battlefield); Szarel, Genesis Shepherd (battlefield); Treva's Ruins (graveyard)
+Steps: Play Treva's Ruins from your graveyard, causing it, Primeval Bounty, and Fastbond to trigger.
+  Resolve the Primeval Bounty trigger, gaining 3 life.
+  Resolve the Treva's Ruins trigger, sacrificing that land.
+  Resolve the Fastbond trigger, dealing 1 damage to you.
+  Repeat.
+
+## Combo 1850-4426-6874-6902
+Cards: Fastbond + Ramunap Excavator + Rabaroo Troop + Crosis's Catacombs
+Color identity: WUBRG | Bracket: none (not legal) | Popularity: 0 | Commander: not legal
+Produces: Infinite lifegain triggers; Infinite landfall triggers
+Start: Fastbond (battlefield); Ramunap Excavator (battlefield); Rabaroo Troop (battlefield); Crosis's Catacombs (graveyard)
+Steps: Play Crosis's Catacombs from your graveyard, causing it, Rabaroo Troop, and Fastbond to trigger.
+  Resolve the Rabaroo Troop trigger, gaining 1 life and granting Rabaroo Troop flying until end of turn.
+  Resolve the Crosis's Catacombs trigger, sacrificing that land.
+  Resolve the Fastbond trigger, dealing 1 damage to you.
+  Repeat.
+
+## Combo 1850-4482-6874-6902
+Cards: Fastbond + Ancient Greenwarden + Rabaroo Troop + Crosis's Catacombs
+Color identity: WUBRG | Bracket: none (not legal) | Popularity: 0 | Commander: not legal
+Produces: Infinite lifegain triggers; Infinite landfall triggers
+Start: Fastbond (battlefield); Ancient Greenwarden (battlefield); Rabaroo Troop (battlefield); Crosis's Catacombs (graveyard)
+Steps: Play Crosis's Catacombs from your graveyard, causing it, Rabaroo Troop, and Fastbond to trigger.
+  Resolve the Rabaroo Troop trigger, gaining 1 life and granting Rabaroo Troop flying until end of turn.
+  Resolve the Crosis's Catacombs trigger, sacrificing that land.
+  Resolve the Fastbond trigger, dealing 1 damage to you.
+  Repeat.
+
+## Combo 1850-4500-6701-6904
+Cards: Fastbond + Retreat to Kazandu + Szarel, Genesis Shepherd + Dromar's Cavern
+Color identity: WUBRG | Bracket: none (not legal) | Popularity: 0 | Commander: not legal
+Produces: Infinite lifegain triggers; Infinite landfall triggers
+Start: Fastbond (battlefield); Retreat to Kazandu (battlefield); Szarel, Genesis Shepherd (battlefield); Dromar's Cavern (graveyard)
+Steps: Play Dromar's Cavern from your graveyard, causing it, Retreat to Kazandu, and Fastbond to trigger.
+  Resolve the Retreat to Kazandu trigger, gaining 2 life.
+  Resolve the Dromar's Cavern trigger, sacrificing that land.
+  Resolve the Fastbond trigger, dealing 1 damage to you.
+  Repeat.
+
+## Combo 1850-4500-6701-6906
+Cards: Fastbond + Retreat to Kazandu + Szarel, Genesis Shepherd + Treva's Ruins
+Color identity: WUBRG | Bracket: none (not legal) | Popularity: 0 | Commander: not legal
+Produces: Infinite lifegain triggers; Infinite landfall triggers
+Start: Fastbond (battlefield); Retreat to Kazandu (battlefield); Szarel, Genesis Shepherd (battlefield); Treva's Ruins (graveyard)
+Steps: Play Treva's Ruins from your graveyard, causing it, Retreat to Kazandu, and Fastbond to trigger.
+  Resolve the Retreat to Kazandu trigger, gaining 2 life.
+  Resolve the Treva's Ruins trigger, sacrificing that land.
+  Resolve the Fastbond trigger, dealing 1 damage to you.
+  Repeat.
+
+## Combo 1850-4935-6874-6902
+Cards: Fastbond + Conduit of Worlds + Rabaroo Troop + Crosis's Catacombs
+Color identity: WUBRG | Bracket: none (not legal) | Popularity: 0 | Commander: not legal
+Produces: Infinite lifegain triggers; Infinite landfall triggers
+Start: Fastbond (battlefield); Conduit of Worlds (battlefield); Rabaroo Troop (battlefield); Crosis's Catacombs (graveyard)
+Steps: Play Crosis's Catacombs from your graveyard, causing it, Rabaroo Troop, and Fastbond to trigger.
+  Resolve the Rabaroo Troop trigger, gaining 1 life and granting Rabaroo Troop flying until end of turn.
+  Resolve the Crosis's Catacombs trigger, sacrificing that land.
+  Resolve the Fastbond trigger, dealing 1 damage to you.
+  Repeat.
+
+## Combo 1850-5412-6701-6874
+Cards: Fastbond + Coastal Hornclaw + Szarel, Genesis Shepherd + Rabaroo Troop
+Color identity: WUBRG | Bracket: none (not legal) | Popularity: 0 | Commander: not legal
+Produces: Infinite mana lands you control that enter the battlefield untapped can produce; Infinite lifegain triggers; Infinite landfall triggers
+Start: Fastbond (battlefield); Coastal Hornclaw (battlefield); Szarel, Genesis Shepherd (battlefield); Rabaroo Troop (battlefield)
+Steps: Activate Coastal Hornclaw by sacrificing a land, giving it flying until end of turn.
+  Play the land from your graveyard, causing Rabaroo Troop and Fastbond to trigger.
+  Resolve the Rabaroo Troop trigger, gaining 1 life and granting Rabaroo Troop flying until end of turn.
+  Resolve the Fastbond trigger, dealing 1 damage to you.
+  Repeat.
+Notes: If the land can tap for mana once it enters the battlefield, you can do so for infinite mana.
+  If the lifegain trigger gives you more than 1 life, you will also gain infinite life.
+
+## Combo 1850-5448-6701-6904
+Cards: Fastbond + Druid Class + Szarel, Genesis Shepherd + Dromar's Cavern
+Color identity: WUBRG | Bracket: none (not legal) | Popularity: 0 | Commander: not legal
+Produces: Infinite lifegain triggers; Infinite landfall triggers
+Start: Fastbond (battlefield); Druid Class (battlefield); Szarel, Genesis Shepherd (battlefield); Dromar's Cavern (graveyard)
+Steps: Play Dromar's Cavern from your graveyard, causing it, Druid Class, and Fastbond to trigger.
+  Resolve the Druid Class trigger, gaining 1 life.
+  Resolve the Dromar's Cavern trigger, sacrificing that land.
+  Resolve the Fastbond trigger, dealing 1 damage to you.
+  Repeat.
+
+## Combo 1850-5448-6701-6906
+Cards: Fastbond + Druid Class + Szarel, Genesis Shepherd + Treva's Ruins
+Color identity: WUBRG | Bracket: none (not legal) | Popularity: 0 | Commander: not legal
+Produces: Infinite lifegain triggers; Infinite landfall triggers
+Start: Fastbond (battlefield); Druid Class (battlefield); Szarel, Genesis Shepherd (battlefield); Treva's Ruins (graveyard)
+Steps: Play Treva's Ruins from your graveyard, causing it, Druid Class, and Fastbond to trigger.
+  Resolve the Druid Class trigger, gaining 1 life.
+  Resolve the Treva's Ruins trigger, sacrificing that land.
+  Resolve the Fastbond trigger, dealing 1 damage to you.
+  Repeat.
+
+## Combo 1850-5967-6874-6902
+Cards: Fastbond + Walk-In Closet // Forgotten Cellar + Rabaroo Troop + Crosis's Catacombs
+Color identity: WUBRG | Bracket: none (not legal) | Popularity: 0 | Commander: not legal
+Produces: Infinite lifegain triggers; Infinite landfall triggers
+Start: Fastbond (battlefield); Walk-In Closet // Forgotten Cellar (battlefield: with Walk-in Closet unlocked); Rabaroo Troop (battlefield); Crosis's Catacombs (graveyard)
+Steps: Play Crosis's Catacombs from your graveyard, causing it, Rabaroo Troop, and Fastbond to trigger.
+  Resolve the Rabaroo Troop trigger, gaining 1 life and granting Rabaroo Troop flying until end of turn.
+  Resolve the Crosis's Catacombs trigger, sacrificing that land.
+  Resolve the Fastbond trigger, dealing 1 damage to you.
+  Repeat.
+
+## Combo 1850-6701-6874-6902
+Cards: Fastbond + Szarel, Genesis Shepherd + Rabaroo Troop + Crosis's Catacombs
+Color identity: WUBRG | Bracket: none (not legal) | Popularity: 0 | Commander: not legal
+Produces: Infinite lifegain triggers; Infinite landfall triggers
+Start: Fastbond (battlefield); Szarel, Genesis Shepherd (battlefield); Rabaroo Troop (battlefield); Crosis's Catacombs (graveyard)
+Steps: Play Crosis's Catacombs from your graveyard, causing it, Rabaroo Troop, and Fastbond to trigger.
+  Resolve the Rabaroo Troop trigger, gaining 1 life and granting Rabaroo Troop flying until end of turn.
+  Resolve the Crosis's Catacombs trigger, sacrificing that land.
+  Resolve the Fastbond trigger, dealing 1 damage to you.
+  Repeat.
+
+## Combo 1850-6701-6874-6904
+Cards: Fastbond + Szarel, Genesis Shepherd + Rabaroo Troop + Dromar's Cavern
+Color identity: WUBRG | Bracket: none (not legal) | Popularity: 0 | Commander: not legal
+Produces: Infinite lifegain triggers; Infinite landfall triggers
+Start: Fastbond (battlefield); Szarel, Genesis Shepherd (battlefield); Rabaroo Troop (battlefield); Dromar's Cavern (graveyard)
+Steps: Play Dromar's Cavern from your graveyard, causing it, Rabaroo Troop, and Fastbond to trigger.
+  Resolve the Rabaroo Troop trigger, gaining 1 life and granting Rabaroo Troop flying until end of turn.
+  Resolve the Dromar's Cavern trigger, sacrificing that land.
+  Resolve the Fastbond trigger, dealing 1 damage to you.
+  Repeat.
+
+## Combo 1850-6701-6874-6906
+Cards: Fastbond + Szarel, Genesis Shepherd + Rabaroo Troop + Treva's Ruins
+Color identity: WUBRG | Bracket: none (not legal) | Popularity: 0 | Commander: not legal
+Produces: Infinite lifegain triggers; Infinite landfall triggers
+Start: Fastbond (battlefield); Szarel, Genesis Shepherd (battlefield); Rabaroo Troop (battlefield); Treva's Ruins (graveyard)
+Steps: Play Treva's Ruins from your graveyard, causing it, Rabaroo Troop, and Fastbond to trigger.
+  Resolve the Rabaroo Troop trigger, gaining 1 life and granting Rabaroo Troop flying until end of turn.
+  Resolve the Treva's Ruins trigger, sacrificing that land.
+  Resolve the Fastbond trigger, dealing 1 damage to you.
+  Repeat.
+
+## Combo 1850-6701-6904-8340
+Cards: Fastbond + Szarel, Genesis Shepherd + Dromar's Cavern + Jake Sisko, War Correspondent
+Color identity: WUBRG | Bracket: none (not legal) | Popularity: 0 | Commander: not legal
+Produces: Infinite lifegain triggers; Infinite landfall triggers
+Start: Fastbond (battlefield); Szarel, Genesis Shepherd (battlefield); Dromar's Cavern (graveyard); Jake Sisko, War Correspondent (battlefield)
+Steps: Play Dromar's Cavern from your graveyard, causing it, Jake Sisko, and Fastbond to trigger.
+  Resolve the Jake Sisko trigger, gaining 1 life and, if this is the second resolution of the ability this turn, investigating to create a Clue token.
+  Resolve the Dromar's Cavern trigger, sacrificing that land.
+  Resolve the Fastbond trigger, dealing 1 damage to you.
+  Repeat.
+
+## Combo 1850-6701-6906-8340
+Cards: Fastbond + Szarel, Genesis Shepherd + Treva's Ruins + Jake Sisko, War Correspondent
+Color identity: WUBRG | Bracket: none (not legal) | Popularity: 0 | Commander: not legal
+Produces: Infinite lifegain triggers; Infinite landfall triggers
+Start: Fastbond (battlefield); Szarel, Genesis Shepherd (battlefield); Treva's Ruins (graveyard); Jake Sisko, War Correspondent (battlefield)
+Steps: Play Treva's Ruins from your graveyard, causing it, Jake Sisko, and Fastbond to trigger.
+  Resolve the Jake Sisko trigger, gaining 1 life and, if this is the second resolution of the ability this turn, investigating to create a Clue token.
+  Resolve the Treva's Ruins trigger, sacrificing that land.
+  Resolve the Fastbond trigger, dealing 1 damage to you.
+  Repeat.
+
+## Combo 1850-6850-6874-6902
+Cards: Fastbond + Icetill Explorer + Rabaroo Troop + Crosis's Catacombs
+Color identity: WUBRG | Bracket: none (not legal) | Popularity: 0 | Commander: not legal
+Produces: Infinite self-mill; Infinite lifegain triggers; Infinite landfall triggers
+Start: Fastbond (battlefield); Icetill Explorer (battlefield); Rabaroo Troop (battlefield); Crosis's Catacombs (graveyard)
+Steps: Play Crosis's Catacombs from your graveyard, causing it, Rabaroo Troop, Icetill Explorer, and Fastbond to trigger.
+  Resolve the Rabaroo Troop trigger, gaining 1 life and granting Rabaroo Troop flying until end of turn.
+  Resolve the Crosis's Catacombs trigger, sacrificing that land.
+  Resolve the Icetill Explorer trigger, milling a card.
+  Resolve the Fastbond trigger, dealing 1 damage to you.
+  Repeat.
+
+## Combo 1850-6874-6902-7705
+Cards: Fastbond + Rabaroo Troop + Crosis's Catacombs + Mole Man, Moloid Master
+Color identity: WUBRG | Bracket: none (not legal) | Popularity: 0 | Commander: not legal
+Produces: Infinite creature tokens; Infinite lifegain triggers; Infinite creature ETB; Infinite landfall triggers
+Start: Fastbond (battlefield); Rabaroo Troop (battlefield); Crosis's Catacombs (graveyard); Mole Man, Moloid Master (battlefield)
+Steps: Play Crosis's Catacombs from your graveyard, causing it, Rabaroo Troop, Mole Man, and Fastbond to trigger.
+  Resolve the Rabaroo Troop trigger, gaining 1 life and granting Rabaroo Troop flying until end of turn.
+  Resolve the Crosis's Catacombs trigger, sacrificing that land.
+  Resolve the Mole Man trigger, creating a 1/1 green Minion creature token named Moloid.
+  Resolve the Fastbond trigger, dealing 1 damage to you.
+  Repeat.
+
+## Combo 1850-6874-6902-8344
+Cards: Fastbond + Rabaroo Troop + Crosis's Catacombs + Nog, Ambitious Cadet
+Color identity: WUBRG | Bracket: none (not legal) | Popularity: 0 | Commander: not legal
+Produces: Infinite lifegain triggers; Infinite landfall triggers
+Start: Fastbond (battlefield); Rabaroo Troop (battlefield); Crosis's Catacombs (graveyard); Nog, Ambitious Cadet (battlefield)
+Prerequisites: Nog's second activated ability has been activated.
+Steps: Play Crosis's Catacombs from your graveyard, causing it, Rabaroo Troop, and Fastbond to trigger.
+  Resolve the Rabaroo Troop trigger, gaining 1 life and granting Rabaroo Troop flying until end of turn.
+  Resolve the Crosis's Catacombs trigger, sacrificing that land.
+  Resolve the Fastbond trigger, dealing 1 damage to you.
   Repeat.
 
 ## Combo 1860-5657-6489
@@ -18986,7 +19318,7 @@ Steps: Activate Marina by tapping it, unlocking Mirror Room.
 
 ## Combo 1879-4153-6575--136
 Cards: Terra, Magical Adept // Esper Terra + Resourceful Defense + Rising of the Day
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 35 | Commander: legal | Mana needed: {4}{R}{G}
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 36 | Commander: legal | Mana needed: {4}{R}{G}
 Produces: Infinite colored mana; Infinite self-mill; Infinite creature LTB; Infinite creature ETB; Infinite token copies of nonlegendary enchantments you control
 Requires: Nonlegendary Saga (battlefield)
 Start: Terra, Magical Adept // Esper Terra (battlefield); Resourceful Defense (battlefield); Rising of the Day (battlefield)
@@ -19075,7 +19407,7 @@ Steps: Activate Terra, Magical Adept by paying {4}{R}{G} and tapping it, exiling
 
 ## Combo 1879-6575-6685
 Cards: Terra, Magical Adept // Esper Terra + Mesmerizing Dose + Rising of the Day
-Color identity: WUBRG | Bracket: 3-4+ (Spicy) | Popularity: 21 | Commander: legal | Mana needed: {4}{R}{G}
+Color identity: WUBRG | Bracket: 3-4+ (Spicy) | Popularity: 22 | Commander: legal | Mana needed: {4}{R}{G}
 Produces: Infinite colored mana; Infinite self-mill; Infinite proliferate; Infinite creature LTB; Infinite creature ETB
 Start: Terra, Magical Adept // Esper Terra (battlefield); Mesmerizing Dose (battlefield: attached to any creature except Terra); Rising of the Day (battlefield)
 Steps: Activate Terra, Magical Adept by paying {4}{R}{G} and tapping it, exiling it and returning it to the battlefield as Esper Terra.
@@ -19195,7 +19527,7 @@ Steps: Activate Terra, Magical Adept by paying {4}{R}{G} and tapping it, exiling
 
 ## Combo 1887-4772-6575--85
 Cards: Terra, Magical Adept // Esper Terra + Vorinclex, Monstrous Raider + Doubling Season
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 53 | Commander: legal | Mana needed: {4}{R}{G}
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 55 | Commander: legal | Mana needed: {4}{R}{G}
 Produces: Infinite colored mana; Infinite self-mill; Infinite creature LTB; Infinite creature ETB
 Requires: Haste Enabler (battlefield)
 Start: Terra, Magical Adept // Esper Terra (battlefield); Vorinclex, Monstrous Raider (battlefield); Doubling Season (battlefield)
@@ -19280,7 +19612,7 @@ Steps: Activate a creature by tapping it, adding at least {G}.
 
 ## Combo 1912-1978-3371
 Cards: Codie, Vociferous Codex + Voltaic Construct + Biomancer's Familiar
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 100 | Commander: legal | Mana needed: {2}
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 99 | Commander: legal | Mana needed: {2}
 Produces: Infinite colored mana; Cast a subset of spells in your library; Infinite untap of artifact creatures you control
 Start: Codie, Vociferous Codex (battlefield); Voltaic Construct (battlefield); Biomancer's Familiar (battlefield)
 Prerequisites: Codie does not have summoning sickness.
@@ -19573,7 +19905,7 @@ Steps: Activate Sash and Waistcoat by paying {1} due to Biomancer's Familiar, ma
 
 ## Combo 1912-2544-3371
 Cards: Codie, Vociferous Codex + Filigree Sages + Biomancer's Familiar
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 26 | Commander: legal | Mana needed: {2}
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 25 | Commander: legal | Mana needed: {2}
 Produces: Infinite black mana; Infinite green mana; Infinite red mana; Infinite white mana; Cast a subset of spells in your library
 Start: Codie, Vociferous Codex (battlefield); Filigree Sages (battlefield); Biomancer's Familiar (battlefield)
 Prerequisites: Codie does not have summoning sickness.
@@ -19629,7 +19961,7 @@ Steps: Activate a basic Plains by tapping it, adding {W}.
 
 ## Combo 1912-2816-3371
 Cards: Codie, Vociferous Codex + Umbral Mantle + Biomancer's Familiar
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 62 | Commander: legal | Mana needed: {2}
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 61 | Commander: legal | Mana needed: {2}
 Produces: Infinite colored mana; Infinite mana creatures you control can produce; Cast a subset of spells in your library; Infinitely large creature until end of turn; Infinite untap of creatures you control
 Start: Codie, Vociferous Codex (battlefield); Umbral Mantle (battlefield); Biomancer's Familiar (battlefield)
 Prerequisites: Codie does not have summoning sickness.
@@ -19677,7 +20009,7 @@ Notes: Once you have infinite mana, you may spend it on Kenrith's other abilitie
 
 ## Combo 1912-3371-4019
 Cards: Codie, Vociferous Codex + Vigean Graftmage + Biomancer's Familiar
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 13 | Commander: legal | Mana needed: {2}
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 12 | Commander: legal | Mana needed: {2}
 Produces: Infinite black mana; Infinite green mana; Infinite red mana; Infinite white mana; Cast a subset of spells in your library
 Start: Codie, Vociferous Codex (battlefield); Vigean Graftmage (battlefield); Biomancer's Familiar (battlefield)
 Prerequisites: Codie does not have summoning sickness.
@@ -19719,7 +20051,7 @@ Steps: Activate Kenrith's third ability by paying {1}{U}, causing target opponen
 
 ## Combo 1912-3493-4949
 Cards: Tazri, Stalwart Survivor + Patrol Signaler + Biomancer's Familiar
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 530 | Commander: legal
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 540 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB
 Start: Tazri, Stalwart Survivor (battlefield); Patrol Signaler (battlefield); Biomancer's Familiar (battlefield)
 Prerequisites: Patrol Signaler does not have summoning sickness.
@@ -19729,7 +20061,7 @@ Steps: Activate Patrol Signaler by tapping it, adding {W} that can only be spent
 
 ## Combo 1912-3767-4452-4465
 Cards: Rukarumel, Biologist + Scuttling Sliver + Basal Sliver + Biomancer's Familiar
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 23 | Commander: legal | Mana needed: {1}
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 22 | Commander: legal | Mana needed: {1}
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Rukarumel, Biologist (battlefield: without summoning sickness and with "Sliver" chosen); Scuttling Sliver (battlefield); Basal Sliver (battlefield); Biomancer's Familiar (battlefield)
 Steps: Activate Rukarumel by paying {1} due to Biomancer's Familiar and tapping it, creating a 1/1 Sliver creature token.
@@ -19768,7 +20100,7 @@ Steps: Activate Phyrexian Altar by sacrificing another nontoken creature, adding
 
 ## Combo 1912-4050-7132
 Cards: Super-Skrull + Phyrexian Altar + Biomancer's Familiar
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 81 | Commander: legal | Mana needed: {W}
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 82 | Commander: legal | Mana needed: {W}
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Super-Skrull (battlefield); Phyrexian Altar (battlefield); Biomancer's Familiar (battlefield)
 Steps: Activate Super-Skrull's first ability by paying {W} due to Biomancer's Familiar, creating a 0/4 Wall creature token.
@@ -19859,7 +20191,7 @@ Notes: Once you have infinite mana, you may spend it on Kenrith's other abilitie
 
 ## Combo 1912-4682-7132
 Cards: Super-Skrull + Smothering Tithe + Biomancer's Familiar
-Color identity: WUBRG | Bracket: 3+ (Powerful) | Popularity: 630 | Commander: legal | Mana needed: {3}{U}
+Color identity: WUBRG | Bracket: 3+ (Powerful) | Popularity: 640 | Commander: legal | Mana needed: {3}{U}
 Produces: Infinite card draw for any number of opponents; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Infinite draw triggers for any number of opponents
 Start: Super-Skrull (battlefield); Smothering Tithe (battlefield); Biomancer's Familiar (battlefield)
 Prerequisites: An opponent cannot pay for Smothering Tithe's trigger.
@@ -19871,7 +20203,7 @@ Notes: If the opponent can pay for Smothering Tithe's trigger, you can still per
 
 ## Combo 1912-4687-4949
 Cards: Tazri, Stalwart Survivor + Gilder Bairn + Biomancer's Familiar
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 84 | Commander: legal
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 86 | Commander: legal
 Produces: Infinite proliferate for permanents
 Start: Tazri, Stalwart Survivor (battlefield); Gilder Bairn (battlefield); Biomancer's Familiar (battlefield)
 Prerequisites: Gilder Bairn does not have summoning sickness.
@@ -20227,7 +20559,7 @@ Steps: Animate Timeless Lotus using Tezzeret, Betrayer of Flesh.
 
 ## Combo 1978-3371-4893
 Cards: Codie, Vociferous Codex + Voltaic Construct + Training Grounds
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 100 | Commander: legal | Mana needed: {2}
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 99 | Commander: legal | Mana needed: {2}
 Produces: Infinite colored mana; Cast a subset of spells in your library; Infinite untap of artifact creatures you control
 Start: Codie, Vociferous Codex (battlefield); Voltaic Construct (battlefield); Training Grounds (battlefield)
 Prerequisites: Codie does not have summoning sickness.
@@ -20484,6 +20816,21 @@ Steps: Deal combat damage to an opponent using Tana.
   Activate Najeela by paying {W}{U}{B}{R}{G}, untapping all attacking creatures, giving them trample, lifelink and haste, and gaining an additional combat phase after this one.
   Repeat each combat phase.
   If Tana has power six or greater and/or a Warrior you control can attack, this combo nets infinite creature tokens.
+
+## Combo 1995-2158-6217-7803
+Cards: Azor's Elocutors + Brad Boimler, Eager Ensign + Gauntlets of Light + Esika, God of the Tree // The Prismatic Bridge
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Win the game
+Start: Azor's Elocutors (battlefield); Brad Boimler, Eager Ensign (battlefield); Gauntlets of Light (battlefield); Esika, God of the Tree // The Prismatic Bridge (battlefield)
+Prerequisites: Gauntlets of Light is attached to Brad Boimler.
+  Brad Boimler must not have summoning sickness.
+  You have or can generate enough mana to untap Brad (3-X) times, where X is the number of filibuster counters on Azor's Elocutors.
+Steps: At the beginning of your upkeep, Azor's Elocutors triggers.
+  Activate Brad Boimler by tapping it through Esika, adding one mana of any color.
+  Brad Boimler triggers, increasing the number of counters your permanents will receive this turn by 1.
+  Activate Gauntlets of Light by paying {2}{W}, untapping Brad Boimler.
+  Repeat from step 2 until Brad Boimler has been tapped four times. (This can be reduced if the Elocutors began with counters already.)
+  Resolve the Azor's Elocutors trigger, putting five or more filibuster counters on it and causing you to win the game.
 
 ## Combo 1995-4050-7026
 Cards: Hei Bai, Forest Guardian + Phyrexian Altar + Gauntlets of Light
@@ -21324,7 +21671,7 @@ Steps: Declare Rith and Najeela, if desired, as attackers.
 
 ## Combo 2011-3975-4076
 Cards: Najeela, the Blade-Blossom + Burakos, Party Leader + Isshin, Two Heavens as One
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 61 | Commander: legal
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 60 | Commander: legal
 Produces: Infinite creature tokens with haste; Infinite colored mana; Infinite combat phases; Infinite lifegain; Infinite lifeloss; Infinite Treasure tokens; Infinite artifact tokens; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB
 Start: Najeela, the Blade-Blossom (battlefield); Burakos, Party Leader (battlefield); Isshin, Two Heavens as One (battlefield)
 Prerequisites: You have at least three creatures in your party.
@@ -21571,7 +21918,7 @@ Steps: Declare Najeela and Beacon Hawk as attackers.
 
 ## Combo 2011-4871-5549
 Cards: Vihaan, Goldwaker + Pitiless Plunderer + Najeela, the Blade-Blossom
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 6 | Commander: legal
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 5 | Commander: legal
 Produces: Infinite creature tokens with haste; Infinite combat phases; Infinite death triggers; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Vihaan, Goldwaker (battlefield); Pitiless Plunderer (battlefield); Najeela, the Blade-Blossom (battlefield)
 Prerequisites: You control at least five Treasures.
@@ -21883,6 +22230,20 @@ Steps: Cast Whitemane Lion by paying its mana cost.
   Resolve the Whitemane Lion ability, returning it from the battlefield to your hand.
   Repeat.
 
+## Combo 2024-2158-6217-7803
+Cards: Azor's Elocutors + Brad Boimler, Eager Ensign + Seedcradle Witch + Esika, God of the Tree // The Prismatic Bridge
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Win the game
+Start: Azor's Elocutors (battlefield); Brad Boimler, Eager Ensign (battlefield); Seedcradle Witch (battlefield); Esika, God of the Tree // The Prismatic Bridge (battlefield)
+Prerequisites: Brad Boimler must not have summoning sickness.
+  You have or can generate enough mana to untap Brad (3-X) times, where X is the number of filibuster counters on Azor's Elocutors.
+Steps: At the beginning of your upkeep, Azor's Elocutors triggers.
+  Activate Brad Boimler by tapping it through Esika, adding one mana of any color.
+  Brad Boimler triggers, increasing the number of counters your permanents will receive this turn by 1.
+  Activate Seedcradle Witch by paying {2}{G}{W}, giving Brad Boimler +3/+3 until end of turn and untapping that creature.
+  Repeat from step 2 until Brad Boimler has been tapped four times. (This can be reduced if the Elocutors began with counters already.)
+  Resolve the Azor's Elocutors trigger, putting five or more filibuster counters on it and causing you to win the game.
+
 ## Combo 2034-2043-6741
 Cards: Infinite Guideline Station + Urza, Prince of Kroog + Ashnod's Altar
 Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 15 | Commander: legal | Mana needed: {6}
@@ -22112,7 +22473,7 @@ Steps: Activate a basic Forest by tapping it, adding {G}.
 
 ## Combo 2034-2792-5140
 Cards: Kenrith, the Returned King + Ashnod's Altar + Great Whale
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 29 | Commander: legal | Mana needed: {2} at most
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 30 | Commander: legal | Mana needed: {2} at most
 Produces: Infinite colorless mana; Infinite mana lands you control can produce; Infinite untap of lands you control; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Kenrith, the Returned King (hand, battlefield, command zone); Ashnod's Altar (battlefield); Great Whale (graveyard)
 Prerequisites: You control up to seven lands that can tap to produce at least {2}{B}.
@@ -22124,7 +22485,7 @@ Steps: Activate up to seven lands by tapping them, adding at least {2}{B}.
 
 ## Combo 2034-3055-3149-3747
 Cards: Child of Alara + Gift of Immortality + Avacyn, Angel of Hope + Ashnod's Altar
-Color identity: WUBRG | Bracket: 3-4+ (Spicy) | Popularity: 47 | Commander: legal
+Color identity: WUBRG | Bracket: 3-4+ (Spicy) | Popularity: 49 | Commander: legal
 Produces: Destroy all nonland permanents opponents control each turn; Lock
 Start: Child of Alara (battlefield); Gift of Immortality (battlefield); Avacyn, Angel of Hope (battlefield); Ashnod's Altar (battlefield)
 Prerequisites: Gift of Immortality attached to Child of Alara.
@@ -22377,7 +22738,7 @@ Steps: Activate up to seven lands by tapping them, adding at least {2}{B}.
 
 ## Combo 2034-3821-5140
 Cards: Kenrith, the Returned King + Ashnod's Altar + Peregrine Drake
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 230 | Commander: legal | Mana needed: {2} at most
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 220 | Commander: legal | Mana needed: {2} at most
 Produces: Infinite colorless mana; Infinite mana lands you control can produce; Infinite untap of lands you control; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Kenrith, the Returned King (battlefield); Ashnod's Altar (battlefield); Peregrine Drake (graveyard)
 Prerequisites: You control up to five lands that can tap to produce at least {2}{B}.
@@ -22586,7 +22947,7 @@ Steps: Activate Chrome Dome by paying {5}, creating a token copy of Infinite Gui
 
 ## Combo 2034-7182-7252
 Cards: Ashling, the Limitless + Ashnod's Altar + Grave Sifter
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 4100 | Commander: legal | Mana needed: {4}
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 4200 | Commander: legal | Mana needed: {4}
 Produces: Each opponent returns all creature cards from their graveyard to their hand; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite storm count; Return all cards from your graveyard to your hand
 Start: Ashling, the Limitless (battlefield); Ashnod's Altar (battlefield); Grave Sifter (hand)
 Steps: Cast Grave Sifter for its evoke cost by paying {4}.
@@ -23661,7 +24022,7 @@ Steps: Activate Kaya's second loyalty ability by removing two loyalty counters f
 
 ## Combo 2079-4153-6575--136
 Cards: Terra, Magical Adept // Esper Terra + Resourceful Defense + Temur Ascendancy
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 44 | Commander: legal | Mana needed: {4}{R}{G}
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 46 | Commander: legal | Mana needed: {4}{R}{G}
 Produces: Infinite colored mana; Infinite self-mill; Infinite creature LTB; Infinite creature ETB; Infinite token copies of nonlegendary enchantments you control
 Requires: Nonlegendary Saga (battlefield)
 Start: Terra, Magical Adept // Esper Terra (battlefield); Resourceful Defense (battlefield); Temur Ascendancy (battlefield)
@@ -23734,7 +24095,7 @@ Steps: Activate Marina by tapping it, unlocking Mirror Room.
 
 ## Combo 2079-6575-6684
 Cards: Terra, Magical Adept // Esper Terra + The First Tyrannic War + Temur Ascendancy
-Color identity: WUBRG | Bracket: 3-4+ (Spicy) | Popularity: 12 | Commander: legal | Mana needed: {4}{R}{G}
+Color identity: WUBRG | Bracket: 3-4+ (Spicy) | Popularity: 13 | Commander: legal | Mana needed: {4}{R}{G}
 Produces: Infinite colored mana; Infinite self-mill; Infinite creature LTB; Infinite creature ETB; Infinite token copies of nonlegendary enchantments you control
 Start: Terra, Magical Adept // Esper Terra (battlefield); The First Tyrannic War (battlefield); Temur Ascendancy (battlefield)
 Steps: Activate Terra, Magical Adept by paying {4}{R}{G} and tapping it, exiling it and returning it to the battlefield as Esper Terra.
@@ -23750,7 +24111,7 @@ Steps: Activate Terra, Magical Adept by paying {4}{R}{G} and tapping it, exiling
 
 ## Combo 2079-6575-6685
 Cards: Terra, Magical Adept // Esper Terra + Mesmerizing Dose + Temur Ascendancy
-Color identity: WUBRG | Bracket: 3-4+ (Spicy) | Popularity: 49 | Commander: legal | Mana needed: {4}{R}{G}
+Color identity: WUBRG | Bracket: 3-4+ (Spicy) | Popularity: 50 | Commander: legal | Mana needed: {4}{R}{G}
 Produces: Infinite colored mana; Infinite self-mill; Infinite proliferate; Infinite creature LTB; Infinite creature ETB
 Start: Terra, Magical Adept // Esper Terra (battlefield); Mesmerizing Dose (battlefield: attached to any creature except Terra); Temur Ascendancy (battlefield)
 Steps: Activate Terra, Magical Adept by paying {4}{R}{G} and tapping it, exiling it and returning it to the battlefield as Esper Terra.
@@ -23780,7 +24141,7 @@ Steps: Cast Culling the Weak by paying {B} and sacrificing Greenwarden of Murasa
 
 ## Combo 2081-4477-5231-7182
 Cards: Ashling, the Limitless + Greenwarden of Murasa + Culling the Weak + Thermopod
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {B}
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal | Mana needed: {B}
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite magecraft triggers; Infinite creature sacrifice triggers; Infinite storm count
 Start: Ashling, the Limitless (battlefield); Greenwarden of Murasa (battlefield); Culling the Weak (hand); Thermopod (battlefield)
 Steps: Cast Culling the Weak by paying {B} and sacrificing Greenwarden of Murasa.
@@ -23930,7 +24291,7 @@ Steps: Activate Marina by tapping it, unlocking Mirror Room.
 
 ## Combo 2085-5295-5921-5970
 Cards: Marina Vendrell + Mirror Room // Fractured Realm + Kelpie Guide + Thousand-Year Elixir
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 89 | Commander: legal
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 90 | Commander: legal
 Produces: Infinite tapped creature tokens; Infinite creature ETB
 Start: Marina Vendrell (battlefield); Mirror Room // Fractured Realm (battlefield: with Mirror Room locked and Fractured Realm unlocked); Kelpie Guide (battlefield: without summoning sickness); Thousand-Year Elixir (battlefield)
 Steps: Activate Marina by tapping it, unlocking Mirror Room.
@@ -24099,7 +24460,7 @@ Steps: Activate a basic Swamp by tapping it, adding {B}.
 
 ## Combo 2092-2281-4549-5140
 Cards: Kenrith, the Returned King + Relic of Legends + Agatha of the Vile Cauldron + Saffi Eriksdotter
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 25 | Commander: legal | Mana needed: {B}
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 24 | Commander: legal | Mana needed: {B}
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Kenrith, the Returned King (battlefield); Relic of Legends (battlefield); Agatha of the Vile Cauldron (battlefield: with power 4 or greater); Saffi Eriksdotter (graveyard)
 Prerequisites: You control another creature.
@@ -24147,7 +24508,7 @@ Steps: Activate a basic Swamp by tapping it, adding {B}.
 
 ## Combo 2092-2467-4385-4587
 Cards: Sliver Queen + Agatha of the Vile Cauldron + Gemhide Sliver + Cloudshredder Sliver
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 120 | Commander: legal | Mana needed: {1}
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 130 | Commander: legal | Mana needed: {1}
 Produces: Infinite tapped creature tokens; Infinite creature ETB
 Start: Sliver Queen (battlefield); Agatha of the Vile Cauldron (battlefield); Gemhide Sliver (battlefield); Cloudshredder Sliver (battlefield)
 Prerequisites: Agatha of the Vile Cauldron has power 1 or greater.
@@ -24677,6 +25038,48 @@ Steps: Activate Kenrith's second ability by paying {1}, putting a +1/+1 counter 
   Repeat.
 Notes: Once you have infinite mana, you may spend it on Kenrith's other abilities.
 
+## Combo 2092-3297-4693-8344
+Cards: Nog, Ambitious Cadet + Artificial Evolution + Overgrown Estate + Agatha of the Vile Cauldron
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite lifegain; Infinite lifegain triggers; Infinite landfall triggers
+Start: Nog, Ambitious Cadet (battlefield); Artificial Evolution (hand); Overgrown Estate (battlefield); Agatha of the Vile Cauldron (battlefield)
+Prerequisites: Nog is a Scout.
+  Agatha's power is at least 2.
+Steps: Cast Artificial Evolution by paying {U}, changing each instance of "Officer" in Nog's text to "Scout."
+  Activate a land by tapping it, adding at least one mana.
+  Activate Nog's third ability by paying at most {1} through the reduction from Agatha of the Vile Cauldron, allowing you to play an additional land this turn.
+  Activate Overgrown Estate by sacrificing the land, causing you to gain 3 life.
+  Replay the land from your graveyard through the permission granted by Nog.
+  Repeat from Step 2.
+
+## Combo 2092-3297-5413-8344
+Cards: Nog, Ambitious Cadet + Artificial Evolution + Agatha of the Vile Cauldron + Trenching Steed
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite landfall triggers
+Start: Nog, Ambitious Cadet (battlefield); Artificial Evolution (hand); Agatha of the Vile Cauldron (battlefield); Trenching Steed (battlefield)
+Prerequisites: Nog is a Scout.
+  Agatha's power is at least 2.
+Steps: Cast Artificial Evolution by paying {U}, changing each instance of "Officer" in Nog's text to "Scout."
+  Activate a land by tapping it, adding at least one mana.
+  Activate Nog's third ability by paying at most {1} through the reduction from Agatha of the Vile Cauldron, allowing you to play an additional land this turn.
+  Activate Trenching Steed by sacrificing the land, giving Trenching Steed +0/+3 until end of turn.
+  Replay the land from your graveyard through the permission granted by Nog.
+  Repeat from Step 2.
+
+## Combo 2092-3297-5414-8344
+Cards: Nog, Ambitious Cadet + Artificial Evolution + Agatha of the Vile Cauldron + Troubled Healer
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite landfall triggers
+Start: Nog, Ambitious Cadet (battlefield); Artificial Evolution (hand); Agatha of the Vile Cauldron (battlefield); Troubled Healer (battlefield)
+Prerequisites: Nog is a Scout.
+  Agatha's power is at least 2.
+Steps: Cast Artificial Evolution by paying {U}, changing each instance of "Officer" in Nog's text to "Scout."
+  Activate a land by tapping it, adding at least one mana.
+  Activate Nog's third ability by paying at most {1} through the reduction from Agatha of the Vile Cauldron, allowing you to play an additional land this turn.
+  Activate Troubled Healer by sacrificing the land, preventing the next 2 damage dealt to a target this turn.
+  Replay the land from your graveyard through the permission granted by Nog.
+  Repeat from Step 2.
+
 ## Combo 2092-3371-4896
 Cards: Codie, Vociferous Codex + High Alert + Agatha of the Vile Cauldron
 Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal | Mana needed: {1}
@@ -24748,7 +25151,7 @@ Steps: Activate Kenrith's fifth ability by paying {B} due to Agatha, returning B
 
 ## Combo 2092-4050-4385
 Cards: Sliver Queen + Agatha of the Vile Cauldron + Phyrexian Altar
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 39 | Commander: legal | Mana needed: {1}
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 40 | Commander: legal | Mana needed: {1}
 Produces: Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Sliver Queen (battlefield); Agatha of the Vile Cauldron (battlefield); Phyrexian Altar (battlefield)
 Prerequisites: Agatha of the Vile Cauldron has power 1 or greater.
@@ -24769,7 +25172,7 @@ Steps: Activate Phyrexian Altar by sacrificing another nontoken creature, adding
 
 ## Combo 2092-4050-7132
 Cards: Super-Skrull + Phyrexian Altar + Agatha of the Vile Cauldron
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 63 | Commander: legal | Mana needed: {W}
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 64 | Commander: legal | Mana needed: {W}
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Super-Skrull (battlefield); Phyrexian Altar (battlefield); Agatha of the Vile Cauldron (battlefield: with power 2 or greater)
 Steps: Activate Super-Skrull's first ability by paying {W} due to Agatha of the Vile Cauldron, creating a 0/4 Wall creature token.
@@ -24905,7 +25308,7 @@ Notes: If the opponent can pay for Smothering Tithe's trigger, you can still per
 
 ## Combo 2092-4687-4949
 Cards: Tazri, Stalwart Survivor + Gilder Bairn + Agatha of the Vile Cauldron
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 82 | Commander: legal
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 84 | Commander: legal
 Produces: Infinite proliferate for permanents
 Start: Tazri, Stalwart Survivor (battlefield); Gilder Bairn (battlefield); Agatha of the Vile Cauldron (battlefield)
 Prerequisites: Gilder Bairn does not have summoning sickness.
@@ -25458,6 +25861,36 @@ Steps: Cast Wingrattle Scarecrow by paying {3}.
   Wingrattle Scarecrow dies, triggering its persist ability, returning it to the battlefield with at least one +1/+1 counter due to Master Biomancer.
   Repeat from step 3.
 
+## Combo 2158-2645-6217-7803
+Cards: Azor's Elocutors + Brad Boimler, Eager Ensign + Esika, God of the Tree // The Prismatic Bridge + Staff of Domination
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Win the game
+Start: Azor's Elocutors (battlefield); Brad Boimler, Eager Ensign (battlefield); Esika, God of the Tree // The Prismatic Bridge (battlefield); Staff of Domination (battlefield)
+Prerequisites: Brad Boimler must not have summoning sickness.
+  You have or can generate enough mana to untap Brad (3-X) times, where X is the number of filibuster counters on Azor's Elocutors.
+Steps: At the beginning of your upkeep, Azor's Elocutors triggers.
+  Activate Brad Boimler by tapping it through Esika, adding one mana of any color.
+  Brad Boimler triggers, increasing the number of counters your permanents will receive this turn by 1.
+  If Staff of Domination is tapped, activate it by paying {1} to untap it.
+  Activate Staff of Domination by paying {3} and tapping it, untapping Brad Boimler.
+  Repeat from step 2 until Brad Boimler has been tapped four times. (This can be reduced if the Elocutors began with counters already.)
+  Resolve the Azor's Elocutors trigger, putting five or more filibuster counters on it and causing you to win the game.
+
+## Combo 2158-2816-6217-7803
+Cards: Azor's Elocutors + Brad Boimler, Eager Ensign + Esika, God of the Tree // The Prismatic Bridge + Umbral Mantle
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Win the game
+Start: Azor's Elocutors (battlefield); Brad Boimler, Eager Ensign (battlefield); Esika, God of the Tree // The Prismatic Bridge (battlefield); Umbral Mantle (battlefield)
+Prerequisites: Umbral Mantle is attached to Brad Boimler.
+  Brad Boimler must not have summoning sickness.
+  You have or can generate enough mana to untap Brad (3-X) times, where X is the number of filibuster counters on Azor's Elocutors.
+Steps: At the beginning of your upkeep, Azor's Elocutors triggers.
+  Activate Brad Boimler by tapping it through Esika, adding one mana of any color.
+  Brad Boimler triggers, increasing the number of counters your permanents will receive this turn by 1.
+  Activate the ability granted through Umbral Mantle by paying {3} and untapping Brad Boimler, giving that creature +2/+2 until end of turn.
+  Repeat from step 2 until Brad Boimler has been tapped four times. (This can be reduced if the Elocutors began with counters already.)
+  Resolve the Azor's Elocutors trigger, putting five or more filibuster counters on it and causing you to win the game.
+
 ## Combo 2158-2821-5479-6702
 Cards: Kilo, Apogee Mind + Minamo, School at Water's Edge + Lost Jitte + Esika, God of the Tree // The Prismatic Bridge
 Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
@@ -25608,6 +26041,77 @@ Steps: Activate Kilo by tapping it, adding {U}.
   Kilo triggers, causing you to proliferate.
   Activate Freed from the Real by paying {U}, untapping Kilo.
   Repeat.
+
+## Combo 2158-4896-6217-7803
+Cards: Azor's Elocutors + Brad Boimler, Eager Ensign + Esika, God of the Tree // The Prismatic Bridge + High Alert
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Win the game
+Start: Azor's Elocutors (battlefield); Brad Boimler, Eager Ensign (battlefield); Esika, God of the Tree // The Prismatic Bridge (battlefield); High Alert (battlefield)
+Prerequisites: Brad Boimler must not have summoning sickness.
+  You have or can generate enough mana to untap Brad (3-X) times, where X is the number of filibuster counters on Azor's Elocutors.
+Steps: At the beginning of your upkeep, Azor's Elocutors triggers.
+  Activate Brad Boimler by tapping it through Esika, adding one mana of any color.
+  Brad Boimler triggers, increasing the number of counters your permanents will receive this turn by 1.
+  Activate High Alert by paying {2}{U}{W}, untapping Brad Boimler.
+  Repeat from step 2 until Brad Boimler has been tapped four times. (This can be reduced if the Elocutors began with counters already.)
+  Resolve the Azor's Elocutors trigger, putting five or more filibuster counters on it and causing you to win the game.
+
+## Combo 2158-5090-6217-7803
+Cards: Azor's Elocutors + Brad Boimler, Eager Ensign + Esika, God of the Tree // The Prismatic Bridge + Singing Bell Strike
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Win the game
+Start: Azor's Elocutors (battlefield); Brad Boimler, Eager Ensign (battlefield); Esika, God of the Tree // The Prismatic Bridge (battlefield); Singing Bell Strike (battlefield)
+Prerequisites: Singing Bell Strike is attached to Brad Boimler.
+  Brad Boimler must not have summoning sickness.
+  You have or can generate enough mana to untap Brad (3-X) times, where X is the number of filibuster counters on Azor's Elocutors.
+Steps: At the beginning of your upkeep, Azor's Elocutors triggers.
+  Activate Brad Boimler by tapping it through Esika, adding one mana of any color.
+  Brad Boimler triggers, increasing the number of counters your permanents will receive this turn by 1.
+  Activate Brad Boimler by paying {6} through Singing Bell Strike, untapping it.
+  Repeat from step 2 until Brad Boimler has been tapped four times. (This can be reduced if the Elocutors began with counters already.)
+  Resolve the Azor's Elocutors trigger, putting five or more filibuster counters on it and causing you to win the game.
+
+## Combo 2158-6217-7500-7803
+Cards: Azor's Elocutors + Brad Boimler, Eager Ensign + Esika, God of the Tree // The Prismatic Bridge + Ringing Strike Mastery
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Win the game
+Start: Azor's Elocutors (battlefield); Brad Boimler, Eager Ensign (battlefield); Esika, God of the Tree // The Prismatic Bridge (battlefield); Ringing Strike Mastery (battlefield)
+Prerequisites: Ringing Strike Mastery is attached to Brad Boimler.
+  Brad Boimler must not have summoning sickness.
+  You have or can generate enough mana to untap Brad (3-X) times, where X is the number of filibuster counters on Azor's Elocutors.
+Steps: At the beginning of your upkeep, Azor's Elocutors triggers.
+  Activate Brad Boimler by tapping it through Esika, adding one mana of any color.
+  Brad Boimler triggers, increasing the number of counters your permanents will receive this turn by 1.
+  Activate Brad Boimler by paying {5} through Ringing Strike Mastery, untapping it.
+  Repeat from step 2 until Brad Boimler has been tapped four times. (This can be reduced if the Elocutors began with counters already.)
+  Resolve the Azor's Elocutors trigger, putting five or more filibuster counters on it and causing you to win the game.
+
+## Combo 2158-6217-7803-8260
+Cards: Azor's Elocutors + Brad Boimler, Eager Ensign + Esika, God of the Tree // The Prismatic Bridge + Hapatra, the Desert Frost
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Win the game
+Start: Azor's Elocutors (battlefield); Brad Boimler, Eager Ensign (battlefield); Esika, God of the Tree // The Prismatic Bridge (battlefield); Hapatra, the Desert Frost (battlefield)
+Prerequisites: Brad Boimler must not have summoning sickness.
+  You have or can generate enough mana to untap Brad (3-X) times, where X is the number of filibuster counters on Azor's Elocutors.
+Steps: At the beginning of your upkeep, Azor's Elocutors triggers.
+  Activate Brad Boimler by tapping it through Esika, adding one mana of any color.
+  Brad Boimler triggers, increasing the number of counters your permanents will receive this turn by 1.
+  Activate Hapatra by paying {2}{U}, untapping Brad Boimler.
+  Repeat from step 2 until Brad Boimler has been tapped four times. (This can be reduced if the Elocutors began with counters already.)
+  Resolve the Azor's Elocutors trigger, putting five or more filibuster counters on it and causing you to win the game.
+
+## Combo 2167-2713-3297-8344
+Cards: Nog, Ambitious Cadet + Artificial Evolution + Squandered Resources + Zirda, the Dawnwaker
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite mana lands you control can produce; Infinite landfall triggers
+Start: Nog, Ambitious Cadet (battlefield); Artificial Evolution (hand); Squandered Resources (battlefield); Zirda, the Dawnwaker (battlefield)
+Prerequisites: Nog is a Scout.
+Steps: Cast Artificial Evolution by paying {U}, changing each instance of "Officer" in Nog's text to "Scout."
+  Activate a land by tapping it, adding at least one mana.
+  Activate Nog's third ability by paying at most {1} through the reduction from Zirda, allowing you to play an additional land this turn.
+  Activate Squandered Resources by sacrificing the land, adding one mana of any color the sacrificed land could produce.
+  Replay the land from your graveyard through the permission granted by Nog.
+  Repeat from Step 2.
 
 ## Combo 2167-3234-4050-5140
 Cards: Kenrith, the Returned King + Phyrexian Altar + World Shaper + Squandered Resources
@@ -26885,6 +27389,19 @@ Steps: Activate Defiant Salvager by sacrificing Nether Traitor.
   Activate the Treasure by tapping and sacrificing it, adding {B}.
   Repeat.
 
+## Combo 2279-5256-5630-5646
+Cards: The Wise Mothman + Moss-Pit Skeleton + Quintorius, Field Historian + Altar of Dementia
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on creatures you control; Infinite self-mill; Infinite creature ETB; Infinite creature LTB
+Start: The Wise Mothman (battlefield); Moss-Pit Skeleton (graveyard); Quintorius, Field Historian (battlefield); Altar of Dementia (battlefield)
+Prerequisites: You have a way to put a +1/+1 counter on a creature you control.
+Steps: Put a +1/+1 counter on a creature you control.
+  When a +1/+1 counter is placed on a creature you control, Moss-Pit Skeleton's last ability triggers, returning itself from your graveyard to the top of your library.
+  Quintorius triggers, creating a 3/2 red and white Spirit creature token.
+  Activate Altar of Dementia by sacrificing a creature,  returning Moss-Pit Skeleton to your graveyard by milling cards equal to the sacrificed creature's power.
+  The Wise Mothman's last ability triggers, putting a +1/+1 counter on at least one creature you control.
+  Repeat from step 2.
+
 ## Combo 2292-2317-6664-7084
 Cards: Beifong's Bounty Hunters + Dwarven Mine + Viscera Seer + The Wandering Minstrel
 Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
@@ -27661,7 +28178,7 @@ Steps: Activate Tezzeret's first loyalty ability by putting a loyalty counter on
 
 ## Combo 2341-5657-5664
 Cards: Ulalek, Fused Atrocity + Writhing Chrysalis + The Peregrine Dynamo
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 9 | Commander: legal | Mana needed: {3}{C}{C}{C}{C}{R}{G}
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 10 | Commander: legal | Mana needed: {3}{C}{C}{C}{C}{R}{G}
 Produces: Infinite colorless mana; Infinite creature tokens; Infinite +1/+1 counters on an infinite number of creature tokens; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Ulalek, Fused Atrocity (battlefield); Writhing Chrysalis (hand); The Peregrine Dynamo (battlefield)
 Prerequisites: Ulalek is not your commander.
@@ -28707,7 +29224,7 @@ Steps: Activate Emiel the Blessed by paying {3}, blinking Burning-Tree Emissary.
 
 ## Combo 2510-2701-4477-7182
 Cards: Ashling, the Limitless + Dark Ritual + Semblance Anvil + Greenwarden of Murasa
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 420 | Commander: legal | Mana needed: {B}
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 430 | Commander: legal | Mana needed: {B}
 Produces: Infinite creature tokens with haste; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
 Start: Ashling, the Limitless (battlefield); Dark Ritual (hand); Semblance Anvil (battlefield); Greenwarden of Murasa (hand)
 Prerequisites: There is a creature card exiled with Semblance Anvil.
@@ -28737,7 +29254,7 @@ Steps: Cast Dark Ritual by paying {B}, adding {B}{B}{B}
 
 ## Combo 2510-2701-7182-7252
 Cards: Ashling, the Limitless + Dark Ritual + Grave Sifter + Semblance Anvil
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 290 | Commander: legal | Mana needed: {B}
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 300 | Commander: legal | Mana needed: {B}
 Produces: Infinite creature tokens with haste; Each opponent returns all creature cards from their graveyard to their hand; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
 Start: Ashling, the Limitless (battlefield); Dark Ritual (hand); Grave Sifter (hand); Semblance Anvil (battlefield)
 Prerequisites: There is a creature card exiled with Semblance Anvil.
@@ -29201,496 +29718,3 @@ Steps: Cast a copy of Regrowth from exile by paying {1}{G}, targeting any card b
   Resolve Pyromancer Ascension's first abiliity, putting a redundant quest counter on it if desired.
   Resolve Pyromancer Ascension's second ability, copying Regrowth and targeting Emeritus of Abundance with the copy.
   Repeat from step 15.
-
-## Combo 2528-5088-5147-7443-7537
-Cards: Regrowth + Emeritus of Abundance // Regrowth + Pyromancer Ascension + Goblin Bombardment + Channel the Suns
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {5}{G}{G}{G}
-Produces: Infinite colored mana; Infinite damage; Near-infinite creature ETB; Near-infinite creature LTB; Return all cards from your graveyard to your hand; Near-infinite magecraft triggers; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Regrowth (graveyard); Emeritus of Abundance // Regrowth (battlefield: without summoning sickness); Pyromancer Ascension (battlefield); Goblin Bombardment (battlefield); Channel the Suns (hand)
-Prerequisites: You control eight or more lands.
-  Any one opponent cannot block and kill Emeritus of Abundance this turn.
-Steps: Cast a copy of Regrowth from exile by paying {1}{G}, targeting any card besides the actual Regrowth.
-  Pyromancer's Ascension's first ability triggers, allowing you to put a quest counter on it.
-  Resolve the copy of Regrowth, returning that card from your graveyard to your hand.
-  Declare Emeritus of Abundance as an attacker.
-  When Emeritus of Abundance attacks, it triggers, becoming prepared.
-  During your second main phase, cast a copy of Regrowth by paying {1}{G}, targeting the actual Regrowth card.
-  Pyromancer Ascension's first ability triggers, allowing you to put a quest counter on it.
-  Resolve the copy of Regrowth, returning Regrowth from your graveyard to your hand.
-  Cast Channel the Suns by paying its mana cost.
-  Pyromancer Ascension's second ability triggers, copying Channel the Suns.
-  Resolve both copies of Channel the Suns, adding mana.
-  Activate Goblin Bombardment by sacrificing Emeritus of Abundance, producing that card's result.
-  Cast the card Regrowth from your hand by paying {1}{G}, targeting Emeritus of Abundance.
-  Pyromancer Ascension's second ability triggers, copying Regrowth and allowing you to target Channel the Suns with the copy.
-  Resolve both copies of Regrowth, returning Emeritus of Abundance and Channel the Suns from your graveyard to your hand.
-  Cast Channel the Suns by paying its mana cost.
-  Pyromancer Ascension's second ability triggers, copying Channel the Suns.
-  Resolve both copies of Channel the Suns, adding mana.
-  Cast Emeritus of Abundance by paying {2}{G}.
-  Cast a copy of Regrowth from exile by paying {1}{G}, targeting Channel the Suns.
-  Both of Pyromancer Ascension's abilities trigger.
-  In response, activate Goblin Bombardment by sacrificing Emeritus of Ideation, producing that card's result.
-  Resolve Pyromancer Ascension's first abiliity, putting a redundant quest counter on it if desired.
-  Resolve Pyromancer Ascension's second ability, copying Regrowth and targeting Emeritus of Abundance with the copy.
-  Repeat from step 15.
-
-## Combo 2528-5088-5231-7443-7537
-Cards: Regrowth + Emeritus of Abundance // Regrowth + Pyromancer Ascension + Thermopod + Channel the Suns
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {5}{G}{G}{G}
-Produces: Infinite colored mana; Near-infinite creature ETB; Near-infinite creature LTB; Return all cards from your graveyard to your hand; Near-infinite magecraft triggers; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Regrowth (graveyard); Emeritus of Abundance // Regrowth (battlefield: without summoning sickness); Pyromancer Ascension (battlefield); Thermopod (battlefield); Channel the Suns (hand)
-Prerequisites: You control eight or more lands.
-  Any one opponent cannot block and kill Emeritus of Abundance this turn.
-Steps: Cast a copy of Regrowth from exile by paying {1}{G}, targeting any card besides the actual Regrowth.
-  Pyromancer's Ascension's first ability triggers, allowing you to put a quest counter on it.
-  Resolve the copy of Regrowth, returning that card from your graveyard to your hand.
-  Declare Emeritus of Abundance as an attacker.
-  When Emeritus of Abundance attacks, it triggers, becoming prepared.
-  During your second main phase, cast a copy of Regrowth by paying {1}{G}, targeting the actual Regrowth card.
-  Pyromancer Ascension's first ability triggers, allowing you to put a quest counter on it.
-  Resolve the copy of Regrowth, returning Regrowth from your graveyard to your hand.
-  Cast Channel the Suns by paying its mana cost.
-  Pyromancer Ascension's second ability triggers, copying Channel the Suns.
-  Resolve both copies of Channel the Suns, adding mana.
-  Activate Thermopod by sacrificing Emeritus of Abundance, producing that card's result.
-  Cast the card Regrowth from your hand by paying {1}{G}, targeting Emeritus of Abundance.
-  Pyromancer Ascension's second ability triggers, copying Regrowth and allowing you to target Channel the Suns with the copy.
-  Resolve both copies of Regrowth, returning Emeritus of Abundance and Channel the Suns from your graveyard to your hand.
-  Cast Channel the Suns by paying its mana cost.
-  Pyromancer Ascension's second ability triggers, copying Channel the Suns.
-  Resolve both copies of Channel the Suns, adding mana.
-  Cast Emeritus of Abundance by paying {2}{G}.
-  Cast a copy of Regrowth from exile by paying {1}{G}, targeting Channel the Suns.
-  Both of Pyromancer Ascension's abilities trigger.
-  In response, activate Thermopod by sacrificing Emeritus of Ideation, producing that card's result.
-  Resolve Pyromancer Ascension's first abiliity, putting a redundant quest counter on it if desired.
-  Resolve Pyromancer Ascension's second ability, copying Regrowth and targeting Emeritus of Abundance with the copy.
-  Repeat from step 15.
-
-## Combo 2528-5088-5256-7443-7537
-Cards: Regrowth + Emeritus of Abundance // Regrowth + Pyromancer Ascension + Altar of Dementia + Channel the Suns
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {5}{G}{G}{G}
-Produces: Infinite colored mana; Infinite mill; Infinite self-mill; Near-infinite creature ETB; Near-infinite creature LTB; Return all cards from your graveyard to your hand; Near-infinite magecraft triggers; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Regrowth (graveyard); Emeritus of Abundance // Regrowth (battlefield: without summoning sickness); Pyromancer Ascension (battlefield); Altar of Dementia (battlefield); Channel the Suns (hand)
-Prerequisites: You control eight or more lands.
-  Any one opponent cannot block and kill Emeritus of Abundance this turn.
-Steps: Cast a copy of Regrowth from exile by paying {1}{G}, targeting any card besides the actual Regrowth.
-  Pyromancer's Ascension's first ability triggers, allowing you to put a quest counter on it.
-  Resolve the copy of Regrowth, returning that card from your graveyard to your hand.
-  Declare Emeritus of Abundance as an attacker.
-  When Emeritus of Abundance attacks, it triggers, becoming prepared.
-  During your second main phase, cast a copy of Regrowth by paying {1}{G}, targeting the actual Regrowth card.
-  Pyromancer Ascension's first ability triggers, allowing you to put a quest counter on it.
-  Resolve the copy of Regrowth, returning Regrowth from your graveyard to your hand.
-  Cast Channel the Suns by paying its mana cost.
-  Pyromancer Ascension's second ability triggers, copying Channel the Suns.
-  Resolve both copies of Channel the Suns, adding mana.
-  Activate Altar of Dementia by sacrificing Emeritus of Abundance, producing that card's result.
-  Cast the card Regrowth from your hand by paying {1}{G}, targeting Emeritus of Abundance.
-  Pyromancer Ascension's second ability triggers, copying Regrowth and allowing you to target Channel the Suns with the copy.
-  Resolve both copies of Regrowth, returning Emeritus of Abundance and Channel the Suns from your graveyard to your hand.
-  Cast Channel the Suns by paying its mana cost.
-  Pyromancer Ascension's second ability triggers, copying Channel the Suns.
-  Resolve both copies of Channel the Suns, adding mana.
-  Cast Emeritus of Abundance by paying {2}{G}.
-  Cast a copy of Regrowth from exile by paying {1}{G}, targeting Channel the Suns.
-  Both of Pyromancer Ascension's abilities trigger.
-  In response, activate Altar of Dementia by sacrificing Emeritus of Ideation, producing that card's result.
-  Resolve Pyromancer Ascension's first abiliity, putting a redundant quest counter on it if desired.
-  Resolve Pyromancer Ascension's second ability, copying Regrowth and targeting Emeritus of Abundance with the copy.
-  Repeat from step 15.
-
-## Combo 2528-5088-5686-7443-7537
-Cards: Regrowth + Emeritus of Abundance // Regrowth + Pyromancer Ascension + Shilgengar, Sire of Famine + Channel the Suns
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {5}{G}{G}{G}
-Produces: Infinite colored mana; Infinite artifact tokens; Infinite rummaging; Near-infinite creature ETB; Near-infinite creature LTB; Return all cards from your graveyard to your hand; Near-infinite magecraft triggers; Infinite Blood tokens; Infinite death triggers; Infinite draw triggers; Infinite creature sacrifice triggers; Infinite self-discard triggers
-Start: Regrowth (graveyard); Emeritus of Abundance // Regrowth (battlefield: without summoning sickness); Pyromancer Ascension (battlefield); Shilgengar, Sire of Famine (battlefield); Channel the Suns (hand)
-Prerequisites: You control eight or more lands.
-  Any one opponent cannot block and kill Emeritus of Abundance this turn.
-Steps: Cast a copy of Regrowth from exile by paying {1}{G}, targeting any card besides the actual Regrowth.
-  Pyromancer's Ascension's first ability triggers, allowing you to put a quest counter on it.
-  Resolve the copy of Regrowth, returning that card from your graveyard to your hand.
-  Declare Emeritus of Abundance as an attacker.
-  When Emeritus of Abundance attacks, it triggers, becoming prepared.
-  During your second main phase, cast a copy of Regrowth by paying {1}{G}, targeting the actual Regrowth card.
-  Pyromancer Ascension's first ability triggers, allowing you to put a quest counter on it.
-  Resolve the copy of Regrowth, returning Regrowth from your graveyard to your hand.
-  Cast Channel the Suns by paying its mana cost.
-  Pyromancer Ascension's second ability triggers, copying Channel the Suns.
-  Resolve both copies of Channel the Suns, adding mana.
-  Activate Shilgengar by sacrificing Emeritus of Abundance, producing that card's result.
-  Cast the card Regrowth from your hand by paying {1}{G}, targeting Emeritus of Abundance.
-  Pyromancer Ascension's second ability triggers, copying Regrowth and allowing you to target Channel the Suns with the copy.
-  Resolve both copies of Regrowth, returning Emeritus of Abundance and Channel the Suns from your graveyard to your hand.
-  Cast Channel the Suns by paying its mana cost.
-  Pyromancer Ascension's second ability triggers, copying Channel the Suns.
-  Resolve both copies of Channel the Suns, adding mana.
-  Cast Emeritus of Abundance by paying {2}{G}.
-  Cast a copy of Regrowth from exile by paying {1}{G}, targeting Channel the Suns.
-  Both of Pyromancer Ascension's abilities trigger.
-  In response, activate Shilgengar by sacrificing Emeritus of Ideation, producing that card's result.
-  Resolve Pyromancer Ascension's first abiliity, putting a redundant quest counter on it if desired.
-  Resolve Pyromancer Ascension's second ability, copying Regrowth and targeting Emeritus of Abundance with the copy.
-  Repeat from step 15.
-
-## Combo 2528-5088-6797-7443-7537
-Cards: Regrowth + Emeritus of Abundance // Regrowth + Pyromancer Ascension + Channel the Suns + Phantom Train
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {5}{G}{G}{G}
-Produces: Infinite colored mana; Infinite +1/+1 counters on a creature; Near-infinite creature ETB; Near-infinite creature LTB; Return all cards from your graveyard to your hand; Near-infinite magecraft triggers; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Regrowth (graveyard); Emeritus of Abundance // Regrowth (battlefield: without summoning sickness); Pyromancer Ascension (battlefield); Channel the Suns (hand); Phantom Train (battlefield)
-Prerequisites: You control eight or more lands.
-  Any one opponent cannot block and kill Emeritus of Abundance this turn.
-Steps: Cast a copy of Regrowth from exile by paying {1}{G}, targeting any card besides the actual Regrowth.
-  Pyromancer's Ascension's first ability triggers, allowing you to put a quest counter on it.
-  Resolve the copy of Regrowth, returning that card from your graveyard to your hand.
-  Declare Emeritus of Abundance as an attacker.
-  When Emeritus of Abundance attacks, it triggers, becoming prepared.
-  During your second main phase, cast a copy of Regrowth by paying {1}{G}, targeting the actual Regrowth card.
-  Pyromancer Ascension's first ability triggers, allowing you to put a quest counter on it.
-  Resolve the copy of Regrowth, returning Regrowth from your graveyard to your hand.
-  Cast Channel the Suns by paying its mana cost.
-  Pyromancer Ascension's second ability triggers, copying Channel the Suns.
-  Resolve both copies of Channel the Suns, adding mana.
-  Activate Phantom Train by sacrificing Emeritus of Abundance, producing that card's result.
-  Cast the card Regrowth from your hand by paying {1}{G}, targeting Emeritus of Abundance.
-  Pyromancer Ascension's second ability triggers, copying Regrowth and allowing you to target Channel the Suns with the copy.
-  Resolve both copies of Regrowth, returning Emeritus of Abundance and Channel the Suns from your graveyard to your hand.
-  Cast Channel the Suns by paying its mana cost.
-  Pyromancer Ascension's second ability triggers, copying Channel the Suns.
-  Resolve both copies of Channel the Suns, adding mana.
-  Cast Emeritus of Abundance by paying {2}{G}.
-  Cast a copy of Regrowth from exile by paying {1}{G}, targeting Channel the Suns.
-  Both of Pyromancer Ascension's abilities trigger.
-  In response, activate Phantom Train by sacrificing Emeritus of Ideation, producing that card's result.
-  Resolve Pyromancer Ascension's first abiliity, putting a redundant quest counter on it if desired.
-  Resolve Pyromancer Ascension's second ability, copying Regrowth and targeting Emeritus of Abundance with the copy.
-  Repeat from step 15.
-
-## Combo 2528-5088-6798-7443-7537
-Cards: Regrowth + Emeritus of Abundance // Regrowth + Pyromancer Ascension + Umbral Collar Zealot + Channel the Suns
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {5}{G}{G}{G}
-Produces: Infinite colored mana; Infinite surveil; Near-infinite creature ETB; Near-infinite creature LTB; Return all cards from your graveyard to your hand; Near-infinite magecraft triggers; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Regrowth (graveyard); Emeritus of Abundance // Regrowth (battlefield: without summoning sickness); Pyromancer Ascension (battlefield); Umbral Collar Zealot (battlefield); Channel the Suns (hand)
-Prerequisites: You control eight or more lands.
-  Any one opponent cannot block and kill Emeritus of Abundance this turn.
-Steps: Cast a copy of Regrowth from exile by paying {1}{G}, targeting any card besides the actual Regrowth.
-  Pyromancer's Ascension's first ability triggers, allowing you to put a quest counter on it.
-  Resolve the copy of Regrowth, returning that card from your graveyard to your hand.
-  Declare Emeritus of Abundance as an attacker.
-  When Emeritus of Abundance attacks, it triggers, becoming prepared.
-  During your second main phase, cast a copy of Regrowth by paying {1}{G}, targeting the actual Regrowth card.
-  Pyromancer Ascension's first ability triggers, allowing you to put a quest counter on it.
-  Resolve the copy of Regrowth, returning Regrowth from your graveyard to your hand.
-  Cast Channel the Suns by paying its mana cost.
-  Pyromancer Ascension's second ability triggers, copying Channel the Suns.
-  Resolve both copies of Channel the Suns, adding mana.
-  Activate Umbral Collar Zealot by sacrificing Emeritus of Abundance, producing that card's result.
-  Cast the card Regrowth from your hand by paying {1}{G}, targeting Emeritus of Abundance.
-  Pyromancer Ascension's second ability triggers, copying Regrowth and allowing you to target Channel the Suns with the copy.
-  Resolve both copies of Regrowth, returning Emeritus of Abundance and Channel the Suns from your graveyard to your hand.
-  Cast Channel the Suns by paying its mana cost.
-  Pyromancer Ascension's second ability triggers, copying Channel the Suns.
-  Resolve both copies of Channel the Suns, adding mana.
-  Cast Emeritus of Abundance by paying {2}{G}.
-  Cast a copy of Regrowth from exile by paying {1}{G}, targeting Channel the Suns.
-  Both of Pyromancer Ascension's abilities trigger.
-  In response, activate Umbral Collar Zealot by sacrificing Emeritus of Ideation, producing that card's result.
-  Resolve Pyromancer Ascension's first abiliity, putting a redundant quest counter on it if desired.
-  Resolve Pyromancer Ascension's second ability, copying Regrowth and targeting Emeritus of Abundance with the copy.
-  Repeat from step 15.
-
-## Combo 2530-2713-2741-8386
-Cards: Sash and Waistcoat, Unmen + Carnival of Souls + Zirda, the Dawnwaker + Essence Warden
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}
-Produces: Manifest your entire library; Near-infinite lifegain triggers; Near-infinite creature ETB
-Start: Sash and Waistcoat, Unmen (battlefield); Carnival of Souls (battlefield); Zirda, the Dawnwaker (battlefield); Essence Warden (battlefield)
-Prerequisites: Your library isn't empty.
-Steps: Activate Sash and Waistcoat by paying {1} due to Zirda, manifesting the top card of your library.
-  When the manifested card enters, Essence Warden and Carnival of Souls trigger.
-  Resolve the Essence Warden trigger, causing you to gain 1 life
-  Resolve the Carnival of Souls trigger, adding {B} and causing you to lose 1 life
-  Repeat.
-
-## Combo 2530-2713-3188-8386
-Cards: Sash and Waistcoat, Unmen + Carnival of Souls + Zirda, the Dawnwaker + Social Climber
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}
-Produces: Manifest your entire library; Near-infinite lifegain triggers; Near-infinite creature ETB
-Start: Sash and Waistcoat, Unmen (battlefield); Carnival of Souls (battlefield); Zirda, the Dawnwaker (battlefield); Social Climber (battlefield)
-Prerequisites: Your library isn't empty.
-Steps: Activate Sash and Waistcoat by paying {1} due to Zirda, manifesting the top card of your library.
-  When the manifested card enters, Social Climber and Carnival of Souls trigger.
-  Resolve the Social Climber trigger, causing you to gain 1 life
-  Resolve the Carnival of Souls trigger, adding {B} and causing you to lose 1 life
-  Repeat.
-
-## Combo 2530-2713-3330-8386
-Cards: Sash and Waistcoat, Unmen + Carnival of Souls + Zirda, the Dawnwaker + Leyline of Vitality
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}
-Produces: Manifest your entire library; Near-infinite lifegain triggers; Near-infinite creature ETB
-Start: Sash and Waistcoat, Unmen (battlefield); Carnival of Souls (battlefield); Zirda, the Dawnwaker (battlefield); Leyline of Vitality (battlefield)
-Prerequisites: Your library isn't empty.
-Steps: Activate Sash and Waistcoat by paying {1} due to Zirda, manifesting the top card of your library.
-  When the manifested card enters, Leyline of Vitality and Carnival of Souls trigger.
-  Resolve the Leyline of Vitality trigger, causing you to gain 1 life
-  Resolve the Carnival of Souls trigger, adding {B} and causing you to lose 1 life
-  Repeat.
-
-## Combo 2530-2713-4716-8386
-Cards: Sash and Waistcoat, Unmen + Carnival of Souls + Zirda, the Dawnwaker + Prosperous Innkeeper
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}
-Produces: Manifest your entire library; Near-infinite lifegain triggers; Near-infinite creature ETB
-Start: Sash and Waistcoat, Unmen (battlefield); Carnival of Souls (battlefield); Zirda, the Dawnwaker (battlefield); Prosperous Innkeeper (battlefield)
-Prerequisites: Your library isn't empty.
-Steps: Activate Sash and Waistcoat by paying {1} due to Zirda, manifesting the top card of your library.
-  When the manifested card enters, Prosperous Innkeeper and Carnival of Souls trigger.
-  Resolve the Prosperous Innkeeper trigger, causing you to gain 1 life
-  Resolve the Carnival of Souls trigger, adding {B} and causing you to lose 1 life
-  Repeat.
-
-## Combo 2530-2713-7173-8386
-Cards: Sash and Waistcoat, Unmen + Carnival of Souls + Zirda, the Dawnwaker + Virulent Emissary
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}
-Produces: Manifest your entire library; Near-infinite lifegain triggers; Near-infinite creature ETB
-Start: Sash and Waistcoat, Unmen (battlefield); Carnival of Souls (battlefield); Zirda, the Dawnwaker (battlefield); Virulent Emissary (battlefield)
-Prerequisites: Your library isn't empty.
-Steps: Activate Sash and Waistcoat by paying {1} due to Zirda, manifesting the top card of your library.
-  When the manifested card enters, Virulent Emissary and Carnival of Souls trigger.
-  Resolve the Virulent Emissary trigger, causing you to gain 1 life
-  Resolve the Carnival of Souls trigger, adding {B} and causing you to lose 1 life
-  Repeat.
-
-## Combo 2530-2713-7399-8386
-Cards: Sash and Waistcoat, Unmen + Carnival of Souls + Zirda, the Dawnwaker + Bogwater Lumaret
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}
-Produces: Manifest your entire library; Near-infinite lifegain triggers; Near-infinite creature ETB
-Start: Sash and Waistcoat, Unmen (battlefield); Carnival of Souls (battlefield); Zirda, the Dawnwaker (battlefield); Bogwater Lumaret (battlefield)
-Prerequisites: Your library isn't empty.
-Steps: Activate Sash and Waistcoat by paying {1} due to Zirda, manifesting the top card of your library.
-  When the manifested card enters, Bogwater Lumaret and Carnival of Souls trigger.
-  Resolve the Bogwater Lumaret trigger, causing you to gain 1 life
-  Resolve the Carnival of Souls trigger, adding {B} and causing you to lose 1 life
-  Repeat.
-
-## Combo 2530-2713-8319-8386
-Cards: Sash and Waistcoat, Unmen + Carnival of Souls + Zirda, the Dawnwaker + Greenhouse Propagator
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}
-Produces: Manifest your entire library; Near-infinite lifegain triggers; Near-infinite creature ETB
-Start: Sash and Waistcoat, Unmen (battlefield); Carnival of Souls (battlefield); Zirda, the Dawnwaker (battlefield); Greenhouse Propagator (battlefield)
-Prerequisites: Your library isn't empty.
-Steps: Activate Sash and Waistcoat by paying {1} due to Zirda, manifesting the top card of your library.
-  When the manifested card enters, Greenhouse Propagator and Carnival of Souls trigger.
-  Resolve the Greenhouse Propagator trigger, causing you to gain 1 life
-  Resolve the Carnival of Souls trigger, adding {B} and causing you to lose 1 life
-  Repeat.
-
-## Combo 2530-4242-4479-5140
-Cards: Life Chisel + Kenrith, the Returned King + Carnival of Souls + Su-Chi
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {B}
-Produces: Infinite lifegain; Infinite lifegain triggers; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
-Start: Life Chisel (battlefield); Kenrith, the Returned King (battlefield); Carnival of Souls (battlefield); Su-Chi (battlefield)
-Prerequisites: It is your upkeep.
-Steps: Activate Life Chisel by sacrificing Su-Chi.
-  Su-Chi triggers, adding {C}{C}{C}{C}.
-  Resolve the Life Chisel trigger, gaining 4 life.
-  Activate Kenrith's fifth ability by paying {4}{B}, returning Su-Chi from your graveyard to the battlefield.
-  Su-Chi enters the battlefield, triggering Carnival of Souls, adding {B} and causing you to lose 1 life.
-  Repeat.
-
-## Combo 2544-2713-3371
-Cards: Codie, Vociferous Codex + Filigree Sages + Zirda, the Dawnwaker
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 12 | Commander: legal | Mana needed: {4}, plus enough mana to pay for the nonland card's mana cost minus {W}{U}{B}{R}{G}
-Produces: Cast a subset of spells in your library
-Start: Codie, Vociferous Codex (battlefield); Filigree Sages (battlefield); Zirda, the Dawnwaker (battlefield)
-Prerequisites: Codie does not have summoning sickness.
-  You have at least one instant and/or sorcery card in hand.
-Steps: Activate Codie by paying {4} and tapping it, adding {W}{U}{B}{R}{G}.
-  Activate Filigree Sages by paying {U}, untapping Codie.
-  Repeat as desired, skipping step 2 on the final iteration.
-  Once you have an arbitrarily large number of Codie triggers, cast any spell by paying its mana cost, reduced by the {W}{U}{B}{R}{G} added in step 1.
-  Codie triggers for each time you activated its ability.
-  Resolve the first trigger, causing you to exile cards from the top of your library until you exile an instant or sorcery spell with lesser mana value, and allowing you to cast that spell without paying its mana cost.
-  Repeat step 6 for each remaining trigger.
-  You may also repeat this combo for each instant and/or sorcery card in your hand as mana permits, and on subsequent turns.
-
-## Combo 2544-3371-4893
-Cards: Codie, Vociferous Codex + Filigree Sages + Training Grounds
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 27 | Commander: legal | Mana needed: {2}
-Produces: Infinite black mana; Infinite green mana; Infinite red mana; Infinite white mana; Cast a subset of spells in your library
-Start: Codie, Vociferous Codex (battlefield); Filigree Sages (battlefield); Training Grounds (battlefield)
-Prerequisites: Codie does not have summoning sickness.
-Steps: Activate Codie by paying {2} and tapping it, adding {W}{U}{B}{R}{G}.
-  Activate Filigree Sages by paying {U}, untapping Codie.
-  Repeat.
-  Once you have an arbitrarily large number of Codie triggers, you may cast any instant or sorcery spell by paying its mana cost.
-  Codie triggers for each time you activated its ability.
-  Resolve the first trigger, causing you to exile cards from the top of your library until you exile an instant or sorcery spell with lesser mana value, and allowing you to cast that spell without paying its mana cost.
-  Repeat step 6 for each remaining trigger.
-  You may also repeat this combo for each instant and/or sorcery card in your hand, and on subsequent turns.
-
-## Combo 2544-3371-5149
-Cards: Codie, Vociferous Codex + Filigree Sages + Power Artifact
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal | Mana needed: {4}
-Produces: Cast a subset of spells in your library
-Start: Codie, Vociferous Codex (battlefield); Filigree Sages (battlefield); Power Artifact (battlefield)
-Prerequisites: Codie does not have summoning sickness.
-  Power Artifact attached to Filigree Sages.
-  Any nonpermanent spell in hand with mana to cast it.
-Steps: Activate Codie by paying {4} and tapping it, adding {W}{U}{B}{R}{G}.
-  Activate Filigree Sages by paying {U}, untapping Codie.
-  Repeat from step 2.
-  Once you have an arbitrarily large number of Codie triggers, cast any nonpermanent spell by paying its mana cost.
-  Codie triggers for each time you activated its ability.
-  Resolve the first trigger, causing you to exile cards from the top of your library until you exile an instant or sorcery spell with lesser mana value, and allowing you to cast that spell without paying its mana cost.
-  Repeat step 6 for each remaining trigger.
-
-## Combo 2544-4851
-Cards: Filigree Sages + Timeless Lotus
-Color identity: WUBRG | Bracket: 4+ (Ruthless) | Popularity: 400 | Commander: legal
-Produces: Infinite black mana; Infinite green mana; Infinite red mana; Infinite white mana
-Start: Filigree Sages (battlefield); Timeless Lotus (battlefield)
-Steps: Activate Timeless Lotus by tapping it, adding {W}{U}{B}{R}{G}.
-  Activate Filigree Sages by paying {2}{U}, untapping Timeless Lotus.
-  Repeat.
-
-## Combo 2556-3505-6495-8110
-Cards: Famished Worldsire + Second Sunrise + Mnemonic Wall + Evereth, Viceroy of Plunder
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{W}{W}{W}{W} at most
-Produces: Infinite mana lands you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count; Put all lands from your library and graveyard onto the battlefield
-Start: Famished Worldsire (battlefield); Second Sunrise (hand); Mnemonic Wall (battlefield); Evereth, Viceroy of Plunder (battlefield)
-Prerequisites: Lands you control that enter untapped plus land cards in your graveyard that were put there from the battlefield this turn and that enter untapped can collectively tap to produce at least {2}{W}{W}{W}{W}.
-Steps: Activate any number of lands by tapping them, adding an amount of mana.
-  Activate Evereth twice by sacrificing Famished Worldsire and Mnemonic Wall, twice putting a +1/+1 counter on Evereth
-  Cast Second Sunrise by paying {1}{W}{W}, returning all artifact, creature, enchantment and land cards that were put into graveyards from the battlefield this turn to the battlefield under their owners' control
-  As Famished Worldsire enters, choose to sacrifice all lands you control
-  When Famished Worldsire enters with three +1/+1 counters on it for each land you sacrificed, it triggers. Mnemonic Wall also enters at the same time, triggering its ability.
-  Resolve the Famished Worldsire trigger, looking at a number of cards from the top of your library and putting any number of land cards from among them onto the battlefield tapped.
-  Resolve the Mnemonic Wall trigger, returning Second Sunrise from your graveyard to your hand.
-  Repeat.
-Notes: The starting cost can be reduced by the lands you control and can tap to start, as well as those in your graveyard.
-
-## Combo 2556-3505-8110-8250
-Cards: Famished Worldsire + Second Sunrise + Mnemonic Wall + Scarland Thrinax
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{W}{W}{W}{W} at most
-Produces: Infinite mana lands you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count; Put all lands from your library and graveyard onto the battlefield
-Start: Famished Worldsire (battlefield); Second Sunrise (hand); Mnemonic Wall (battlefield); Scarland Thrinax (battlefield)
-Prerequisites: Lands you control that enter untapped plus land cards in your graveyard that were put there from the battlefield this turn and that enter untapped can collectively tap to produce at least {2}{W}{W}{W}{W}.
-Steps: Activate any number of lands by tapping them, adding an amount of mana.
-  Activate Scarland Thrinax twice by sacrificing Famished Worldsire and Mnemonic Wall, twice putting a +1/+1 counter on Scarland Thrinax
-  Cast Second Sunrise by paying {1}{W}{W}, returning all artifact, creature, enchantment and land cards that were put into graveyards from the battlefield this turn to the battlefield under their owners' control
-  As Famished Worldsire enters, choose to sacrifice all lands you control
-  When Famished Worldsire enters with three +1/+1 counters on it for each land you sacrificed, it triggers. Mnemonic Wall also enters at the same time, triggering its ability.
-  Resolve the Famished Worldsire trigger, looking at a number of cards from the top of your library and putting any number of land cards from among them onto the battlefield tapped.
-  Resolve the Mnemonic Wall trigger, returning Second Sunrise from your graveyard to your hand.
-  Repeat.
-Notes: The starting cost can be reduced by the lands you control and can tap to start, as well as those in your graveyard.
-
-## Combo 2556-5531-5694-6664-8110
-Cards: Lumra, Bellow of the Woods + Famished Worldsire + Eldrazi Confluence + Mnemonic Wall + The Wandering Minstrel
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite colorless mana; Infinite creature tokens; Infinite mana lands you control can produce; Infinite self-mill; Put all land cards from your library and graveyard onto the battlefield; Infinite blinking; Infinite blinking of nonland permanents; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count; Reduce the toughness of creatures opponents control to 0
-Start: Lumra, Bellow of the Woods (battlefield); Famished Worldsire (battlefield); Eldrazi Confluence (hand); Mnemonic Wall (battlefield); The Wandering Minstrel (battlefield)
-Prerequisites: Lands you control can tap to produce at least {2}{C}{C}.
-Steps: Activate any number of lands by tapping them, adding at least {2}{C}{C}.
-  Cast Eldrazi Confluence by paying {2}{C}{C}, selecting its second mode three times, blinking Lumra, Mnemonic Wall and Famished Worldsire.
-  As Famished Worldsire enters, choose to sacrifice at least the lands tapped for mana in step 1, causing Famished Worldsire to then enter with three +1/+1 counters for each land sacrificed.
-  When Lumra, Mnemonic Wall and Famished Worldsire enter, they each trigger.
-  Resolve the Lumra trigger, causing you to mill four cards and return all land cards from your graveyard to the battlefield untapped due to The Wandering Minstrel.
-  Resolve the Mnemonic Wall trigger, returning Eldrazi Confluence from your graveyard to your hand.
-  Resolve the Famished Worldsire trigger, causing you to look at some cards from the top of your library and put any land cards from among them onto the battlefield untapped due to The Wandering Minstrel.
-  Repeat.
-Notes: If you can generate infinite {C} once you have all the lands on the battlefield, you can forego blinking Lumra and Famished Worldsire, and instead elect to blink Mnemonic Wall and choose any two other modes from Eldrazi Confluence. This can allow you to blink other creatures, create infinite Eldrazi Spawn tokens and/or reduce any number of creatures' toughness to 0.
-
-## Combo 2557-2757-4385
-Cards: Earthcraft + Parallel Lives + Sliver Queen
-Color identity: WUBRG | Bracket: 3-4+ (Spicy) | Popularity: 24 | Commander: legal | Mana needed: {2}
-Produces: Infinite tapped creature tokens; Infinite creature ETB
-Start: Earthcraft (battlefield); Parallel Lives (battlefield); Sliver Queen (battlefield)
-Prerequisites: You control a basic land
-Steps: Activate Sliver Queen by paying {2}, creating two creature tokens due to Parallel Lives.
-  Activate Earthcraft by tapping a creature token, untapping a basic land
-  Activate the land by tapping it, adding {1}.
-  Repeat steps 2 and 3 one additional time.
-  Repeat from step 1.
-
-## Combo 2557-2793-3743-5089-5636
-Cards: Osgir, the Reconstructor + Karn, the Great Creator + Ugin's Nexus + Parallel Lives + Psychic Frog
-Color identity: WUBRG | Bracket: 4+ (Ruthless) | Popularity: 0 | Commander: legal | Mana needed: {5} available, with an additional {5} every fourth turn
-Produces: Infinite turns; Lock
-Start: Osgir, the Reconstructor (battlefield); Karn, the Great Creator (battlefield); Ugin's Nexus (graveyard); Parallel Lives (battlefield); Psychic Frog (battlefield)
-Steps: Activate Osgir by paying {5}, tapping it and exiling Ugin's Nexus from your graveyard, creating four token copies of Ugin's Nexus.
-  Put three of the Ugin's Nexus tokens into exile due to the legend rule and their replacement effects, causing you to take three extra turns after this one.
-  Activate Karn's first loyalty ability by putting a loyalty counter on it, choosing to do nothing.
-  Move to your next extra turn.
-  Repeat from step 3 one additional time.
-  Activate Karn's second loyalty ability by removing two loyalty counters from it, returning Ugin's Nexus from exile to your hand.
-  Activate Psychic Frog by discarding Ugin's Nexus.
-  Move to your last extra turn.
-  Repeat.
-
-## Combo 2557-3129-4094-6664-7942
-Cards: Saurian Explorer + Parallel Lives + Primal Vigor + Kaya, Geist Hunter + The Wandering Minstrel
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {6}
-Produces: Infinite colored mana; Infinite landfall triggers
-Start: Saurian Explorer (battlefield); Parallel Lives (battlefield); Primal Vigor (battlefield); Kaya, Geist Hunter (battlefield: with two or more loyalty counters on it); The Wandering Minstrel (battlefield)
-Steps: Activate Kaya's second loyalty ability by removing two loyalty counters from it, causing you to double any tokens you create this turn.
-  Activate Saurian Explorer by paying {6}, creating eight untapped New Planet tokens due to the three token doublers and The Wandering Minstrel.
-  Activate six of the tokens by tapping them, adding {6}.
-  Repeat from step 2
-
-## Combo 2557-3129-4365-6664-7942
-Cards: Saurian Explorer + Parallel Lives + Primal Vigor + Mondrak, Glory Dominus + The Wandering Minstrel
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal | Mana needed: {6}
-Produces: Infinite colored mana; Infinite landfall triggers
-Start: Saurian Explorer (battlefield); Parallel Lives (battlefield); Primal Vigor (battlefield); Mondrak, Glory Dominus (battlefield); The Wandering Minstrel (battlefield)
-Steps: Activate Saurian Explorer by paying {6}, creating eight untapped New Planet tokens due to the three token doublers and The Wandering Minstrel.
-  Activate six of the tokens by tapping them, adding {6}.
-  Repeat
-
-## Combo 2557-3129-4682-5140
-Cards: Kenrith, the Returned King + Smothering Tithe + Parallel Lives + Primal Vigor
-Color identity: WUBRG | Bracket: 3+ (Powerful) | Popularity: 71 | Commander: legal | Mana needed: {3}{U}
-Produces: Infinite card draw for any number of opponents; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Infinite draw triggers for any number of opponents
-Start: Kenrith, the Returned King (battlefield); Smothering Tithe (battlefield); Parallel Lives (battlefield); Primal Vigor (battlefield)
-Prerequisites: An opponent cannot pay for Smothering Tithe's trigger.
-Steps: Activate Kenrith's fourth ability by paying {3}{U}, causing an opponent who cannot pay for Smothering Tithe's trigger to draw a card.
-  Smothering Tithe triggers, causing you to create four Treasure tokens due to Primal Vigor and Parallel Lives.
-  Activate the Treasures by tapping and sacrificing them, adding {3}{U}.
-  Repeat.
-Notes: Eventually the opponent will lose the game due to drawing from an empty library. You can repeat this loop with other opponents that also cannot pay for Smothering Tithe's trigger.
-
-## Combo 2557-3129-4772-6664-7942
-Cards: Saurian Explorer + Parallel Lives + Primal Vigor + Doubling Season + The Wandering Minstrel
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal | Mana needed: {6}
-Produces: Infinite colored mana; Infinite landfall triggers
-Start: Saurian Explorer (battlefield); Parallel Lives (battlefield); Primal Vigor (battlefield); Doubling Season (battlefield); The Wandering Minstrel (battlefield)
-Steps: Activate Saurian Explorer by paying {6}, creating eight untapped New Planet tokens due to the three token doublers and The Wandering Minstrel.
-  Activate six of the tokens by tapping them, adding {6}.
-  Repeat
-
-## Combo 2557-3129-6441-6664-7942
-Cards: Saurian Explorer + Parallel Lives + Primal Vigor + Elspeth, Storm Slayer + The Wandering Minstrel
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {6}
-Produces: Infinite colored mana; Infinite landfall triggers
-Start: Saurian Explorer (battlefield); Parallel Lives (battlefield); Primal Vigor (battlefield); Elspeth, Storm Slayer (battlefield); The Wandering Minstrel (battlefield)
-Steps: Activate Saurian Explorer by paying {6}, creating eight untapped New Planet tokens due to the three token doublers and The Wandering Minstrel.
-  Activate six of the tokens by tapping them, adding {6}.
-  Repeat
-
-## Combo 2557-3129-6664-6753-7942
-Cards: Saurian Explorer + Parallel Lives + Primal Vigor + The Wandering Minstrel + Exalted Sunborn
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal | Mana needed: {6}
-Produces: Infinite colored mana; Infinite landfall triggers
-Start: Saurian Explorer (battlefield); Parallel Lives (battlefield); Primal Vigor (battlefield); The Wandering Minstrel (battlefield); Exalted Sunborn (battlefield)
-Steps: Activate Saurian Explorer by paying {6}, creating eight untapped New Planet tokens due to the three token doublers and The Wandering Minstrel.
-  Activate six of the tokens by tapping them, adding {6}.
-  Repeat
-
-## Combo 2557-3129-6664-7824-7942
-Cards: Saurian Explorer + Parallel Lives + Primal Vigor + The Wandering Minstrel + Bard, King of Dale
-Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {6}
-Produces: Infinite colored mana; Infinite landfall triggers
-Start: Saurian Explorer (battlefield); Parallel Lives (battlefield); Primal Vigor (battlefield); The Wandering Minstrel (battlefield); Bard, King of Dale (battlefield)
-Steps: Activate Saurian Explorer by paying {6}, creating eight untapped New Planet tokens due to the three token doublers and The Wandering Minstrel.
-  Activate six of the tokens by tapping them, adding {6}.
-  Repeat
