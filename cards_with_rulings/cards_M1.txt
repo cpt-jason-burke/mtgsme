@@ -1842,7 +1842,7 @@ Cost: {1} | Type: Artifact | Color identity: colorless | Commander: legal
 Text: {1}, {T}: Add one mana of any color.
 
 ## Mana Drain
-Cost: {u}{u} | Type: Instant | Color identity: U | Commander: legal
+Cost: {u}{u} | Type: Instant | Color identity: U | Commander: legal | Game Changer
 Text: Counter target spell. At the beginning of your next main phase, add an amount of {C} equal to that spell's mana value.
 Ruling (2020-11-10): If the target spell is an illegal target by the time Mana Drain tries to resolve, Mana Drain doesn't resolve. You don't add mana at the beginning of your next main phase. If the target is legal but not countered (most likely because an effect says that the spell can't be countered), you do add mana.
 Ruling (2020-11-10): Mana Drain's delayed triggered ability will usually trigger at the beginning of your precombat main phase. However, if you cast Mana Drain during your precombat main phase or during your combat phase, its delayed triggered ability will trigger at the beginning of that turn's postcombat main phase.
@@ -12225,7 +12225,7 @@ Text: Vigilance, trample
 Ruling (2019-05-03): Because Mowu's replacement effect affects only Mowu, it will apply if Mowu somehow enters the battlefield with one or more +1/+1 counters on it and give Mowu an additional +1/+1 counter.
 
 ## Mox Amber
-Cost: {0} | Type: Legendary Artifact | Color identity: colorless | Commander: legal
+Cost: {0} | Type: Legendary Artifact | Color identity: colorless | Commander: legal | Game Changer
 Text: {T}: Add one mana of any color among legendary creatures and planeswalkers you control.
 Ruling (2018-04-27): If you control no legendary creatures or legendary planeswalkers, you can activate Mox Amber's ability, but you won't add any mana.
 Ruling (2018-04-27): If your legendary creatures and legendary planeswalkers are all colorless, you can activate Mox Amber's ability, but you won't add any mana. Colorless is not a color.
@@ -12250,7 +12250,7 @@ Cost: {0} | Type: Artifact | Color identity: B | Commander: banned
 Text: {T}: Add {B}.
 
 ## Mox Opal
-Cost: {0} | Type: Legendary Artifact | Color identity: colorless | Commander: legal
+Cost: {0} | Type: Legendary Artifact | Color identity: colorless | Commander: legal | Game Changer
 Text: Metalcraft — {T}: Add one mana of any color. Activate only if you control three or more artifacts.
 Ruling (2020-08-07): If you control Mox Opal and one other artifact, then have a second Mox Opal enter the battlefield as your third artifact, you can't activate either one's mana ability before putting one into your graveyard due to the "legend rule."
 

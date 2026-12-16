@@ -1,3 +1,22 @@
+## Combo 1394-2060-3967-7038-7803
+Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Brad Boimler, Eager Ensign + Yahenni, Undying Partisan
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G}
+Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
+Start: Toph, Greatest Earthbender (hand); Power Depot (hand); Crystalline Crawler (battlefield); Brad Boimler, Eager Ensign (battlefield); Yahenni, Undying Partisan (battlefield)
+Prerequisites: Brad Boimler has been tapped this turn.
+Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
+  Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
+  When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Brad Boimler.
+  Activate Yahenni by sacrificing Power Depot.
+  When Power Depot dies, its modular ability and Toph trigger.
+  Resolve the modular trigger, putting the +1/+1 counters that were on Power Depot onto Crystalline Crawler, increased by Brad Boimler.
+  Resolve the Toph trigger, returning Power Depot from your graveyard to the battlefield tapped. Power Depot will enter with a +1/+1 counter on it due to its modular ability
+  Resolve the Yahenni ability.
+  Activate Yahenni by sacrificing Toph. Choose to return Toph from your graveyard to the command zone.
+  Activate Crystalline Crawler by removing a +1/+1 counter from it, adding {R/G}.
+  Repeat step 10 until you have enough mana to cast Toph.
+  Repeat from step 2.
+
 ## Combo 1394-2060-5686-7038-7704
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Doc Samson, Super Psychiatrist + Shilgengar, Sire of Famine
 Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
@@ -375,7 +394,7 @@ Steps: Cast any artifact creature by paying its mana cost.
 
 ## Combo 1479-2374-3257
 Cards: Kodama of the East Tree + Rakdos Carnarium + Maja, Bretagard Protector
-Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 15 | Commander: legal
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 14 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Rakdos Carnarium (hand); Maja, Bretagard Protector (battlefield)
 Prerequisites: You are able to play a land this turn.
@@ -437,7 +456,7 @@ Steps: Create a nonlegendary copy of Kodama of the East Tree using Cadric (this 
 
 ## Combo 1479-3257-3678
 Cards: Kodama of the East Tree + Rakdos Carnarium + Retreat to Emeria
-Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 54 | Commander: legal
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 53 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Rakdos Carnarium (hand); Retreat to Emeria (battlefield)
 Prerequisites: You are able to play a land this turn.
@@ -527,7 +546,7 @@ Steps: Play Orzhov Basilica.
 
 ## Combo 1479-3861-4862
 Cards: Kodama of the East Tree + Orzhov Basilica + Omnath, Locus of Rage
-Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 180 | Commander: legal
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 170 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Orzhov Basilica (hand); Omnath, Locus of Rage (battlefield)
 Prerequisites: You are able to play a land this turn.
@@ -5839,7 +5858,7 @@ Steps: Declare Treasury Thrull and the creature with Breath of Fury attached as 
 
 ## Combo 1849-3259-4538
 Cards: Breath of Fury + Dune-Brood Nephilim + Mass Hysteria
-Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 17 | Commander: legal
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 19 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite creature tokens with haste; Infinite mana creatures you control can produce; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite untap of creatures you control
 Start: Breath of Fury (battlefield); Dune-Brood Nephilim (battlefield); Mass Hysteria (battlefield)
 Prerequisites: Breath of Fury attached to another creature you control.
@@ -9054,7 +9073,7 @@ Notes: Once you have infinite mana and Treasure tokens, you can use Jan Jansen's
 
 ## Combo 2012-5147-6972
 Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Goblin Bombardment + Strangleroot Geist
-Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 1 | Commander: legal
 Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Goblin Bombardment (battlefield); Strangleroot Geist (battlefield: without a +1/+1 counter on it)
 Steps: Activate Goblin Bombardment by sacrificing Strangleroot Geist
@@ -9981,6 +10000,22 @@ Steps: Cast Sword of the Meek by paying {2}.
   Resolve the Prydwen trigger, creating a 2/2 Human Knight and a 1/1 Frog creature token.
   When the Frog enters the battlefield, Sword of the Meek triggers, returning Sword of the Meek from your graveyard to the battlefield attached to the Soldier.
   Repeat from step 2.
+
+## Combo 2099-2866-3248-4986
+Cards: Teshar, Ancestor's Apostle + Scrap Trawler + Sarcatog + Mox Emerald
+Color identity: BRGW | Bracket: none (not legal) | Popularity: 0 | Commander: not legal | Mana needed: {1}
+Produces: Infinite mana artifacts you control can produce; Infinitely large creature until end of turn; Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
+Start: Teshar, Ancestor's Apostle (battlefield); Scrap Trawler (graveyard); Sarcatog (battlefield); Mox Emerald (hand)
+Steps: Cast Mox Emerald by paying its mana cost.
+  Teshar triggers, returning Scrap Trawler from your graveyard to the battlefield.
+  Activate Mox Emerald by tapping it, adding {G}.
+  Activate Sarcatog by sacrificing Mox Emerald.
+  When Mox Emerald leaves the battlefield, Scrap Trawler triggers, returning any artifact with mana value less than Mox Emerald from your graveyard to your hand.
+  Resolve the Sarcatog ability, giving it +1/+1 until end of turn.
+  Activate Sarcatog by sacrificing Scrap Trawler.
+  When Scrap Trawler dies, it triggers, returning Mox Emerald from your graveyard to your hand.
+  Resolve the Sarcatog ability, giving it +1/+1 until end of turn.
+  Repeat.
 
 ## Combo 2099-3215-6871-6879
 Cards: Toph, the First Metalbender + Haru, Hidden Talent + Sarcatog + Bloodline Pretender
@@ -12868,7 +12903,7 @@ Steps: Activate Bartolomé del Presidio by sacrificing the persist creature.
 
 ## Combo 2376-5686--5
 Cards: Shilgengar, Sire of Famine + Rhythm of the Wild
-Color identity: BRGW | Bracket: 2-3+ (Oddball) | Popularity: 35 | Commander: legal
+Color identity: BRGW | Bracket: 2-3+ (Oddball) | Popularity: 34 | Commander: legal
 Produces: Infinite artifact tokens; Infinite Blood tokens; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Requires: Persist Creature (battlefield: without a -1/-1 counter on it)
 Start: Shilgengar, Sire of Famine (battlefield); Rhythm of the Wild (battlefield)
@@ -15050,7 +15085,7 @@ Steps: Gain life.
 
 ## Combo 2749-3858
 Cards: Mayael's Aria + Wall of Blood
-Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 70 | Commander: legal
+Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 71 | Commander: legal
 Produces: Win the game at the beginning of your next upkeep
 Start: Mayael's Aria (battlefield); Wall of Blood (battlefield)
 Prerequisites: Your life total is greater than or equal to twenty.
@@ -15336,23 +15371,29 @@ Steps: Activate Goblin Bombardment by sacrificing a creature.
 
 ## Combo 2837-4875-5331
 Cards: Conspiracy + Gemcutter Buccaneer + Jinnie Fay, Jetmir's Second
-Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {3}{R}
+Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
 Produces: Infinite tapped creature tokens; Infinite creature ETB
-Start: Conspiracy (battlefield: with "Pirate" chosen); Gemcutter Buccaneer (hand); Jinnie Fay, Jetmir's Second (battlefield)
-Steps: Cast Gemcutter Buccaneer by paying {3}{R}.
-  When Gemcutter Buccaneer enters the battlefield, it triggers, creating a tapped 2/2 Cat or 3/1 Dog creature token due to Jinnie Fay.
-  When the Cat or Dog enters the battlefield as a Pirate due to Conspiracy, Gemcutter Buccaneer triggers, creating a tapped 2/2 Cat or 3/1 Dog creature token due to Jinnie Fay.
-  Repeat step 3.
+Start: Conspiracy (battlefield); Gemcutter Buccaneer (battlefield); Jinnie Fay, Jetmir's Second (battlefield)
+Prerequisites: Conspiracy has "Pirate" chosen.
+  You have a way to cause a creature to enter the battlefield under your control.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Pirate due to Conspiracy.
+  Gemcutter Buccaneer triggers, creating a tapped Treasure token, which you may replace through Jinnie Fay with that many 2/2 green Cat creature tokens with haste.
+  When the Cat enters as a Pirate due to Conspiracy, Gemcutter Buccaneer triggers, creating a tapped Treasure token, which you may replace through Jinnie Fay with that many 2/2 green Cat creature tokens with haste.
+  Repeat from step 3.
+Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
 
 ## Combo 2837-4875-7827
 Cards: Conspiracy + Thorin, King of Durin's Folk + Jinnie Fay, Jetmir's Second
-Color identity: BRGW | Bracket: 2-3+ (Oddball) | Popularity: 0 | Commander: legal | Mana needed: {3}{R}{W}
+Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
 Produces: Infinite creature tokens with haste; Infinite creature ETB
-Start: Conspiracy (battlefield: with "Dwarf" chosen); Thorin, King of Durin's Folk (hand); Jinnie Fay, Jetmir's Second (battlefield)
-Steps: Cast Thorin by paying {3}{R}{W}.
-  When Thorin enters, it triggers, creating a 2/2 Cat creature token with haste due to Jinnie Fay.
-  When the Cat enters as a Dwarf due to Conspiracy, Thorin triggers, creating a 2/2 Cat creature token with haste due to Jinnie Fay.
-  Repeat step 3.
+Start: Conspiracy (battlefield); Thorin, King of Durin's Folk (battlefield); Jinnie Fay, Jetmir's Second (battlefield)
+Prerequisites: Conspiracy has "Dwarf" chosen.
+  You have a way to cause a creature to enter the battlefield under your control.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Conspiracy.
+  Thorin triggers, creating a Treasure token, which you may replace through Jinnie Fay with that many 2/2 green Cat creature tokens with haste.
+  When the Cat enters as a Dwarf due to Conspiracy, Thorin triggers, creating a Treasure token, which you may replace through Jinnie Fay with that many 2/2 green Cat creature tokens with haste.
+  Repeat from step 3.
+Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
 
 ## Combo 2837-5686
 Cards: Shilgengar, Sire of Famine + Jinnie Fay, Jetmir's Second
@@ -15361,6 +15402,39 @@ Produces: Infinite death triggers; Infinite creature ETB; Infinite creature LTB;
 Start: Shilgengar, Sire of Famine (battlefield); Jinnie Fay, Jetmir's Second (battlefield)
 Prerequisites: You control at least one additional creature.
 Steps: Activate Shilgengar's first ability by sacrificing another creature, creating either a 2/2 Cat or 3/1 Dog creature token due to Jinnie Fay.
+  Repeat.
+
+## Combo 2866-3248-4986-6495
+Cards: Teshar, Ancestor's Apostle + Scrap Trawler + Evereth, Viceroy of Plunder + Mox Emerald
+Color identity: BRGW | Bracket: none (not legal) | Popularity: 0 | Commander: not legal | Mana needed: {1}
+Produces: Infinite mana artifacts you control can produce; Infinite damage; Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
+Start: Teshar, Ancestor's Apostle (battlefield); Scrap Trawler (graveyard); Evereth, Viceroy of Plunder (battlefield); Mox Emerald (hand)
+Steps: Cast Mox Emerald by paying its mana cost.
+  Teshar triggers, returning Scrap Trawler from your graveyard to the battlefield.
+  Activate Mox Emerald by tapping it, adding {G}.
+  Activate Evereth by sacrificing Mox Emerald.
+  When Mox Emerald leaves the battlefield, Scrap Trawler triggers, returning any artifact with mana value less than Mox Emerald from your graveyard to your hand.
+  Resolve the Evereth ability, putting a +1/+1 counter on them.
+  Activate Evereth by sacrificing Scrap Trawler.
+  When Scrap Trawler dies, it triggers, returning Mox Emerald from your graveyard to your hand.
+  Resolve the Evereth ability, putting a +1/+1 counter on them.
+  Repeat.
+Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so after putting a significant amount of +1/+1 counters on it to deal damage to each opponent using its second ability.
+
+## Combo 2866-4986-5040-5226
+Cards: Teshar, Ancestor's Apostle + Scrap Trawler + Lithatog + Mox Jet
+Color identity: BRGW | Bracket: none (not legal) | Popularity: 0 | Commander: not legal | Mana needed: {1}
+Produces: Infinite mana artifacts you control can produce; Infinitely large creature until end of turn; Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
+Start: Teshar, Ancestor's Apostle (battlefield); Scrap Trawler (graveyard); Lithatog (battlefield); Mox Jet (hand)
+Steps: Cast Mox Jet by paying its mana cost.
+  Teshar triggers, returning Scrap Trawler from your graveyard to the battlefield.
+  Activate Mox Jet by tapping it, adding {B}.
+  Activate Lithatog by sacrificing Mox Jet.
+  When Mox Jet leaves the battlefield, Scrap Trawler triggers, returning any artifact with mana value less than Mox Jet from your graveyard to your hand.
+  Resolve the Lithatog ability, giving it +1/+1 until end of turn.
+  Activate Lithatog by sacrificing Scrap Trawler.
+  When Scrap Trawler dies, it triggers, returning Mox Jet from your graveyard to your hand.
+  Resolve the Lithatog ability, giving it +1/+1 until end of turn.
   Repeat.
 
 ## Combo 2867-4636-5226-5391
@@ -16620,7 +16694,7 @@ Steps: Cast Chatterfang by paying its mana cost.
 
 ## Combo 3000-3868-4231
 Cards: Chatterfang, Squirrel General + Prosperous Partnership + Academy Manufactor
-Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 79 | Commander: legal
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 80 | Commander: legal
 Produces: Infinite card draw; Infinite colored mana; Infinite lifegain; Infinite tapped creature tokens; Infinite Treasure tokens; Infinite artifact tokens; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite Clue tokens; Infinite draw triggers; Infinite creature ETB; Infinite Food tokens
 Start: Chatterfang, Squirrel General (battlefield); Prosperous Partnership (battlefield); Academy Manufactor (battlefield)
 Prerequisites: You control at least three untapped creatures.
@@ -16638,6 +16712,20 @@ Steps: Activate Triskelavus by paying {1} and removing a +1/+1 counter from it, 
   Triskelavus triggers, putting a +1/+1 counter on it
   Activate Thermopod by sacrificing another creature token, adding {R}
   Repeat from step 1.
+
+## Combo 3000-4875-7827
+Cards: Conspiracy + Thorin, King of Durin's Folk + Chatterfang, Squirrel General
+Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Produces: Draw the game; Infinite Treasure tokens; Infinite colored mana; Infinite creature tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Reduce the toughness of creatures opponents control to 0
+Start: Conspiracy (battlefield); Thorin, King of Durin's Folk (battlefield); Chatterfang, Squirrel General (battlefield)
+Prerequisites: Conspiracy has "Dwarf" chosen.
+  You have a way to cause a creature to enter the battlefield under your control.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Conspiracy.
+  Thorin triggers, creating a Treasure token plus that many 1/1 green Squirrel creature tokens due to Chatterfang.
+  When the Squirrel enters as a Dwarf due to Conspiracy, Thorin triggers, creating a Treasure token plus that many 1/1 green Squirrel creature tokens due to Chatterfang.
+  Repeat from step 3.
+Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
+  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 3000-5086-5183-5231-6824
 Cards: Triskelavus + True Conviction + Spider-Man, Peter Parker + Chatterfang, Squirrel General + Thermopod
@@ -18072,7 +18160,7 @@ Steps: Declare Treasury Thrull and the creature with Breath of Fury attached as 
 
 ## Combo 3259-4068-4538
 Cards: Breath of Fury + Dune-Brood Nephilim + Anger
-Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 19 | Commander: legal
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 21 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite creature tokens with haste; Infinite mana creatures you control can produce; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite untap of creatures you control
 Start: Breath of Fury (battlefield); Dune-Brood Nephilim (battlefield); Anger (graveyard)
 Prerequisites: Breath of Fury attached to another creature you control.
@@ -19317,7 +19405,7 @@ Steps: Cast Tippy-Toe by paying its mana cost.
 
 ## Combo 3644-5147-6972
 Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Goblin Bombardment + Young Wolf
-Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 2 | Commander: legal
+Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 3 | Commander: legal
 Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Goblin Bombardment (battlefield); Young Wolf (battlefield: without a +1/+1 counter on it)
 Steps: Activate Goblin Bombardment by sacrificing Young Wolf
@@ -20523,7 +20611,7 @@ Steps: Cast any artifact creature by paying its mana cost.
 
 ## Combo 4050-5007-6972
 Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Morselhoarder + Phyrexian Altar
-Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 10 | Commander: legal
+Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 9 | Commander: legal
 Produces: Infinite colored mana; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Morselhoarder (battlefield); Phyrexian Altar (battlefield)
 Steps: If Morselhoarder has any -1/-1 counters on it, activate it by removing a -1/-1 counter from it, adding one mana of any color.
@@ -22344,6 +22432,20 @@ Steps: Cast any artifact creature by paying its mana cost.
   Repeat from step 3.
 Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so after putting a significant amount of +1/+1 counters on it to deal damage to each opponent using its second ability.
 
+## Combo 4875-6705-7827
+Cards: Conspiracy + Thorin, King of Durin's Folk + Quina, Qu Gourmet
+Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Produces: Draw the game; Infinite Treasure tokens; Infinite colored mana; Infinite creature tokens; Infinite +1/+1 counters on a creature; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Conspiracy (battlefield); Thorin, King of Durin's Folk (battlefield); Quina, Qu Gourmet (battlefield)
+Prerequisites: Conspiracy has "Dwarf" chosen.
+  You have a way to cause a creature to enter the battlefield under your control.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Conspiracy.
+  Thorin triggers, creating a Treasure token plus a 1/1 green Frog creature token due to Quina.
+  When the Frog enters as a Dwarf due to Conspiracy, Thorin triggers, creating a Treasure token plus a 1/1 green Frog creature token due to Quina.
+  Repeat from step 3.
+Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
+  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+
 ## Combo 4875-6797-6871-6879
 Cards: Toph, the First Metalbender + Haru, Hidden Talent + Conspiracy + Phantom Train
 Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
@@ -22388,6 +22490,20 @@ Steps: Cast any artifact creature by paying its mana cost.
   When the creature enters as an Ally due to Conspiracy, Haru triggers, earthbending the creature, as it's a land due to Toph.
   Resolve the Hammerhead ability, putting a +1/+1 counter on Hammerhead.
   Repeat from step 3.
+
+## Combo 4875-7827-8326
+Cards: Conspiracy + Thorin, King of Durin's Folk + Holo-Engineer
+Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Produces: Draw the game; Infinite creature tokens; Infinite creature ETB
+Start: Conspiracy (battlefield); Thorin, King of Durin's Folk (battlefield); Holo-Engineer (battlefield)
+Prerequisites: Conspiracy has "Dwarf" chosen.
+  You have a way to cause a creature to enter the battlefield under your control.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Conspiracy.
+  Thorin triggers, creating a Treasure token, replaced through Holo-Engineer with that many 3/3 colorless Illusion artifact creature tokens.
+  When the Illusion enters as a Dwarf due to Conspiracy, Thorin triggers, creating a Treasure token, replaced through Holo-Engineer with that many 3/3 colorless Illusion artifact creature tokens.
+  Repeat from step 3.
+Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
+  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 4881-6909-7040-8199
 Cards: Carnage, Crimson Chaos + Activated Sleeper + Psychic Paper + Brigid's Command
@@ -22718,7 +22834,7 @@ Steps: Activate Shilgengar by sacrificing The Notary Hobbits
 
 ## Combo 5007-5147-6972
 Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Morselhoarder + Goblin Bombardment
-Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 7 | Commander: legal
+Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 6 | Commander: legal
 Produces: Infinite colored mana; Infinite damage; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Morselhoarder (battlefield); Goblin Bombardment (battlefield)
 Steps: If Morselhoarder has any -1/-1 counters on it, activate it by removing a -1/-1 counter from it, adding one mana of any color.
@@ -22741,7 +22857,7 @@ Steps: If Morselhoarder has any -1/-1 counters on it, activate it by removing a 
 
 ## Combo 5007-5256-6972
 Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Morselhoarder + Altar of Dementia
-Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 2 | Commander: legal
+Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 1 | Commander: legal
 Produces: Infinite colored mana; Infinite mill; Infinite self-mill; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Morselhoarder (battlefield); Altar of Dementia (battlefield)
 Steps: If Morselhoarder has any -1/-1 counters on it, activate it by removing a -1/-1 counter from it, adding one mana of any color.

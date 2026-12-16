@@ -1,3 +1,69 @@
+## Combo 1809-5195-5895
+Cards: Storm-Kiln Artist + Returned Pastcaller + Splash Portal
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {U}
+Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature LTB; Infinite creature ETB; Infinite storm count; Infinite magecraft triggers
+Start: Storm-Kiln Artist (battlefield); Returned Pastcaller (battlefield); Splash Portal (hand)
+Steps: Cast Splash Portal by paying {U}, targeting Returned Pastcaller
+  Storm-Kiln Artist triggers, creating a Treasure artifact token.
+  Resolve Splash Portal, blinking Returned Pastcaller
+  When Returned Pastcaller enters the battlefield, it triggers, returning Splash Portal to your hand from your graveyard.
+  Activate the Treasure by tapping and sacrificing it, adding {U}.
+  Repeat.
+
+## Combo 1809-5232-8043
+Cards: Vision, Spectral Synthezoid + Returned Pastcaller + Clone Legion
+Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Produces: Infinite copies of creatures you control; Infinite creature tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite creature ETB; Infinite magecraft triggers; Infinite storm count; Infinite artifact LTB; Infinite creature LTB
+Start: Vision, Spectral Synthezoid (battlefield); Returned Pastcaller (battlefield); Clone Legion (hand)
+Prerequisites: You haven't cast a spell for free using Vision this turn.
+Steps: Cast Clone Legion for free due to Vision, creating a token copy of each creature you control.
+  Put the copy of Vision whose ability has been used in your graveyard due to the legend rule.
+  When the Returned Pastcaller token enters, it triggers, returning Clone Legion from your graveyard to your hand.
+  Repeat.
+
+## Combo 1809-5289-7507-8043
+Cards: Vision, Spectral Synthezoid + Returned Pastcaller + Kindred Charge + Graaz, Unstoppable Juggernaut
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite copies of creatures you control; Infinite creature tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite creature ETB; Infinite magecraft triggers; Infinite storm count; Infinite artifact LTB; Infinite creature LTB
+Start: Vision, Spectral Synthezoid (battlefield); Returned Pastcaller (battlefield); Kindred Charge (hand); Graaz, Unstoppable Juggernaut (battlefield)
+Prerequisites: You haven't cast a spell for free using Vision this turn.
+Steps: Cast Kindred Charge for free due to Vision, choosing a creature type granted by Graaz, creating a token copy of each creature you control with haste, and setting up a delayed exile trigger.
+  Put the copy of Vision whose ability has been used in your graveyard due to the legend rule.
+  When the Returned Pastcaller token enters, it triggers, returning Kindred Charge from your graveyard to your hand.
+  Repeat.
+
+## Combo 1809-5929-7507-8043
+Cards: Vision, Spectral Synthezoid + Returned Pastcaller + Kindred Charge + Leyline of Transformation
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite copies of creatures you control; Infinite creature tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite creature ETB; Infinite magecraft triggers; Infinite storm count; Infinite artifact LTB; Infinite creature LTB
+Start: Vision, Spectral Synthezoid (battlefield); Returned Pastcaller (battlefield); Kindred Charge (hand); Leyline of Transformation (battlefield)
+Prerequisites: You haven't cast a spell for free using Vision this turn.
+Steps: Cast Kindred Charge for free due to Vision, choosing a creature type granted by Leyline of Transformation, creating a token copy of each creature you control with haste, and setting up a delayed exile trigger.
+  Put the copy of Vision whose ability has been used in your graveyard due to the legend rule.
+  When the Returned Pastcaller token enters, it triggers, returning Kindred Charge from your graveyard to your hand.
+  Repeat.
+
+## Combo 1809-7694-8043
+Cards: Vision, Spectral Synthezoid + Returned Pastcaller + Multiversal Incursion
+Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Produces: Infinite copies of creatures you control; Infinite creature tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite creature ETB; Infinite magecraft triggers; Infinite storm count
+Start: Vision, Spectral Synthezoid (battlefield); Returned Pastcaller (battlefield); Multiversal Incursion (hand)
+Prerequisites: You haven't cast a spell for free using Vision this turn.
+Steps: Cast Multiversal Incursion for free due to Vision, creating a nonlegendary token copy of each nontoken creature you control.
+  When the Returned Pastcaller token enters, it triggers, returning Multiversal Incursion from your graveyard to your hand.
+  Repeat.
+
+## Combo 1809-8043-8350
+Cards: Vision, Spectral Synthezoid + Returned Pastcaller + Face Yourself
+Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Produces: Infinite copies of creatures you control; Infinite creature tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite creature ETB; Infinite magecraft triggers; Infinite storm count; Infinite artifact LTB; Infinite creature LTB
+Start: Vision, Spectral Synthezoid (battlefield); Returned Pastcaller (battlefield); Face Yourself (hand)
+Prerequisites: You haven't cast a spell for free using Vision this turn.
+Steps: Cast Face Yourself for free due to Vision, targeting yourself and creating a token copy of each creature you control with haste and the noted exile clause.
+  Put the copy of Vision whose ability has been used in your graveyard due to the legend rule.
+  When the Returned Pastcaller token enters, it triggers, returning Face Yourself from your graveyard to your hand.
+  Repeat.
+
 ## Combo 1810-2649-3542-4893
 Cards: Palinchron + Vadrok, Apex of Thunder + Cackling Counterpart + Training Grounds
 Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {2}{U}{U}{W/U}{R}{R} from lands
@@ -119,7 +185,7 @@ Steps: Activate Kykar by sacrificing Stormbound Geist, adding {R}.
 
 ## Combo 1840-2440-3581-4182
 Cards: Kykar, Wind's Fury + Mana Echoes + False Dawn + Whispers of the Muse
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {1}{W}{U}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal | Mana needed: {1}{W}{U}
 Produces: Infinite card draw; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite creature sacrifice triggers; Infinite storm count
 Start: Kykar, Wind's Fury (battlefield); Mana Echoes (battlefield); False Dawn (hand); Whispers of the Muse (hand)
 Prerequisites: Four additional spirits on the battlefield.
@@ -353,7 +419,7 @@ Steps: Cast a copy of Scrollboost by paying {1}{W}.
 
 ## Combo 1849-5078-5243-8171
 Cards: Vraska, Soul of Stone + Sensei's Divining Top + The Reality Chip + Mass Hysteria
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 50 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 51 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite storm count
 Start: Vraska, Soul of Stone (battlefield); Sensei's Divining Top (battlefield); The Reality Chip (battlefield: attached to a creature you control); Mass Hysteria (battlefield)
 Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
@@ -546,7 +612,7 @@ Steps: Cast Massimo by paying its mana cost plus commander tax if applicable.
 
 ## Combo 1879-2105-4598-8330
 Cards: Massimo, the Magician + Combat Celebrant + Rising of the Day + Essence Flux
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 8 | Commander: legal | Mana needed: {U}{R}{W} plus commander tax if applicable
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 9 | Commander: legal | Mana needed: {U}{R}{W} plus commander tax if applicable
 Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count; Infinite untap of creatures you control
 Start: Massimo, the Magician (hand, command zone); Combat Celebrant (battlefield); Rising of the Day (battlefield); Essence Flux (graveyard)
 Prerequisites: Combat Celebrant hasn't been exerted this turn.
@@ -561,7 +627,7 @@ Steps: Cast Massimo by paying its mana cost plus commander tax if applicable.
 
 ## Combo 1879-2105-5144-8330
 Cards: Massimo, the Magician + Combat Celebrant + Rising of the Day + Ephemerate
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 12 | Commander: legal | Mana needed: {U}{R}{W} plus commander tax if applicable
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 13 | Commander: legal | Mana needed: {U}{R}{W} plus commander tax if applicable
 Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count; Infinite untap of creatures you control
 Start: Massimo, the Magician (hand, command zone); Combat Celebrant (battlefield); Rising of the Day (battlefield); Ephemerate (graveyard)
 Prerequisites: Combat Celebrant hasn't been exerted this turn.
@@ -655,7 +721,7 @@ Steps: Cast Trusty Boomerang by paying {1}.
 
 ## Combo 1879-2440-7108-7109
 Cards: Sokka, Tenacious Tactician + Trusty Boomerang + Mana Echoes + Rising of the Day
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 16 | Commander: legal | Mana needed: {2}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 17 | Commander: legal | Mana needed: {2}
 Produces: Infinite colorless mana; Infinite tapped creature tokens; Infinitely large Allies you control until end of turn; Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite storm count
 Start: Sokka, Tenacious Tactician (battlefield); Trusty Boomerang (hand); Mana Echoes (battlefield); Rising of the Day (battlefield)
 Steps: Cast Trusty Boomerang by paying {1}.
@@ -729,7 +795,7 @@ Steps: Cast a copy of Scrollboost by paying {1}{W}.
 
 ## Combo 1879-5078-5243-8171
 Cards: Vraska, Soul of Stone + Sensei's Divining Top + The Reality Chip + Rising of the Day
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 17 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 18 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite storm count
 Start: Vraska, Soul of Stone (battlefield); Sensei's Divining Top (battlefield); The Reality Chip (battlefield: attached to a creature you control); Rising of the Day (battlefield)
 Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
@@ -740,7 +806,7 @@ Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card 
 
 ## Combo 1879-5078-5741-8171
 Cards: Vraska, Soul of Stone + Sensei's Divining Top + Crystal Skull, Isu Spyglass + Rising of the Day
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 20 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 21 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite storm count
 Start: Vraska, Soul of Stone (battlefield); Sensei's Divining Top (battlefield); Crystal Skull, Isu Spyglass (battlefield); Rising of the Day (battlefield)
 Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
@@ -763,7 +829,7 @@ Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card 
 
 ## Combo 1879-5078-6766-8171
 Cards: Vraska, Soul of Stone + Sensei's Divining Top + Mm'menon, the Right Hand + Rising of the Day
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite storm count
 Start: Vraska, Soul of Stone (battlefield); Sensei's Divining Top (battlefield); Mm'menon, the Right Hand (battlefield); Rising of the Day (battlefield)
 Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
@@ -810,7 +876,7 @@ Steps: Cast Razor Boomerang by paying {0} due to Sokka, Swordmaster.
 
 ## Combo 1879-6753-7515-8171
 Cards: Vraska, Soul of Stone + Spiritcall Enthusiast // Scrollboost + Rising of the Day + Exalted Sunborn
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {1}{W}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal | Mana needed: {1}{W}
 Produces: Infinitely large creatures you control until end of turn; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite magecraft triggers; Infinite storm count
 Start: Vraska, Soul of Stone (battlefield); Spiritcall Enthusiast // Scrollboost (battlefield); Rising of the Day (battlefield); Exalted Sunborn (battlefield)
 Prerequisites: Spiritcall Enthusiast is prepared.
@@ -888,7 +954,7 @@ Steps: Cast Brilliance Unleashed by paying {4}{U}{R}. Choose its second mode, ta
 
 ## Combo 1903-4311-5078-8171
 Cards: Vraska, Soul of Stone + Sensei's Divining Top + Future Sight + Thopter Engineer
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite storm count
 Start: Vraska, Soul of Stone (battlefield); Sensei's Divining Top (battlefield); Future Sight (battlefield); Thopter Engineer (battlefield)
 Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
@@ -899,7 +965,7 @@ Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card 
 
 ## Combo 1903-4316-5078-8171
 Cards: Vraska, Soul of Stone + Sensei's Divining Top + Experimental Frenzy + Thopter Engineer
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite storm count
 Start: Vraska, Soul of Stone (battlefield); Sensei's Divining Top (battlefield); Experimental Frenzy (battlefield); Thopter Engineer (battlefield)
 Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
@@ -923,7 +989,7 @@ Steps: Cast a copy of Scrollboost by paying {1}{W}.
 
 ## Combo 1903-5078-5243-8171
 Cards: Vraska, Soul of Stone + Sensei's Divining Top + The Reality Chip + Thopter Engineer
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 12 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 11 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite storm count
 Start: Vraska, Soul of Stone (battlefield); Sensei's Divining Top (battlefield); The Reality Chip (battlefield: attached to a creature you control); Thopter Engineer (battlefield)
 Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
@@ -957,7 +1023,7 @@ Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card 
 
 ## Combo 1903-5078-6766-8171
 Cards: Vraska, Soul of Stone + Sensei's Divining Top + Mm'menon, the Right Hand + Thopter Engineer
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite storm count
 Start: Vraska, Soul of Stone (battlefield); Sensei's Divining Top (battlefield); Mm'menon, the Right Hand (battlefield); Thopter Engineer (battlefield)
 Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
@@ -1201,7 +1267,7 @@ Steps: Activate a permanent by tapping it, adding at least {U}.
 
 ## Combo 1987-2128-2493
 Cards: Hinata, Dawn-Crowned + Ghostly Flicker + Archaeomancer
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 610 | Commander: legal
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 620 | Commander: legal
 Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count; Infinite landfall triggers
 Start: Hinata, Dawn-Crowned (battlefield); Ghostly Flicker (hand); Archaeomancer (battlefield)
 Prerequisites: You control an artifact, creature, or land that can produce at least {U} the turn it enters the battlefield.
@@ -1325,7 +1391,7 @@ Notes: You must blink a land as your mana-producing permanent to get infinite la
 
 ## Combo 1987-2239-4668
 Cards: Ghostly Flicker + Ardent Elementalist + Heliod, the Radiant Dawn // Heliod, the Warped Eclipse
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal
 Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
 Start: Ghostly Flicker (hand); Ardent Elementalist (battlefield); Heliod, the Radiant Dawn // Heliod, the Warped Eclipse (battlefield)
 Prerequisites: You control an artifact, creature or land that taps to produce at least {U}
@@ -1490,7 +1556,7 @@ Notes: You must blink a land as your mana-producing permanent to get infinite la
 
 ## Combo 1987-4668-5913
 Cards: Ghostly Flicker + Pinnacle Monk // Mystic Peak + Heliod, the Radiant Dawn // Heliod, the Warped Eclipse
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 7 | Commander: legal
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 8 | Commander: legal
 Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
 Start: Ghostly Flicker (hand); Pinnacle Monk // Mystic Peak (battlefield); Heliod, the Radiant Dawn // Heliod, the Warped Eclipse (battlefield)
 Prerequisites: You control an artifact, creature or land that taps to produce at least {U}
@@ -1854,7 +1920,7 @@ Steps: Activate Dr Madison Li's third ability by tapping it and paying {E}{E}{E}
 
 ## Combo 2034-2178-5663
 Cards: Cayth, Famed Mechanist + Thornbite Staff + Ashnod's Altar
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 25 | Commander: legal | Mana needed: {2}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 24 | Commander: legal | Mana needed: {2}
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Cayth, Famed Mechanist (battlefield); Thornbite Staff (battlefield); Ashnod's Altar (battlefield)
 Prerequisites: Thornbite Staff attached to Cayth.
@@ -2146,7 +2212,7 @@ Steps: Cast Cryptic Trilobite by paying {1}, causing it to enter the battlefield
 
 ## Combo 2034-5003-5663
 Cards: Cayth, Famed Mechanist + Nim Deathmantle + Ashnod's Altar
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 380 | Commander: legal | Mana needed: {2}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 370 | Commander: legal | Mana needed: {2}
 Produces: Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Cayth, Famed Mechanist (battlefield); Nim Deathmantle (battlefield); Ashnod's Altar (battlefield)
 Steps: Activate Ashnod's Altar by sacrificing Cayth, adding {C}{C}.
@@ -2853,7 +2919,7 @@ Steps: Activate Gnostro by tapping it, causing you to gain life.
 
 ## Combo 2060-3525-6702--119
 Cards: Kilo, Apogee Mind + Pemmin's Aura + Crystalline Crawler
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 5500 | Commander: legal
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 5600 | Commander: legal
 Produces: Infinite proliferate
 Requires: Cards Allowing a Creature to Tap for Free (battlefield)
 Start: Kilo, Apogee Mind (battlefield); Pemmin's Aura (battlefield: attached to Kilo); Crystalline Crawler (battlefield: with a +1/+1 counter on it)
@@ -2865,7 +2931,7 @@ Steps: Tap Kilo using any free method.
 
 ## Combo 2060-4222-4929-5663
 Cards: Cayth, Famed Mechanist + Crystalline Crawler + Cryptic Trilobite + Freed from the Real
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 11 | Commander: legal | Mana needed: {2}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 10 | Commander: legal | Mana needed: {2}
 Produces: Infinite proliferate
 Start: Cayth, Famed Mechanist (battlefield); Crystalline Crawler (battlefield); Cryptic Trilobite (battlefield); Freed from the Real (battlefield)
 Prerequisites: Freed from the Real attached to Cayth.
@@ -3091,7 +3157,7 @@ Steps: Cast Capture of Jingzhou by paying its mana cost.
 
 ## Combo 2103-4560
 Cards: Soulfire Grand Master + Capture of Jingzhou
-Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 76 | Commander: legal | Mana needed: {U/R} each turn
+Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 75 | Commander: legal | Mana needed: {U/R} each turn
 Produces: Infinite turns; Lock
 Start: Soulfire Grand Master (battlefield); Capture of Jingzhou (hand)
 Prerequisites: {5}{U}{U}{U/R}
@@ -3127,7 +3193,7 @@ Steps: Cast Capture of Jingzhou by paying its mana cost.
 
 ## Combo 2103-5144-5913
 Cards: Ephemerate + Pinnacle Monk // Mystic Peak + Capture of Jingzhou
-Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 5 | Commander: legal | Mana needed: {3}{W}{U}{U} each turn
+Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 6 | Commander: legal | Mana needed: {3}{W}{U}{U} each turn
 Produces: Infinite turns; Lock
 Start: Ephemerate (hand); Pinnacle Monk // Mystic Peak (battlefield); Capture of Jingzhou (hand)
 Steps: Cast Capture of Jingzhou by paying its mana cost, causing you to take an extra turn after this one.
@@ -3166,7 +3232,7 @@ Steps: Cast Capture of Jingzhou by paying its mana cost, causing you to take an 
 
 ## Combo 2103-5913-7370
 Cards: Kykar, Zephyr Awakener + Capture of Jingzhou + Pinnacle Monk // Mystic Peak
-Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 9 | Commander: legal | Mana needed: {3}{U}{U} each turn
+Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 10 | Commander: legal | Mana needed: {3}{U}{U} each turn
 Produces: Infinite turns; Lock
 Start: Kykar, Zephyr Awakener (battlefield); Capture of Jingzhou (hand); Pinnacle Monk // Mystic Peak (battlefield)
 Steps: Cast Capture of Jingzhou by paying its mana cost.
@@ -3429,7 +3495,7 @@ Steps: Cast Temporal Manipulation by paying its mana cost.
 
 ## Combo 2104-5144-5913
 Cards: Ephemerate + Pinnacle Monk // Mystic Peak + Temporal Manipulation
-Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 23 | Commander: legal | Mana needed: {3}{W}{U}{U} each turn
+Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 24 | Commander: legal | Mana needed: {3}{W}{U}{U} each turn
 Produces: Infinite turns; Lock
 Start: Ephemerate (hand); Pinnacle Monk // Mystic Peak (battlefield); Temporal Manipulation (hand)
 Steps: Cast Temporal Manipulation by paying its mana cost, causing you to take an extra turn after this one.
@@ -3468,7 +3534,7 @@ Steps: Cast Temporal Manipulation by paying its mana cost, causing you to take a
 
 ## Combo 2104-5913-7370
 Cards: Kykar, Zephyr Awakener + Temporal Manipulation + Pinnacle Monk // Mystic Peak
-Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 22 | Commander: legal | Mana needed: {3}{U}{U} each turn
+Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 24 | Commander: legal | Mana needed: {3}{U}{U} each turn
 Produces: Infinite turns; Lock
 Start: Kykar, Zephyr Awakener (battlefield); Temporal Manipulation (hand); Pinnacle Monk // Mystic Peak (battlefield)
 Steps: Cast Temporal Manipulation by paying its mana cost.
@@ -3733,7 +3799,7 @@ Steps: Cast Massimo by paying its mana cost plus commander tax if applicable.
 
 ## Combo 2105-3557-4068
 Cards: Brago, King Eternal + Combat Celebrant + Anger
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 33 | Commander: legal
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 32 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite untap of creatures you control
 Start: Brago, King Eternal (battlefield); Combat Celebrant (battlefield); Anger (graveyard)
 Prerequisites: An opponent cannot block Brago and Combat Celebrant.
@@ -3942,7 +4008,7 @@ Steps: Cast Massimo by paying its mana cost plus commander tax if applicable.
 
 ## Combo 2105-3609-6750
 Cards: Inspirit, Flagship Vessel + Magistrate's Scepter + Combat Celebrant
-Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 19 | Commander: legal
+Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 20 | Commander: legal
 Produces: Infinite turns; Lock
 Start: Inspirit, Flagship Vessel (battlefield); Magistrate's Scepter (battlefield); Combat Celebrant (battlefield: without summoning sickness)
 Prerequisites: Inspirit has one or more charge counters on it.
@@ -4101,7 +4167,7 @@ Steps: Cast Massimo by paying its mana cost plus commander tax if applicable.
 
 ## Combo 2105-4478-5778-7392
 Cards: Zinnia, Valley's Voice + Nesting Dovehawk + Combat Celebrant + Roar of Resistance
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 29 | Commander: legal | Mana needed: {4}{R}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 28 | Commander: legal | Mana needed: {4}{R}
 Produces: Infinite combat phases; Infinite creature tokens with haste; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinitely powerful creature until end of turn
 Start: Zinnia, Valley's Voice (battlefield); Nesting Dovehawk (battlefield); Combat Celebrant (hand); Roar of Resistance (battlefield)
 Steps: Cast Combat Celebrant by paying {2}{R} plus an additional {2} for its offspring cost.
@@ -4559,7 +4625,7 @@ Steps: Cast Combat Celebrant by paying {2}{R} plus an additional {2} for its off
 
 ## Combo 2105-5778-6965-7392
 Cards: Zinnia, Valley's Voice + Nesting Dovehawk + Combat Celebrant + Frostcliff Siege
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 61 | Commander: legal | Mana needed: {4}{R}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 62 | Commander: legal | Mana needed: {4}{R}
 Produces: Infinite combat phases; Infinite creature tokens with haste; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinitely powerful creature until end of turn
 Start: Zinnia, Valley's Voice (battlefield); Nesting Dovehawk (battlefield); Combat Celebrant (hand); Frostcliff Siege (battlefield: with "Temur" chosen)
 Steps: Cast Combat Celebrant by paying {2}{R} plus an additional {2} for its offspring cost.
@@ -4908,7 +4974,7 @@ Steps: Activate the listed artifact's equip ability through Dan Lewis by paying 
 
 ## Combo 2128-3263-4701
 Cards: Hinata, Dawn-Crowned + Heliod's Intervention + Mycosynth Lattice
-Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 78 | Commander: legal | Mana needed: {2}
+Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 77 | Commander: legal | Mana needed: {2}
 Produces: Destroy all permanents opponents control; Mass Land Denial
 Start: Hinata, Dawn-Crowned (battlefield); Heliod's Intervention (hand); Mycosynth Lattice (battlefield)
 Steps: Cast Heliod's Intervention by paying {2} due to Hinata, destroying all of your opponents' permanents.
@@ -5077,7 +5143,7 @@ Steps: Activate Bloodshot Cyclops by tapping it and sacrificing Reef Worm.
 
 ## Combo 2178-4659-5663
 Cards: Cayth, Famed Mechanist + Thornbite Staff + Krark-Clan Ironworks
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 14 | Commander: legal | Mana needed: {2}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 13 | Commander: legal | Mana needed: {2}
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Cayth, Famed Mechanist (battlefield); Thornbite Staff (battlefield); Krark-Clan Ironworks (battlefield)
 Prerequisites: Thornbite Staff attached to Cayth.
@@ -5646,7 +5712,7 @@ Steps: Activate Goblin Warrens by paying {2}{R} and sacrificing two Goblins, cre
 
 ## Combo 2320-4560
 Cards: Soulfire Grand Master + Reset
-Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 27 | Commander: legal
+Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 28 | Commander: legal
 Produces: Infinite mana lands you control can produce; Infinite magecraft triggers; Infinite storm count
 Start: Soulfire Grand Master (battlefield); Reset (hand)
 Prerequisites: Lands you control can tap to produce at least {3}{U/R}{U/R}{U}{U}.
@@ -5804,7 +5870,7 @@ Steps: Cast Hangarback Walker by paying {1} due to Herald of Kozilek, causing it
 
 ## Combo 2363-4659-4908-5224
 Cards: Together Forever + Hangarback Walker + Enthusiastic Mechanaut + Krark-Clan Ironworks
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 7 | Commander: legal | Mana needed: {2}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 6 | Commander: legal | Mana needed: {2}
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
 Start: Together Forever (battlefield); Hangarback Walker (hand); Enthusiastic Mechanaut (battlefield); Krark-Clan Ironworks (battlefield)
 Steps: Cast Hangarback Walker by paying {1} due to Enthusiastic Mechanaut, causing it to enter the battlefield with a +1/+1 counter on it.
@@ -5998,7 +6064,7 @@ Steps: Declare the creature with Breath of Fury attached and The Golden-Gear Col
 
 ## Combo 2388-3259-7295
 Cards: Breath of Fury + Alibou, Ancient Witness + Tetzin, Gnome Champion // The Golden-Gear Colossus
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 8 | Commander: legal
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 9 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite creature tokens with haste; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
 Start: Breath of Fury (battlefield: attached to another creature you control); Alibou, Ancient Witness (battlefield); Tetzin, Gnome Champion // The Golden-Gear Colossus (battlefield)
 Prerequisites: An opponent cannot block creatures you control.
@@ -7010,7 +7076,7 @@ Steps: Cast Trusty Boomerang by paying {1}.
 
 ## Combo 2440-6965-7108-7109
 Cards: Sokka, Tenacious Tactician + Trusty Boomerang + Mana Echoes + Frostcliff Siege
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 76 | Commander: legal | Mana needed: {2}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 77 | Commander: legal | Mana needed: {2}
 Produces: Infinite colorless mana; Infinite tapped creature tokens; Infinitely large Allies you control until end of turn; Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite storm count
 Start: Sokka, Tenacious Tactician (battlefield); Trusty Boomerang (hand); Mana Echoes (battlefield); Frostcliff Siege (battlefield: with "Temur" chosen)
 Steps: Cast Trusty Boomerang by paying {1}.
@@ -7467,7 +7533,7 @@ Steps: Activate Soulbright Flamekin by paying {2}, targeting Agrus Kos.
 
 ## Combo 2493-3603-5195
 Cards: Storm-Kiln Artist + Archaeomancer + Cloudshift
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 330 | Commander: legal | Mana needed: {W}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 340 | Commander: legal | Mana needed: {W}
 Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count
 Start: Storm-Kiln Artist (battlefield); Archaeomancer (battlefield); Cloudshift (hand)
 Steps: Cast Cloudshift by paying {W}, targeting Archaeomancer
@@ -7479,7 +7545,7 @@ Steps: Cast Cloudshift by paying {W}, targeting Archaeomancer
 
 ## Combo 2493-5195-7431
 Cards: Storm-Kiln Artist + Archaeomancer + Daydream
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 46 | Commander: legal | Mana needed: {W}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 45 | Commander: legal | Mana needed: {W}
 Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count
 Start: Storm-Kiln Artist (battlefield); Archaeomancer (battlefield); Daydream (hand)
 Steps: Cast Daydream by paying {W}, targeting Archaeomancer
@@ -8037,7 +8103,7 @@ Steps: Cast Daydream by paying {W}, targeting Mnemonic Wall
 
 ## Combo 2558-2829-7082
 Cards: Sokka and Suki + Sword of the Meek + Arcbound Ravager
-Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 200 | Commander: legal | Mana needed: {2}
+Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 210 | Commander: legal | Mana needed: {2}
 Produces: Infinite creature tokens; Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB
 Start: Sokka and Suki (battlefield); Sword of the Meek (hand); Arcbound Ravager (battlefield)
 Steps: Cast Sword of the Meek by paying {2}.
@@ -8098,7 +8164,7 @@ Steps: Cast Sword of the Meek by paying {2}.
 
 ## Combo 2558-5315-7082
 Cards: Sokka and Suki + Sword of the Meek + Ravenous Intruder
-Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 14 | Commander: legal | Mana needed: {2}
+Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 15 | Commander: legal | Mana needed: {2}
 Produces: Infinite creature tokens; Infinitely large creature until end of turn; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB
 Start: Sokka and Suki (battlefield); Sword of the Meek (hand); Ravenous Intruder (battlefield)
 Steps: Cast Sword of the Meek by paying {2}.
@@ -8110,7 +8176,7 @@ Steps: Cast Sword of the Meek by paying {2}.
 
 ## Combo 2558-5330-7082
 Cards: Sokka and Suki + Sword of the Meek + Atog
-Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 27 | Commander: legal | Mana needed: {2}
+Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 28 | Commander: legal | Mana needed: {2}
 Produces: Infinite creature tokens; Infinitely large creature until end of turn; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB
 Start: Sokka and Suki (battlefield); Sword of the Meek (hand); Atog (battlefield)
 Steps: Cast Sword of the Meek by paying {2}.
@@ -8153,7 +8219,7 @@ Steps: Activate Whirler Virtuoso by paying {E}{E}{E}, creating a 1/1 Thopter art
 
 ## Combo 2583-4365-4636
 Cards: Gonti's Aether Heart + Whirler Virtuoso + Mondrak, Glory Dominus
-Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 620 | Commander: legal
+Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 630 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite energy counters
 Start: Gonti's Aether Heart (battlefield); Whirler Virtuoso (battlefield); Mondrak, Glory Dominus (battlefield)
 Prerequisites: You have at least {E}{E}{E}.
@@ -8173,7 +8239,7 @@ Steps: Activate Whirler Virtuoso by paying {E}{E}{E}, creating two 1/1 Thopter a
 
 ## Combo 2583-4636-6753
 Cards: Gonti's Aether Heart + Whirler Virtuoso + Exalted Sunborn
-Color identity: URW | Bracket: 2+ (Core) | Popularity: 780 | Commander: legal
+Color identity: URW | Bracket: 2+ (Core) | Popularity: 790 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite energy counters
 Start: Gonti's Aether Heart (battlefield); Whirler Virtuoso (battlefield); Exalted Sunborn (battlefield)
 Prerequisites: You have at least {E}{E}{E}.
@@ -8269,7 +8335,7 @@ Steps: Activate Grim Monolith's first ability by tapping it, adding {3}.
 
 ## Combo 2593-4331-6747
 Cards: Sami, Wildcat Captain + Drafna, Founder of Lat-Nam + Astral Cornucopia
-Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 51 | Commander: legal
+Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 53 | Commander: legal
 Produces: Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite storm count
 Start: Sami, Wildcat Captain (battlefield); Drafna, Founder of Lat-Nam (battlefield); Astral Cornucopia (hand)
 Prerequisites: You control at least six artifacts.
@@ -8798,7 +8864,7 @@ Steps: Cast Brilliance Unleashed by paying {4}{U}{R}. Choose its second mode, ta
 
 ## Combo 2713-3682-4331
 Cards: Drafna, Founder of Lat-Nam + Mox Amber + Zirda, the Dawnwaker
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 13 | Commander: legal
+Color identity: URW | Bracket: 3+ (Powerful) | Popularity: 13 | Commander: legal
 Produces: Infinite storm count
 Start: Drafna, Founder of Lat-Nam (battlefield); Mox Amber (battlefield); Zirda, the Dawnwaker (battlefield)
 Prerequisites: You control at least three artifacts.
@@ -8821,7 +8887,7 @@ Steps: Activate up to five lands by tapping them, adding at least {4}.
 
 ## Combo 2713-4009-4331
 Cards: Drafna, Founder of Lat-Nam + Mox Opal + Zirda, the Dawnwaker
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 16 | Commander: legal
+Color identity: URW | Bracket: 3+ (Powerful) | Popularity: 16 | Commander: legal
 Produces: Infinite storm count
 Start: Drafna, Founder of Lat-Nam (battlefield); Mox Opal (battlefield); Zirda, the Dawnwaker (battlefield)
 Prerequisites: You control at least three artifacts.
@@ -8864,7 +8930,7 @@ Steps: Activate Sakashima of a Thousand Faces using Avatar Kuruk's ability by pa
 
 ## Combo 2719-7073
 Cards: Pramikon, Sky Rampart + Sakashima of a Thousand Faces
-Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 460 | Commander: legal
+Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 470 | Commander: legal
 Produces: Creatures can't attack; Lock
 Start: Pramikon, Sky Rampart (battlefield); Sakashima of a Thousand Faces (battlefield: as a copy of Pramikon)
 Prerequisites: Pramikon and Sakashima of a Thousand Faces are naming different directions.
@@ -9136,7 +9202,7 @@ Steps: Activate Zedruu by paying {U}{R}{W}, causing target opponent to gain cont
 
 ## Combo 2736-8195--222
 Cards: Venser, Fervent Forger + Zedruu the Greathearted
-Color identity: URW | Bracket: 2-3+ (Oddball) | Popularity: 46 | Commander: legal | Mana needed: {U}{R}{W} plus the cost of copying Venser
+Color identity: URW | Bracket: 2-3+ (Oddball) | Popularity: 47 | Commander: legal | Mana needed: {U}{R}{W} plus the cost of copying Venser
 Produces: Infinite copies of permanents opponents control; Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers
 Requires: Instant or Sorcery that Creates One or More Copies of an Opposing Creature (hand)
 Start: Venser, Fervent Forger (battlefield); Zedruu the Greathearted (battlefield)
@@ -9149,7 +9215,7 @@ Steps: Activate Zedruu by paying {U}{R}{W}, causing target opponent to gain cont
 
 ## Combo 2736-8195--223
 Cards: Venser, Fervent Forger + Zedruu the Greathearted
-Color identity: URW | Bracket: 2-3+ (Oddball) | Popularity: 46 | Commander: legal | Mana needed: {U}{R}{W} plus the cost of copying Venser
+Color identity: URW | Bracket: 2-3+ (Oddball) | Popularity: 47 | Commander: legal | Mana needed: {U}{R}{W} plus the cost of copying Venser
 Produces: Infinite copies of permanents opponents control; Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers
 Requires: Clone — Can Copy Opponent's Creatures (hand)
 Start: Venser, Fervent Forger (battlefield); Zedruu the Greathearted (battlefield)
@@ -9162,7 +9228,7 @@ Steps: Activate Zedruu by paying {U}{R}{W}, causing target opponent to gain cont
 
 ## Combo 2736-8297
 Cards: Kobayashi Maru Scenario + Zedruu the Greathearted
-Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 510 | Commander: legal | Mana needed: {U}{R}{W}
+Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 560 | Commander: legal | Mana needed: {U}{R}{W}
 Produces: Target opponent loses the game at the beginning of their next upkeep
 Start: Kobayashi Maru Scenario (battlefield); Zedruu the Greathearted (battlefield)
 Prerequisites: All modes but "Abandon Ship" have been chosen for Kobayashi Maru Scenario.
@@ -9302,7 +9368,7 @@ Steps: Activate Soulbright Flamekin by paying {2}, targeting Agrus Kos.
 
 ## Combo 2781-4890
 Cards: Dack's Duplicate + Felidar Guardian
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 87 | Commander: legal
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 88 | Commander: legal
 Produces: Infinite creature LTB; Infinite creature ETB
 Start: Dack's Duplicate (hand); Felidar Guardian (battlefield)
 Prerequisites: You have enough mana to cast Dack's Duplicate.
@@ -9638,7 +9704,7 @@ Steps: At the beginning of your upkeep, Azor's Elocutors triggers.
 
 ## Combo 2821-4474-5479-6702
 Cards: Kilo, Apogee Mind + Minamo, School at Water's Edge + Lost Jitte + Paradise Mantle
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 230 | Commander: legal
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 240 | Commander: legal
 Produces: Infinite proliferate
 Start: Kilo, Apogee Mind (battlefield); Minamo, School at Water's Edge (battlefield); Lost Jitte (battlefield: with a charge counter on it); Paradise Mantle (battlefield: attached to Kilo)
 Steps: Activate Kilo by tapping it, adding {U}.
@@ -10042,6 +10108,22 @@ Steps: Cast Dark Sphere either from your hand or from the top of your library by
   Activate Arcbound Reclaimer by removing a +1/+1 counter from it, putting Dark Sphere from your graveyard onto the top of your library.
   Repeat.
 
+## Combo 2866-2981-3788-4986
+Cards: Teshar, Ancestor's Apostle + Scrap Trawler + Megatog + Mox Sapphire
+Color identity: URW | Bracket: none (not legal) | Popularity: 0 | Commander: not legal | Mana needed: {1}
+Produces: Infinite mana artifacts you control can produce; Infinitely large creature until end of turn; Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
+Start: Teshar, Ancestor's Apostle (battlefield); Scrap Trawler (graveyard); Megatog (battlefield); Mox Sapphire (hand)
+Steps: Cast Mox Sapphire by paying its mana cost.
+  Teshar triggers, returning Scrap Trawler from your graveyard to the battlefield.
+  Activate Mox Sapphire by tapping it, adding {U}.
+  Activate Megatog by sacrificing Mox Sapphire.
+  When Mox Sapphire leaves the battlefield, Scrap Trawler triggers, returning any artifact with mana value less than Mox Sapphire from your graveyard to your hand.
+  Resolve the Megatog ability, giving it +3/+3 and trample until end of turn.
+  Activate Megatog by sacrificing Scrap Trawler.
+  When Scrap Trawler dies, it triggers, returning Mox Sapphire from your graveyard to your hand.
+  Resolve the Megatog ability, giving it +3/+3 and trample until end of turn.
+  Repeat.
+
 ## Combo 2866-3338-4096-6699--175
 Cards: Goblin Welder + Scrap Trawler + Mirran Spy + Tooth of Ramos
 Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
@@ -10055,6 +10137,54 @@ Steps: Activate Goblin Welder by tapping it, causing you to sacrifice the artifa
   Resolve the Tooth of Ramos ability.
   Cast the artifact with mana value 0 by paying {0}.
   Mirran Spy triggers, untapping Goblin Welder.
+  Repeat.
+
+## Combo 2866-3788-4779-4986
+Cards: Teshar, Ancestor's Apostle + Scrap Trawler + Krark-Clan Grunt + Mox Sapphire
+Color identity: URW | Bracket: none (not legal) | Popularity: 0 | Commander: not legal | Mana needed: {1}
+Produces: Infinite mana artifacts you control can produce; Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count; Infinitely powerful creature until end of turn
+Start: Teshar, Ancestor's Apostle (battlefield); Scrap Trawler (graveyard); Krark-Clan Grunt (battlefield); Mox Sapphire (hand)
+Steps: Cast Mox Sapphire by paying its mana cost.
+  Teshar triggers, returning Scrap Trawler from your graveyard to the battlefield.
+  Activate Mox Sapphire by tapping it, adding {U}.
+  Activate Krark-Clan Grunt by sacrificing Mox Sapphire.
+  When Mox Sapphire leaves the battlefield, Scrap Trawler triggers, returning any artifact with mana value less than Mox Sapphire from your graveyard to your hand.
+  Resolve the Krark-Clan Grunt ability, giving it +1/+0 and first strike until end of turn.
+  Activate Krark-Clan Grunt by sacrificing Scrap Trawler.
+  When Scrap Trawler dies, it triggers, returning Mox Sapphire from your graveyard to your hand.
+  Resolve the Krark-Clan Grunt ability, giving it +1/+0 and first strike until end of turn.
+  Repeat.
+
+## Combo 2866-3788-4986-5315
+Cards: Teshar, Ancestor's Apostle + Scrap Trawler + Ravenous Intruder + Mox Sapphire
+Color identity: URW | Bracket: none (not legal) | Popularity: 0 | Commander: not legal | Mana needed: {1}
+Produces: Infinite mana artifacts you control can produce; Infinitely large creature until end of turn; Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
+Start: Teshar, Ancestor's Apostle (battlefield); Scrap Trawler (graveyard); Ravenous Intruder (battlefield); Mox Sapphire (hand)
+Steps: Cast Mox Sapphire by paying its mana cost.
+  Teshar triggers, returning Scrap Trawler from your graveyard to the battlefield.
+  Activate Mox Sapphire by tapping it, adding {U}.
+  Activate Ravenous Intruder by sacrificing Mox Sapphire.
+  When Mox Sapphire leaves the battlefield, Scrap Trawler triggers, returning any artifact with mana value less than Mox Sapphire from your graveyard to your hand.
+  Resolve the Ravenous Intruder ability, giving it +2/+2 until end of turn.
+  Activate Ravenous Intruder by sacrificing Scrap Trawler.
+  When Scrap Trawler dies, it triggers, returning Mox Sapphire from your graveyard to your hand.
+  Resolve the Ravenous Intruder ability, giving it +2/+2 until end of turn.
+  Repeat.
+
+## Combo 2866-3788-4986-5330
+Cards: Teshar, Ancestor's Apostle + Scrap Trawler + Atog + Mox Sapphire
+Color identity: URW | Bracket: none (not legal) | Popularity: 0 | Commander: not legal | Mana needed: {1}
+Produces: Infinite mana artifacts you control can produce; Infinitely large creature until end of turn; Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
+Start: Teshar, Ancestor's Apostle (battlefield); Scrap Trawler (graveyard); Atog (battlefield); Mox Sapphire (hand)
+Steps: Cast Mox Sapphire by paying its mana cost.
+  Teshar triggers, returning Scrap Trawler from your graveyard to the battlefield.
+  Activate Mox Sapphire by tapping it, adding {U}.
+  Activate Atog by sacrificing Mox Sapphire.
+  When Mox Sapphire leaves the battlefield, Scrap Trawler triggers, returning any artifact with mana value less than Mox Sapphire from your graveyard to your hand.
+  Resolve the Atog ability, giving it +2/+2 until end of turn.
+  Activate Atog by sacrificing Scrap Trawler.
+  When Scrap Trawler dies, it triggers, returning Mox Sapphire from your graveyard to your hand.
+  Resolve the Atog ability, giving it +2/+2 until end of turn.
   Repeat.
 
 ## Combo 2869-2981-3184--44
@@ -10215,7 +10345,7 @@ Steps: Activate a mana-producing creature by tapping it, adding at least {1}.
 
 ## Combo 2908-3536-3682-5542
 Cards: Delney, Streetwise Lookout + Mox Amber + Cheering Fanatic + Dream Stalker
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: URW | Bracket: 3+ (Powerful) | Popularity: 0 | Commander: legal
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite storm count
 Start: Delney, Streetwise Lookout (battlefield); Mox Amber (hand); Cheering Fanatic (battlefield); Dream Stalker (hand)
 Prerequisites: Cheering Fanatic does not have summoning sickness.
@@ -10229,7 +10359,7 @@ Steps: Declare Cheering Fanatic as an attacker.
 
 ## Combo 2908-3682-5542-6747
 Cards: Delney, Streetwise Lookout + Mox Amber + Sami, Wildcat Captain + Dream Stalker
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: URW | Bracket: 3+ (Powerful) | Popularity: 0 | Commander: legal
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite storm count
 Start: Delney, Streetwise Lookout (battlefield); Mox Amber (hand); Sami, Wildcat Captain (battlefield); Dream Stalker (hand)
 Steps: Cast Mox Amber by paying {0}.
@@ -10759,7 +10889,7 @@ Steps: Cast Sudden Substitution by paying {2}{U}, exchanging control of your opp
 
 ## Combo 3140-4442
 Cards: Soltari Guerrillas + Willbreaker
-Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 20 | Commander: legal
+Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 21 | Commander: legal
 Produces: Gain control of all creatures; Gain control of any creatures that enters the battlefield; Lock
 Start: Soltari Guerrillas (battlefield); Willbreaker (battlefield)
 Steps: Activate Soltari Guerrillas by paying {0}, targeting any creature an opponent controls.
@@ -11242,7 +11372,7 @@ Steps: Deal combat damage using the creature that has Breath of Fury attached an
 
 ## Combo 3259-4689-6965
 Cards: Breath of Fury + Frostcliff Siege + Otharri, Suns' Glory
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 33 | Commander: legal
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 34 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite creature tokens with haste; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control; Infinite experience counters
 Start: Breath of Fury (battlefield: attached to another creature you control ); Frostcliff Siege (battlefield: with "Temur" chosen); Otharri, Suns' Glory (battlefield)
 Prerequisites: An opponent cannot block creatures you control.
@@ -11484,7 +11614,7 @@ Steps: Declare the creature with Breath of Fury attached and Brimaz as attackers
 
 ## Combo 3259-6965-7759
 Cards: Breath of Fury + Frostcliff Siege + Royal Talon Fighter Jet
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature tokens with haste; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
 Start: Breath of Fury (battlefield: attached to another creature you control); Frostcliff Siege (battlefield: with "Temur" chosen); Royal Talon Fighter Jet (battlefield: with at least one +1/+1 counter on it)
 Prerequisites: Royal Talon Fighter Jet is a creature.
@@ -12136,7 +12266,7 @@ Steps: Cause an artifact to enter the battlefield under your control.
 
 ## Combo 3492-3609-6750
 Cards: Inspirit, Flagship Vessel + Magistrate's Scepter + Coretapper
-Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 6600 | Commander: legal
+Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 6700 | Commander: legal
 Produces: Infinite turns; Lock
 Start: Inspirit, Flagship Vessel (battlefield); Magistrate's Scepter (battlefield); Coretapper (battlefield: without summoning sickness)
 Prerequisites: Inspirit has one or more charge counters on it.
@@ -12351,7 +12481,7 @@ Steps: Activate Kilo by tapping it, adding {U}.
 
 ## Combo 3525-4549-6702
 Cards: Kilo, Apogee Mind + Relic of Legends + Pemmin's Aura
-Color identity: URW | Bracket: 2-3+ (Oddball) | Popularity: 5600 | Commander: legal
+Color identity: URW | Bracket: 2-3+ (Oddball) | Popularity: 5700 | Commander: legal
 Produces: Infinite proliferate
 Start: Kilo, Apogee Mind (battlefield); Relic of Legends (battlefield); Pemmin's Aura (battlefield: attached to Kilo)
 Steps: Activate Relic of Legends' second ability by tapping Kilo, adding {U}.
@@ -12361,7 +12491,7 @@ Steps: Activate Relic of Legends' second ability by tapping Kilo, adding {U}.
 
 ## Combo 3525-5115-6702--119
 Cards: Kilo, Apogee Mind + Pemmin's Aura + Gemstone Array
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 580 | Commander: legal
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 590 | Commander: legal
 Produces: Infinite proliferate
 Requires: Cards Allowing a Creature to Tap for Free (battlefield)
 Start: Kilo, Apogee Mind (battlefield); Pemmin's Aura (battlefield: attached to Kilo); Gemstone Array (battlefield: with a charge counter on it)
@@ -12374,7 +12504,7 @@ Notes: This combo will also give you infinite results from whatever method you u
 
 ## Combo 3525-5479-6702--119
 Cards: Kilo, Apogee Mind + Pemmin's Aura + Lost Jitte
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 580 | Commander: legal
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 590 | Commander: legal
 Produces: Infinite proliferate
 Requires: Cards Allowing a Creature to Tap for Free (battlefield)
 Start: Kilo, Apogee Mind (battlefield); Pemmin's Aura (battlefield: attached to Kilo); Lost Jitte (battlefield: with a charge counter on it)
@@ -12418,7 +12548,7 @@ Steps: Declare Brago and Aurelia as attackers, attacking an opponent unable to b
 
 ## Combo 3557-4367
 Cards: Brago, King Eternal + Akki Battle Squad
-Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 48 | Commander: legal
+Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 50 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite untap of modified creatures you control; Infinite blinking; Infinite creature ETB; Infinite creature LTB
 Start: Brago, King Eternal (battlefield); Akki Battle Squad (battlefield)
 Prerequisites: Brago is modified and does not have summoning sickness.
@@ -12579,16 +12709,18 @@ Steps: Activate any number of creatures by tapping them, adding at least {2}.
   Repeat.
 Notes: You must choose a card from the template that can make a token copy of Sky Hussar.
 
-## Combo 3562-5917
+## Combo 3562-5917--140
 Cards: The Jolly Balloon Man + Sky Hussar
 Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 34 | Commander: legal
-Produces: Infinite creature tokens with haste; Infinite mana creatures you control can produce; Infinite creature sacrifice triggers; Infinite death triggers; Infinite untap of creatures you control; Infinite creature LTB; Infinite creature ETB
+Produces: Infinite creature tokens with haste; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite untap of creatures you control
+Requires: Mana Dork or Mana Dork Creator (battlefield)
 Start: The Jolly Balloon Man (battlefield); Sky Hussar (battlefield)
-Prerequisites: You control at least one creature that can tap to produce at least {1}.
-Steps: Activate a creature by tapping it, adding {1}.
+Prerequisites: Your mana-producing creature does not have summoning sickness.
+Steps: If necessary, activate any abilities of the card from the Scryfall list, granting you access to a creature that can tap for mana.
+  Activate a mana-producing creature by tapping it, adding {1}.
   Activate The Jolly Balloon Man by paying {1} and tapping it, creating a token copy of Sky Hussar that is a 1/1 Balloon with flying and haste in addition to its other types.
-  When the Sky Hussar token enters the battlefield, it triggers, untapping all creatures you control.
-  Repeat.
+  When the Sky Hussar token enters the battlefield, it triggers, untapping all creatures you control. 
+  Repeat from Step 2.
 
 ## Combo 3563-4068-4803-5261
 Cards: Isochron Scepter + Nimbleclaw Adept + Flicker of Fate + Anger
@@ -12605,7 +12737,7 @@ Steps: Activate a mana-producing permanent by tapping it, adding at least {2}.
 
 ## Combo 3581-3682-4331
 Cards: Drafna, Founder of Lat-Nam + Mox Amber + Kykar, Wind's Fury
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 6 | Commander: legal
+Color identity: URW | Bracket: 3+ (Powerful) | Popularity: 6 | Commander: legal
 Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite storm count
 Start: Drafna, Founder of Lat-Nam (battlefield); Mox Amber (hand); Kykar, Wind's Fury (battlefield)
 Prerequisites: You control at least three artifacts.
@@ -12696,7 +12828,7 @@ Steps: Activate Gilded Lotus by tapping it, adding {U}{U}{U}.
 
 ## Combo 3581-5078-5243
 Cards: Sensei's Divining Top + Kykar, Wind's Fury + The Reality Chip
-Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 740 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 750 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite storm count; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Start: Sensei's Divining Top (battlefield); Kykar, Wind's Fury (battlefield); The Reality Chip (battlefield: attached to a creature you control)
 Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
@@ -12770,7 +12902,7 @@ Steps: Cast Sensei's Divining Top by paying {1}
 
 ## Combo 3581-5078-6766
 Cards: Sensei's Divining Top + Kykar, Wind's Fury + Mm'menon, the Right Hand
-Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 44 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 45 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite storm count; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Start: Sensei's Divining Top (battlefield); Kykar, Wind's Fury (battlefield); Mm'menon, the Right Hand (battlefield)
 Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
@@ -12805,7 +12937,7 @@ Steps: Cast Sensei's Divining Top by paying {0} due to Kykar.
 
 ## Combo 3581-5195-7515
 Cards: Kykar, Wind's Fury + Storm-Kiln Artist + Spiritcall Enthusiast // Scrollboost
-Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 65 | Commander: legal | Mana needed: {1}{W}
+Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 64 | Commander: legal | Mana needed: {1}{W}
 Produces: Infinitely large creatures you control until end of turn; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite magecraft triggers; Infinite storm count
 Start: Kykar, Wind's Fury (battlefield); Storm-Kiln Artist (battlefield); Spiritcall Enthusiast // Scrollboost (battlefield)
 Prerequisites: Spiritcall Enthusiast is prepared.
@@ -12860,7 +12992,7 @@ Steps: Cast Cloudshift by paying {W}, targeting Shipwreck Dowser
 
 ## Combo 3603-4364-8330
 Cards: Massimo, the Magician + Aurelia, the Warleader + Cloudshift
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 40 | Commander: legal | Mana needed: {U}{R}{W} plus commander tax if applicable
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 39 | Commander: legal | Mana needed: {U}{R}{W} plus commander tax if applicable
 Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count; Infinite untap of creatures you control
 Start: Massimo, the Magician (hand, command zone); Aurelia, the Warleader (battlefield); Cloudshift (graveyard)
 Prerequisites: An opponent cannot block creatures you control.
@@ -12903,7 +13035,7 @@ Steps: Cast Bard by paying its mana cost.
 
 ## Combo 3609-3750-6702
 Cards: Kilo, Apogee Mind + Magistrate's Scepter + Aggravated Assault
-Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 41 | Commander: legal | Mana needed: {6}{R}{R}{R}{R} each turn
+Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 42 | Commander: legal | Mana needed: {6}{R}{R}{R}{R} each turn
 Produces: Infinite turns; Lock
 Start: Kilo, Apogee Mind (battlefield); Magistrate's Scepter (battlefield: with a charge counter on it); Aggravated Assault (battlefield)
 Prerequisites: You have a repeatable way to allow Kilo to tap.
@@ -12940,7 +13072,7 @@ Steps: At the beginning of your combat phase, Inspirit triggers, putting two cha
 
 ## Combo 3609-4364-6750
 Cards: Inspirit, Flagship Vessel + Magistrate's Scepter + Aurelia, the Warleader
-Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 39 | Commander: legal
+Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 38 | Commander: legal
 Produces: Infinite turns; Lock
 Start: Inspirit, Flagship Vessel (battlefield); Magistrate's Scepter (battlefield); Aurelia, the Warleader (battlefield)
 Prerequisites: An opponent cannot block and kill Aurelia.
@@ -13040,7 +13172,7 @@ Steps: At the beginning of your upkeep, Vedalken Infuser triggers, putting a cha
 
 ## Combo 3609-6750-7803
 Cards: Inspirit, Flagship Vessel + Magistrate's Scepter + Brad Boimler, Eager Ensign
-Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 76 | Commander: legal
+Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 79 | Commander: legal
 Produces: Infinite turns; Lock
 Start: Inspirit, Flagship Vessel (battlefield); Magistrate's Scepter (battlefield); Brad Boimler, Eager Ensign (battlefield)
 Prerequisites: Inspirit has one or more charge counters on it.
@@ -13647,7 +13779,7 @@ Steps: Activate Spark Double using Avatar Kuruk's ability by paying {20} minus {
 
 ## Combo 3908-7073
 Cards: Pramikon, Sky Rampart + Spark Double
-Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 5200 | Commander: legal
+Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 5300 | Commander: legal
 Produces: Creatures can't attack; Lock
 Start: Pramikon, Sky Rampart (battlefield); Spark Double (battlefield: as a copy of Pramikon)
 Prerequisites: Pramikon and Spark Double are naming different directions.
@@ -14223,7 +14355,7 @@ Steps: Activate a mana-producing permanent by tapping it, adding at least {2}.
 
 ## Combo 4068-5078-5243-8171
 Cards: Vraska, Soul of Stone + Sensei's Divining Top + The Reality Chip + Anger
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 27 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 26 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite storm count
 Start: Vraska, Soul of Stone (battlefield); Sensei's Divining Top (battlefield); The Reality Chip (battlefield: attached to a creature you control); Anger (graveyard)
 Prerequisites: You control at least one Mountain.
@@ -14235,7 +14367,7 @@ Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card 
 
 ## Combo 4068-5078-5741-8171
 Cards: Vraska, Soul of Stone + Sensei's Divining Top + Crystal Skull, Isu Spyglass + Anger
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 64 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 66 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite storm count
 Start: Vraska, Soul of Stone (battlefield); Sensei's Divining Top (battlefield); Crystal Skull, Isu Spyglass (battlefield); Anger (graveyard)
 Prerequisites: You control at least one Mountain.
@@ -14260,7 +14392,7 @@ Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card 
 
 ## Combo 4068-5078-6766-8171
 Cards: Vraska, Soul of Stone + Sensei's Divining Top + Mm'menon, the Right Hand + Anger
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 6 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite storm count
 Start: Vraska, Soul of Stone (battlefield); Sensei's Divining Top (battlefield); Mm'menon, the Right Hand (battlefield); Anger (graveyard)
 Prerequisites: You control at least one Mountain.
@@ -14491,7 +14623,7 @@ Steps: Cast Whirlwind Technique by paying its mana cost, targeting any applicabl
 
 ## Combo 4222-4474-6702
 Cards: Kilo, Apogee Mind + Paradise Mantle + Freed from the Real
-Color identity: URW | Bracket: 2-3+ (Oddball) | Popularity: 7100 | Commander: legal
+Color identity: URW | Bracket: 2-3+ (Oddball) | Popularity: 7200 | Commander: legal
 Produces: Infinite proliferate
 Start: Kilo, Apogee Mind (battlefield); Paradise Mantle (battlefield: attached to Kilo); Freed from the Real (battlefield: attached to Kilo)
 Steps: Activate Kilo by tapping it, adding {U}.
@@ -14501,7 +14633,7 @@ Steps: Activate Kilo by tapping it, adding {U}.
 
 ## Combo 4222-4549-6702
 Cards: Kilo, Apogee Mind + Relic of Legends + Freed from the Real
-Color identity: URW | Bracket: 2-3+ (Oddball) | Popularity: 8000 | Commander: legal
+Color identity: URW | Bracket: 2-3+ (Oddball) | Popularity: 8100 | Commander: legal
 Produces: Infinite proliferate
 Start: Kilo, Apogee Mind (battlefield); Relic of Legends (battlefield); Freed from the Real (battlefield: attached to Kilo)
 Steps: Activate Relic of Legends' second ability by tapping Kilo, adding {U}.
@@ -15092,7 +15224,7 @@ Notes: You can attack with Kilo to tap it if it'll survive each combat.
 
 ## Combo 4364-4598-8330
 Cards: Massimo, the Magician + Aurelia, the Warleader + Essence Flux
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 20 | Commander: legal | Mana needed: {U}{R}{W} plus commander tax if applicable
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 21 | Commander: legal | Mana needed: {U}{R}{W} plus commander tax if applicable
 Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count; Infinite untap of creatures you control
 Start: Massimo, the Magician (hand, command zone); Aurelia, the Warleader (battlefield); Essence Flux (graveyard)
 Prerequisites: An opponent cannot block creatures you control.
@@ -15108,7 +15240,7 @@ Notes: You can also do this combo in one turn if you give the ability to a creat
 
 ## Combo 4364-5144-8330
 Cards: Massimo, the Magician + Aurelia, the Warleader + Ephemerate
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 57 | Commander: legal | Mana needed: {U}{R}{W} plus commander tax if applicable
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 58 | Commander: legal | Mana needed: {U}{R}{W} plus commander tax if applicable
 Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count; Infinite untap of creatures you control
 Start: Massimo, the Magician (hand, command zone); Aurelia, the Warleader (battlefield); Ephemerate (graveyard)
 Prerequisites: An opponent cannot block creatures you control.
@@ -15135,7 +15267,7 @@ Steps: Declare Aurelia as an attacker, triggering it and Shaun's first ability.
 
 ## Combo 4364-5658-6960
 Cards: Satya, Aetherflux Genius + Aurelia, the Warleader + Long River Lurker
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 12 | Commander: legal
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 11 | Commander: legal
 Produces: Infinite combat phases; Infinite creature tokens; Infinite mana creatures you control can produce; Infinite combat damage; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite untap of creatures you control; Infinite energy counters
 Start: Satya, Aetherflux Genius (battlefield); Aurelia, the Warleader (battlefield); Long River Lurker (battlefield)
 Prerequisites: An opponent cannot block or kill Satya.
@@ -15193,7 +15325,7 @@ Notes: You can also do this combo in one turn if you give the ability to a creat
 
 ## Combo 4364-7715
 Cards: Aurelia, the Warleader + The Mighty Thor, Jane Foster
-Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 710 | Commander: legal
+Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 720 | Commander: legal
 Produces: Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite untap of creatures you control
 Start: Aurelia, the Warleader (battlefield); The Mighty Thor, Jane Foster (battlefield: without summoning sickness)
 Prerequisites: An opponent cannot block and kill creatures you control.
@@ -15598,7 +15730,7 @@ Steps: Activate Aethergeode Miner by paying {E}{E}, blinking it.
 
 ## Combo 4377-4560
 Cards: Soulfire Grand Master + Walk the Aeons
-Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 69 | Commander: legal | Mana needed: {U/R} each turn
+Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 71 | Commander: legal | Mana needed: {U/R} each turn
 Produces: Infinite turns; Lock
 Start: Soulfire Grand Master (battlefield); Walk the Aeons (hand)
 Prerequisites: {6}{U}{U}{U/R}
@@ -15935,7 +16067,7 @@ Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card 
 
 ## Combo 4478-5078-6766-8171
 Cards: Vraska, Soul of Stone + Sensei's Divining Top + Mm'menon, the Right Hand + Roar of Resistance
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 20 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 21 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite storm count
 Start: Vraska, Soul of Stone (battlefield); Sensei's Divining Top (battlefield); Mm'menon, the Right Hand (battlefield); Roar of Resistance (battlefield)
 Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
@@ -16172,7 +16304,7 @@ Steps: Pay {2}{U/R} {U/R} to activate Soulfire Grand Master's ability.
 
 ## Combo 4560-5211
 Cards: Soulfire Grand Master + Brass's Bounty
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 96 | Commander: legal | Mana needed: {8}{U/R}{U/R}{R}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 95 | Commander: legal | Mana needed: {8}{U/R}{U/R}{R}
 Produces: Infinite colored mana; Infinite Treasure tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite storm count; Infinite magecraft triggers
 Start: Soulfire Grand Master (battlefield); Brass's Bounty (hand)
 Prerequisites: You control at least eleven lands.
@@ -16364,7 +16496,7 @@ Steps: Activate Improvised Arsenal by paying {4}{R}, creating two token copies o
 
 ## Combo 4668-5619-6527
 Cards: Sway of the Stars + Myojin of Roaring Blades + Heliod, the Radiant Dawn // Heliod, the Warped Eclipse
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {8}{U}{U}
+Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 1 | Commander: legal | Mana needed: {8}{U}{U}
 Produces: Each opponent loses the game; Near-infinite lifeloss for all players; Shuffle all hands, graveyards and permanents on the battlefield into their owner's library
 Start: Sway of the Stars (hand); Myojin of Roaring Blades (battlefield: with an indestructible counter on it); Heliod, the Radiant Dawn // Heliod, the Warped Eclipse (battlefield)
 Prerequisites: You have three or less opponents.
@@ -16372,6 +16504,20 @@ Steps: Activate Myojin of Roaring Blades by removing an indestructible counter f
   Holding priority, cast Sway of the Stars by paying {8}{U}{U}, causing each player to shuffle their hand, graveyard and all permanents they own into their library, then causing each player to draw seven cards and set their life total to 7.
   Resolve the Myojin of Roaring Blades ability, dealing 7 damage to each of up to three opponents.
   Each opponent loses the game due to having 0 life.
+
+## Combo 4694-5929-7827
+Cards: Leyline of Transformation + Thorin, King of Durin's Folk + March of the Machines
+Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Produces: Draw the game; Infinite creature ETB; Infinite creature LTB; Infinite death triggers
+Start: Leyline of Transformation (battlefield); Thorin, King of Durin's Folk (battlefield); March of the Machines (battlefield)
+Prerequisites: Leyline of Transformation has "Dwarf" chosen.
+  You have a way to cause a creature to enter the battlefield under your control.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Leyline of Transformation.
+  Thorin triggers, creating a Treasure token.
+  When the Treasure enters as a Dwarf due to Leyline of Transformation and as a 0/0 artifact creature due to March of the Machines, Thorin triggers, creating a Treasure token, and the Treasure dies as a state-based action due to having zero or less toughness.
+  Repeat from step 3.
+Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
+  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 4702-4896-6217-7803
 Cards: Azor's Elocutors + Brad Boimler, Eager Ensign + Splinter Twin + High Alert
@@ -16571,7 +16717,7 @@ Steps: Cast a copy of Scrollboost by paying {1}{W}.
 
 ## Combo 4761-5619-6527
 Cards: Sway of the Stars + Myojin of Roaring Blades + Teferi, Time Raveler
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {8}{U}{U}
+Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 0 | Commander: legal | Mana needed: {8}{U}{U}
 Produces: Each opponent loses the game; Near-infinite lifeloss for all players; Shuffle all hands, graveyards and permanents on the battlefield into their owner's library
 Start: Sway of the Stars (hand); Myojin of Roaring Blades (battlefield: with an indestructible counter on it); Teferi, Time Raveler (battlefield)
 Prerequisites: You have three or less opponents.
@@ -16793,7 +16939,7 @@ Steps: Activate Hardened Academic by discarding a card.
 
 ## Combo 4872-5144-5913
 Cards: Ephemerate + Pinnacle Monk // Mystic Peak + Time Warp
-Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 70 | Commander: legal | Mana needed: {3}{W}{U}{U} each turn
+Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 72 | Commander: legal | Mana needed: {3}{W}{U}{U} each turn
 Produces: Infinite turns; Lock
 Start: Ephemerate (hand); Pinnacle Monk // Mystic Peak (battlefield); Time Warp (hand)
 Steps: Cast Time Warp by paying its mana cost, causing you to take an extra turn after this one.
@@ -16832,7 +16978,7 @@ Steps: Cast Time Warp by paying its mana cost, causing you to take an extra turn
 
 ## Combo 4872-5913-7370
 Cards: Kykar, Zephyr Awakener + Time Warp + Pinnacle Monk // Mystic Peak
-Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 50 | Commander: legal | Mana needed: {3}{U}{U} each turn
+Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 52 | Commander: legal | Mana needed: {3}{U}{U} each turn
 Produces: Infinite turns; Lock
 Start: Kykar, Zephyr Awakener (battlefield); Time Warp (hand); Pinnacle Monk // Mystic Peak (battlefield)
 Steps: Cast Time Warp by paying its mana cost.
@@ -17064,8 +17210,8 @@ Prerequisites: An opponent cannot block and kill Satya or Lightning Runner.
   You have at least six {E}.
 Steps: Declare Lightning Runner and Satya as attackers, triggering their abilities.
   Resolve the Satya trigger, causing you to get {E}{E} and create a token copy of Lighting Runner that's tapped and attacking.
-  Resolve the Lightning Runner trigger, causing you to get {E}{E} and then pay eight {E} to untap all creatures you control and to get an additional combat phase after this one.
-  Move to your next combat phase, and declare Satya and each Lightning Runner you control as attackers.
+  Resolve the original Lightning Runner's trigger, causing you to get {E}{E} and then pay eight {E} to untap all creatures you control and to get an additional combat phase after this one.
+  Move to your next combat phase, and declare Satya and each Lightning Runner you control as attackers, causing each of them to trigger.
   Resolve the Satya trigger, causing you to get {E}{E} and create a token copy of Lighting Runner that's tapped and attacking.
   Resolve the first Lightning Runner trigger, causing you to get {E}{E} and choosing not to pay.
   Repeat step 6 until there is only one Lightning Runner trigger remaining.
@@ -17074,7 +17220,7 @@ Steps: Declare Lightning Runner and Satya as attackers, triggering their abiliti
 
 ## Combo 4947-5078-6766-7295
 Cards: Mm'menon, the Right Hand + Sai, Master Thopterist + Sensei's Divining Top + Alibou, Ancient Witness
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 77 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 79 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Near-infinite tapped creature tokens; Infinite draw triggers; Near-infinite creature ETB; Near-infinite storm count
 Start: Mm'menon, the Right Hand (battlefield); Sai, Master Thopterist (battlefield); Sensei's Divining Top (battlefield); Alibou, Ancient Witness (battlefield)
 Steps: Activate Sensei's Divining Top's second ability by tapping it, causing you to draw a card and put Sensei's Diving Top on top of your library.
@@ -17085,7 +17231,7 @@ Steps: Activate Sensei's Divining Top's second ability by tapping it, causing yo
 
 ## Combo 5078-5243-5295-8171
 Cards: Vraska, Soul of Stone + Sensei's Divining Top + The Reality Chip + Thousand-Year Elixir
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 59 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 62 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite storm count
 Start: Vraska, Soul of Stone (battlefield); Sensei's Divining Top (battlefield); The Reality Chip (battlefield: attached to a creature you control); Thousand-Year Elixir (battlefield)
 Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
@@ -17096,7 +17242,7 @@ Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card 
 
 ## Combo 5078-5243-6633-8171
 Cards: Vraska, Soul of Stone + Sensei's Divining Top + The Reality Chip + The Fire Crystal
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 15 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 16 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite storm count
 Start: Vraska, Soul of Stone (battlefield); Sensei's Divining Top (battlefield); The Reality Chip (battlefield: attached to a creature you control); The Fire Crystal (battlefield)
 Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
@@ -17107,7 +17253,7 @@ Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card 
 
 ## Combo 5078-5243-6747
 Cards: Sensei's Divining Top + Sami, Wildcat Captain + The Reality Chip
-Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 130 | Commander: legal
+Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 140 | Commander: legal
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite storm count
 Start: Sensei's Divining Top (battlefield); Sami, Wildcat Captain (battlefield); The Reality Chip (battlefield: attached to a creature you control)
 Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
@@ -17127,7 +17273,7 @@ Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card 
 
 ## Combo 5078-5243-6965-8171
 Cards: Vraska, Soul of Stone + Sensei's Divining Top + The Reality Chip + Frostcliff Siege
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 59 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 61 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite storm count
 Start: Vraska, Soul of Stone (battlefield); Sensei's Divining Top (battlefield); The Reality Chip (battlefield: attached to a creature you control); Frostcliff Siege (battlefield: with "Temur" chosen)
 Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
@@ -17182,7 +17328,7 @@ Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card 
 
 ## Combo 5078-5243-7295-8171
 Cards: Vraska, Soul of Stone + Sensei's Divining Top + The Reality Chip + Alibou, Ancient Witness
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 54 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 56 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite storm count
 Start: Vraska, Soul of Stone (battlefield); Sensei's Divining Top (battlefield); The Reality Chip (battlefield: attached to a creature you control); Alibou, Ancient Witness (battlefield)
 Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
@@ -17215,7 +17361,7 @@ Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card 
 
 ## Combo 5078-5295-5741-8171
 Cards: Vraska, Soul of Stone + Sensei's Divining Top + Crystal Skull, Isu Spyglass + Thousand-Year Elixir
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 65 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 67 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite storm count
 Start: Vraska, Soul of Stone (battlefield); Sensei's Divining Top (battlefield); Crystal Skull, Isu Spyglass (battlefield); Thousand-Year Elixir (battlefield)
 Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
@@ -17260,7 +17406,7 @@ Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card 
 
 ## Combo 5078-5741-6633-8171
 Cards: Vraska, Soul of Stone + Sensei's Divining Top + Crystal Skull, Isu Spyglass + The Fire Crystal
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 28 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 29 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite storm count
 Start: Vraska, Soul of Stone (battlefield); Sensei's Divining Top (battlefield); Crystal Skull, Isu Spyglass (battlefield); The Fire Crystal (battlefield)
 Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
@@ -17291,7 +17437,7 @@ Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card 
 
 ## Combo 5078-5741-6965-8171
 Cards: Vraska, Soul of Stone + Sensei's Divining Top + Crystal Skull, Isu Spyglass + Frostcliff Siege
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 81 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 84 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite storm count
 Start: Vraska, Soul of Stone (battlefield); Sensei's Divining Top (battlefield); Crystal Skull, Isu Spyglass (battlefield); Frostcliff Siege (battlefield: with "Temur" chosen)
 Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
@@ -17335,7 +17481,7 @@ Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card 
 
 ## Combo 5078-5741-7292-8171
 Cards: Vraska, Soul of Stone + Sensei's Divining Top + Crystal Skull, Isu Spyglass + Krang, Utrom Warlord
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 34 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 36 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite storm count
 Start: Vraska, Soul of Stone (battlefield); Sensei's Divining Top (battlefield); Crystal Skull, Isu Spyglass (battlefield); Krang, Utrom Warlord (battlefield)
 Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
@@ -17346,7 +17492,7 @@ Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card 
 
 ## Combo 5078-5741-7295-8171
 Cards: Vraska, Soul of Stone + Sensei's Divining Top + Crystal Skull, Isu Spyglass + Alibou, Ancient Witness
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 120 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 130 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite storm count
 Start: Vraska, Soul of Stone (battlefield); Sensei's Divining Top (battlefield); Crystal Skull, Isu Spyglass (battlefield); Alibou, Ancient Witness (battlefield)
 Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
@@ -17554,7 +17700,7 @@ Steps: Cast Sensei's Divining Top by paying {0} due to Sami.
 
 ## Combo 5078-6747-6766
 Cards: Sensei's Divining Top + Sami, Wildcat Captain + Mm'menon, the Right Hand
-Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 150 | Commander: legal
+Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 160 | Commander: legal
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite storm count
 Start: Sensei's Divining Top (battlefield); Sami, Wildcat Captain (battlefield); Mm'menon, the Right Hand (battlefield)
 Prerequisites: You control another artifact.
@@ -17574,7 +17720,7 @@ Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card 
 
 ## Combo 5078-6747-7902
 Cards: Sensei's Divining Top + Sami, Wildcat Captain + Fateful Discovery
-Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 93 | Commander: legal
+Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 96 | Commander: legal
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite storm count
 Start: Sensei's Divining Top (hand); Sami, Wildcat Captain (battlefield); Fateful Discovery (battlefield)
 Prerequisites: You control an artifact.
@@ -17652,7 +17798,7 @@ Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card 
 
 ## Combo 5078-6766-7295-8171
 Cards: Vraska, Soul of Stone + Sensei's Divining Top + Mm'menon, the Right Hand + Alibou, Ancient Witness
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 46 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 49 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite storm count
 Start: Vraska, Soul of Stone (battlefield); Sensei's Divining Top (battlefield); Mm'menon, the Right Hand (battlefield); Alibou, Ancient Witness (battlefield)
 Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
@@ -17915,7 +18061,7 @@ Steps: At the beginning of your end step, The Mighty Thor triggers.
 
 ## Combo 5178-6712-6781
 Cards: Sonic the Hedgehog + Krark-Clan Shaman + Odric, Lunarch Marshal
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 64 | Commander: legal
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 65 | Commander: legal
 Produces: Infinite tapped Treasure tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite damage to creatures
 Start: Sonic the Hedgehog (battlefield); Krark-Clan Shaman (battlefield); Odric, Lunarch Marshal (battlefield)
 Prerequisites: You control an additional artifact.
@@ -17976,7 +18122,7 @@ Steps: Cast Daydream by paying {W}, targeting Donnie & April
 
 ## Combo 5195-7683-7910
 Cards: Prismari, the Inspiration + Storm-Kiln Artist + Bilbo's Gambit
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 50 | Commander: legal | Mana needed: {1}{W}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 53 | Commander: legal | Mana needed: {1}{W}
 Produces: Infinite Treasure tokens; Infinite colored mana; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite magecraft triggers; Infinite storm count
 Start: Prismari, the Inspiration (battlefield); Storm-Kiln Artist (battlefield); Bilbo's Gambit (hand)
 Prerequisites: You have another nonland card in hand with the mana to cast it and applicable targets if needed.
@@ -18045,7 +18191,7 @@ Steps: Activate Thermopod by sacrificing another creature that has an Aura attac
 
 ## Combo 5233-6628-7857
 Cards: Boros Garrison + PuPu UFO + Elven Raft-Steerer
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 210 | Commander: legal
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 220 | Commander: legal
 Produces: Infinite landfall triggers
 Start: Boros Garrison (hand); PuPu UFO (battlefield: without summoning sickness); Elven Raft-Steerer (battlefield)
 Steps: Activate PuPu UFO by tapping it, putting Boros Garrison from your hand onto the battlefield.
@@ -18358,7 +18504,7 @@ Notes: Here is a relevant ruling from Pramikon relating to this lock: "If two Pr
 
 ## Combo 5371-5372
 Cards: Kate Stewart + Soultether Golem
-Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 210 | Commander: legal | Mana needed: {2}
+Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 220 | Commander: legal | Mana needed: {2}
 Produces: Draw the game; Infinite creature tokens; Infinite creature ETB
 Start: Kate Stewart (battlefield); Soultether Golem (hand)
 Steps: Cast Soultether Golem by paying {2}.
@@ -18370,7 +18516,7 @@ Steps: Cast Soultether Golem by paying {2}.
 
 ## Combo 5391-5666-5870-5874
 Cards: Automated Assembly Line + Guide of Souls + Sphinx of the Revelation + Izzet Generatorium
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 5700 | Commander: legal
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 5800 | Commander: legal
 Produces: Infinite lifegain; Infinite creature tokens; Infinite lifegain triggers; Infinite creature ETB; Infinite energy counters
 Start: Automated Assembly Line (battlefield); Guide of Souls (battlefield); Sphinx of the Revelation (battlefield); Izzet Generatorium (battlefield)
 Prerequisites: You have at least {E}{E}{E}.
@@ -18596,7 +18742,7 @@ Notes: The mana needed can be reduce if you can convoke more creatures while cas
 
 ## Combo 5803-5888
 Cards: Kitsa, Otterball Elite + Flying Crane Technique
-Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 740 | Commander: legal | Mana needed: {3}{U}{R}{W}
+Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 750 | Commander: legal | Mana needed: {3}{U}{R}{W}
 Produces: Infinite mana creatures you control can produce; Infinite untap of creatures you control; Infinite magecraft triggers
 Start: Kitsa, Otterball Elite (battlefield); Flying Crane Technique (hand)
 Prerequisites: Kitsa does not have summoning sickness.
@@ -18608,6 +18754,34 @@ Steps: Cast Flying Crane Technique by paying {3}{U}{R}{W}.
   Activate Kitsa's second ability by paying {2} and tapping it, copying Flying Crane Technique.
   Resolve the copy of Flying Crane Technique, untapping all creatures you control.
   Repeat from step 3.
+
+## Combo 5929-6291-7827
+Cards: Leyline of Transformation + Thorin, King of Durin's Folk + Stridehangar Automaton
+Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Produces: Draw the game; Infinite Treasure tokens; Infinite colored mana; Infinite creature tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB
+Start: Leyline of Transformation (battlefield); Thorin, King of Durin's Folk (battlefield); Stridehangar Automaton (battlefield)
+Prerequisites: Leyline of Transformation has "Dwarf" chosen.
+  You have a way to cause a creature to enter the battlefield under your control.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Leyline of Transformation.
+  Thorin triggers, creating a Treasure token plus a 1/1 colorless Thopter artifact creature token with flying due to Stridehangar Automaton.
+  When the Thopter enters as a Dwarf due to Leyline of Transformation, Thorin triggers, creating a Treasure token plus a 1/1 colorless Thopter artifact creature token with flying due to Stridehangar Automaton.
+  Repeat from step 3.
+Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
+  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+
+## Combo 5929-7827-8168
+Cards: Leyline of Transformation + Thorin, King of Durin's Folk + Draconic Visitor
+Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Produces: Draw the game; Infinite creature tokens; Infinite creature ETB
+Start: Leyline of Transformation (battlefield); Thorin, King of Durin's Folk (battlefield); Draconic Visitor (battlefield)
+Prerequisites: Leyline of Transformation has "Dwarf" chosen.
+  You have a way to cause a creature to enter the battlefield under your control.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Leyline of Transformation.
+  Thorin triggers, creating a Treasure token, replaced through Draconic Visitor with that many 5/5 red Dragon creature tokens with flying.
+  When the Dragon enters as a Dwarf due to Leyline of Transformation, Thorin triggers, creating a Treasure token, replaced through Draconic Visitor with that many 5/5 red Dragon creature tokens with flying.
+  Repeat from step 3.
+Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
+  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 6213-7916-7924
 Cards: Flitwing, Lyev Detective + Ekthi, Contaminator Priest + Dan Lewis
@@ -18631,7 +18805,7 @@ Notes: Once you have infinite mana, you may activate a Boommobile to deal infini
 
 ## Combo 6338-6712-6781
 Cards: Sonic the Hedgehog + Krark-Clan Shaman + Flawless Maneuver
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 770 | Commander: legal | Mana needed: {2}{W} if you don't control a commander
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 780 | Commander: legal | Mana needed: {2}{W} if you don't control a commander
 Produces: Infinite tapped Treasure tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite damage to creatures
 Start: Sonic the Hedgehog (battlefield); Krark-Clan Shaman (battlefield); Flawless Maneuver (hand)
 Prerequisites: You control an additional artifact.
@@ -18876,7 +19050,7 @@ Steps: Cast Unbreakable Formation by paying {2}{W}, giving creatures you control
 
 ## Combo 6712-6779-6781
 Cards: Sonic the Hedgehog + Krark-Clan Shaman + Selfless Spirit
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 130 | Commander: legal
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 140 | Commander: legal
 Produces: Infinite tapped Treasure tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite damage to creatures
 Start: Sonic the Hedgehog (battlefield); Krark-Clan Shaman (battlefield); Selfless Spirit (battlefield)
 Prerequisites: You control an additional artifact.
@@ -19011,7 +19185,7 @@ Steps: Cast a copy of Scrollboost by paying {1}{W}.
 
 ## Combo 6753-6965-7515-8171
 Cards: Vraska, Soul of Stone + Spiritcall Enthusiast // Scrollboost + Frostcliff Siege + Exalted Sunborn
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal | Mana needed: {1}{W}
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal | Mana needed: {1}{W}
 Produces: Infinitely large creatures you control until end of turn; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite magecraft triggers; Infinite storm count
 Start: Vraska, Soul of Stone (battlefield); Spiritcall Enthusiast // Scrollboost (battlefield); Frostcliff Siege (battlefield: with "Temur" chosen); Exalted Sunborn (battlefield)
 Prerequisites: Spiritcall Enthusiast is prepared.
@@ -19200,7 +19374,7 @@ Steps: Cast a copy of Scrollboost by paying {1}{W}.
 
 ## Combo 7046-8297
 Cards: Kobayashi Maru Scenario + Iroh, Tea Master
-Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 400 | Commander: legal
+Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 440 | Commander: legal
 Produces: Target opponent loses the game at the beginning of their next upkeep
 Start: Kobayashi Maru Scenario (battlefield); Iroh, Tea Master (battlefield)
 Prerequisites: All modes but "Abandon Ship" have been chosen for Kobayashi Maru Scenario.
@@ -19222,7 +19396,7 @@ Steps: Cast a copy of Scrollboost by paying {1}{W}.
 
 ## Combo 7073-7936
 Cards: Pramikon, Sky Rampart + Dominion Saboteur
-Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 10 | Commander: legal
+Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 11 | Commander: legal
 Produces: Creatures can't attack; Lock
 Start: Pramikon, Sky Rampart (battlefield); Dominion Saboteur (battlefield: as a copy of Pramikon)
 Prerequisites: Pramikon and Dominion Saboteur are naming different directions.
