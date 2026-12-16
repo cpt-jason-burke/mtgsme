@@ -194,7 +194,7 @@ Text: Instant and sorcery spells you control have lifelink.
 Cost: {1}{w} | Type: Instant | Color identity: W | Commander: legal
 Text: Destroy target creature with power 4 or greater. If you weren't the starting player, you gain 4 life.
   Cycling {W}
-  When you cycle Radiant Smite, if you weren't the starting player, you gain 2 life.
+  When you cycle this card, if you weren't the starting player, you gain 2 life.
 
 ## Radiant Solar
 Cost: {5}{w} | Type: Creature — Angel | Color identity: W | P/T: 3/6 | Commander: legal
@@ -526,14 +526,14 @@ Text: All creatures get -2/-2 until end of turn.
 Cost: — | Type: Legendary Creature — Werewolf | Color identity: R | P/T: 2/2 | Commander: legal
 Faces: Rahilda, Wanted Cutthroat // Rahilda, Feral Outlaw (transform)
 Text: Double strike
-  When Rahilda, Feral Outlaw deals combat damage to a player, exile a nonland card from their library at random. During any turn you attacked with a Wolf or Werewolf, you may cast that card and you may spend mana as though it were mana of any color to cast that spell.
+  Whenever Rahilda deals combat damage to a player, exile a nonland card from their library at random. During any turn you attacked with a Wolf or Werewolf, you may cast that card and mana of any type can be spent to cast it.
   Nightbound (If a player casts at least two spells during their own turn, it becomes day next turn.)
 
 ## Rahilda, Wanted Cutthroat
 Cost: {1}{r} | Type: Legendary Creature — Human Werewolf | Color identity: R | P/T: 2/2 | Commander: legal
 Faces: Rahilda, Wanted Cutthroat // Rahilda, Feral Outlaw (transform)
 Text: First strike
-  When Rahilda, Wanted Cutthroat deals combat damage to a player, exile a nonland card from their library at random. During any turn you attacked with a Wolf or Werewolf, you may cast that card and you may spend mana as though it were mana of any color to cast that spell.
+  Whenever Rahilda deals combat damage to a player, exile a nonland card from their library at random. During any turn you attacked with a Wolf or Werewolf, you may cast that card and mana of any type can be spent to cast it.
   Daybound (If a player casts no spells during their own turn, it becomes night next turn.)
 
 ## Raid Bombardment
@@ -1235,8 +1235,8 @@ Text: When this creature enters, target creature you control gets +2/+0 and gain
 
 ## Rampaging Ursaguana
 Cost: {4}{g}{g} | Type: Creature — Bear Lizard Mutant | Color identity: G | P/T: 4/4 | Commander: legal
-Text: Trample, ward {2}, haste
-  Rampaging Ursaguana gets +2/+2 for each time this creature attacked this game.
+Text: Trample, Ward {2}, Haste
+  This creature gets +2/+2 for each time this creature attacked this game.
   Disguise {2}{G}{G}
 
 ## Rampaging War Mammoth
@@ -1617,19 +1617,19 @@ Text: Each creature you control assigns combat damage equal to its toughness rat
 
 ## Rasaad, Dragon Monk
 Cost: {2}{w}{u} | Type: Legendary Creature — Human Monk | Color identity: UW | P/T: 4/4 | Commander: legal
-Text: When Rasaad, Dragon Monk dies, create two 1/1 blue Faerie Dragon creature tokens with flying.
+Text: When Rasaad dies, create two 1/1 blue Faerie Dragon creature tokens with flying.
 
 ## Rasaad, Shadow Monk
 Cost: {2}{w}{b} | Type: Legendary Creature — Human Monk | Color identity: BW | P/T: 4/4 | Commander: legal
-Text: When Rasaad, Shadow Monk dies, create a 4/1 black Skeleton creature token with menace.
+Text: When Rasaad dies, create a 4/1 black Skeleton creature token with menace.
 
 ## Rasaad, Sylvan Monk
 Cost: {2}{g}{w} | Type: Legendary Creature — Human Monk | Color identity: GW | P/T: 4/4 | Commander: legal
-Text: When Rasaad, Sylvan Monk dies, create two 2/2 green Boar creature tokens.
+Text: When Rasaad dies, create two 2/2 green Boar creature tokens.
 
 ## Rasaad, Warrior Monk
 Cost: {2}{r}{w} | Type: Legendary Creature — Human Monk | Color identity: RW | P/T: 4/4 | Commander: legal
-Text: When Rasaad, Warrior Monk dies, create three 1/1 white Soldier creature tokens.
+Text: When Rasaad dies, create three 1/1 white Soldier creature tokens.
 
 ## Rashel, Fist of Torm
 Cost: {2}{w}{w} | Type: Legendary Creature — Human Knight | Color identity: W | P/T: 2/4 | Commander: legal
@@ -3318,8 +3318,8 @@ Text: {T}: Add one mana of any type that a land you control could produce.
 ## Reflection Net
 Cost: {1}{w}{u} | Type: Artifact | Color identity: UW | Commander: legal
 Text: Flash
-  When Reflection Net enters, exile target creature until Reflection Net leaves the battlefield.
-  {2}: Target creature you control becomes a copy of a creature card exiled with Reflection Net. Activate only as a sorcery and only once.
+  When this artifact enters, exile target creature until this artifact leaves the battlefield.
+  {2}: Target creature you control becomes a copy of a creature card exiled with this artifact. Activate only as a sorcery and only once.
 
 ## Reflection of Kiki-Jiki
 Cost: — | Type: Enchantment Creature — Goblin Shaman | Color identity: R | P/T: 2/2 | Commander: legal
