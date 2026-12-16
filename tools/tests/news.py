@@ -59,6 +59,12 @@ class Wizards(unittest.TestCase):
         self.assertEqual(L("Since the launch of Secret Lair in May 2019, we have made a lot of drops", "2026-11-18T00:00:00+00:00"), "")   # a year is not a day
         self.assertEqual(L("It launches on March 3, 2019", "2026-11-18T00:00:00+00:00"), "")   # far from the article's own date: not the on-sale date
         self.assertEqual(L("It launches on December 7", "2026-11-18T00:00:00+00:00"), "2026-12-07")
+        self.assertEqual(L("This trio of drops arrives in the Secret Lair storefront on December 16, 2026, with the film.", "2026-12-14T17:00:00+00:00"), "2026-12-16")   # the Doomsdrop wording
+        self.assertEqual(L("The Superdrop goes on sale in the Secret Lair store December 9", "2026-12-01T00:00:00+00:00"), "2026-12-09")
+        # "arrives" and "goes on sale" only count next to Secret Lair or its storefront: other products and other places don't set the drop's date
+        self.assertEqual(L("The Foil Edition arrives January 20. The drop itself launches December 16.", "2026-12-14T00:00:00+00:00"), "2026-12-16")
+        self.assertEqual(L("Cards arrive in stores on January 20, 2027.", "2026-12-14T00:00:00+00:00"), "")
+        self.assertEqual(L("The set arrives on Magic Online December 18", "2026-12-14T00:00:00+00:00"), "")
 
     def test_enrich_reuses_known_dates_and_respects_the_budget(self):
         known = {"secret-lair-a": {"date": "2026-11-01T00:00:00+00:00", "img": "pic", "launch": "2026-11-09"}}
@@ -188,6 +194,15 @@ class DropDates(unittest.TestCase):
         # a partial card list (the incremental run only sees recent cards) must not decide a drop's date
         self.assertEqual(S.mode_dates(drops, {"2729": "2026-11-09", "2730": "2026-11-09"}, True), {})
         self.assertEqual(S.mode_dates(drops, by_num, True), {"2729": "2026-11-09"})
+
+    def test_a_number_with_an_a_matches_scryfalls_plain_number(self):
+        self.assertEqual(S.scry_num("2744a", {"2744": "x"}), "2744")
+        self.assertEqual(S.scry_num("2744", {"2744": "x"}), "2744")
+        self.assertEqual(S.scry_num("2744a", {"2744a": "x", "2744": "y"}), "2744a")   # an exact match wins
+        self.assertIsNone(S.scry_num("2744a", {"9": "x"}))
+        self.assertIsNone(S.scry_num("123★", {"123": "x"}))   # only the plain "a" is a known difference
+        drops = [{"d": "2026-12-16", "main": [[1, 0, "sld", "2744a"], [1, 0, "sld", "2745a"]]}]
+        self.assertEqual(S.mode_dates(drops, {"2744": "2026-11-09", "2745": "2026-11-09"}), {"2744a": "2026-11-09"})
 
     def test_slim_card(self):
         c = {"name": "Treasure", "collector_number": "2931", "released_at": "2026-11-30", "prices": {"usd": None, "usd_foil": "1.5"}}

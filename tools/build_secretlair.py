@@ -14,7 +14,7 @@ usage: python3 tools/build_secretlair.py [--full] [--force]
   --full:  reads the whole set (about 17 requests, once a day in the workflow) and recomputes "fix".
 Nothing is replaced if Scryfall's answer looks incomplete.
 """
-import collections, json, os, sys, time, urllib.error, urllib.parse, urllib.request
+import collections, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from datetime import date, datetime, timedelta, timezone
 
 UA = "MTGSME/1.0 (Secret Lair drops for a personal Magic app; +https://github.com/cpt-jason-burke/mtgsme)"
@@ -72,13 +72,18 @@ def slim(c):
     return [c["name"], c["collector_number"], c["released_at"], num(p.get("usd")), num(p.get("usd_foil") or p.get("usd_etched"))]
 
 
+def scry_num(n, by_num):
+    """The card source writes some Secret Lair numbers with an "a" Scryfall doesn't have (2744a is Scryfall's 2744)."""
+    return n if n in by_num else (n[:-1] if re.fullmatch(r"\d+a", n) and n[:-1] in by_num else None)
+
+
 def mode_dates(drops, by_num, complete_only=False):
-    """{first sld number of a drop: the date most of its cards were released}, for drops whose date differs from precons.json.
-    complete_only: skip a drop unless every one of its cards is in by_num (when by_num holds only part of the set)."""
+    """{first sld number of a drop (as precons.json writes it): the date most of its cards were released}, for drops whose date
+    differs from precons.json. complete_only: skip a drop unless every one of its cards is in by_num (when by_num holds only part of the set)."""
     fix = {}
     for d in drops:
         nums = [r[3] for r in d.get("main", []) if r[2] == "sld"]
-        ds = [by_num[n] for n in nums if n in by_num]
+        ds = [by_num[k] for k in (scry_num(n, by_num) for n in nums) if k]
         if ds and not (complete_only and len(ds) < len(nums)):
             best = collections.Counter(ds).most_common(1)[0][0]
             if best != d["d"]:

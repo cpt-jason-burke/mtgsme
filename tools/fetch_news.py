@@ -23,7 +23,7 @@ MAX_ARTICLE_FETCH = 25  # article pages read per run, for each of the news page 
 WIZ = "https://magic.wizards.com"
 SL_RE = re.compile(r"secret[ -]?lair|superdrop", re.I)
 MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December"
-LAUNCH_RE = re.compile(r"launch(?:es)?\b[^.!?]{0,80}?\b(" + MONTHS + r")\s+(\d{1,2})(?!\d)(?:st|nd|rd|th)?(?:,\s*(\d{4}))?", re.I)
+LAUNCH_RE = re.compile(r"(?:launch(?:es)?|(?:arrives?|goes? on sale)(?=[^.!?]{0,60}?(?:storefront|secret ?lair)))\b[^.!?]{0,80}?\b(" + MONTHS + r")\s+(\d{1,2})(?!\d)(?:st|nd|rd|th)?(?:,\s*(\d{4}))?", re.I)
 
 
 def get(url):

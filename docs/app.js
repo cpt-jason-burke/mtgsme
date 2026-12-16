@@ -857,10 +857,10 @@
     const grp = (d) => { if (!by.has(d)) by.set(d, { d, drops: [], cards: [], news: [] }); return by.get(d); };
     for (const p of precons) {
       if (p.y !== "sld") continue;
-      for (const r of p.main || []) if (r[2] === "sld") known.add(r[3]);
+      for (const r of p.main || []) if (r[2] === "sld") { known.add(r[3]); if (/^\d+a$/.test(r[3])) known.add(r[3].slice(0, -1)); }   // the card source writes 2744a where Scryfall has 2744
       if (!SX_FOIL.test(p.n)) grp(p.d).drops.push(p);
     }
-    for (const c of (slx && slx.recent) || []) if (!known.has(c[1])) grp(c[2]).cards.push(c);
+    for (const c of (slx && slx.recent) || []) if (!known.has(c[1]) && c[2] <= sxCut(-60)) grp(c[2]).cards.push(c);   // a card dated months ahead is probably a placeholder date: wait until it is close
     for (const i of news || []) if (i.launch && (by.has(i.launch) || (i.launch > TODAY && (i.date || "").slice(0, 10) >= sxCut(120)))) grp(i.launch).news.push(i);   // an announced date still ahead only counts while the announcement is recent
     return [...by.values()].sort((a, b) => (a.d < b.d ? 1 : a.d > b.d ? -1 : 0));
   }
