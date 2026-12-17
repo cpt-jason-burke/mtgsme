@@ -12223,7 +12223,7 @@ Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so a
 
 ## Combo 522-5147-6972
 Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Goblin Bombardment + Melira, Sylvok Outcast
-Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 12 | Commander: legal
+Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 13 | Commander: legal
 Produces: Infinite damage; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Goblin Bombardment (battlefield); Melira, Sylvok Outcast (battlefield)
 Steps: Activate Goblin Bombardment by sacrificing Melira.
@@ -17002,7 +17002,7 @@ Steps: Cast Auramancer from your graveyard for its retrace cost by paying {W} an
 
 ## Combo 668-3858
 Cards: Mayael's Aria + Willowdusk, Essence Seer
-Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 10 | Commander: legal
+Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 11 | Commander: legal
 Produces: Win the game at the beginning of your next upkeep
 Start: Mayael's Aria (battlefield); Willowdusk, Essence Seer (battlefield)
 Prerequisites: You control a creature with power nine or greater.
@@ -17511,6 +17511,20 @@ Steps: Cast Burning-Tree Emissary by paying its mana cost.
   When Burning-Tree Emissary dies, Enduring Renewal triggers, returning Burning-Tree Emissary from your graveyard to your hand.
   Resolve the Bloodthrone Vampire ability, giving Bloodthrone Vampire +2/+2 until end of turn.
   Repeat.
+
+## Combo 678-4766-8250
+Cards: Enduring Renewal + Deathrender + Scarland Thrinax
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Enduring Renewal (battlefield); Deathrender (battlefield); Scarland Thrinax (battlefield)
+Prerequisites: Deathrender is attached to a nontoken creature you control.
+Steps: Activate Scarland Thrinax by sacrificing the creature with Deathrender attached.
+  When the creature dies, Enduring Renewal and Deathrender trigger.
+  Resolve the Enduring Renewal trigger, returning the creature from your graveyard to your hand.
+  Resolve the Deathrender trigger, putting the creature from your hand onto the battlefield and attaching Deathrender to it.
+  Resolve Scarland Thrinax's ability, putting a +1/+1 counter on it.
+  Repeat.
+Notes: If the nontoken creature sacrificed is also your sacrifice outlet, some results that change power/toughness or add counters may not be produced.
 
 ## Combo 678-4939-5686
 Cards: Enduring Renewal + Shilgengar, Sire of Famine + Burning-Tree Emissary

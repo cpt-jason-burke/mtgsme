@@ -546,7 +546,7 @@ Steps: Play Orzhov Basilica.
 
 ## Combo 1479-3861-4862
 Cards: Kodama of the East Tree + Orzhov Basilica + Omnath, Locus of Rage
-Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 170 | Commander: legal
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 180 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Orzhov Basilica (hand); Omnath, Locus of Rage (battlefield)
 Prerequisites: You are able to play a land this turn.
@@ -4707,7 +4707,7 @@ Steps: Activate Emiel by paying {3}, blinking Garna.
 
 ## Combo 1749-2182-3858
 Cards: Mayael's Aria + Dark Depths + Vampire Hexmage
-Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 28 | Commander: legal
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 30 | Commander: legal
 Produces: Win the game at the beginning of your next upkeep
 Start: Mayael's Aria (battlefield); Dark Depths (battlefield); Vampire Hexmage (battlefield)
 Steps: Activate Vampire Hexmage by sacrificing it, removing all counters from Dark Depths.
@@ -10524,7 +10524,7 @@ Steps: Activate Ghired by tapping it, creating a token copy of any creature toke
 
 ## Combo 2182-3858-6519
 Cards: Mayael's Aria + Dark Depths + Mutated Cultist
-Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 23 | Commander: legal | Mana needed: {2}{B}
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 24 | Commander: legal | Mana needed: {2}{B}
 Produces: Win the game at the beginning of your next upkeep
 Start: Mayael's Aria (battlefield); Dark Depths (battlefield); Mutated Cultist (hand)
 Steps: Cast Mutated Cultist by paying {2}{B}. Mutated Cultist triggers, removing all ice counters from Dark Depths.
@@ -10647,10 +10647,10 @@ Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal 
 Produces: Target opponent loses the game; Infinite card draw for target opponent; Infinite draw triggers for target opponent
 Start: Martyrdom (hand); Blim, Comedic Genius (battlefield); Altanak, the Thrice-Called (battlefield)
 Prerequisites: Blim does not have summoning sickness and cannot be blocked by an opponent.
-Steps: Cast Martyrdom by paying {1}{W}{W}, targeting Altanak.
-  Deal combat damage to an opponent with Blim.
+Steps: Deal combat damage to an opponent with Blim.
   When Blim deals combat damage, Blim triggers, causing (among other effects) target opponent to gain control of Altanak.
-  Activate the ability granted to Altanak by Martyrdom an arbitrarily large number of times by paying {0}, targeting itself.
+  Cast Martyrdom by paying {1}{W}{W}, targeting Blim.
+  Activate the ability granted to Blim by Martyrdom an arbitrarily large number of times by paying {0}, targeting Altanak.
   Altanak triggers that many times, causing its controller to draw that many cards and lose the game due to drawing from an empty library.
 
 ## Combo 2191-3769-8144
@@ -10659,10 +10659,10 @@ Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal 
 Produces: Infinite card draw for target opponent; Target opponent loses the game; Infinite draw triggers for target opponent
 Start: Martyrdom (hand); Blim, Comedic Genius (battlefield); Surrak, Elusive Hunter (battlefield)
 Prerequisites: Blim does not have summoning sickness and cannot be blocked by an opponent.
-Steps: Cast Martyrdom by paying {1}{W}{W}, targeting Surrak.
-  Deal combat damage to an opponent with Blim.
+Steps: Deal combat damage to an opponent with Blim.
   When Blim deals combat damage, Blim triggers, causing (among other effects) target opponent to gain control of Surrak.
-  Activate the ability granted to Surrak by Martyrdom an arbitrarily large number of times by paying {0}, targeting itself.
+  Cast Martyrdom by paying {1}{W}{W}, targeting Blim.
+  Activate the ability granted to Blim by Martyrdom an arbitrarily large number of times by paying {0}, targeting Surrak.
   Surrak triggers that many times, causing its controller to draw that many cards and lose the game due to drawing from an empty library.
 
 ## Combo 2191-3769-8411
@@ -10671,10 +10671,10 @@ Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal 
 Produces: Infinite card draw for target opponent; Target opponent loses the game; Infinite draw triggers for target opponent
 Start: Martyrdom (hand); Blim, Comedic Genius (battlefield); Old Fat Spider (battlefield)
 Prerequisites: Blim does not have summoning sickness and cannot be blocked by an opponent.
-Steps: Cast Martyrdom by paying {1}{W}{W}, targeting Old Fat Spider.
-  Deal combat damage to an opponent with Blim.
+Steps: Deal combat damage to an opponent with Blim.
   When Blim deals combat damage, Blim triggers, causing (among other effects) target opponent to gain control of Old Fat Spider.
-  Activate the ability granted to Old Fat Spider by Martyrdom an arbitrarily large number of times by paying {0}, targeting itself.
+  Cast Martyrdom by paying {1}{W}{W}, targeting Blim.
+  Activate the ability granted to Blim by Martyrdom an arbitrarily large number of times by paying {0}, targeting Old Fat Spider.
   Old Fat Spider triggers that many times, causing its controller to draw that many cards and lose the game due to drawing from an empty library.
 
 ## Combo 2232-5659-7435
@@ -11549,7 +11549,7 @@ Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so a
 
 ## Combo 2281-3913
 Cards: Saffi Eriksdotter + Crypt Champion
-Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 5 | Commander: legal | Mana needed: {3}{B} in non-red mana
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal | Mana needed: {3}{B} in non-red mana
 Produces: Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Saffi Eriksdotter (battlefield); Crypt Champion (hand)
 Steps: Cast Crypt Champion by paying {3}{B}, ensuring not to spend {R} to cast it.
@@ -13910,6 +13910,17 @@ Steps: Activate Ant Queen by paying {1}{G}, creating two 1/1 Insect creature tok
   Activate two Insects by tapping them, adding {1}{G}.
   Repeat
 
+## Combo 2459-3184-8250
+Cards: Yomiji, Who Bars the Way + Rograkh, Son of Rohgahh + Scarland Thrinax
+Color identity: BRGW | Bracket: 2-3+ (Oddball) | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
+Start: Yomiji, Who Bars the Way (battlefield); Rograkh, Son of Rohgahh (battlefield); Scarland Thrinax (battlefield)
+Steps: Activate Scarland Thrinax by sacrificing Rograkh.
+  When Rograkh dies, Yomiji triggers, returning Rograkh from your graveyard to your hand.
+  Resolve Scarland Thrinax's ability, putting a +1/+1 counter on it.
+  Cast Rograkh by paying {0}.
+  Repeat.
+
 ## Combo 2459-4927-8170-8287
 Cards: Rescue Girl, First Responder + Flickering Hound + Rograkh, Son of Rohgahh + Tyvar, Jubilant Brawler
 Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
@@ -15085,7 +15096,7 @@ Steps: Gain life.
 
 ## Combo 2749-3858
 Cards: Mayael's Aria + Wall of Blood
-Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 71 | Commander: legal
+Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 70 | Commander: legal
 Produces: Win the game at the beginning of your next upkeep
 Start: Mayael's Aria (battlefield); Wall of Blood (battlefield)
 Prerequisites: Your life total is greater than or equal to twenty.
@@ -15268,12 +15279,15 @@ Steps: Activate Osgir by paying {5}, tapping it and exiling Ugin's Nexus from yo
 
 ## Combo 2794-4613-4968
 Cards: Agatha's Soul Cauldron + Trelasarra, Moon Dancer + Deathbringer Thoctar
-Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 1 | Commander: legal
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
 Produces: Infinite damage; Infinite lifegain; Infinite lifegain triggers; Infinite scry 1
-Start: Agatha's Soul Cauldron (battlefield); Trelasarra, Moon Dancer (battlefield: with a +1/+1 counter on it and has lifelink); Deathbringer Thoctar (exile: by Agatha's Soul Cauldron)
-Steps: Activate Trelasarra by using Deathbringer Thoctar's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
-  Trelasarra triggers, putting a +1/+1 counter on it and causing you to scry 1.
-  Repeat.
+Start: Agatha's Soul Cauldron (battlefield); Trelasarra, Moon Dancer (battlefield); Deathbringer Thoctar (exile: exiled by Agatha's Soul Cauldron)
+Prerequisites: Trelasarra has a +1/+1 counter on it.
+  You have a way to give Trelasarra lifelink.
+Steps: Grant Trelasarra lifelink using any method.
+  Activate Trelasarra using Deathbringer Thoctar's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
+  Trelasarra triggers, putting at least one +1/+1 counter on it.
+  Repeat from step 2.
 
 ## Combo 2829-4875-6871-6879
 Cards: Toph, the First Metalbender + Haru, Hidden Talent + Conspiracy + Arcbound Ravager
@@ -17570,7 +17584,7 @@ Steps: Cast Minion of the Wastes by paying {3}{B}{B}{B}.
 
 ## Combo 3226-4490--210
 Cards: Shalai and Hallar + Blood Researcher
-Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 2 | Commander: legal
+Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 3 | Commander: legal
 Produces: Infinite damage; Infinite lifegain; Infinite +1/+1 counters on a creature; Infinite lifegain triggers
 Requires: Card That Gives Lifelink (hand, battlefield)
 Start: Shalai and Hallar (battlefield); Blood Researcher (battlefield)

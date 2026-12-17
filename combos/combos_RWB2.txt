@@ -1,3 +1,36 @@
+## Combo 1580-2279-4050
+Cards: Phyrexian Altar + Quintorius, Field Historian + Reassembling Skeleton
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 13 | Commander: legal | Mana needed: {1}
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Phyrexian Altar (battlefield); Quintorius, Field Historian (battlefield); Reassembling Skeleton (battlefield)
+Steps: Activate Phyrexian Altar by sacrificing Reassembling Skeleton, adding {B}.
+  Activate Reassembling Skeleton by paying {1}{B}, returning it from your graveyard to the battlefield.
+  Quintorius triggers, creating a creature token.
+  Activate Phyrexian Altar by sacrificing the creature tokens, adding {1}.
+  Repeat.
+
+## Combo 1580-2324-2530-5231
+Cards: Carnival of Souls + Proper Burial + Reassembling Skeleton + Thermopod
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {B}
+Produces: Infinite lifegain; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Carnival of Souls (battlefield); Proper Burial (battlefield); Reassembling Skeleton (graveyard); Thermopod (battlefield)
+Steps: Activate Thermopod by sacrificing Reassembling Skeleton, adding {R}
+  When Reassembling Skeleton dies, Proper Burial triggers, causing you to gain life
+  Activate Reassembling Skeleton by paying {1}{B}, returning it from your graveyard to the battlefield.
+  When Reassembling Skeleton enters, Carnival of Souls triggers, adding {B} and causing you to lose 1 life.
+  Repeat.
+
+## Combo 1580-2403-2530-5231
+Cards: Carnival of Souls + Moonlit Wake + Reassembling Skeleton + Thermopod
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {B}
+Produces: Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Carnival of Souls (battlefield); Moonlit Wake (battlefield); Reassembling Skeleton (graveyard); Thermopod (battlefield)
+Steps: Activate Thermopod by sacrificing Reassembling Skeleton, adding {R}
+  When Reassembling Skeleton dies, Moonlit Wake triggers, causing you to gain 1 life
+  Activate Reassembling Skeleton by paying {1}{B}, returning it from your graveyard to the battlefield.
+  When Reassembling Skeleton enters, Carnival of Souls triggers, adding {B} and causing you to lose 1 life.
+  Repeat.
+
 ## Combo 1580-2530-3845-5231
 Cards: Carnival of Souls + Panicked Bystander // Cackling Culprit + Reassembling Skeleton + Thermopod
 Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {B}
@@ -101,7 +134,7 @@ Steps: Activate Goblin Bombardment by sacrificing Reassembling Skeleton.
 
 ## Combo 1580-4871-5147-5542
 Cards: Pitiless Plunderer + Reassembling Skeleton + Delney, Streetwise Lookout + Goblin Bombardment
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 43 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 44 | Commander: legal
 Produces: Infinite damage; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Pitiless Plunderer (battlefield); Reassembling Skeleton (battlefield); Delney, Streetwise Lookout (battlefield); Goblin Bombardment (battlefield)
 Steps: Activate Goblin Bombardment by sacrificing Reassembling Skeleton.
@@ -734,7 +767,7 @@ Steps: Cast Appa by paying {W}{W}
 
 ## Combo 1621-6473
 Cards: Mardu Siegebreaker + Wispweaver Angel
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 67 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 68 | Commander: legal
 Produces: Infinite creature LTB; Infinite creature ETB
 Start: Mardu Siegebreaker (battlefield: without summoning sickness); Wispweaver Angel (exile)
 Steps: Declare Mardu Siegebreaker as an attacker, triggering its second ability, creating at least one token copy of Wispweaver Angel that is tapped and attacking.
@@ -1251,7 +1284,7 @@ Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so a
 
 ## Combo 1734-1938-6473
 Cards: Fiend Hunter + Glorious Protector + Mardu Siegebreaker
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 20 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 21 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
 Produces: Infinite creature ETB; Infinite creature LTB
 Start: Fiend Hunter (hand, battlefield, exile: Exiled by the creature on the battlefield); Glorious Protector (hand, battlefield, exile: Exiled by the creature on the battlefield); Mardu Siegebreaker (hand, battlefield, exile: Exiled by the creature on the battlefield)
 Prerequisites: Mardu Siegebreaker must be exiled by Glorious Protector, and Fiend Hunter must begin in hand. (This starting order is not fixed, and their initial positions may be interchanged as necessary.)
@@ -1280,7 +1313,7 @@ Steps: Cast Fiend Hunter by paying {1}{W}{W}.
 
 ## Combo 1734-2150-5147
 Cards: Hero of the Dunes + Fiend Hunter + Goblin Bombardment
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 28 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 30 | Commander: legal
 Produces: Infinite damage; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Hero of the Dunes (exile: exiled by Fiend Hunter); Fiend Hunter (battlefield); Goblin Bombardment (battlefield)
 Steps: Activate Goblin Bombardment by sacrificing Fiend Hunter.
@@ -1497,7 +1530,7 @@ Notes: Due to differences in card templating between the various banisher effect
 
 ## Combo 1734-5147-6132
 Cards: Goblin Bombardment + Metamorphosis Fanatic + Fiend Hunter
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 40 | Commander: legal | Mana needed: {1}{W}{W}
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 39 | Commander: legal | Mana needed: {1}{W}{W}
 Produces: Infinite damage; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Goblin Bombardment (battlefield); Metamorphosis Fanatic (battlefield); Fiend Hunter (hand)
 Steps: Cast Fiend Hunter by paying its mana cost.
@@ -1524,7 +1557,7 @@ Steps: Cast Fiend Hunter by paying its mana cost.
 
 ## Combo 1734-5887-6473
 Cards: Fiend Hunter + Werefox Bodyguard + Mardu Siegebreaker
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 20 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 21 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
 Produces: Infinite creature ETB; Infinite creature LTB
 Start: Fiend Hunter (hand, battlefield, exile: Exiled by the creature on the battlefield); Werefox Bodyguard (hand, battlefield, exile: Exiled by the creature on the battlefield); Mardu Siegebreaker (hand, battlefield, exile: Exiled by the creature on the battlefield)
 Prerequisites: Mardu Siegebreaker must be exiled by Werefox Bodyguard, and Fiend Hunter must begin in hand. (This starting order is not fixed, and their initial positions may be interchanged as necessary.)
@@ -2938,7 +2971,7 @@ Steps: Activate Defiant Salvager by sacrificing a creature
 
 ## Combo 1829-3054-3416-5670
 Cards: Edgar Markov + Oathsworn Vampire + Warren Soultrader + Vindictive Vampire
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 52 | Commander: legal | Mana needed: {1}{B}
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 53 | Commander: legal | Mana needed: {1}{B}
 Produces: Infinite damage; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
 Start: Edgar Markov (battlefield); Oathsworn Vampire (battlefield); Warren Soultrader (battlefield); Vindictive Vampire (battlefield)
 Prerequisites: You've gained life this turn if Oathsworn Vampire is in your graveyard.
@@ -3343,7 +3376,7 @@ Notes: Due to differences in card templating between the various banisher effect
 
 ## Combo 1938-5887-6473
 Cards: Glorious Protector + Werefox Bodyguard + Mardu Siegebreaker
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 16 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 17 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
 Produces: Infinite creature ETB; Infinite creature LTB
 Start: Glorious Protector (hand, battlefield, exile: Exiled by the creature on the battlefield); Werefox Bodyguard (hand, battlefield, exile: Exiled by the creature on the battlefield); Mardu Siegebreaker (hand, battlefield, exile: Exiled by the creature on the battlefield)
 Prerequisites: Mardu Siegebreaker must be exiled by Werefox Bodyguard, and Glorious Protector must begin in hand. (This starting order is not fixed, and their initial positions may be interchanged as necessary.)
@@ -11704,7 +11737,7 @@ Steps: Declare Phyrexian Vindicator as an attacker.
 
 ## Combo 1981-5147-5468
 Cards: Darien, King of Kjeldor + Goblin Bombardment + Kambal, Profiteering Mayor
-Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 72 | Commander: legal
+Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 75 | Commander: legal
 Produces: Infinite lifeloss; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Darien, King of Kjeldor (battlefield); Goblin Bombardment (battlefield); Kambal, Profiteering Mayor (battlefield)
 Prerequisites: You control an additional creature.
@@ -15197,7 +15230,7 @@ Steps: Declare Squall and Combat Celebrant as attackers, choosing to exert Comba
 
 ## Combo 2105-3967-6591--85
 Cards: Squall, SeeD Mercenary + Combat Celebrant + Yahenni, Undying Partisan
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 5 | Commander: legal
 Produces: Infinite combat phases; Infinite mana creatures you control can produce; Infinite combat damage; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite untap of creatures you control
 Requires: Haste Enabler (battlefield)
 Start: Squall, SeeD Mercenary (battlefield); Combat Celebrant (battlefield); Yahenni, Undying Partisan (battlefield)
@@ -15210,7 +15243,7 @@ Steps: Declare Squall and Combat Celebrant as attackers, choosing to exert Comba
 
 ## Combo 2105-4050-6591--85
 Cards: Squall, SeeD Mercenary + Combat Celebrant + Phyrexian Altar
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 16 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 15 | Commander: legal
 Produces: Infinite colored mana; Infinite combat phases; Infinite mana creatures you control can produce; Infinite combat damage; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite untap of creatures you control
 Requires: Haste Enabler (battlefield)
 Start: Squall, SeeD Mercenary (battlefield); Combat Celebrant (battlefield); Phyrexian Altar (battlefield)
@@ -16302,7 +16335,7 @@ Steps: Activate Fanatical Firebrand by tapping and sacrificing it.
 
 ## Combo 2173-5078-6890
 Cards: Sensei's Divining Top + Arbaaz Mir + Bolas's Citadel
-Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 91 | Commander: legal
+Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 92 | Commander: legal
 Produces: Infinite card draw; Near-infinite damage; Near-infinite lifegain triggers; Near-infinite artifact ETB; Near-infinite artifact LTB; Infinite draw triggers; Near-infinite storm count
 Start: Sensei's Divining Top (battlefield); Arbaaz Mir (battlefield); Bolas's Citadel (battlefield)
 Prerequisites: Your life total is 2 or greater.
@@ -17637,7 +17670,7 @@ Steps: Activate Viscera Seer by sacrificing Mabel.
 
 ## Combo 2292-7435--5
 Cards: Viscera Seer + Hardened Academic
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 520 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 530 | Commander: legal
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite scry 1
 Requires: Persist Creature (battlefield)
 Start: Viscera Seer (battlefield); Hardened Academic (battlefield)
@@ -19234,6 +19267,29 @@ Steps: Activate Hammerhead by sacrificing Rograkh,.
   Cast Rograkh by paying {0}.
   Repeat.
 
+## Combo 2459-3184-8227
+Cards: Yomiji, Who Bars the Way + Rograkh, Son of Rohgahh + Loot, the Anomaly
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count; Infinitely powerful creature until end of turn
+Start: Yomiji, Who Bars the Way (battlefield); Rograkh, Son of Rohgahh (battlefield); Loot, the Anomaly (battlefield)
+Prerequisites: You have at least seven cards in your graveyard.
+Steps: Activate Loot by sacrificing Rograkh.
+  When Rograkh dies, Yomiji triggers, returning Rograkh from your graveyard to your hand.
+  Resolve Loot's ability, giving them -2/-0 until end of turn.
+  Cast Rograkh by paying {0}.
+  Repeat.
+
+## Combo 2459-3184-8249
+Cards: Yomiji, Who Bars the Way + Rograkh, Son of Rohgahh + Defiant Salvager
+Color identity: RWB | Bracket: 2-3+ (Oddball) | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
+Start: Yomiji, Who Bars the Way (battlefield); Rograkh, Son of Rohgahh (battlefield); Defiant Salvager (battlefield)
+Steps: Activate Defiant Salvager by sacrificing Rograkh.
+  When Rograkh dies, Yomiji triggers, returning Rograkh from your graveyard to your hand.
+  Resolve Defiant Salvager's ability, putting a +1/+1 counter on it.
+  Cast Rograkh by paying {0}.
+  Repeat.
+
 ## Combo 2459-3899-5006-8170
 Cards: Lurrus of the Dream-Den + Flickering Hound + Rograkh, Son of Rohgahh + Spawning Pit
 Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
@@ -19594,18 +19650,6 @@ Steps: Declare the creature with Breath of Fury attached and Leonin Warleader as
   Breath of Fury triggers, causing you to sacrifice the creature it is attached to, then attach Breath of Fury to the creature token, then causing you to untap all creatures you control and to get an additional combat phase after this one.
   Repeat each combat phase.
 
-## Combo 2471-6972
-Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Zabaz, the Glimmerwasp
-Color identity: RWB | Bracket: 4+ (Ruthless) | Popularity: 6 | Commander: legal
-Produces: Draw the game; Infinite artifact ETB; Infinite artifact LTB; Infinite creature LTB; Infinite creature ETB; Infinite death triggers
-Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Zabaz, the Glimmerwasp (battlefield)
-Prerequisites: You are able to kill Zabaz such that it won't have a -1/-1 counter on it when it dies.
-Steps: Kill Zabaz.
-  When Zabaz dies, its persist ability triggers, returning Zabaz from your graveyard to the battlefield. It will have no counters on it due to its modular ability.
-  Zabaz dies as a state-based action due to having 0 toughness
-  Repeat from step 2.
-Notes: This combo will end the game in a draw if it isn't interacted with, as it creates a mandatory infinite loop.
-
 ## Combo 2474-4613-4968-6843
 Cards: Anti-Venom, Horrifying Healer + Agatha's Soul Cauldron + Deathbringer Thoctar + City on Fire
 Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
@@ -19678,7 +19722,7 @@ Steps: Activate Tree of Perdition, exchanging target opponent's life total with 
 
 ## Combo 2506-2721-2921
 Cards: Bloodline Necromancer + Molten Echoes + Bartolomé del Presidio
-Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 78 | Commander: legal | Mana needed: {4}{B}
+Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 79 | Commander: legal | Mana needed: {4}{B}
 Produces: Infinite creature tokens with haste; Infinite +1/+1 counters on a creature; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Return some creature cards from your graveyard to the battlefield
 Start: Bloodline Necromancer (hand); Molten Echoes (battlefield: with "Vampire" or "Wizard" chosen); Bartolomé del Presidio (battlefield)
 Steps: Cast Bloodline Necromancer by paying {4}{B}.
@@ -21785,7 +21829,7 @@ Steps: Activate Goblin Bombardment by sacrificing Sun Titan.
 
 ## Combo 2730-3175-5231
 Cards: Kaya's Ghostform + Sun Titan + Thermopod
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal
 Produces: Infinite red mana; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Kaya's Ghostform (battlefield: attached to Sun Titan); Sun Titan (battlefield); Thermopod (battlefield)
 Steps: Activate Thermopod by sacrificing Sun Titan.
@@ -21841,7 +21885,7 @@ Steps: Activate Thermopod's second ability by sacrificing Lurrus of the Dream-De
 
 ## Combo 2730-5147-5987
 Cards: Kaya's Ghostform + Angel of Indemnity + Goblin Bombardment
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 21 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 22 | Commander: legal
 Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Kaya's Ghostform (battlefield: attached to Angel of Indemnity); Angel of Indemnity (battlefield); Goblin Bombardment (battlefield)
 Steps: Activate Goblin Bombardment by sacrificing Angel of Indemnity.
@@ -21902,7 +21946,7 @@ Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so a
 
 ## Combo 2732-4681-5147
 Cards: Prowling Geistcatcher + Karmic Guide + Goblin Bombardment
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 68 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 67 | Commander: legal
 Produces: Infinite damage; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Prowling Geistcatcher (battlefield); Karmic Guide (battlefield); Goblin Bombardment (battlefield)
 Steps: Activate Goblin Bombardment by sacrificing Karmic Guide.
@@ -22153,7 +22197,7 @@ Steps: Sacrifice Felidar Guardian to Goblin Bombardment to deal 1 damage.
 
 ## Combo 2781-5147-6132
 Cards: Felidar Guardian + Goblin Bombardment + Metamorphosis Fanatic
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 55 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 54 | Commander: legal
 Produces: Infinite damage; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Felidar Guardian (hand); Goblin Bombardment (battlefield); Metamorphosis Fanatic (battlefield)
 Prerequisites: You have enough mana to cast Felidar Guardian.
@@ -22502,7 +22546,7 @@ Steps: Gain life.
 
 ## Combo 2811-3054-3416-5670
 Cards: Edgar Markov + Oathsworn Vampire + Warren Soultrader + Elas il-Kor, Sadistic Pilgrim
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 170 | Commander: legal | Mana needed: {1}{B}
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 180 | Commander: legal | Mana needed: {1}{B}
 Produces: Infinite lifeloss; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
 Start: Edgar Markov (battlefield, command zone); Oathsworn Vampire (hand, graveyard); Warren Soultrader (battlefield); Elas il-Kor, Sadistic Pilgrim (battlefield)
 Prerequisites: You've gained life this turn if Oathsworn Vampire is in your graveyard.
@@ -23710,7 +23754,7 @@ Steps: Activate Kaya's second loyalty ability by removing two loyalty counters f
 
 ## Combo 2919-4968
 Cards: Archangel of Thune + Deathbringer Thoctar
-Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 16 | Commander: legal
+Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 18 | Commander: legal
 Produces: Infinite damage; Infinite lifegain; Infinite +1/+1 counters on creatures you control; Infinite lifegain triggers
 Start: Archangel of Thune (battlefield); Deathbringer Thoctar (battlefield)
 Prerequisites: You have a way to give Deathbringer Thoctar lifelink.
@@ -26446,7 +26490,7 @@ Steps: Activate Jan Jansen's first ability by tapping it and sacrificing Razorla
 
 ## Combo 3305-3817-5147
 Cards: Body Launderer + Sister Hospitaller + Goblin Bombardment
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 180 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 170 | Commander: legal
 Produces: Near-infinite damage; Near-infinite lifegain; Near-infinite lifegain triggers; Infinite looting; Infinite self-discard triggers; Near-infinite creature ETB; Infinite draw triggers; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Start: Body Launderer (battlefield); Sister Hospitaller (battlefield); Goblin Bombardment (battlefield)
 Steps: Activate Goblin Bombardment by sacrificing Sister Hospitaller.
@@ -26782,7 +26826,7 @@ Notes: If the source that is dealing damage to Ill-Tempered Loner // Howlpack Av
 
 ## Combo 3417-7387
 Cards: Ill-Tempered Loner // Howlpack Avenger + High Priest of Penance
-Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 230 | Commander: legal
+Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 240 | Commander: legal
 Produces: Destroy all nonland permanents opponents control each turn; Lock
 Start: Ill-Tempered Loner // Howlpack Avenger (battlefield); High Priest of Penance (battlefield)
 Prerequisites: You have a way to deal damage to High Priest of Penance.
@@ -27291,6 +27335,18 @@ Steps: Deal combat damage to an opponent with Blim.
   During an opponent's turn, activate any land by tapping it, adding at least {1}.
   Price of Glory triggers, destroying the land.
   Sacred Ground triggers, returning the land from your graveyard to the battlefield.
+  Repeat from step 2.
+
+## Combo 3514-4613-4968
+Cards: Agatha's Soul Cauldron + Karlov of the Ghost Council + Deathbringer Thoctar
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite damage; Infinite lifegain; Infinite +1/+1 counters on a creature; Infinite lifegain triggers
+Start: Agatha's Soul Cauldron (battlefield); Karlov of the Ghost Council (battlefield); Deathbringer Thoctar (exile: exiled by Agatha's Soul Cauldron)
+Prerequisites: Karlov of the Ghost Council has a +1/+1 counter on it.
+  You have a way to give Karlov of the Ghost Council lifelink.
+Steps: Grant Karlov of the Ghost Council lifelink using any method.
+  Activate Karlov of the Ghost Council using Deathbringer Thoctar's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
+  Karlov of the Ghost Council triggers, putting at least one +1/+1 counter on it.
   Repeat from step 2.
 
 ## Combo 3518-4574-6900-7435
@@ -27810,7 +27866,7 @@ Notes: If the source that is dealing damage to Boros Reckoner is repeatable (suc
 
 ## Combo 3587-7264
 Cards: Boros Reckoner + Rush of Vitality
-Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 19 | Commander: legal | Mana needed: {1}{B}
+Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 21 | Commander: legal | Mana needed: {1}{B}
 Produces: Infinite lifegain; Infinite lifegain triggers
 Start: Boros Reckoner (battlefield); Rush of Vitality (hand)
 Prerequisites: You have a way to deal damage to Boros Reckoner.
@@ -29184,7 +29240,7 @@ Steps: Declare Altaïr as an attacker. Altaïr triggers, exiling Éomer from you
 
 ## Combo 3951-3975-4192-5703
 Cards: Altaïr Ibn-La'Ahad + Éomer, Marshal of Rohan + Isshin, Two Heavens as One + Ashes of the Fallen
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 72 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 70 | Commander: legal
 Produces: Infinite combat phases; Infinite creature LTB; Infinite creature ETB; Infinite death triggers
 Start: Altaïr Ibn-La'Ahad (battlefield: without summoning sickness and cannot be blocked and killed by an opponent); Éomer, Marshal of Rohan (graveyard); Isshin, Two Heavens as One (battlefield); Ashes of the Fallen (battlefield: with "Assassin" chosen)
 Steps: Declare Altaïr as an attacker, triggering its ability twice.
@@ -29262,7 +29318,7 @@ Steps: Declare Altaïr as an attacker. Altaïr triggers, exiling Éomer from you
 
 ## Combo 3951-4094-4192-5703
 Cards: Altaïr Ibn-La'Ahad + Éomer, Marshal of Rohan + Ashes of the Fallen + Kaya, Geist Hunter
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 10 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 11 | Commander: legal
 Produces: Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature LTB; Infinite creature ETB; Infinite death triggers; Infinite untap of creatures you control
 Start: Altaïr Ibn-La'Ahad (battlefield: without summoning sickness); Éomer, Marshal of Rohan (graveyard); Ashes of the Fallen (battlefield: with "Assassin" chosen); Kaya, Geist Hunter (battlefield: with two or more loyalty counters on it)
 Prerequisites: An opponent cannot block and kill Altaïr
@@ -29287,7 +29343,7 @@ Steps: Activate Kaya's second loyalty ability by removing two loyalty counters f
 
 ## Combo 3951-4094-5703-5744
 Cards: Altaïr Ibn-La'Ahad + Éomer, Marshal of Rohan + Roshan, Hidden Magister + Kaya, Geist Hunter
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 18 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 19 | Commander: legal
 Produces: Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature LTB; Infinite creature ETB; Infinite death triggers; Infinite untap of creatures you control
 Start: Altaïr Ibn-La'Ahad (battlefield: without summoning sickness); Éomer, Marshal of Rohan (graveyard); Roshan, Hidden Magister (battlefield); Kaya, Geist Hunter (battlefield)
 Prerequisites: Kaya has at least two loyalty counters on it.
@@ -29325,7 +29381,7 @@ Steps: Declare Altaïr as an attacker. Altaïr triggers, exiling Éomer from you
 
 ## Combo 3951-4192-4365-5703
 Cards: Altaïr Ibn-La'Ahad + Éomer, Marshal of Rohan + Ashes of the Fallen + Mondrak, Glory Dominus
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 17 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 16 | Commander: legal
 Produces: Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature LTB; Infinite creature ETB; Infinite death triggers; Infinite untap of creatures you control
 Start: Altaïr Ibn-La'Ahad (battlefield: without summoning sickness); Éomer, Marshal of Rohan (graveyard); Ashes of the Fallen (battlefield: with "Assassin" chosen); Mondrak, Glory Dominus (battlefield)
 Prerequisites: An opponent cannot block and kill Altaïr
@@ -29336,7 +29392,7 @@ Steps: Declare Altaïr as an attacker, triggering its ability, exiling Éomer fr
 
 ## Combo 3951-4192-5147-5703
 Cards: Éomer, Marshal of Rohan + Altaïr Ibn-La'Ahad + Goblin Bombardment + Ashes of the Fallen
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 39 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 38 | Commander: legal
 Produces: Infinite damage; Infinite combat phases; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Éomer, Marshal of Rohan (graveyard); Altaïr Ibn-La'Ahad (battlefield); Goblin Bombardment (battlefield); Ashes of the Fallen (battlefield: with "Assassin" chosen)
 Prerequisites: Altaïr does not have summoning sickness.
@@ -29380,7 +29436,7 @@ Steps: Declare Altaïr as an attacker. Altaïr triggers, exiling Éomer from you
 
 ## Combo 3951-4192-5334-5703
 Cards: Altaïr Ibn-La'Ahad + Éomer, Marshal of Rohan + Roaming Throne + Ashes of the Fallen
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 40 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 39 | Commander: legal
 Produces: Infinite combat phases; Infinite creature LTB; Infinite creature ETB; Infinite death triggers
 Start: Altaïr Ibn-La'Ahad (battlefield: without summoning sickness and cannot be blocked and killed by an opponent); Éomer, Marshal of Rohan (graveyard); Roaming Throne (battlefield: with "Human" or "Assassin" chosen); Ashes of the Fallen (battlefield: with "Assassin" chosen)
 Steps: Declare Altaïr as an attacker, triggering its ability twice.
@@ -29532,7 +29588,7 @@ Steps: Declare Altaïr as an attacker, triggering its ability, exiling Éomer fr
 
 ## Combo 3951-4365-5703-5744
 Cards: Altaïr Ibn-La'Ahad + Éomer, Marshal of Rohan + Roshan, Hidden Magister + Mondrak, Glory Dominus
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 27 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 26 | Commander: legal
 Produces: Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature LTB; Infinite creature ETB; Infinite death triggers; Infinite untap of creatures you control
 Start: Altaïr Ibn-La'Ahad (battlefield: without summoning sickness); Éomer, Marshal of Rohan (graveyard); Roshan, Hidden Magister (battlefield); Mondrak, Glory Dominus (battlefield)
 Prerequisites: An opponent cannot block and kill Altaïr
@@ -29713,7 +29769,7 @@ Steps: Declare Altaïr as an attacker. Altaïr triggers, exiling Éomer from you
 
 ## Combo 3951-5147-5703-5744
 Cards: Éomer, Marshal of Rohan + Altaïr Ibn-La'Ahad + Goblin Bombardment + Roshan, Hidden Magister
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 67 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 66 | Commander: legal
 Produces: Infinite damage; Infinite combat phases; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Éomer, Marshal of Rohan (graveyard); Altaïr Ibn-La'Ahad (battlefield); Goblin Bombardment (battlefield); Roshan, Hidden Magister (battlefield)
 Prerequisites: Altaïr does not have summoning sickness.
@@ -29754,7 +29810,7 @@ Steps: Declare Altaïr as an attacker. Altaïr triggers, exiling Éomer from you
 
 ## Combo 3951-5334-5703-5744
 Cards: Altaïr Ibn-La'Ahad + Éomer, Marshal of Rohan + Roaming Throne + Roshan, Hidden Magister
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 65 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 64 | Commander: legal
 Produces: Infinite combat phases; Infinite creature LTB; Infinite creature ETB; Infinite death triggers
 Start: Altaïr Ibn-La'Ahad (battlefield: without summoning sickness and cannot be blocked and killed by an opponent); Éomer, Marshal of Rohan (graveyard); Roaming Throne (battlefield: with "Human" or "Assassin" chosen); Roshan, Hidden Magister (battlefield)
 Steps: Declare Altaïr as an attacker, triggering its ability twice.
@@ -30319,48 +30375,6 @@ Steps: Cast Faceless Butcher for its mana cost.
   Repeat from step 2.
 Notes: Due to differences in card templating between the various banisher effects (linked triggered abilities vs "until" clause), steps 3, 5, and 7 may return the creature to the battlefield during the resolution of the preceding step rather than creating a separate event. This should not affect the overall execution of the combo, only how many objects pass through the stack (and thus rounds of priority available per loop).
 
-## Combo 3991-4681-5147
-Cards: Goblin Bombardment + Karmic Guide + Faceless Butcher
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 62 | Commander: legal | Mana needed: {2}{B}{B}
-Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Goblin Bombardment (battlefield); Karmic Guide (battlefield); Faceless Butcher (hand)
-Steps: Cast Faceless Butcher by paying its mana cost.
-  When Faceless Butcher enters, its first ability triggers, exiling Karmic Guide.
-  Activate Goblin Bombardment by sacrificing Faceless Butcher.
-  When Faceless Butcher dies, its second ability triggers, returning Karmic Guide from exile to the battlefield.
-  When Karmic Guide enters, it triggers, returning Faceless Butcher from your graveyard to the battlefield.
-  When Faceless Butcher enters, its first ability triggers, exiling Karmic Guide.
-  Resolve the Goblin Bombardment ability.
-  Repeat from step 3.
-
-## Combo 3991-4681-5231
-Cards: Thermopod + Karmic Guide + Faceless Butcher
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 6 | Commander: legal | Mana needed: {2}{B}{B}
-Produces: Infinite red mana; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Thermopod (battlefield); Karmic Guide (battlefield); Faceless Butcher (hand)
-Steps: Cast Faceless Butcher by paying its mana cost.
-  When Faceless Butcher enters, its first ability triggers, exiling Karmic Guide.
-  Activate Thermopod by sacrificing Faceless Butcher.
-  When Faceless Butcher dies, its second ability triggers, returning Karmic Guide from exile to the battlefield.
-  When Karmic Guide enters, it triggers, returning Faceless Butcher from your graveyard to the battlefield.
-  When Faceless Butcher enters, its first ability triggers, exiling Karmic Guide.
-  Repeat from step 3.
-
-## Combo 3991-4681-6495
-Cards: Evereth, Viceroy of Plunder + Karmic Guide + Faceless Butcher
-Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 6 | Commander: legal | Mana needed: {2}{B}{B}
-Produces: Infinite damage; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Evereth, Viceroy of Plunder (battlefield); Karmic Guide (battlefield); Faceless Butcher (hand)
-Steps: Cast Faceless Butcher by paying its mana cost.
-  When Faceless Butcher enters, its first ability triggers, exiling Karmic Guide.
-  Activate Evereth by sacrificing Faceless Butcher.
-  When Faceless Butcher dies, its second ability triggers, returning Karmic Guide from exile to the battlefield.
-  When Karmic Guide enters, it triggers, returning Faceless Butcher from your graveyard to the battlefield.
-  When Faceless Butcher enters, its first ability triggers, exiling Karmic Guide.
-  Resolve the Evereth ability.
-  Repeat from step 3.
-Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so after putting a significant amount of +1/+1 counters on it to deal damage to each opponent using its second ability.
-
 ## Combo 3991-4846-5887
 Cards: Faceless Butcher + Worldgorger Dragon + Werefox Bodyguard
 Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
@@ -30411,7 +30425,7 @@ Notes: Due to differences in card templating between the various banisher effect
 
 ## Combo 3991-5147-5987
 Cards: Goblin Bombardment + Angel of Indemnity + Faceless Butcher
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal | Mana needed: {2}{B}{B}
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 5 | Commander: legal | Mana needed: {2}{B}{B}
 Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Goblin Bombardment (battlefield); Angel of Indemnity (battlefield); Faceless Butcher (hand)
 Steps: Cast Faceless Butcher by paying its mana cost.
@@ -30499,7 +30513,7 @@ Steps: Activate Kaya's second loyalty ability by removing two loyalty counters f
 
 ## Combo 4017-4968
 Cards: Sunbond + Deathbringer Thoctar
-Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 7 | Commander: legal
+Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 9 | Commander: legal
 Produces: Infinite damage; Infinite lifegain; Infinite lifegain triggers
 Start: Sunbond (battlefield); Deathbringer Thoctar (battlefield)
 Prerequisites: You have a way to give Deathbringer Thoctar lifelink.
@@ -30662,7 +30676,7 @@ Steps: Donate Blightbeetle to an opponent
 
 ## Combo 4050-6188-6591--85
 Cards: Squall, SeeD Mercenary + Fear of Missing Out + Phyrexian Altar
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 250 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 260 | Commander: legal
 Produces: Near-infinite colored mana; Near-infinite combat damage; Near-infinite combat phases; Infinite rummaging; Infinite self-discard triggers; Near-infinite creature ETB; Infinite draw triggers; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Requires: Haste Enabler (battlefield)
 Start: Squall, SeeD Mercenary (battlefield); Fear of Missing Out (battlefield); Phyrexian Altar (battlefield)
@@ -30974,7 +30988,7 @@ Steps: Activate Fanatical Firebrand by tapping and sacrificing it.
 
 ## Combo 4079-8194-8195
 Cards: Dack Fayden, Helping Hand + Venser, Fervent Forger + Scheming Symmetry
-Color identity: RWB | Bracket: 2+ (Core) | Popularity: 130 | Commander: legal | Mana needed: {4}{W}{W}{B}
+Color identity: RWB | Bracket: 2+ (Core) | Popularity: 140 | Commander: legal | Mana needed: {4}{W}{W}{B}
 Produces: Infinite creature tokens with haste; Infinite artifact tokens; Infinite copies of permanents opponents control; Infinite artifact ETB; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers
 Start: Dack Fayden, Helping Hand (hand); Venser, Fervent Forger (library); Scheming Symmetry (hand)
 Steps: Cast Scheming Symmetry targeting yourself and an opponent by paying {B}, searching your library for Venser, shuffling your library, and putting that card on top. The opponent you targeted does the same for their own chosen card.
@@ -31033,14 +31047,3 @@ Steps: Activate Kaya's second loyalty ability by removing two loyalty counters f
   Activate Metalwork Colossus by sacrificing the two artifact tokens, returning Metalwork Colossus from your graveyard to your hand.
   Cast Metalwork Colossus by paying {0}.
   Repeat from step 2
-
-## Combo 4094-4659-5346-7311
-Cards: Improvised Arsenal + Crime Novelist + Krark-Clan Ironworks + Kaya, Geist Hunter
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {4}{R}
-Produces: Infinite colorless mana; Infinite red mana; Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers
-Start: Improvised Arsenal (battlefield); Crime Novelist (battlefield); Krark-Clan Ironworks (battlefield); Kaya, Geist Hunter (battlefield: with two or more loyalty counters on it)
-Steps: Activate Kaya's second loyalty ability by removing two loyalty counters from it, causing you to double any tokens you create this turn.
-  Activate Improvised Arsenal by paying {4}{R}, creating two token copies of it due to Kaya, Geist Hunter.
-  Activate Krark-Clan Ironworks twice by sacrificing the Improvised Arsenal tokens, adding {C}{C}{C}{C}.
-  Crime Novelist triggers twice, putting two +1/+1 counters on it and adding {R}{R}.
-  Repeat from step 2.

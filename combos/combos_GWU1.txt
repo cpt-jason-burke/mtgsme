@@ -502,7 +502,7 @@ Steps: Activate Genku by paying {3}{W}{U}, putting two +1/+1 counters on each cr
 
 ## Combo 81-2608-4499
 Cards: Derevi, Empyrial Tactician + Emiel the Blessed + Kami of Whispered Hopes
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 220 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 210 | Commander: legal
 Produces: Infinite colored mana; Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite creature LTB; Infinite creature ETB; Infinite blinking
 Start: Derevi, Empyrial Tactician (battlefield); Emiel the Blessed (battlefield); Kami of Whispered Hopes (battlefield)
 Prerequisites: Kami of Whispered Hopes does not have summoning sickness, and has power 3 or greater.
@@ -513,7 +513,7 @@ Steps: Activate Kami of Whispered Hopes by tapping it, adding at least three man
 
 ## Combo 81-4067-7890
 Cards: Gleaming Splendor + Mind Over Matter + Kami of Whispered Hopes
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal
 Produces: Near-infinite card draw; Near-infinite card draw for target opponent; Near-infinite mana permanents you control can produce; Infinite looting; Near-infinite untap of permanents you control; Infinite draw triggers; Infinite self-discard triggers; Near-infinite draw triggers for target opponent
 Start: Gleaming Splendor (battlefield); Mind Over Matter (battlefield); Kami of Whispered Hopes (battlefield: with power 3 or greater)
 Steps: Activate Kami of Whispered Hopes by tapping it, adding at least {W}{W}{W}.
@@ -1925,9 +1925,10 @@ Produces: Infinite card draw for target opponent; Target opponent loses the game
 Start: Martyrdom (hand); Oko, Thief of Crowns (battlefield); Altanak, the Thrice-Called (battlefield)
 Prerequisites: Oko has five or more loyalty counters on it.
   An opponent controls a creature with power 3 or less.
-Steps: Cast Martyrdom by paying {1}{W}{W}, targeting Altanak.
-  Activate Oko's last ability by removing five loyalty counters from it, exchanging control of a creature an opponent controls with power 3 or less and Altanak.
-  Activate the ability granted to Altanak by Martyrdom an arbitrarily large number of times by paying {0}, targeting itself.
+  You control an additional creature.
+Steps: Activate Oko's last ability by removing five loyalty counters from it, exchanging control of a creature an opponent controls with power 3 or less and Altanak.
+  Cast Martyrdom by paying {1}{W}{W}, targeting a creature you control.
+  Activate the ability granted to your creature by Martyrdom an arbitrarily large number of times by paying {0}, targeting Altanak.
   Altanak triggers that many times, causing its controller to draw that many cards and lose the game due to drawing from an empty library.
 
 ## Combo 164-2191-8144
@@ -1937,9 +1938,10 @@ Produces: Infinite card draw for target opponent; Target opponent loses the game
 Start: Martyrdom (hand); Oko, Thief of Crowns (battlefield); Surrak, Elusive Hunter (battlefield)
 Prerequisites: Oko has five or more loyalty counters on it.
   An opponent controls a creature with power 3 or less.
-Steps: Cast Martyrdom by paying {1}{W}{W}, targeting Surrak.
-  Activate Oko's last ability by removing five loyalty counters from it, exchanging control of a creature an opponent controls with power 3 or less and Surrak.
-  Activate the ability granted to Surrak by Martyrdom an arbitrarily large number of times by paying {0}, targeting itself.
+  You control an additional creature.
+Steps: Activate Oko's last ability by removing five loyalty counters from it, exchanging control of a creature an opponent controls with power 3 or less and Surrak.
+  Cast Martyrdom by paying {1}{W}{W}, targeting a creature you control.
+  Activate the ability granted to your creature by Martyrdom an arbitrarily large number of times by paying {0}, targeting Surrak.
   Surrak triggers that many times, causing its controller to draw that many cards and lose the game due to drawing from an empty library.
 
 ## Combo 164-2191-8411
@@ -1949,9 +1951,10 @@ Produces: Infinite card draw for target opponent; Target opponent loses the game
 Start: Martyrdom (hand); Oko, Thief of Crowns (battlefield); Old Fat Spider (battlefield)
 Prerequisites: Oko has five or more loyalty counters on it.
   An opponent controls a creature with power 3 or less.
-Steps: Cast Martyrdom by paying {1}{W}{W}, targeting Old Fat Spider.
-  Activate Oko's last ability by removing five loyalty counters from it, exchanging control of a creature an opponent controls with power 3 or less and Old Fat Spider.
-  Activate the ability granted to Old Fat Spider by Martyrdom an arbitrarily large number of times by paying {0}, targeting itself.
+  You control an additional creature.
+Steps: Activate Oko's last ability by removing five loyalty counters from it, exchanging control of a creature an opponent controls with power 3 or less and Old Fat Spider.
+  Cast Martyrdom by paying {1}{W}{W}, targeting a creature you control.
+  Activate the ability granted to your creature by Martyrdom an arbitrarily large number of times by paying {0}, targeting Old Fat Spider.
   Old Fat Spider triggers that many times, causing its controller to draw that many cards and lose the game due to drawing from an empty library.
 
 ## Combo 164-2191-8412
@@ -1961,9 +1964,10 @@ Produces: Infinite card draw for target opponent; Target opponent loses the game
 Start: Martyrdom (hand); Oko, Thief of Crowns (battlefield); Ruric Thar, Biomagus (battlefield)
 Prerequisites: Oko has five or more loyalty counters on it.
   An opponent controls a creature with power 3 or less.
-Steps: Cast Martyrdom by paying {1}{W}{W}, targeting Ruric Thar.
-  Activate Oko's last ability by removing five loyalty counters from it, exchanging control of a creature an opponent controls with power 3 or less and Ruric Thar.
-  Activate the ability granted to Ruric Thar by Martyrdom an arbitrarily large number of times by paying {0}, targeting itself.
+  You control an additional creature.
+Steps: Activate Oko's last ability by removing five loyalty counters from it, exchanging control of a creature an opponent controls with power 3 or less and Ruric Thar.
+  Cast Martyrdom by paying {1}{W}{W}, targeting a creature you control.
+  Activate the ability granted to your creature by Martyrdom an arbitrarily large number of times by paying {0}, targeting Ruric Thar.
   Ruric Thar triggers that many times, causing its controller to draw that many cards and lose the game due to drawing from an empty library.
 
 ## Combo 164-4569-5344-8395
@@ -2039,7 +2043,7 @@ Steps: Put an activated or triggered ability on the stack under your control.
 
 ## Combo 177-1623-5907
 Cards: Gorion, Wise Mentor + Guile + Hypnotic Sprite // Mesmeric Glare
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 11 | Commander: legal | Mana needed: {2}{U}
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 12 | Commander: legal | Mana needed: {2}{U}
 Produces: Infinite storm count; Infinite magecraft triggers
 Start: Gorion, Wise Mentor (battlefield); Guile (battlefield); Hypnotic Sprite // Mesmeric Glare (hand)
 Prerequisites: There is another spell with mana value 3 or less on the stack.
@@ -2219,7 +2223,7 @@ Steps: Cast Fractured Identity by paying {3}{W}{U}, exiling Nine Lives and causi
 
 ## Combo 190-389-4129
 Cards: Nine Lives + Fractured Identity + Back to Nature
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 27 | Commander: legal | Mana needed: {4}{G}{W}{U}
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 26 | Commander: legal | Mana needed: {4}{G}{W}{U}
 Produces: Each opponent loses the game
 Start: Nine Lives (battlefield); Fractured Identity (hand); Back to Nature (hand)
 Steps: Cast Fractured Identity by paying {3}{W}{U}, exiling Nine Lives and causing each opponent to create a token copy of it.
@@ -3001,7 +3005,7 @@ Steps: Activate Zimone's first ability by paying {1} and tapping it, putting Sel
 
 ## Combo 224-907-1993
 Cards: Selesnya Sanctuary + Budoka Gardener // Dokai, Weaver of Life + Retreat to Coralhelm
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 320 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 310 | Commander: legal
 Produces: Infinite landfall triggers
 Start: Selesnya Sanctuary (hand); Budoka Gardener // Dokai, Weaver of Life (battlefield: without summoning sickness); Retreat to Coralhelm (battlefield)
 Prerequisites: You control fewer than nine lands.
@@ -3515,7 +3519,7 @@ Steps: Activate the basic land by tapping it, adding at least {1}.
 
 ## Combo 224-4300-5196
 Cards: Meloku the Clouded Mirror + Retreat to Coralhelm + Murasa Rootgrazer
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 240 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 230 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Meloku the Clouded Mirror (battlefield); Retreat to Coralhelm (battlefield); Murasa Rootgrazer (battlefield)
 Prerequisites: You have a land card in hand that enters the battlefield untapped and can produce at least {1}.
@@ -3586,7 +3590,7 @@ Steps: Activate Murasa Rootgrazer's first ability by tapping it, putting a basic
 
 ## Combo 225-433-539-3147
 Cards: Ashaya, Soul of the Wild + Stone-Seeder Hierophant + Azorius Chancery + Llanowar Scout
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 24 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 25 | Commander: legal
 Produces: Infinite landfall triggers
 Start: Ashaya, Soul of the Wild (battlefield); Stone-Seeder Hierophant (battlefield: without summoning sickness); Azorius Chancery (hand); Llanowar Scout (battlefield: without summoning sickness)
 Steps: Activate Llanowar Scout by tapping it, putting Azorius Chancery from your hand onto the battlefield.
@@ -3598,7 +3602,7 @@ Steps: Activate Llanowar Scout by tapping it, putting Azorius Chancery from your
 
 ## Combo 225-539-872-3147
 Cards: Ashaya, Soul of the Wild + Stone-Seeder Hierophant + Azorius Chancery + Scaled Herbalist
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 14 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 15 | Commander: legal
 Produces: Infinite landfall triggers
 Start: Ashaya, Soul of the Wild (battlefield); Stone-Seeder Hierophant (battlefield: without summoning sickness); Azorius Chancery (hand); Scaled Herbalist (battlefield: without summoning sickness)
 Steps: Activate Scaled Herbalist by tapping it, putting Azorius Chancery from your hand onto the battlefield.
@@ -3610,7 +3614,7 @@ Steps: Activate Scaled Herbalist by tapping it, putting Azorius Chancery from yo
 
 ## Combo 225-539-1257-3147
 Cards: Ashaya, Soul of the Wild + Stone-Seeder Hierophant + Azorius Chancery + Walking Atlas
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 21 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 22 | Commander: legal
 Produces: Infinite landfall triggers
 Start: Ashaya, Soul of the Wild (battlefield); Stone-Seeder Hierophant (battlefield: without summoning sickness); Azorius Chancery (hand); Walking Atlas (battlefield: without summoning sickness)
 Steps: Activate Walking Atlas by tapping it, putting Azorius Chancery from your hand onto the battlefield.
@@ -3635,7 +3639,7 @@ Steps: Activate Budoka Gardener by tapping it, putting Azorius Chancery from you
 
 ## Combo 225-539-2248-3147
 Cards: Ashaya, Soul of the Wild + Stone-Seeder Hierophant + Azorius Chancery + Skyshroud Ranger
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 5 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 6 | Commander: legal
 Produces: Infinite landfall triggers
 Start: Ashaya, Soul of the Wild (battlefield); Stone-Seeder Hierophant (battlefield: without summoning sickness); Azorius Chancery (hand); Skyshroud Ranger (battlefield: without summoning sickness)
 Steps: Activate Skyshroud Ranger by tapping it, putting Azorius Chancery from your hand onto the battlefield.
@@ -3660,7 +3664,7 @@ Steps: Activate Azorius Chancery by tapping it, adding {W}{U}
 
 ## Combo 225-539-3147-3177
 Cards: Ashaya, Soul of the Wild + Stone-Seeder Hierophant + Azorius Chancery + Sakura-Tribe Scout
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 34 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 35 | Commander: legal
 Produces: Infinite landfall triggers
 Start: Ashaya, Soul of the Wild (battlefield); Stone-Seeder Hierophant (battlefield: without summoning sickness); Azorius Chancery (hand); Sakura-Tribe Scout (battlefield: without summoning sickness)
 Steps: Activate Sakura-Tribe Scout by tapping it, putting Azorius Chancery from your hand onto the battlefield.
@@ -4545,7 +4549,7 @@ Steps: Activate Saurian Explorer by paying {6}, creating eight tapped New Planet
 
 ## Combo 225-3147-3525
 Cards: Pemmin's Aura + Stone-Seeder Hierophant + Azorius Chancery
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 28 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 27 | Commander: legal
 Produces: Infinite white mana; Infinite mana lands you control can produce; Infinite untap of lands you control
 Start: Pemmin's Aura (battlefield); Stone-Seeder Hierophant (battlefield); Azorius Chancery (battlefield)
 Prerequisites: Stone-Seeder Hierophant does not have summoning sickness.
@@ -4557,7 +4561,7 @@ Steps: Activate Azorius Chancery by tapping it, adding {W}{U}.
 
 ## Combo 225-3147-4222
 Cards: Freed from the Real + Stone-Seeder Hierophant + Azorius Chancery
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 45 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 44 | Commander: legal
 Produces: Infinite white mana; Infinite mana lands you control can produce; Infinite untap of lands you control
 Start: Freed from the Real (battlefield); Stone-Seeder Hierophant (battlefield); Azorius Chancery (battlefield)
 Prerequisites: Stone-Seeder Hierophant does not have summoning sickness.
@@ -6973,7 +6977,7 @@ Steps: Cast Planar Incision by paying its mana cost, blinking Abdel Adrian.
 
 ## Combo 372-673-4823
 Cards: Abdel Adrian, Gorion's Ward + Planar Incision + Timeless Witness
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 85 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 84 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature LTB; Infinite creature ETB; Infinite storm count; Infinite blinking of nonland permanents; Infinite magecraft triggers
 Start: Abdel Adrian, Gorion's Ward (battlefield); Planar Incision (hand); Timeless Witness (exile)
 Prerequisites: You have any number of other nonland permanents that enter the battlefield untapped, and that can collectively tap to produce enough mana to cast Planar Incision exiled by Abdel Adrian.
@@ -6989,7 +6993,7 @@ Steps: Cast Planar Incision by paying its mana cost, blinking Abdel Adrian.
 
 ## Combo 372-864-1567
 Cards: Abdel Adrian, Gorion's Ward + Momentary Blink + Eternal Witness
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 840 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 850 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature LTB; Infinite creature ETB; Infinite storm count; Infinite blinking of nonland permanents; Infinite magecraft triggers
 Start: Abdel Adrian, Gorion's Ward (battlefield); Momentary Blink (hand); Eternal Witness (exile)
 Prerequisites: You have any number of other nonland permanents that enter the battlefield untapped, and that can collectively tap to produce enough mana to cast Momentary Blink exiled by Abdel Adrian.
@@ -7051,7 +7055,7 @@ Steps: Cast Siren's Ruse by paying its mana cost, blinking Abdel Adrian.
 
 ## Combo 372-864-3378
 Cards: Abdel Adrian, Gorion's Ward + Illusionist's Stratagem + Eternal Witness
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 59 | Commander: legal | Mana needed: {3}{U}
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 58 | Commander: legal | Mana needed: {3}{U}
 Produces: Infinite card draw; Near-infinite creature tokens; Near-infinite creature ETB; Infinite draw triggers; Near-infinite storm count; Near-infinite creature LTB; Near-infinite magecraft triggers; Near-infinite blinking of nonland permanents you control
 Start: Abdel Adrian, Gorion's Ward (battlefield); Illusionist's Stratagem (hand); Eternal Witness (exile: exiled by Abdel Adrian)
 Prerequisites: You have any number of other nonland permanents that enter the battlefield untapped, and that can collectively tap to produce enough mana to cast Illusionist's Stratagem exiled by Abdel Adrian.
@@ -7095,7 +7099,7 @@ Steps: Cast Essence Flux by paying its mana cost, blinking Abdel Adrian.
 
 ## Combo 372-864-5895
 Cards: Abdel Adrian, Gorion's Ward + Splash Portal + Eternal Witness
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 73 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 76 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature LTB; Infinite creature ETB; Infinite storm count; Infinite blinking of nonland permanents; Infinite magecraft triggers
 Start: Abdel Adrian, Gorion's Ward (battlefield); Splash Portal (hand); Eternal Witness (exile)
 Prerequisites: You have any number of other nonland permanents that enter the battlefield untapped, and that can collectively tap to produce enough mana to cast Splash Portal exiled by Abdel Adrian.
@@ -7345,7 +7349,7 @@ Steps: Cast Blur by paying its mana cost, blinking Abdel Adrian.
 
 ## Combo 372-1922-4823
 Cards: Abdel Adrian, Gorion's Ward + Blur + Timeless Witness
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 61 | Commander: legal | Mana needed: {2}{U}
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 60 | Commander: legal | Mana needed: {2}{U}
 Produces: Infinite card draw; Near-infinite creature tokens; Near-infinite creature ETB; Infinite draw triggers; Near-infinite storm count; Near-infinite creature LTB; Near-infinite magecraft triggers; Near-infinite blinking of nonland permanents you control
 Start: Abdel Adrian, Gorion's Ward (battlefield); Blur (hand); Timeless Witness (exile: exiled by Abdel Adrian)
 Prerequisites: You have any number of other nonland permanents that enter the battlefield untapped, and that can collectively tap to produce enough mana to cast Blur exiled by Abdel Adrian.
@@ -7359,7 +7363,7 @@ Steps: Cast Blur by paying its mana cost, blinking Abdel Adrian.
 
 ## Combo 372-1938-3086
 Cards: Abdel Adrian, Gorion's Ward + Glorious Protector + Lagrella, the Magpie
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 590 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 600 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
 Produces: Infinite creature tokens; Infinite blinking of nonland permanents; Infinite creature ETB; Infinite creature LTB
 Start: Abdel Adrian, Gorion's Ward (hand, battlefield, exile: Exiled by the creature on the battlefield); Glorious Protector (hand, battlefield, exile: Exiled by the creature on the battlefield); Lagrella, the Magpie (hand, battlefield, exile: Exiled by the creature on the battlefield)
 Prerequisites: Lagrella must be exiled by Glorious Protector, and Abdel Adrian must begin in hand. (This starting order is not fixed, and their initial positions may be interchanged as necessary.)
@@ -7607,7 +7611,7 @@ Steps: Cast Illusionist's Stratagem by paying its mana cost, blinking Abdel Adri
 
 ## Combo 372-3378-4823
 Cards: Abdel Adrian, Gorion's Ward + Illusionist's Stratagem + Timeless Witness
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 32 | Commander: legal | Mana needed: {3}{U}
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 31 | Commander: legal | Mana needed: {3}{U}
 Produces: Infinite card draw; Near-infinite creature tokens; Near-infinite creature ETB; Infinite draw triggers; Near-infinite storm count; Near-infinite creature LTB; Near-infinite magecraft triggers; Near-infinite blinking of nonland permanents you control
 Start: Abdel Adrian, Gorion's Ward (battlefield); Illusionist's Stratagem (hand); Timeless Witness (exile: exiled by Abdel Adrian)
 Prerequisites: You have any number of other nonland permanents that enter the battlefield untapped, and that can collectively tap to produce enough mana to cast Illusionist's Stratagem exiled by Abdel Adrian.
@@ -7979,7 +7983,7 @@ Steps: Cause Peregrine Drake to become an enchantment using Jump Scare.
 
 ## Combo 413-570-2608-5542
 Cards: Derevi, Empyrial Tactician + Faeburrow Elder + Delney, Streetwise Lookout + Blasting Station
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 48 | Commander: legal | Mana needed: {1} if you don't control a black or red permanent
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 49 | Commander: legal | Mana needed: {1} if you don't control a black or red permanent
 Produces: Infinite damage; Infinite mana permanents you control can produce; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Derevi, Empyrial Tactician (battlefield: must be your commander); Faeburrow Elder (battlefield: without summoning sickness); Delney, Streetwise Lookout (battlefield); Blasting Station (battlefield)
 Steps: Activate Faeburrow Elder by tapping it, adding at least {G}{W}{U}.
@@ -8145,7 +8149,7 @@ Steps: Activate Loyal Retainers by sacrificing it, returning Moritte of the Fros
 
 ## Combo 413-2608-5168-5542
 Cards: Derevi, Empyrial Tactician + Bloom Tender + Delney, Streetwise Lookout + Blasting Station
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 46 | Commander: legal | Mana needed: {1} if you don't control a black or red permanent
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 47 | Commander: legal | Mana needed: {1} if you don't control a black or red permanent
 Produces: Infinite damage; Infinite mana permanents you control can produce; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Derevi, Empyrial Tactician (battlefield: must be your commander); Bloom Tender (battlefield); Delney, Streetwise Lookout (battlefield); Blasting Station (battlefield)
 Prerequisites: Bloom Tender does not have summoning sickness.
@@ -8941,7 +8945,7 @@ Steps: Whenever an opponent casts a spell, activate Lullmage Mentor by tapping s
 
 ## Combo 431-851-1308-2557
 Cards: Lullmage Mentor + Adrix and Nev, Twincasters + Anointed Procession + Parallel Lives
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 25 | Commander: legal
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 24 | Commander: legal
 Produces: Near-infinite tapped creature tokens; Near-infinite creature ETB; Counter all spells opponents cast; Lock
 Start: Lullmage Mentor (battlefield); Adrix and Nev, Twincasters (battlefield); Anointed Procession (battlefield); Parallel Lives (battlefield)
 Prerequisites: You control at least seven untapped Merfolk.
@@ -8971,7 +8975,7 @@ Steps: Whenever an opponent casts a spell, activate Lullmage Mentor by tapping s
 
 ## Combo 431-851-1308-4772
 Cards: Lullmage Mentor + Adrix and Nev, Twincasters + Anointed Procession + Doubling Season
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 28 | Commander: legal
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 27 | Commander: legal
 Produces: Near-infinite tapped creature tokens; Near-infinite creature ETB; Counter all spells opponents cast; Lock
 Start: Lullmage Mentor (battlefield); Adrix and Nev, Twincasters (battlefield); Anointed Procession (battlefield); Doubling Season (battlefield)
 Prerequisites: You control at least seven untapped Merfolk.
@@ -9361,7 +9365,7 @@ Steps: Whenever an opponent casts a spell, activate Lullmage Mentor by tapping s
 
 ## Combo 431-1308-2557-4772
 Cards: Lullmage Mentor + Anointed Procession + Parallel Lives + Doubling Season
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 28 | Commander: legal
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 27 | Commander: legal
 Produces: Near-infinite tapped creature tokens; Near-infinite creature ETB; Counter all spells opponents cast; Lock
 Start: Lullmage Mentor (battlefield); Anointed Procession (battlefield); Parallel Lives (battlefield); Doubling Season (battlefield)
 Prerequisites: You control at least seven untapped Merfolk.
@@ -10413,7 +10417,7 @@ Notes: Due to differences in card templating between the various banisher effect
 
 ## Combo 465-3086-5887
 Cards: Wormfang Drake + Lagrella, the Magpie + Werefox Bodyguard
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 96 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 97 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
 Produces: Infinite creature ETB; Infinite creature LTB
 Start: Wormfang Drake (hand, battlefield, exile: Exiled by the creature on the battlefield); Lagrella, the Magpie (hand, battlefield, exile: Exiled by the creature on the battlefield); Werefox Bodyguard (hand, battlefield, exile: Exiled by the creature on the battlefield)
 Prerequisites: Werefox Bodyguard must be exiled by Lagrella, and Wormfang Drake must begin in hand. (This starting order is not fixed, and their initial positions may be interchanged as necessary.)
@@ -10429,7 +10433,7 @@ Notes: Due to differences in card templating between the various banisher effect
 
 ## Combo 465-3086-6966
 Cards: Wormfang Drake + Lagrella, the Magpie + All-Fates Stalker
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 60 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 61 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
 Produces: Infinite creature ETB; Infinite creature LTB
 Start: Wormfang Drake (hand, battlefield, exile: Exiled by the creature on the battlefield); Lagrella, the Magpie (hand, battlefield, exile: Exiled by the creature on the battlefield); All-Fates Stalker (hand, battlefield, exile: Exiled by the creature on the battlefield)
 Prerequisites: All-Fates Stalker must be exiled by Lagrella, and Wormfang Drake must begin in hand. (This starting order is not fixed, and their initial positions may be interchanged as necessary.)
@@ -14373,7 +14377,7 @@ Steps: Activate Selvala by paying {G} and tapping it, adding at least {G}{W}{W}{
 
 ## Combo 527-4896
 Cards: Selvala, Heart of the Wilds + High Alert
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 100 | Commander: legal | Mana needed: {G}
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 99 | Commander: legal | Mana needed: {G}
 Produces: Infinite colored mana; Infinite mana creatures you control can produce; Infinite untap of creatures you control
 Start: Selvala, Heart of the Wilds (battlefield); High Alert (battlefield)
 Prerequisites: Selvala does not have summoning sickness.
@@ -16533,7 +16537,7 @@ Steps: Cast Prismwake Merrow by paying {2}{U}.
 
 ## Combo 570-2034-2608
 Cards: Derevi, Empyrial Tactician + Faeburrow Elder + Ashnod's Altar
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 270 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 260 | Commander: legal
 Produces: Infinite colorless mana; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Derevi, Empyrial Tactician (battlefield); Faeburrow Elder (battlefield); Ashnod's Altar (battlefield)
 Prerequisites: Faeburrow Elder does not have summoning sickness.
@@ -16546,7 +16550,7 @@ Steps: Activate Faeburrow Elder by tapping it, adding at least {G}{W}{U}.
 
 ## Combo 570-2397-2608--108
 Cards: Derevi, Empyrial Tactician + Faeburrow Elder + Panharmonicon
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 400 | Commander: legal | Mana needed: {1}
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 410 | Commander: legal | Mana needed: {1}
 Produces: Infinite green mana; Infinite blue mana; Infinite mana permanents you control can produce; Infinite white mana; Infinite untap of permanents you control; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Requires: Card That Copies a Creature (battlefield)
 Start: Derevi, Empyrial Tactician (command zone: must be your commander); Faeburrow Elder (battlefield: without summoning sickness); Panharmonicon (battlefield)
@@ -16603,7 +16607,7 @@ Steps: Activate Faeburrow Elder by tapping it, adding at least {G}{W}{U}.
 
 ## Combo 570-2608-5256-5542
 Cards: Derevi, Empyrial Tactician + Faeburrow Elder + Delney, Streetwise Lookout + Altar of Dementia
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 43 | Commander: legal | Mana needed: {1} if you don't control a black or red permanent
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 44 | Commander: legal | Mana needed: {1} if you don't control a black or red permanent
 Produces: Infinite mana permanents you control can produce; Infinite mill; Infinite self-mill; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Derevi, Empyrial Tactician (battlefield: must be your commander); Faeburrow Elder (battlefield: without summoning sickness); Delney, Streetwise Lookout (battlefield); Altar of Dementia (battlefield)
 Steps: Activate Faeburrow Elder by tapping it, adding at least {G}{W}{U}.
@@ -16726,7 +16730,7 @@ Steps: Activate Marvin using Faeburrow Elder's ability by tapping it, adding at 
 
 ## Combo 570-4019
 Cards: Vigean Graftmage + Faeburrow Elder
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 900 | Commander: legal
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 890 | Commander: legal
 Produces: Infinite non-blue mana of colors among permanents you control
 Start: Vigean Graftmage (battlefield); Faeburrow Elder (battlefield)
 Prerequisites: Faeburrow Elder does not have summoning sickness.
@@ -16768,7 +16772,7 @@ Steps: Activate Marvin using Faeburrow Elder's ability by tapping it, adding {G}
 
 ## Combo 570-4896
 Cards: Faeburrow Elder + High Alert
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 1100 | Commander: legal
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 1200 | Commander: legal
 Produces: Infinite red mana; Infinite green mana; Infinite black mana; Infinite mana of colors among permanents you control
 Start: Faeburrow Elder (battlefield); High Alert (battlefield)
 Prerequisites: Faeburrow Elder does not have summoning sickness.
@@ -17504,7 +17508,7 @@ Notes: The +1/+1 counter in step 2 can be placed on any creature except Lonis - 
 
 ## Combo 643-5365-5641-6725
 Cards: Sophia, Dogged Detective + Lonis, Genetics Expert + Basking Broodscale + Maskwood Nexus
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 19 | Commander: legal | Mana needed: {1}
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 20 | Commander: legal | Mana needed: {1}
 Produces: Infinite colorless mana; Infinite creature tokens; Infinite +1/+1 counters on creatures you control; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Sophia, Dogged Detective (battlefield); Lonis, Genetics Expert (battlefield); Basking Broodscale (battlefield); Maskwood Nexus (battlefield)
 Prerequisites: You control an artifact token.
@@ -19182,6 +19186,21 @@ Steps: Activate Emiel by paying {3}, blinking Biovisionary.
   Repeat steps 1-2 two additional times.
   At the beginning of your end step, Biovisionary triggers, causing you to win the game.
 
+## Combo 719-1669-2366-6879
+Cards: Haru, Hidden Talent + Dryad Arbor + Xenograft + Thaumatog
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinitely large creature until end of turn; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers
+Start: Haru, Hidden Talent (battlefield); Dryad Arbor (hand); Xenograft (battlefield); Thaumatog (battlefield)
+Prerequisites: You are able to play a land this turn.
+  "Ally" chosen with Xenograft.
+Steps: Play Dryad Arbor.
+  When Dryad Arbor enters as an Ally due to Xenograft, Haru triggers, earthbending Dryad Arbor.
+  Activate Thaumatog by sacrificing Dryad Arbor.
+  When Dryad Abor dies, the delayed trigger from Haru's earthbending effect triggers, returning Dryad Arbor from your graveyard to the battlefield tapped.
+  When Dryad Arbor re-enters, Haru triggers due to Xenograft, earthbending Dryad Arbor.
+  Resolve the Thaumatog ability, giving it +1/+1 until end of turn.
+  Repeat from step 3.
+
 ## Combo 719-1909-4289-5251
 Cards: Emmara, Soul of the Accord + Wirewood Symbiote + Cryptolith Rite + Xenograft
 Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
@@ -19234,6 +19253,52 @@ Steps: Activate Spike Feeder's second ability by removing a +1/+1 counter from i
   Treebeard triggers, putting two +1/+1 counters on Spike Feeder.
   Repeat.
   Once Spike Feeder has infinite +1/+1 counters, you may target any other creature with Treebeard's ability.
+
+## Combo 719-2366-5413-6879
+Cards: Haru, Hidden Talent + Dryad Arbor + Xenograft + Trenching Steed
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers
+Start: Haru, Hidden Talent (battlefield); Dryad Arbor (hand); Xenograft (battlefield); Trenching Steed (battlefield)
+Prerequisites: You are able to play a land this turn.
+  "Ally" chosen with Xenograft.
+Steps: Play Dryad Arbor.
+  When Dryad Arbor enters as an Ally due to Xenograft, Haru triggers, earthbending Dryad Arbor.
+  Activate Trenching Steed by sacrificing Dryad Arbor.
+  When Dryad Abor dies, the delayed trigger from Haru's earthbending effect triggers, returning Dryad Arbor from your graveyard to the battlefield tapped.
+  When Dryad Arbor re-enters, Haru triggers due to Xenograft, earthbending Dryad Arbor.
+  Resolve the Trenching Steed ability, giving it +0/+3 until end of turn.
+  Repeat from step 3.
+
+## Combo 719-2366-5414-6879
+Cards: Haru, Hidden Talent + Dryad Arbor + Xenograft + Troubled Healer
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers
+Start: Haru, Hidden Talent (battlefield); Dryad Arbor (hand); Xenograft (battlefield); Troubled Healer (battlefield)
+Prerequisites: You are able to play a land this turn.
+  "Ally" chosen with Xenograft.
+Steps: Play Dryad Arbor.
+  When Dryad Arbor enters as an Ally due to Xenograft, Haru triggers, earthbending Dryad Arbor.
+  Activate Troubled Healer by sacrificing Dryad Arbor.
+  When Dryad Abor dies, the delayed trigger from Haru's earthbending effect triggers, returning Dryad Arbor from your graveyard to the battlefield tapped.
+  When Dryad Arbor re-enters, Haru triggers due to Xenograft, earthbending Dryad Arbor.
+  Resolve the Troubled Healer ability, preventing the next 2 damage that would be dealt to its target this turn.
+  Repeat from step 3.
+
+## Combo 719-2366-6879-7272
+Cards: Haru, Hidden Talent + Dryad Arbor + Xenograft + Reaper of Flight Moonsilver
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinitely large creature until end of turn; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers
+Start: Haru, Hidden Talent (battlefield); Dryad Arbor (hand); Xenograft (battlefield); Reaper of Flight Moonsilver (battlefield)
+Prerequisites: You are able to play a land this turn.
+  "Ally" chosen with Xenograft.
+  You have at least four card types in your graveyard.
+Steps: Play Dryad Arbor.
+  When Dryad Arbor enters as an Ally due to Xenograft, Haru triggers, earthbending Dryad Arbor.
+  Activate Reaper of Flight Moonsilver by sacrificing Dryad Arbor.
+  When Dryad Abor dies, the delayed trigger from Haru's earthbending effect triggers, returning Dryad Arbor from your graveyard to the battlefield tapped.
+  When Dryad Arbor re-enters, Haru triggers due to Xenograft, earthbending Dryad Arbor.
+  Resolve Reaper of Flight Moonsilver's ability, giving it +2/+1 until end of turn.
+  Repeat from step 3.
 
 ## Combo 719-2374-3510
 Cards: Life and Limb + Maja, Bretagard Protector + Xenograft
@@ -19904,7 +19969,7 @@ Steps: Cast Shrieking Drake by paying {U}.
 
 ## Combo 751-2653-3147-3314
 Cards: Chulane, Teller of Tales + Shrieking Drake + Nissa, Resurgent Animist + Azorius Chancery
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 280 | Commander: legal | Mana needed: {U}
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 290 | Commander: legal | Mana needed: {U}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite creature ETB; Near-infinite landfall triggers; Near-infinite creature LTB; Near-infinite storm count
 Start: Chulane, Teller of Tales (battlefield); Shrieking Drake (hand); Nissa, Resurgent Animist (battlefield); Azorius Chancery (hand)
 Steps: Cast Shrieking Drake by paying {U}.
@@ -21259,6 +21324,21 @@ Steps: Activate Emiel by paying {3}, blinking Biovisionary.
   Repeat steps 1-2 two additional times.
   At the beginning of your end step, Biovisionary triggers, causing you to win the game.
 
+## Combo 803-1669-2366-6879
+Cards: Haru, Hidden Talent + Dryad Arbor + Arcane Adaptation + Thaumatog
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinitely large creature until end of turn; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers
+Start: Haru, Hidden Talent (battlefield); Dryad Arbor (hand); Arcane Adaptation (battlefield); Thaumatog (battlefield)
+Prerequisites: You are able to play a land this turn.
+  "Ally" chosen with Arcane Adaptation.
+Steps: Play Dryad Arbor.
+  When Dryad Arbor enters as an Ally due to Arcane Adaptation, Haru triggers, earthbending Dryad Arbor.
+  Activate Thaumatog by sacrificing Dryad Arbor.
+  When Dryad Abor dies, the delayed trigger from Haru's earthbending effect triggers, returning Dryad Arbor from your graveyard to the battlefield tapped.
+  When Dryad Arbor re-enters, Haru triggers due to Arcane Adaptation, earthbending Dryad Arbor.
+  Resolve the Thaumatog ability, giving it +1/+1 until end of turn.
+  Repeat from step 3.
+
 ## Combo 803-1909-4289-5251
 Cards: Emmara, Soul of the Accord + Wirewood Symbiote + Cryptolith Rite + Arcane Adaptation
 Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
@@ -21311,6 +21391,52 @@ Steps: Activate Spike Feeder's second ability by removing a +1/+1 counter from i
   Treebeard triggers, putting two +1/+1 counters on Spike Feeder.
   Repeat.
   Once Spike Feeder has infinite +1/+1 counters, you may target any other creature with Treebeard's ability.
+
+## Combo 803-2366-5413-6879
+Cards: Haru, Hidden Talent + Dryad Arbor + Arcane Adaptation + Trenching Steed
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers
+Start: Haru, Hidden Talent (battlefield); Dryad Arbor (hand); Arcane Adaptation (battlefield); Trenching Steed (battlefield)
+Prerequisites: You are able to play a land this turn.
+  "Ally" chosen with Arcane Adaptation.
+Steps: Play Dryad Arbor.
+  When Dryad Arbor enters as an Ally due to Arcane Adaptation, Haru triggers, earthbending Dryad Arbor.
+  Activate Trenching Steed by sacrificing Dryad Arbor.
+  When Dryad Abor dies, the delayed trigger from Haru's earthbending effect triggers, returning Dryad Arbor from your graveyard to the battlefield tapped.
+  When Dryad Arbor re-enters, Haru triggers due to Arcane Adaptation, earthbending Dryad Arbor.
+  Resolve the Trenching Steed ability, giving it +0/+3 until end of turn.
+  Repeat from step 3.
+
+## Combo 803-2366-5414-6879
+Cards: Haru, Hidden Talent + Dryad Arbor + Arcane Adaptation + Troubled Healer
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers
+Start: Haru, Hidden Talent (battlefield); Dryad Arbor (hand); Arcane Adaptation (battlefield); Troubled Healer (battlefield)
+Prerequisites: You are able to play a land this turn.
+  "Ally" chosen with Arcane Adaptation.
+Steps: Play Dryad Arbor.
+  When Dryad Arbor enters as an Ally due to Arcane Adaptation, Haru triggers, earthbending Dryad Arbor.
+  Activate Troubled Healer by sacrificing Dryad Arbor.
+  When Dryad Abor dies, the delayed trigger from Haru's earthbending effect triggers, returning Dryad Arbor from your graveyard to the battlefield tapped.
+  When Dryad Arbor re-enters, Haru triggers due to Arcane Adaptation, earthbending Dryad Arbor.
+  Resolve the Troubled Healer ability, preventing the next 2 damage that would be dealt to its target this turn.
+  Repeat from step 3.
+
+## Combo 803-2366-6879-7272
+Cards: Haru, Hidden Talent + Dryad Arbor + Arcane Adaptation + Reaper of Flight Moonsilver
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinitely large creature until end of turn; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers
+Start: Haru, Hidden Talent (battlefield); Dryad Arbor (hand); Arcane Adaptation (battlefield); Reaper of Flight Moonsilver (battlefield)
+Prerequisites: You are able to play a land this turn.
+  "Ally" chosen with Arcane Adaptation.
+  You have at least four card types in your graveyard.
+Steps: Play Dryad Arbor.
+  When Dryad Arbor enters as an Ally due to Arcane Adaptation, Haru triggers, earthbending Dryad Arbor.
+  Activate Reaper of Flight Moonsilver by sacrificing Dryad Arbor.
+  When Dryad Abor dies, the delayed trigger from Haru's earthbending effect triggers, returning Dryad Arbor from your graveyard to the battlefield tapped.
+  When Dryad Arbor re-enters, Haru triggers due to Arcane Adaptation, earthbending Dryad Arbor.
+  Resolve Reaper of Flight Moonsilver's ability, giving it +2/+1 until end of turn.
+  Repeat from step 3.
 
 ## Combo 803-2374-3510
 Cards: Life and Limb + Maja, Bretagard Protector + Arcane Adaptation
@@ -23604,7 +23730,7 @@ Steps: With Soulherder and a creature based spell recursion effect on the battle
 
 ## Combo 864-957-2963
 Cards: Teleportation Circle + Eternal Witness + Time Stretch
-Color identity: GWU | Bracket: 4+ (Ruthless) | Popularity: 40 | Commander: legal | Mana needed: {8}{U}{U} every other turn
+Color identity: GWU | Bracket: 4+ (Ruthless) | Popularity: 41 | Commander: legal | Mana needed: {8}{U}{U} every other turn
 Produces: Infinite turns; Lock
 Start: Teleportation Circle (battlefield); Eternal Witness (battlefield); Time Stretch (hand)
 Steps: Cast Time Stretch by paying {8}{U}{U}, causing you to take two extra turns after this one.
@@ -23630,7 +23756,7 @@ Steps: Activate up to two lands by tapping them, adding at least {1}{U}.
 
 ## Combo 864-1987-3110
 Cards: Ghostly Flicker + Eternal Witness + Council of the Absolute
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal
 Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
 Start: Ghostly Flicker (hand); Eternal Witness (battlefield); Council of the Absolute (battlefield: with "Ghostly Flicker" chosen)
 Prerequisites: You control an artifact, creature or land that can enter and tap to produce at least {U}
@@ -23675,7 +23801,7 @@ Steps: Cast Capture of Jingzhou by paying {3}{U}{U}, causing you to take an extr
 
 ## Combo 864-2103-5144
 Cards: Ephemerate + Eternal Witness + Capture of Jingzhou
-Color identity: GWU | Bracket: 4+ (Ruthless) | Popularity: 160 | Commander: legal | Mana needed: {3}{W}{U}{U} each turn
+Color identity: GWU | Bracket: 4+ (Ruthless) | Popularity: 170 | Commander: legal | Mana needed: {3}{W}{U}{U} each turn
 Produces: Infinite turns; Lock
 Start: Ephemerate (hand); Eternal Witness (battlefield); Capture of Jingzhou (hand)
 Steps: Cast Capture of Jingzhou by paying its mana cost, causing you to take an extra turn after this one.
@@ -23829,7 +23955,7 @@ Steps: Cast Time Warp by paying {3}{U}{U}, causing you to take an extra turn aft
 
 ## Combo 864-3115-3557
 Cards: Brago, King Eternal + Cyclonic Rift + Eternal Witness
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 1800 | Commander: legal | Mana needed: {6}{U} every turn
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 1900 | Commander: legal | Mana needed: {6}{U} every turn
 Produces: Return all nonland permanents opponents control to their hand on each of your turns; Lock
 Start: Brago, King Eternal (battlefield: without summoning sickness); Cyclonic Rift (hand); Eternal Witness (battlefield)
 Prerequisites: An opponent cannot block Brago.
@@ -23939,7 +24065,7 @@ Steps: Cast Time Warp by paying its mana cost.
 
 ## Combo 872-907-7857
 Cards: Selesnya Sanctuary + Scaled Herbalist + Elven Raft-Steerer
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 96 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 98 | Commander: legal
 Produces: Infinite landfall triggers
 Start: Selesnya Sanctuary (hand); Scaled Herbalist (battlefield: without summoning sickness); Elven Raft-Steerer (battlefield)
 Steps: Activate Scaled Herbalist by tapping it, putting Selesnya Sanctuary from your hand onto the battlefield.
@@ -23950,7 +24076,7 @@ Steps: Activate Scaled Herbalist by tapping it, putting Selesnya Sanctuary from 
 
 ## Combo 872-3147-7857
 Cards: Azorius Chancery + Scaled Herbalist + Elven Raft-Steerer
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 85 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 86 | Commander: legal
 Produces: Infinite landfall triggers
 Start: Azorius Chancery (hand); Scaled Herbalist (battlefield: without summoning sickness); Elven Raft-Steerer (battlefield)
 Steps: Activate Scaled Herbalist by tapping it, putting Azorius Chancery from your hand onto the battlefield.
@@ -24792,7 +24918,7 @@ Steps: Activate Selesnya Sanctuary and another land by tapping them, adding at l
 
 ## Combo 907-2248-7857
 Cards: Selesnya Sanctuary + Skyshroud Ranger + Elven Raft-Steerer
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 88 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 91 | Commander: legal
 Produces: Infinite landfall triggers
 Start: Selesnya Sanctuary (hand); Skyshroud Ranger (battlefield: without summoning sickness); Elven Raft-Steerer (battlefield)
 Steps: Activate Skyshroud Ranger by tapping it, putting Selesnya Sanctuary from your hand onto the battlefield.
@@ -24891,7 +25017,7 @@ Steps: Play Selesnya Sanctuary. When it enters untapped due to Warp Speed, Seles
 
 ## Combo 907-5449-5702-8345
 Cards: Springheart Nantuko + Selesnya Sanctuary + Oracle of Mul Daya + Warp Speed
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 15 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 16 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Springheart Nantuko (battlefield: attached to Oracle of Mul Daya); Selesnya Sanctuary (hand); Oracle of Mul Daya (battlefield); Warp Speed (battlefield)
 Prerequisites: You are able to play a land this turn
@@ -24945,7 +25071,7 @@ Steps: Play Selesnya Sanctuary. When it enters untapped due to Horizon Explorer,
 
 ## Combo 907-5702-6850-8345
 Cards: Springheart Nantuko + Selesnya Sanctuary + Icetill Explorer + Warp Speed
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 20 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 21 | Commander: legal
 Produces: Infinite self-mill; Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Springheart Nantuko (battlefield: attached to Icetill Explorer); Selesnya Sanctuary (hand); Icetill Explorer (battlefield); Warp Speed (battlefield)
 Prerequisites: You are able to play a land this turn
@@ -25653,7 +25779,7 @@ Steps: Activate Krark-Clan Ironworks by sacrificing Dross Scorpion, adding {C}{C
 
 ## Combo 1030-1636-2034
 Cards: Othelm, Sigardian Outcast + Ashnod's Altar + Intruder Alarm
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 150 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 160 | Commander: legal
 Produces: Infinite mana creatures you control can produce; Infinite untap of creatures; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Othelm, Sigardian Outcast (battlefield); Ashnod's Altar (battlefield); Intruder Alarm (battlefield)
 Prerequisites: You control at least one other nontoken creature.
@@ -25757,7 +25883,7 @@ Steps: Activate Ashnod's Altar by sacrificing Bounding Krasis, adding {C}{C}.
 
 ## Combo 1030-2034-2608
 Cards: Derevi, Empyrial Tactician + Othelm, Sigardian Outcast + Ashnod's Altar
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 21 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 22 | Commander: legal
 Produces: Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Derevi, Empyrial Tactician (battlefield); Othelm, Sigardian Outcast (battlefield); Ashnod's Altar (battlefield)
 Prerequisites: Othelm does not have summoning sickness.
@@ -26392,9 +26518,10 @@ Cards: Martyrdom + Wrong Turn + Altanak, the Thrice-Called
 Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {3}{W}{W}{U}
 Produces: Target opponent loses the game; Infinite card draw for target opponent; Infinite draw triggers for target opponent
 Start: Martyrdom (hand); Wrong Turn (hand); Altanak, the Thrice-Called (battlefield)
-Steps: Cast Martyrdom by paying {1}{W}{W}, targeting Altanak.
-  Cast Wrong Turn by paying {2}{U}, causing target opponent to gain control of Altanak.
-  Activate the ability granted to Altanak by Martyrdom an arbitrarily large number of times by paying {0}, targeting itself.
+Prerequisites: You control an additional creature.
+Steps: Cast Wrong Turn by paying {2}{U}, causing target opponent to gain control of Altanak.
+  Cast Martyrdom by paying {1}{W}{W}, targeting a creature you control.
+  Activate the ability granted to your creature by Martyrdom an arbitrarily large number of times by paying {0}, targeting Altanak.
   Altanak triggers that many times, causing its controller to draw that many cards and lose the game due to drawing from an empty library.
 
 ## Combo 1077-2191-8144
@@ -26402,9 +26529,10 @@ Cards: Martyrdom + Wrong Turn + Surrak, Elusive Hunter
 Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {3}{W}{W}{U}
 Produces: Infinite card draw for target opponent; Target opponent loses the game; Infinite draw triggers for target opponent
 Start: Martyrdom (hand); Wrong Turn (hand); Surrak, Elusive Hunter (battlefield)
-Steps: Cast Martyrdom by paying {1}{W}{W}, targeting Surrak.
-  Cast Wrong Turn by paying {2}{U}, causing target opponent to gain control of Surrak.
-  Activate the ability granted to Surrak by Martyrdom an arbitrarily large number of times by paying {0}, targeting itself.
+Prerequisites: You control an additional creature.
+Steps: Cast Wrong Turn by paying {2}{U}, causing target opponent to gain control of Surrak.
+  Cast Martyrdom by paying {1}{W}{W}, targeting a creature you control.
+  Activate the ability granted to your creature by Martyrdom an arbitrarily large number of times by paying {0}, targeting Surrak.
   Surrak triggers that many times, causing its controller to draw that many cards and lose the game due to drawing from an empty library.
 
 ## Combo 1077-2191-8411
@@ -26412,9 +26540,10 @@ Cards: Martyrdom + Wrong Turn + Old Fat Spider
 Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {3}{W}{W}{U}
 Produces: Infinite card draw for target opponent; Target opponent loses the game; Infinite draw triggers for target opponent
 Start: Martyrdom (hand); Wrong Turn (hand); Old Fat Spider (battlefield)
-Steps: Cast Martyrdom by paying {1}{W}{W}, targeting Old Fat Spider.
-  Cast Wrong Turn by paying {2}{U}, causing target opponent to gain control of Old Fat Spider.
-  Activate the ability granted to Old Fat Spider by Martyrdom an arbitrarily large number of times by paying {0}, targeting itself.
+Prerequisites: You control an additional creature.
+Steps: Cast Wrong Turn by paying {2}{U}, causing target opponent to gain control of Old Fat Spider.
+  Cast Martyrdom by paying {1}{W}{W}, targeting a creature you control.
+  Activate the ability granted to your creature by Martyrdom an arbitrarily large number of times by paying {0}, targeting Old Fat Spider.
   Old Fat Spider triggers that many times, causing its controller to draw that many cards and lose the game due to drawing from an empty library.
 
 ## Combo 1086-4790-7824-8160
@@ -26706,7 +26835,7 @@ Steps: Activate Helga by tapping it, adding at least {W}{W}{W}{W} that can only 
 
 ## Combo 1127-3152-6478
 Cards: Chakram Retriever + Blinking Spirit + Arbor Adherent
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 26 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 28 | Commander: legal
 Produces: Infinite colored mana; Infinite creature LTB; Infinite creature ETB; Infinite storm count
 Start: Chakram Retriever (battlefield); Blinking Spirit (hand); Arbor Adherent (battlefield: without summoning sickness)
 Steps: Activate Arbor Adherent by tapping it, adding at least {W}{W}{W}{W}.
@@ -26728,7 +26857,7 @@ Steps: Activate Avatar Kyoshi by tapping it, adding at least {W}{W}{W}{W}{W}.
 
 ## Combo 1127-3152-7203
 Cards: Chakram Retriever + Blinking Spirit + Brigid, Clachan's Heart // Brigid, Doun's Mind
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 10 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 9 | Commander: legal
 Produces: Infinite green mana; Infinite white mana; Infinite creature ETB; Infinite creature LTB; Infinite storm count
 Start: Chakram Retriever (battlefield); Blinking Spirit (battlefield); Brigid, Clachan's Heart // Brigid, Doun's Mind (battlefield: without summoning sickness)
 Prerequisites: You control at least two other creatures
@@ -26751,7 +26880,7 @@ Steps: Activate Mona Lisa by tapping it, adding at least {W}{W}{W}{W}.
 
 ## Combo 1127-3152-7704
 Cards: Chakram Retriever + Blinking Spirit + Doc Samson, Super Psychiatrist
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 10 | Commander: legal
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 11 | Commander: legal
 Produces: Infinite colored mana; Infinite creature ETB; Infinite creature LTB; Infinite storm count
 Start: Chakram Retriever (battlefield); Blinking Spirit (hand); Doc Samson, Super Psychiatrist (battlefield: without summoning sickness and with power 4 or greater)
 Steps: Activate Doc Samson by tapping it, adding at least {W}{W}{W}{W}.
@@ -27179,7 +27308,7 @@ Steps: Activate Kiora's loyalty ability twice by removing two loyalty counters f
 
 ## Combo 1170-2032-2369-5034-5261
 Cards: Kiora, Behemoth Beckoner + Displacer Kitten + Isochron Scepter + Oath of Teferi + Sol Ring
-Color identity: GWU | Bracket: 3+ (Powerful) | Popularity: 2 | Commander: legal
+Color identity: GWU | Bracket: 3+ (Powerful) | Popularity: 3 | Commander: legal
 Produces: Infinite copies of cards exiled with Isochron Scepter; Infinite magecraft triggers; Infinite storm count
 Start: Kiora, Behemoth Beckoner (battlefield); Displacer Kitten (battlefield); Isochron Scepter (battlefield); Oath of Teferi (battlefield); Sol Ring (battlefield)
 Prerequisites: You have an instant card exiled with Isochron Scepter that does not remove a permanent and/or counter a spell, and that has legal targets, if needed.
@@ -27324,7 +27453,7 @@ Steps: Cast Sensei's Divining Top either from your hand or from the top of your 
 
 ## Combo 1170-3139-4761
 Cards: Teferi, Time Raveler + Displacer Kitten + The Great Henge
-Color identity: GWU | Bracket: 3+ (Powerful) | Popularity: 400 | Commander: legal | Mana needed: {G}{G}
+Color identity: GWU | Bracket: 3+ (Powerful) | Popularity: 410 | Commander: legal | Mana needed: {G}{G}
 Produces: Infinite card draw; Near-infinite lifegain; Near-infinite lifegain triggers; Infinite draw triggers; Near-infinite storm count
 Start: Teferi, Time Raveler (battlefield); Displacer Kitten (battlefield); The Great Henge (hand)
 Prerequisites: You control a creature with power 7 or greater.
@@ -28871,7 +29000,7 @@ Notes: Once you have infinite mana, you may target any other artifact(s) with Ur
 
 ## Combo 1270-2665-2743
 Cards: Biovisionary + Progenitor Mimic + Ojer Taq, Deepest Foundation // Temple of Civilization
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 33 | Commander: legal
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 32 | Commander: legal
 Produces: Win the game
 Start: Biovisionary (battlefield); Progenitor Mimic (battlefield: as a copy of Biovisionary); Ojer Taq, Deepest Foundation // Temple of Civilization (battlefield)
 Steps: At the beginning of your upkeep, Progenitor Mimic triggers, creating two token copies of Biovisionary.
@@ -29682,7 +29811,7 @@ Steps: Activate Saurian Explorer by paying {6}, creating eight untapped New Plan
 
 ## Combo 1308-2665-2743
 Cards: Biovisionary + Progenitor Mimic + Anointed Procession
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 40 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 39 | Commander: legal
 Produces: Win the game
 Start: Biovisionary (battlefield); Progenitor Mimic (battlefield: as a copy of Biovisionary); Anointed Procession (battlefield)
 Steps: At the beginning of your upkeep, Progenitor Mimic triggers, creating two token copies of Biovisionary.
@@ -31396,132 +31525,4 @@ Steps: Activate The Third Doctor by paying {1}{U}, blinking it.
   Resolve the Deadeye Navigator trigger, repairing it and The Third Doctor.
   Resolve the The Third Doctor trigger, creating two Treasure tokens.
   Activate both Treasures by tapping and sacrificing them, adding {1}{U}.
-  Repeat.
-
-## Combo 1409-5422-7824
-Cards: Deadeye Navigator + Bard, King of Dale + The Third Doctor
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {1}{U}
-Produces: Infinite creature ETB; Infinite creature LTB; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers
-Start: Deadeye Navigator (battlefield: is paired with The Third Doctor); Bard, King of Dale (battlefield); The Third Doctor (battlefield)
-Steps: Activate The Third Doctor by paying {1}{U}, blinking it.
-  When The Third Doctor enters, it and Deadeye Navigator's soulbond ability trigger
-  Resolve the Deadeye Navigator trigger, repairing it and The Third Doctor.
-  Resolve the The Third Doctor trigger, creating two Treasure tokens.
-  Activate both Treasures by tapping and sacrificing them, adding {1}{U}.
-  Repeat.
-
-## Combo 1409-5789-8160
-Cards: Kwia Vigorbloom + Lifecreed Duo + Deadeye Navigator
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {1}{U}
-Produces: Infinite lifegain; Infinite colored mana; Infinite lifegain triggers; Infinite Lotus tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite blinking
-Start: Kwia Vigorbloom (battlefield); Lifecreed Duo (battlefield); Deadeye Navigator (battlefield: is paired with Kwia)
-Steps: Activate Kwia by paying {1}{U}, blinking it.
-  When Kwia enters, Deadeye Navigator's soulbond ability and Lifecreed Duo trigger.
-  Resolve the Deadeye Navigator trigger, repairing it and Kwia.
-  Resolve the Lifecreed Duo trigger, causing you to gain 1 life.
-  Kwia triggers, creating a Lotus token.
-  Activate the Lotus by tapping and sacrificing it, adding {U}{U}{U}.
-  Repeat.
-
-## Combo 1409-5870-8160
-Cards: Kwia Vigorbloom + Guide of Souls + Deadeye Navigator
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 1 | Commander: legal | Mana needed: {1}{U}
-Produces: Infinite lifegain; Infinite colored mana; Infinite lifegain triggers; Infinite Lotus tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite energy counters; Infinite blinking
-Start: Kwia Vigorbloom (battlefield); Guide of Souls (battlefield); Deadeye Navigator (battlefield: is paired with Kwia)
-Steps: Activate Kwia by paying {1}{U}, blinking it.
-  When Kwia enters, Deadeye Navigator's soulbond ability and Guide of Souls trigger.
-  Resolve the Deadeye Navigator trigger, repairing it and Kwia.
-  Resolve the Guide of Souls trigger, causing you to gain 1 life and get {E}.
-  Kwia triggers, creating a Lotus token.
-  Activate the Lotus by tapping and sacrificing it, adding {U}{U}{U}.
-  Repeat.
-
-## Combo 1409-6097-8160
-Cards: Kwia Vigorbloom + Hinterland Sanctifier + Deadeye Navigator
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {1}{U}
-Produces: Infinite lifegain; Infinite colored mana; Infinite lifegain triggers; Infinite Lotus tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite blinking
-Start: Kwia Vigorbloom (battlefield); Hinterland Sanctifier (battlefield); Deadeye Navigator (battlefield: is paired with Kwia)
-Steps: Activate Kwia by paying {1}{U}, blinking it.
-  When Kwia enters, Deadeye Navigator's soulbond ability and Hinterland Sanctifier trigger.
-  Resolve the Deadeye Navigator trigger, repairing it and Kwia.
-  Resolve the Hinterland Sanctifier trigger, causing you to gain 1 life.
-  Kwia triggers, creating a Lotus token.
-  Activate the Lotus by tapping and sacrificing it, adding {U}{U}{U}.
-  Repeat.
-
-## Combo 1409-6719-8160
-Cards: Kwia Vigorbloom + Dazzling Angel + Deadeye Navigator
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {1}{U}
-Produces: Infinite lifegain; Infinite colored mana; Infinite lifegain triggers; Infinite Lotus tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite blinking
-Start: Kwia Vigorbloom (battlefield); Dazzling Angel (battlefield); Deadeye Navigator (battlefield: is paired with Kwia)
-Steps: Activate Kwia by paying {1}{U}, blinking it.
-  When Kwia enters, Deadeye Navigator's soulbond ability and Dazzling Angel trigger.
-  Resolve the Deadeye Navigator trigger, repairing it and Kwia.
-  Resolve the Dazzling Angel trigger, causing you to gain 1 life.
-  Kwia triggers, creating a Lotus token.
-  Activate the Lotus by tapping and sacrificing it, adding {U}{U}{U}.
-  Repeat.
-
-## Combo 1409-6720-8160
-Cards: Kwia Vigorbloom + Case of the Uneaten Feast + Deadeye Navigator
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {1}{U}
-Produces: Infinite lifegain; Infinite colored mana; Infinite lifegain triggers; Infinite Lotus tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite blinking
-Start: Kwia Vigorbloom (battlefield); Case of the Uneaten Feast (battlefield); Deadeye Navigator (battlefield: is paired with Kwia)
-Steps: Activate Kwia by paying {1}{U}, blinking it.
-  When Kwia enters, Deadeye Navigator's soulbond ability and Case of the Uneaten Feast trigger.
-  Resolve the Deadeye Navigator trigger, repairing it and Kwia.
-  Resolve the Case of the Uneaten Feast trigger, causing you to gain 1 life.
-  Kwia triggers, creating a Lotus token.
-  Activate the Lotus by tapping and sacrificing it, adding {U}{U}{U}.
-  Repeat.
-
-## Combo 1409-6723-7393
-Cards: Niko, Light of Hope + Deadeye Navigator + A Realm Reborn
-Color identity: GWU | Bracket: 2-3+ (Oddball) | Popularity: 1 | Commander: legal | Mana needed: {1}{U}
-Produces: Infinite tapped artifact tokens; Infinite artifact ETB; Infinite creature ETB; Infinite creature LTB; Infinite tapped Shard tokens
-Start: Niko, Light of Hope (battlefield); Deadeye Navigator (battlefield: is paired with Niko); A Realm Reborn (battlefield)
-Steps: Activate Niko by paying {1}{U}, blinking it.
-  When Niko enters, it and Deadeye Navigator's soulbond ability triggers.
-  Resolve the Niko trigger, creating two Shard tokens.
-  Resolve the Deadeye Navigator trigger, repairing it and Niko.
-  Activate the Shards by tapping them, adding {1}{U}.
-  Repeat.
-
-## Combo 1409-6752-8160
-Cards: Kwia Vigorbloom + Haliya, Guided by Light + Deadeye Navigator
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {1}{U}
-Produces: Infinite lifegain; Infinite colored mana; Infinite lifegain triggers; Infinite Lotus tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite blinking
-Start: Kwia Vigorbloom (battlefield); Haliya, Guided by Light (battlefield); Deadeye Navigator (battlefield: is paired with Kwia)
-Steps: Activate Kwia by paying {1}{U}, blinking it.
-  When Kwia enters, Deadeye Navigator's soulbond ability and Haliya trigger.
-  Resolve the Deadeye Navigator trigger, repairing it and Kwia.
-  Resolve the Haliya trigger, causing you to gain 1 life.
-  Kwia triggers, creating a Lotus token.
-  Activate the Lotus by tapping and sacrificing it, adding {U}{U}{U}.
-  Repeat.
-
-## Combo 1409-6823-8160
-Cards: Kwia Vigorbloom + Aunt May + Deadeye Navigator
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {1}{U}
-Produces: Infinite lifegain; Infinite colored mana; Infinite lifegain triggers; Infinite Lotus tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite blinking
-Start: Kwia Vigorbloom (battlefield); Aunt May (battlefield); Deadeye Navigator (battlefield: is paired with Kwia)
-Steps: Activate Kwia by paying {1}{U}, blinking it.
-  When Kwia enters, Deadeye Navigator's soulbond ability and Aunt May trigger.
-  Resolve the Deadeye Navigator trigger, repairing it and Kwia.
-  Resolve the Aunt May trigger, causing you to gain 1 life.
-  Kwia triggers, creating a Lotus token.
-  Activate the Lotus by tapping and sacrificing it, adding {U}{U}{U}.
-  Repeat.
-
-## Combo 1409-7173-8160
-Cards: Kwia Vigorbloom + Virulent Emissary + Deadeye Navigator
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 1 | Commander: legal | Mana needed: {1}{U}
-Produces: Infinite lifegain; Infinite colored mana; Infinite lifegain triggers; Infinite Lotus tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite blinking
-Start: Kwia Vigorbloom (battlefield); Virulent Emissary (battlefield); Deadeye Navigator (battlefield: is paired with Kwia)
-Steps: Activate Kwia by paying {1}{U}, blinking it.
-  When Kwia enters, Deadeye Navigator's soulbond ability and Virulent Emissary trigger.
-  Resolve the Deadeye Navigator trigger, repairing it and Kwia.
-  Resolve the Virulent Emissary trigger, causing you to gain 1 life.
-  Kwia triggers, creating a Lotus token.
-  Activate the Lotus by tapping and sacrificing it, adding {U}{U}{U}.
   Repeat.

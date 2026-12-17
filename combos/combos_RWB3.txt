@@ -1,3 +1,14 @@
+## Combo 4094-4659-5346-7311
+Cards: Improvised Arsenal + Crime Novelist + Krark-Clan Ironworks + Kaya, Geist Hunter
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {4}{R}
+Produces: Infinite colorless mana; Infinite red mana; Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers
+Start: Improvised Arsenal (battlefield); Crime Novelist (battlefield); Krark-Clan Ironworks (battlefield); Kaya, Geist Hunter (battlefield: with two or more loyalty counters on it)
+Steps: Activate Kaya's second loyalty ability by removing two loyalty counters from it, causing you to double any tokens you create this turn.
+  Activate Improvised Arsenal by paying {4}{R}, creating two token copies of it due to Kaya, Geist Hunter.
+  Activate Krark-Clan Ironworks twice by sacrificing the Improvised Arsenal tokens, adding {C}{C}{C}{C}.
+  Crime Novelist triggers twice, putting two +1/+1 counters on it and adding {R}{R}.
+  Repeat from step 2.
+
 ## Combo 4094-5086-5183-5231-6824
 Cards: Triskelavus + True Conviction + Spider-Man, Peter Parker + Kaya, Geist Hunter + Thermopod
 Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}
@@ -97,10 +108,13 @@ Steps: Cast Volcano Hellion by paying {2}{R}{R}.
 Cards: Agatha's Soul Cauldron + Celestial Unicorn + Deathbringer Thoctar
 Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite damage; Infinite lifegain; Infinite lifegain triggers
-Start: Agatha's Soul Cauldron (battlefield); Celestial Unicorn (battlefield: with a +1/+1 counter on it and has lifelink); Deathbringer Thoctar (exile: by Agatha's Soul Cauldron)
-Steps: Activate Celestial Unicorn by using Deathbringer Thoctar's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
-  Celestial Unicorn triggers, putting a +1/+1 counter on it.
-  Repeat.
+Start: Agatha's Soul Cauldron (battlefield); Celestial Unicorn (battlefield); Deathbringer Thoctar (exile: exiled by Agatha's Soul Cauldron)
+Prerequisites: Celestial Unicorn has a +1/+1 counter on it.
+  You have a way to give Celestial Unicorn lifelink.
+Steps: Grant Celestial Unicorn lifelink using any method.
+  Activate Celestial Unicorn using Deathbringer Thoctar's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
+  Celestial Unicorn triggers, putting at least one +1/+1 counter on it.
+  Repeat from step 2.
 
 ## Combo 4200-5147-6132
 Cards: Icewind Stalwart + Goblin Bombardment + Metamorphosis Fanatic
@@ -1317,10 +1331,13 @@ Notes: Once you have infinite mana, you may forego sacrificing the Phyrexian Mit
 Cards: Agatha's Soul Cauldron + Voice of the Blessed + Deathbringer Thoctar
 Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
 Produces: Infinite damage; Infinite lifegain; Infinite lifegain triggers
-Start: Agatha's Soul Cauldron (battlefield); Voice of the Blessed (battlefield: with a +1/+1 counter on it and has lifelink); Deathbringer Thoctar (exile: by Agatha's Soul Cauldron)
-Steps: Activate Voice of the Blessed by using Deathbringer Thoctar's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
-  Voice of the Blessed triggers, putting a +1/+1 counter on it.
-  Repeat.
+Start: Agatha's Soul Cauldron (battlefield); Voice of the Blessed (battlefield); Deathbringer Thoctar (exile: exiled by Agatha's Soul Cauldron)
+Prerequisites: Voice of the Blessed has a +1/+1 counter on it.
+  You have a way to give Voice of the Blessed lifelink.
+Steps: Grant Voice of the Blessed lifelink using any method.
+  Activate Voice of the Blessed using Deathbringer Thoctar's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
+  Voice of the Blessed triggers, putting at least one +1/+1 counter on it.
+  Repeat from step 2.
 
 ## Combo 4613-4968-5427-6843
 Cards: Anti-Venom, Horrifying Healer + Agatha's Soul Cauldron + Deathbringer Thoctar + Tor Wauki the Younger
@@ -1345,19 +1362,25 @@ Steps: Activate Taii Wakeen by paying {1} and tapping it, increasing the amount 
 Cards: Agatha's Soul Cauldron + Essence Channeler + Deathbringer Thoctar
 Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite damage; Infinite lifegain; Infinite lifegain triggers
-Start: Agatha's Soul Cauldron (battlefield); Essence Channeler (battlefield: with a +1/+1 counter on it and has lifelink); Deathbringer Thoctar (exile: by Agatha's Soul Cauldron)
-Steps: Activate Essence Channeler by using Deathbringer Thoctar's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
-  Essence Channeler triggers, putting a +1/+1 counter on it.
-  Repeat.
+Start: Agatha's Soul Cauldron (battlefield); Essence Channeler (battlefield); Deathbringer Thoctar (exile: exiled by Agatha's Soul Cauldron)
+Prerequisites: Essence Channeler has a +1/+1 counter on it.
+  You have a way to give Essence Channeler lifelink.
+Steps: Grant Essence Channeler lifelink using any method.
+  Activate Essence Channeler using Deathbringer Thoctar's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
+  Essence Channeler triggers, putting at least one +1/+1 counter on it.
+  Repeat from step 2.
 
 ## Combo 4613-4968-5876
 Cards: Agatha's Soul Cauldron + Elenda's Hierophant + Deathbringer Thoctar
 Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite damage; Infinite lifegain; Infinite lifegain triggers
-Start: Agatha's Soul Cauldron (battlefield); Elenda's Hierophant (battlefield: with a +1/+1 counter on it and has lifelink); Deathbringer Thoctar (exile: by Agatha's Soul Cauldron)
-Steps: Activate Elenda's Hierophant by using Deathbringer Thoctar's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
-  Elenda's Hierophant triggers, putting a +1/+1 counter on it.
-  Repeat.
+Start: Agatha's Soul Cauldron (battlefield); Elenda's Hierophant (battlefield); Deathbringer Thoctar (exile: exiled by Agatha's Soul Cauldron)
+Prerequisites: Elenda's Hierophant has a +1/+1 counter on it.
+  You have a way to give Elenda's Hierophant lifelink.
+Steps: Grant Elenda's Hierophant lifelink using any method.
+  Activate Elenda's Hierophant using Deathbringer Thoctar's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
+  Elenda's Hierophant triggers, putting at least one +1/+1 counter on it.
+  Repeat from step 2.
 
 ## Combo 4613-4968-5934-6843
 Cards: Anti-Venom, Horrifying Healer + Agatha's Soul Cauldron + Deathbringer Thoctar + The Rollercrusher Ride
@@ -1373,46 +1396,78 @@ Steps: Activate Anti-Venom using Deathbringer Thoctar's ability by removing a +1
 Cards: Agatha's Soul Cauldron + Exemplar of Light + Deathbringer Thoctar
 Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite damage; Infinite lifegain; Infinite lifegain triggers
-Start: Agatha's Soul Cauldron (battlefield); Exemplar of Light (battlefield: with a +1/+1 counter on it and has lifelink); Deathbringer Thoctar (exile: by Agatha's Soul Cauldron)
-Steps: Activate Exemplar of Light by using Deathbringer Thoctar's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
-  Exemplar of Light triggers, putting a +1/+1 counter on it.
-  Repeat.
+Start: Agatha's Soul Cauldron (battlefield); Exemplar of Light (battlefield); Deathbringer Thoctar (exile: exiled by Agatha's Soul Cauldron)
+Prerequisites: Exemplar of Light has a +1/+1 counter on it.
+  You have a way to give Exemplar of Light lifelink.
+Steps: Grant Exemplar of Light lifelink using any method.
+  Activate Exemplar of Light using Deathbringer Thoctar's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
+  Exemplar of Light triggers, putting at least one +1/+1 counter on it.
+  Repeat from step 2.
 
 ## Combo 4613-4968-6125
 Cards: Agatha's Soul Cauldron + Fiendish Panda + Deathbringer Thoctar
 Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite damage; Infinite lifegain; Infinite lifegain triggers
-Start: Agatha's Soul Cauldron (battlefield); Fiendish Panda (battlefield: with a +1/+1 counter on it and has lifelink); Deathbringer Thoctar (exile: by Agatha's Soul Cauldron)
-Steps: Activate Fiendish Panda by using Deathbringer Thoctar's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
-  Fiendish Panda triggers, putting a +1/+1 counter on it.
-  Repeat.
+Start: Agatha's Soul Cauldron (battlefield); Fiendish Panda (battlefield); Deathbringer Thoctar (exile: exiled by Agatha's Soul Cauldron)
+Prerequisites: Fiendish Panda has a +1/+1 counter on it.
+  You have a way to give Fiendish Panda lifelink.
+Steps: Grant Fiendish Panda lifelink using any method.
+  Activate Fiendish Panda using Deathbringer Thoctar's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
+  Fiendish Panda triggers, putting at least one +1/+1 counter on it.
+  Repeat from step 2.
 
 ## Combo 4613-4968-6582
 Cards: Agatha's Soul Cauldron + Aerith Gainsborough + Deathbringer Thoctar
-Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 2 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal
 Produces: Infinite damage; Infinite lifegain; Infinite lifegain triggers
-Start: Agatha's Soul Cauldron (battlefield); Aerith Gainsborough (battlefield: with a +1/+1 counter on it); Deathbringer Thoctar (exile: by Agatha's Soul Cauldron)
-Steps: Activate Aerith Gainsborough by using Deathbringer Thoctar's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
-  Aerith Gainsborough triggers, putting a +1/+1 counter on it.
-  Repeat.
+Start: Agatha's Soul Cauldron (battlefield); Aerith Gainsborough (battlefield); Deathbringer Thoctar (exile: exiled by Agatha's Soul Cauldron)
+Prerequisites: Aerith Gainsborough has a +1/+1 counter on it.
+  You have a way to give Aerith Gainsborough lifelink.
+Steps: Grant Aerith Gainsborough lifelink using any method.
+  Activate Aerith Gainsborough using Deathbringer Thoctar's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
+  Aerith Gainsborough triggers, putting at least one +1/+1 counter on it.
+  Repeat from step 2.
 
 ## Combo 4613-4968-6661
 Cards: Agatha's Soul Cauldron + Minwu, White Mage + Deathbringer Thoctar
-Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite damage; Infinite lifegain; Infinite lifegain triggers; Infinite +1/+1 counters on Clerics you control
-Start: Agatha's Soul Cauldron (battlefield); Minwu, White Mage (battlefield: with a +1/+1 counter on it); Deathbringer Thoctar (exile: by Agatha's Soul Cauldron)
-Steps: Activate Minwu by using Deathbringer Thoctar's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
-  Minwu triggers, putting a +1/+1 counter on it.
+Start: Agatha's Soul Cauldron (battlefield); Minwu, White Mage (battlefield); Deathbringer Thoctar (exile: exiled by Agatha's Soul Cauldron)
+Prerequisites: Minwu has a +1/+1 counter on it.
+  You have a way to give Minwu lifelink.
+Steps: Grant Minwu lifelink using any method.
+  Activate Minwu using Deathbringer Thoctar's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
+  Minwu triggers, putting at least one +1/+1 counter on it.
+  Repeat from step 2.
+
+## Combo 4613-4968-6824
+Cards: Agatha's Soul Cauldron + Spider-Man, Peter Parker + Deathbringer Thoctar
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite damage; Infinite lifegain; Infinite lifegain triggers
+Start: Agatha's Soul Cauldron (battlefield); Spider-Man, Peter Parker (battlefield); Deathbringer Thoctar (exile, battlefield: with a +1/+1 counter on it; exiled by Agatha's Soul Cauldron)
+Prerequisites: Spider-Man has a +1/+1 counter on it.
+  You have a way to give Spider-Man lifelink.
+  You have a way to give Deathbringer Thoctar lifelink.
+Steps: Grant Spider-Man lifelink using any method.
+  Activate Spider-Man using Deathbringer Thoctar's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
+  Spider-Man triggers, putting at least one +1/+1 counter on it.
+  Repeat from step 2.
+  Give Deathbringer Thoctar lifelink.
+  Activate Deathbringer Thoctar by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life.
+  Spider-Man triggers, putting a +1/+1 counter on Deathbringer Thoctar.
   Repeat.
 
 ## Combo 4613-4968-6825
 Cards: Agatha's Soul Cauldron + MJ, Rising Star + Deathbringer Thoctar
-Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite damage; Infinite lifegain; Infinite lifegain triggers
-Start: Agatha's Soul Cauldron (battlefield); MJ, Rising Star (battlefield: with a +1/+1 counter on it and has lifelink); Deathbringer Thoctar (exile: by Agatha's Soul Cauldron)
-Steps: Activate MJ by using Deathbringer Thoctar's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
-  MJ triggers, putting a +1/+1 counter on it.
-  Repeat.
+Start: Agatha's Soul Cauldron (battlefield); MJ, Rising Star (battlefield); Deathbringer Thoctar (exile: exiled by Agatha's Soul Cauldron)
+Prerequisites: MJ has a +1/+1 counter on it.
+  You have a way to give MJ lifelink.
+Steps: Grant MJ lifelink using any method.
+  Activate MJ using Deathbringer Thoctar's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
+  MJ triggers, putting at least one +1/+1 counter on it.
+  Repeat from step 2.
 
 ## Combo 4613-4968-6843-6861
 Cards: Anti-Venom, Horrifying Healer + Agatha's Soul Cauldron + Deathbringer Thoctar + Sawhorn Nemesis
@@ -1444,39 +1499,80 @@ Steps: Activate Anti-Venom using Deathbringer Thoctar's ability by removing a +1
 
 ## Combo 4613-4968-6878
 Cards: Agatha's Soul Cauldron + Qala, Ajani's Pridemate + Deathbringer Thoctar
-Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite damage; Infinite lifegain; Infinite lifegain triggers
-Start: Agatha's Soul Cauldron (battlefield); Qala, Ajani's Pridemate (battlefield: with a +1/+1 counter on it and has lifelink); Deathbringer Thoctar (exile: by Agatha's Soul Cauldron)
-Steps: Activate Qala by using Deathbringer Thoctar's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
-  Qala triggers, putting a +1/+1 counter on it.
-  Repeat.
+Start: Agatha's Soul Cauldron (battlefield); Qala, Ajani's Pridemate (battlefield); Deathbringer Thoctar (exile: exiled by Agatha's Soul Cauldron)
+Prerequisites: Qala has a +1/+1 counter on it.
+  You have a way to give Qala lifelink.
+Steps: Grant Qala lifelink using any method.
+  Activate Qala using Deathbringer Thoctar's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
+  Qala triggers, putting at least one +1/+1 counter on it.
+  Repeat from step 2.
 
 ## Combo 4613-4968-6996
 Cards: Agatha's Soul Cauldron + The Destined White Mage + Deathbringer Thoctar
-Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite damage; Infinite lifegain; Infinite lifegain triggers
-Start: Agatha's Soul Cauldron (battlefield); The Destined White Mage (battlefield: with a +1/+1 counter on it); Deathbringer Thoctar (exile: by Agatha's Soul Cauldron)
-Steps: Activate The Destined White Mage by using Deathbringer Thoctar's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
-  The Destined White Mage triggers, putting a +1/+1 counter on it.
+Start: Agatha's Soul Cauldron (battlefield); The Destined White Mage (battlefield); Deathbringer Thoctar (exile, battlefield: with a +1/+1 counter on it; exiled by Agatha's Soul Cauldron)
+Prerequisites: The Destined White Mage has a +1/+1 counter on it.
+  You have a way to give The Destined White Mage lifelink.
+  You have a way to give Deathbringer Thoctar lifelink.
+Steps: Grant The Destined White Mage lifelink using any method.
+  Activate The Destined White Mage using Deathbringer Thoctar's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
+  The Destined White Mage triggers, putting at least one +1/+1 counter on it.
+  Repeat from step 2.
+  Give Deathbringer Thoctar lifelink.
+  Activate Deathbringer Thoctar by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life.
+  The Destined White Mage triggers, putting a +1/+1 counter on Deathbringer Thoctar.
   Repeat.
 
 ## Combo 4613-4968-7289
 Cards: Agatha's Soul Cauldron + Leonardo, Cutting Edge + Deathbringer Thoctar
-Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite damage; Infinite lifegain; Infinite lifegain triggers
-Start: Agatha's Soul Cauldron (battlefield); Leonardo, Cutting Edge (battlefield: with a +1/+1 counter on it and has lifelink); Deathbringer Thoctar (exile: by Agatha's Soul Cauldron)
-Steps: Activate Leonardo by using Deathbringer Thoctar's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
-  Leonardo triggers, putting a +1/+1 counter on it.
-  Repeat.
+Start: Agatha's Soul Cauldron (battlefield); Leonardo, Cutting Edge (battlefield); Deathbringer Thoctar (exile: exiled by Agatha's Soul Cauldron)
+Prerequisites: Leonardo has a +1/+1 counter on it.
+  You have a way to give Leonardo lifelink.
+Steps: Grant Leonardo lifelink using any method.
+  Activate Leonardo using Deathbringer Thoctar's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
+  Leonardo triggers, putting at least one +1/+1 counter on it.
+  Repeat from step 2.
 
 ## Combo 4613-4968-7807
 Cards: Agatha's Soul Cauldron + Dr. Beverly Crusher + Deathbringer Thoctar
-Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite damage; Infinite lifegain; Infinite +1/+1 counters on a creature; Infinite lifegain triggers
-Start: Agatha's Soul Cauldron (battlefield); Dr. Beverly Crusher (battlefield: with a +1/+1 counter on it and has lifelink); Deathbringer Thoctar (exile: by Agatha's Soul Cauldron)
-Steps: Activate Dr. Beverly Crusher by using Deathbringer Thoctar's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
-  Dr. Beverly Crusher triggers, putting two +1/+1 counters on it.
-  Repeat.
+Start: Agatha's Soul Cauldron (battlefield); Dr. Beverly Crusher (battlefield); Deathbringer Thoctar (exile: exiled by Agatha's Soul Cauldron)
+Prerequisites: Dr. Beverly Crusher has a +1/+1 counter on it.
+  You have a way to give Dr. Beverly Crusher lifelink.
+Steps: Grant Dr. Beverly Crusher lifelink using any method.
+  Activate Dr. Beverly Crusher using Deathbringer Thoctar's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
+  Dr. Beverly Crusher triggers, putting at least one +1/+1 counter on it.
+  Repeat from step 2.
+
+## Combo 4613-4968-8173
+Cards: Agatha's Soul Cauldron + Lyra, Archangel of Dawn + Deathbringer Thoctar
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite damage; Infinite lifegain; Infinite +1/+1 counters on certain creatures; Infinite lifegain triggers
+Start: Agatha's Soul Cauldron (battlefield); Lyra, Archangel of Dawn (battlefield); Deathbringer Thoctar (exile: exiled by Agatha's Soul Cauldron)
+Prerequisites: Lyra has a +1/+1 counter on it.
+  You have a way to give Lyra lifelink.
+Steps: Grant Lyra lifelink using any method.
+  Activate Lyra using Deathbringer Thoctar's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
+  Lyra triggers, putting at least one +1/+1 counter on it.
+  Repeat from step 2.
+
+## Combo 4613-4968-8206
+Cards: Agatha's Soul Cauldron + Unflinching Hortimancer + Deathbringer Thoctar
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite damage; Infinite lifegain; Infinite lifegain triggers
+Start: Agatha's Soul Cauldron (battlefield); Unflinching Hortimancer (battlefield); Deathbringer Thoctar (exile: exiled by Agatha's Soul Cauldron)
+Prerequisites: Unflinching Hortimancer has a +1/+1 counter on it.
+  You have a way to give Unflinching Hortimancer lifelink.
+Steps: Grant Unflinching Hortimancer lifelink using any method.
+  Activate Unflinching Hortimancer using Deathbringer Thoctar's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.
+  Unflinching Hortimancer triggers, putting at least one +1/+1 counter on it.
+  Repeat from step 2.
 
 ## Combo 4647-4891-5220-5231
 Cards: Atsushi, the Blazing Sky + Mortuary + Teysa Karlov + Thermopod
@@ -2984,7 +3080,7 @@ Steps: Activate Defiant Salvager by sacrificing the creature that has Screams fr
 
 ## Combo 5078-6890-6900
 Cards: Sensei's Divining Top + Arbaaz Mir + Gwenom, Remorseless
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 6 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 7 | Commander: legal
 Produces: Infinite card draw; Near-infinite damage; Near-infinite lifegain triggers; Near-infinite artifact ETB; Near-infinite artifact LTB; Infinite draw triggers; Near-infinite storm count
 Start: Sensei's Divining Top (battlefield); Arbaaz Mir (battlefield); Gwenom, Remorseless (battlefield)
 Prerequisites: Your life total is 2 or greater.
@@ -4259,7 +4355,7 @@ Steps: Donate Blightbeetle to an opponent
 
 ## Combo 5256-6188-6591--85
 Cards: Squall, SeeD Mercenary + Fear of Missing Out + Altar of Dementia
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 500 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 510 | Commander: legal
 Produces: Near-infinite mill; Near-infinite self-mill; Near-infinite combat damage; Near-infinite combat phases; Infinite rummaging; Infinite self-discard triggers; Near-infinite creature ETB; Infinite draw triggers; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Requires: Haste Enabler (battlefield)
 Start: Squall, SeeD Mercenary (battlefield); Fear of Missing Out (battlefield); Altar of Dementia (battlefield)
@@ -4990,7 +5086,7 @@ Steps: Activate Shilgengar by sacrificing the creature with persist.
 
 ## Combo 5686-5961--5
 Cards: Shilgengar, Sire of Famine + Uncivil Unrest
-Color identity: RWB | Bracket: 2-3+ (Oddball) | Popularity: 25 | Commander: legal
+Color identity: RWB | Bracket: 2-3+ (Oddball) | Popularity: 26 | Commander: legal
 Produces: Infinite artifact tokens; Infinite Blood tokens; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Requires: Persist Creature (battlefield: without a -1/-1 counter on it)
 Start: Shilgengar, Sire of Famine (battlefield); Uncivil Unrest (battlefield)

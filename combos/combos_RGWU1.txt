@@ -161,14 +161,17 @@ Notes: This combo will result in you drawing your library, and losing the game i
 Cards: Bruce Banner // The Incredible Hulk + Blasting Station + Sun-Blessed Guardian // Furnace-Blessed Conqueror
 Color identity: RGWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite combat phases; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Bruce Banner // The Incredible Hulk (battlefield: without summoning sickness); Blasting Station (battlefield); Sun-Blessed Guardian // Furnace-Blessed Conqueror (battlefield)
-Prerequisites: An opponent cannot block and kill creatures you control.
-Steps: Declare The Incredible Hulk and Furnace-Blessed Conqueror as attackers.
-  Furnace-Blessed Conqueror triggers, creating a creature token.
-  When the token enters, Blasting Station triggers, untapping Blasting Station
-  Holding priority, activate Blasting Station by tapping it and sacrificing a creature token, dealing 1 damage to The Incredible Hulk.
+Start: Bruce Banner // The Incredible Hulk (battlefield); Blasting Station (battlefield); Sun-Blessed Guardian // Furnace-Blessed Conqueror (battlefield)
+Prerequisites: The Incredible Hulk does not have summoning sickness.
+  An opponent cannot block and kill creatures you control.
+  You have a way to grant Furnace-Blessed Conqueror vigilance.
+Steps: Give Furnace-Blessed Conqueror vigilance using any method.
+  Declare The Incredible Hulk and Furnace-Blessed Conqueror as attackers.
+  Furnace-Blessed Conqueror triggers, creating at least one creature token.
+  When the creature enters, Blasting Station triggers, untapping Blasting Station.
+  Before the combat phase is over, activate Blasting Station by tapping it and sacrificing a creature token, dealing 1 damage to The Incredible Hulk.
   The Incredible Hulk triggers, putting a +1/+1 counter on it, then untapping it and causing you to get an additional combat phase after this one.
-  Repeat each combat phase.
+  Repeat from step 2 each combat phase.
 
 ## Combo 27-955-3259
 Cards: Breath of Fury + Maelstrom Wanderer + Sun-Blessed Guardian // Furnace-Blessed Conqueror
@@ -198,13 +201,16 @@ Steps: Declare the creature with Breath of Fury attached and Sun-Blessed Guardia
 Cards: Bruce Banner // The Incredible Hulk + Goblin Bombardment + Sun-Blessed Guardian // Furnace-Blessed Conqueror
 Color identity: RGWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite combat phases; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Bruce Banner // The Incredible Hulk (battlefield: without summoning sickness); Goblin Bombardment (battlefield); Sun-Blessed Guardian // Furnace-Blessed Conqueror (battlefield: without summoning sickness)
-Prerequisites: An opponent cannot block and kill creatures you control.
-Steps: Declare The Incredible Hulk and Furnace-Blessed Conqueror as attackers.
-  Furnace-Blessed Conqueror triggers, creating a creature token.
-  Holding priority, activate Goblin Bombardment by sacrificing a creature token, dealing 1 damage to The Incredible Hulk.
+Start: Bruce Banner // The Incredible Hulk (battlefield); Goblin Bombardment (battlefield); Sun-Blessed Guardian // Furnace-Blessed Conqueror (battlefield)
+Prerequisites: The Incredible Hulk does not have summoning sickness.
+  An opponent cannot block and kill creatures you control.
+  You have a way to grant Furnace-Blessed Conqueror vigilance.
+Steps: Give Furnace-Blessed Conqueror vigilance using any method.
+  Declare The Incredible Hulk and Furnace-Blessed Conqueror as attackers.
+  Furnace-Blessed Conqueror triggers, creating at least one creature token.
+  Before the combat phase is over, activate Goblin Bombardment by sacrificing a creature token, dealing 1 damage to The Incredible Hulk.
   The Incredible Hulk triggers, putting a +1/+1 counter on it, then untapping it and causing you to get an additional combat phase after this one.
-  Repeat each combat phase.
+  Repeat from step 2 each combat phase.
 
 ## Combo 38-2420-5663
 Cards: Skirk Prospector + Scuzzback Marauders + Cayth, Famed Mechanist
@@ -1231,7 +1237,7 @@ Steps: Activate Boros Garrison by tapping it, adding {R}{R}{R}{W}{W}{W} due to N
 
 ## Combo 116-4785-7163
 Cards: Mister Fantastic + Dynaheir, Invoker Adept + Kiora's Follower
-Color identity: RGWU | Bracket: 2-3+ (Oddball) | Popularity: 10 | Commander: legal | Mana needed: {R}{R}{G}{G}{W}{W}{U}{U}
+Color identity: RGWU | Bracket: 2-3+ (Oddball) | Popularity: 11 | Commander: legal | Mana needed: {R}{R}{G}{G}{W}{W}{U}{U}
 Produces: Infinite copies of triggered abilities you control on the stack
 Start: Mister Fantastic (battlefield); Dynaheir, Invoker Adept (battlefield); Kiora's Follower (battlefield: without summoning sickness)
 Prerequisites: You are able to put a triggered ability on the stack.
@@ -3146,7 +3152,7 @@ Steps: Activate Zimone's first ability by paying {1} and tapping it, putting Bor
 
 ## Combo 224-872-5233
 Cards: Boros Garrison + Scaled Herbalist + Retreat to Coralhelm
-Color identity: RGWU | Bracket: 1+ (Exhibition) | Popularity: 780 | Commander: legal
+Color identity: RGWU | Bracket: 1+ (Exhibition) | Popularity: 790 | Commander: legal
 Produces: Infinite landfall triggers
 Start: Boros Garrison (hand); Scaled Herbalist (battlefield: without summoning sickness); Retreat to Coralhelm (battlefield)
 Steps: Activate Scaled Herbalist by tapping it, putting Boros Garrison from your hand onto the battlefield.
@@ -5677,14 +5683,17 @@ Steps: Activate Blasting Station by tapping it and sacrificing Sakashima the Imp
 Cards: Bruce Banner // The Incredible Hulk + Blasting Station + Myrel, Shield of Argive
 Color identity: RGWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite combat phases; Infinite creature tokens; Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Bruce Banner // The Incredible Hulk (battlefield: without summoning sickness); Blasting Station (battlefield); Myrel, Shield of Argive (battlefield)
-Prerequisites: An opponent cannot block and kill creatures you control.
-Steps: Declare The Incredible Hulk and Myrel as attackers.
-  Myrel triggers, creating a number of creature tokens equal to the number of Soldiers you control.
-  When the creature tokens enter, Blasting Station triggers that many times, untapping Blasting Station.
-  Holding priority, activate Blasting Station by tapping it and sacrificing a creature token, dealing 1 damage to The Incredible Hulk.
+Start: Bruce Banner // The Incredible Hulk (battlefield); Blasting Station (battlefield); Myrel, Shield of Argive (battlefield)
+Prerequisites: The Incredible Hulk does not have summoning sickness.
+  An opponent cannot block and kill creatures you control.
+  You have a way to grant Myrel vigilance.
+Steps: Give Myrel vigilance using any method.
+  Declare The Incredible Hulk and Myrel as attackers.
+  Myrel triggers, creating at least one creature token.
+  When the creature enters, Blasting Station triggers, untapping Blasting Station.
+  Before the combat phase is over, activate Blasting Station by tapping it and sacrificing a creature token, dealing 1 damage to The Incredible Hulk.
   The Incredible Hulk triggers, putting a +1/+1 counter on it, then untapping it and causing you to get an additional combat phase after this one.
-  Repeat each combat phase.
+  Repeat from step 2 each combat phase.
 
 ## Combo 413-1077-5434-5555
 Cards: Yarus, Roar of the Old Gods + Karlov Watchdog + Wrong Turn + Blasting Station
@@ -5718,27 +5727,33 @@ Steps: Cast the earthbending creature by paying its mana cost, causing it to ent
 Cards: Bruce Banner // The Incredible Hulk + Blasting Station + Tetzin, Gnome Champion // The Golden-Gear Colossus
 Color identity: RGWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite combat phases; Infinite creature tokens; Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Bruce Banner // The Incredible Hulk (battlefield: without summoning sickness); Blasting Station (battlefield); Tetzin, Gnome Champion // The Golden-Gear Colossus (battlefield)
-Prerequisites: An opponent cannot block and kill creatures you control.
-Steps: Declare The Incredible Hulk and The Golden-Gear Colossus as attackers.
-  The Golden-Gear Colossus triggers, creating two creature tokens.
-  When the tokens enter, Blasting Station triggers twice, untapping Blasting Station.
-  Holding priority, activate Blasting Station by tapping it and sacrificing a creature token, dealing 1 damage to The Incredible Hulk.
+Start: Bruce Banner // The Incredible Hulk (battlefield); Blasting Station (battlefield); Tetzin, Gnome Champion // The Golden-Gear Colossus (battlefield)
+Prerequisites: The Incredible Hulk does not have summoning sickness.
+  An opponent cannot block and kill creatures you control.
+  You have a way to grant The Golden-Gear Colossus vigilance.
+Steps: Give The Golden-Gear Colossus vigilance using any method.
+  Declare The Incredible Hulk and The Golden-Gear Colossus as attackers.
+  The Golden-Gear Colossus triggers, creating at least one creature token.
+  When the creature enters, Blasting Station triggers, untapping Blasting Station.
+  Before the combat phase is over, activate Blasting Station by tapping it and sacrificing a creature token, dealing 1 damage to The Incredible Hulk.
   The Incredible Hulk triggers, putting a +1/+1 counter on it, then untapping it and causing you to get an additional combat phase after this one.
-  Repeat each combat phase.
+  Repeat from step 2 each combat phase.
 
 ## Combo 413-2463-7124
 Cards: Bruce Banner // The Incredible Hulk + Blasting Station + Leonin Warleader
 Color identity: RGWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite combat phases; Infinite creature tokens; Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Bruce Banner // The Incredible Hulk (battlefield: without summoning sickness); Blasting Station (battlefield); Leonin Warleader (battlefield)
-Prerequisites: An opponent cannot block and kill creatures you control.
-Steps: Declare The Incredible Hulk and Leonin Warleader as attackers.
-  Leonin Warleader triggers, creating two creature tokens.
-  When the creature tokens enter, Blasting Station triggers that many times, untapping Blasting Station.
-  Holding priority, activate Blasting Station by tapping it and sacrificing a creature token, dealing 1 damage to The Incredible Hulk.
+Start: Bruce Banner // The Incredible Hulk (battlefield); Blasting Station (battlefield); Leonin Warleader (battlefield)
+Prerequisites: The Incredible Hulk does not have summoning sickness.
+  An opponent cannot block and kill creatures you control.
+  You have a way to grant Leonin Warleader vigilance.
+Steps: Give Leonin Warleader vigilance using any method.
+  Declare The Incredible Hulk and Leonin Warleader as attackers.
+  Leonin Warleader triggers, creating at least one creature token.
+  When the creature enters, Blasting Station triggers, untapping Blasting Station.
+  Before the combat phase is over, activate Blasting Station by tapping it and sacrificing a creature token, dealing 1 damage to The Incredible Hulk.
   The Incredible Hulk triggers, putting a +1/+1 counter on it, then untapping it and causing you to get an additional combat phase after this one.
-  Repeat each combat phase.
+  Repeat from step 2 each combat phase.
 
 ## Combo 413-2719-5756
 Cards: Havi, the All-Father + Sakashima of a Thousand Faces + Blasting Station
@@ -5822,18 +5837,37 @@ Steps: Create a creature token that is a Human and/or Shaman, and/or has changel
   Resolve the Blasting Station ability, dealing 1 damage to any target.
   Repeat from step 3.
 
+## Combo 413-4373-7124
+Cards: Bruce Banner // The Incredible Hulk + Blasting Station + Ghalta and Mavren
+Color identity: RGWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite combat phases; Infinite creature tokens; Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
+Start: Bruce Banner // The Incredible Hulk (battlefield); Blasting Station (battlefield); Ghalta and Mavren (battlefield)
+Prerequisites: The Incredible Hulk does not have summoning sickness.
+  An opponent cannot block and kill creatures you control.
+  You have a way to grant Ghalta and Mavren vigilance.
+Steps: Give Ghalta and Mavren vigilance using any method.
+  Declare The Incredible Hulk and Ghalta and Mavren as attackers.
+  Ghalta and Mavren triggers, creating at least one creature token.
+  When the creature enters, Blasting Station triggers, untapping Blasting Station.
+  Before the combat phase is over, activate Blasting Station by tapping it and sacrificing a creature token, dealing 1 damage to The Incredible Hulk.
+  The Incredible Hulk triggers, putting a +1/+1 counter on it, then untapping it and causing you to get an additional combat phase after this one.
+  Repeat from step 2 each combat phase.
+
 ## Combo 413-4689-7124
 Cards: Bruce Banner // The Incredible Hulk + Blasting Station + Otharri, Suns' Glory
 Color identity: RGWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite combat phases; Infinite creature tokens; Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite experience counters
-Start: Bruce Banner // The Incredible Hulk (battlefield: without summoning sickness); Blasting Station (battlefield); Otharri, Suns' Glory (battlefield)
-Prerequisites: An opponent cannot block and kill creatures you control.
-Steps: Declare The Incredible Hulk and Otharri as attackers.
-  Otharri triggers, giving you an experience counter and then creating a number of creature tokens equal to the number of experience counters you have.
-  When the creature tokens enter, Blasting Station triggers that many times, untapping Blasting Station.
-  Holding priority, activate Blasting Station by tapping it and sacrificing a creature token, dealing 1 damage to The Incredible Hulk.
+Start: Bruce Banner // The Incredible Hulk (battlefield); Blasting Station (battlefield); Otharri, Suns' Glory (battlefield)
+Prerequisites: The Incredible Hulk does not have summoning sickness.
+  An opponent cannot block and kill creatures you control.
+  You have a way to grant Otharri vigilance.
+Steps: Give Otharri vigilance using any method.
+  Declare The Incredible Hulk and Otharri as attackers.
+  Otharri triggers, creating at least one creature token.
+  When the creature enters, Blasting Station triggers, untapping Blasting Station.
+  Before the combat phase is over, activate Blasting Station by tapping it and sacrificing a creature token, dealing 1 damage to The Incredible Hulk.
   The Incredible Hulk triggers, putting a +1/+1 counter on it, then untapping it and causing you to get an additional combat phase after this one.
-  Repeat each combat phase.
+  Repeat from step 2 each combat phase.
 
 ## Combo 413-4785-5003-7908
 Cards: The Notary Hobbits + Nim Deathmantle + Dynaheir, Invoker Adept + Blasting Station
@@ -5893,14 +5927,17 @@ Steps: Donate Karlov Watchdog to an opponent.
 Cards: Bruce Banner // The Incredible Hulk + Blasting Station + Seraphic Steed
 Color identity: RGWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite combat phases; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Bruce Banner // The Incredible Hulk (battlefield: without summoning sickness); Blasting Station (battlefield); Seraphic Steed (battlefield: is saddled)
-Prerequisites: An opponent cannot block and kill creatures you control.
-Steps: Declare The Incredible Hulk and Seraphic Steed as attackers.
-  Seraphic Steed triggers, creating a creature token.
-  When the token enters, Blasting Station triggers, untapping Blasting Station
-  Holding priority, activate Blasting Station by tapping it and sacrificing a creature token, dealing 1 damage to The Incredible Hulk.
+Start: Bruce Banner // The Incredible Hulk (battlefield); Blasting Station (battlefield); Seraphic Steed (battlefield: is saddled)
+Prerequisites: The Incredible Hulk does not have summoning sickness.
+  An opponent cannot block and kill creatures you control.
+  You have a way to grant Seraphic Steed vigilance.
+Steps: Give Seraphic Steed vigilance using any method.
+  Declare The Incredible Hulk and Seraphic Steed as attackers.
+  Seraphic Steed triggers, creating at least one creature token.
+  When the creature enters, Blasting Station triggers, untapping Blasting Station.
+  Before the combat phase is over, activate Blasting Station by tapping it and sacrificing a creature token, dealing 1 damage to The Incredible Hulk.
   The Incredible Hulk triggers, putting a +1/+1 counter on it, then untapping it and causing you to get an additional combat phase after this one.
-  Repeat each combat phase.
+  Repeat from step 2 each combat phase.
 
 ## Combo 413-5929-6871-6879
 Cards: Toph, the First Metalbender + Haru, Hidden Talent + Leyline of Transformation + Blasting Station
@@ -5923,41 +5960,50 @@ Steps: Cast any artifact creature by paying its mana cost.
 Cards: Bruce Banner // The Incredible Hulk + Blasting Station + Endless Foot Assault
 Color identity: RGWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite combat phases; Infinite creature tokens; Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Bruce Banner // The Incredible Hulk (battlefield: without summoning sickness); Blasting Station (battlefield); Endless Foot Assault (battlefield)
-Prerequisites: An opponent cannot block and kill creatures you control.
-Steps: Declare The Incredible Hulk and Endless Foot Assault as attackers.
-  Endless Foot Assault triggers, creating a creature token for each opponent you have.
-  When the creature tokens enter, Blasting Station triggers that many times, untapping Blasting Station.
-  Holding priority, activate Blasting Station by tapping it and sacrificing a creature token, dealing 1 damage to The Incredible Hulk.
+Start: Bruce Banner // The Incredible Hulk (battlefield); Blasting Station (battlefield); Endless Foot Assault (battlefield)
+Prerequisites: The Incredible Hulk does not have summoning sickness.
+  An opponent cannot block and kill creatures you control.
+  You have a way to grant Endless Foot Assault vigilance.
+Steps: Give Endless Foot Assault vigilance using any method.
+  Declare The Incredible Hulk and Endless Foot Assault as attackers.
+  Endless Foot Assault triggers, creating at least one creature token.
+  When the creature enters, Blasting Station triggers, untapping Blasting Station.
+  Before the combat phase is over, activate Blasting Station by tapping it and sacrificing a creature token, dealing 1 damage to The Incredible Hulk.
   The Incredible Hulk triggers, putting a +1/+1 counter on it, then untapping it and causing you to get an additional combat phase after this one.
-  Repeat each combat phase.
+  Repeat from step 2 each combat phase.
 
 ## Combo 413-7124-7659
 Cards: Bruce Banner // The Incredible Hulk + Blasting Station + Brimaz, King of Oreskos
 Color identity: RGWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite combat phases; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Bruce Banner // The Incredible Hulk (battlefield: without summoning sickness); Blasting Station (battlefield); Brimaz, King of Oreskos (battlefield: without summoning sickness)
-Prerequisites: An opponent cannot block and kill creatures you control.
-Steps: Declare The Incredible Hulk and Brimaz as attackers.
-  Brimaz triggers, creating a creature token.
-  When the creature token enters, Blasting Station triggers, untapping Blasting Station.
-  Holding priority, activate Blasting Station by tapping it and sacrificing the creature token, dealing 1 damage to The Incredible Hulk.
+Start: Bruce Banner // The Incredible Hulk (battlefield); Blasting Station (battlefield); Brimaz, King of Oreskos (battlefield: without summoning sickness)
+Prerequisites: The Incredible Hulk does not have summoning sickness.
+  An opponent cannot block and kill creatures you control.
+  You have a way to grant Brimaz vigilance.
+Steps: Give Brimaz vigilance using any method.
+  Declare The Incredible Hulk and Brimaz as attackers.
+  Brimaz triggers, creating at least one creature token.
+  When the creature enters, Blasting Station triggers, untapping Blasting Station.
+  Before the combat phase is over, activate Blasting Station by tapping it and sacrificing a creature token, dealing 1 damage to The Incredible Hulk.
   The Incredible Hulk triggers, putting a +1/+1 counter on it, then untapping it and causing you to get an additional combat phase after this one.
-  Repeat each combat phase.
+  Repeat from step 2 each combat phase.
 
 ## Combo 413-7124-7759
 Cards: Bruce Banner // The Incredible Hulk + Blasting Station + Royal Talon Fighter Jet
 Color identity: RGWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite combat phases; Infinite creature tokens; Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Bruce Banner // The Incredible Hulk (battlefield: without summoning sickness); Blasting Station (battlefield); Royal Talon Fighter Jet (battlefield: without summoning sickness, is a creature and has at least one +1/+1 counter on it)
+Start: Bruce Banner // The Incredible Hulk (battlefield); Blasting Station (battlefield); Royal Talon Fighter Jet (battlefield: without summoning sickness, is a creature and with at least X +1/+1 counter(s) on it)
 Prerequisites: Royal Talon Fighter Jet is a creature.
+  The Incredible Hulk does not have summoning sickness.
   An opponent cannot block and kill creatures you control.
-Steps: Declare The Incredible Hulk and Royal Talon Fighter Jet as attackers.
+  You have a way to grant Royal Talon Fighter Jet vigilance.
+Steps: Give Royal Talon Fighter Jet vigilance using any method.
+  Declare The Incredible Hulk and Royal Talon Fighter Jet as attackers.
   Royal Talon Fighter Jet triggers, creating at least one creature token.
-  When the token(s) enter, Blasting Station triggers that many times, untapping Blasting Station.
-  Holding priority, activate Blasting Station by tapping it and sacrificing a creature token, dealing 1 damage to The Incredible Hulk.
+  When the creature enters, Blasting Station triggers, untapping Blasting Station.
+  Before the combat phase is over, activate Blasting Station by tapping it and sacrificing a creature token, dealing 1 damage to The Incredible Hulk.
   The Incredible Hulk triggers, putting a +1/+1 counter on it, then untapping it and causing you to get an additional combat phase after this one.
-  Repeat each combat phase.
+  Repeat from step 2 each combat phase.
 
 ## Combo 423-433-1437-5233--85
 Cards: Myojin of Cryptic Dreams + Evolution Sage + Boros Garrison + Llanowar Scout
@@ -6313,7 +6359,7 @@ Steps: Activate Llanowar Scout by tapping it, putting Azorius Chancery from your
 
 ## Combo 433-5233-7857
 Cards: Boros Garrison + Llanowar Scout + Elven Raft-Steerer
-Color identity: RGWU | Bracket: 1+ (Exhibition) | Popularity: 70 | Commander: legal
+Color identity: RGWU | Bracket: 1+ (Exhibition) | Popularity: 72 | Commander: legal
 Produces: Infinite landfall triggers
 Start: Boros Garrison (hand); Llanowar Scout (battlefield: without summoning sickness); Elven Raft-Steerer (battlefield)
 Steps: Activate Llanowar Scout by tapping it, putting Boros Garrison from your hand onto the battlefield.
@@ -6888,7 +6934,7 @@ Steps: Activate Selvala by paying {G} and tapping it, adding at least {3}{G}
 
 ## Combo 527-4499-4785
 Cards: Selvala, Heart of the Wilds + Dynaheir, Invoker Adept + Emiel the Blessed
-Color identity: RGWU | Bracket: 3-4+ (Spicy) | Popularity: 950 | Commander: legal | Mana needed: {G}
+Color identity: RGWU | Bracket: 3-4+ (Spicy) | Popularity: 960 | Commander: legal | Mana needed: {G}
 Produces: Infinite colored mana; Infinite creature LTB; Infinite creature ETB; Infinite blinking
 Start: Selvala, Heart of the Wilds (battlefield); Dynaheir, Invoker Adept (battlefield); Emiel the Blessed (battlefield)
 Steps: Activate Selvala by paying {G} and tapping it, adding at least {3}{G}
@@ -9056,9 +9102,10 @@ Color identity: RGWU | Bracket: 3-4+ (Spicy) | Popularity: 1 | Commander: legal 
 Produces: Infinite card draw for target opponent; Target opponent loses the game; Infinite draw triggers for target opponent
 Start: Martyrdom (hand); Role Reversal (hand); Altanak, the Thrice-Called (battlefield)
 Prerequisites: An opponent controls a permanent that shares a type with the one you intend to donate.
-Steps: Cast Martyrdom by paying {1}{W}{W}, targeting Altanak.
-  Cast Role Reversal by paying {U}{U}{R}, exchanging control of a permanent an opponent controls and Altanak.
-  Activate the ability granted to Altanak by Martyrdom an arbitrarily large number of times by paying {0}, targeting itself.
+  You control an additional creature.
+Steps: Cast Role Reversal by paying {U}{U}{R}, exchanging control of a permanent an opponent controls and Altanak.
+  Cast Martyrdom by paying {1}{W}{W}, targeting a creature you control.
+  Activate the ability granted to your creature by Martyrdom an arbitrarily large number of times by paying {0}, targeting Altanak.
   Altanak triggers that many times, causing its controller to draw that many cards and lose the game due to drawing from an empty library.
 
 ## Combo 592-2191-8144
@@ -9067,9 +9114,10 @@ Color identity: RGWU | Bracket: 3-4+ (Spicy) | Popularity: 1 | Commander: legal 
 Produces: Infinite card draw for target opponent; Target opponent loses the game; Infinite draw triggers for target opponent
 Start: Martyrdom (hand); Role Reversal (hand); Surrak, Elusive Hunter (battlefield)
 Prerequisites: An opponent controls a permanent that shares a type with the one you intend to donate.
-Steps: Cast Martyrdom by paying {1}{W}{W}, targeting Surrak.
-  Cast Role Reversal by paying {U}{U}{R}, exchanging control of a permanent an opponent controls and Surrak.
-  Activate the ability granted to Surrak by Martyrdom an arbitrarily large number of times by paying {0}, targeting itself.
+  You control an additional creature.
+Steps: Cast Role Reversal by paying {U}{U}{R}, exchanging control of a permanent an opponent controls and Surrak.
+  Cast Martyrdom by paying {1}{W}{W}, targeting a creature you control.
+  Activate the ability granted to your creature by Martyrdom an arbitrarily large number of times by paying {0}, targeting Surrak.
   Surrak triggers that many times, causing its controller to draw that many cards and lose the game due to drawing from an empty library.
 
 ## Combo 592-2191-8411
@@ -9078,9 +9126,10 @@ Color identity: RGWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: leg
 Produces: Infinite card draw for target opponent; Target opponent loses the game; Infinite draw triggers for target opponent
 Start: Martyrdom (hand); Role Reversal (hand); Old Fat Spider (battlefield)
 Prerequisites: An opponent controls a permanent that shares a type with the one you intend to donate.
-Steps: Cast Martyrdom by paying {1}{W}{W}, targeting Old Fat Spider.
-  Cast Role Reversal by paying {U}{U}{R}, exchanging control of a permanent an opponent controls and Old Fat Spider.
-  Activate the ability granted to Old Fat Spider by Martyrdom an arbitrarily large number of times by paying {0}, targeting itself.
+  You control an additional creature.
+Steps: Cast Role Reversal by paying {U}{U}{R}, exchanging control of a permanent an opponent controls and Old Fat Spider.
+  Cast Martyrdom by paying {1}{W}{W}, targeting a creature you control.
+  Activate the ability granted to your creature by Martyrdom an arbitrarily large number of times by paying {0}, targeting Old Fat Spider.
   Old Fat Spider triggers that many times, causing its controller to draw that many cards and lose the game due to drawing from an empty library.
 
 ## Combo 592-3140-6085
@@ -9849,7 +9898,7 @@ Steps: Cast Body of Research by paying {G}{G}{G}{U}{U}{U}, creating a 0/0 Fracta
 
 ## Combo 648-3858
 Cards: Mayael's Aria + Body of Research
-Color identity: RGWU | Bracket: 3-4+ (Spicy) | Popularity: 48 | Commander: legal | Mana needed: {G}{G}{G}{U}{U}{U}
+Color identity: RGWU | Bracket: 3-4+ (Spicy) | Popularity: 47 | Commander: legal | Mana needed: {G}{G}{G}{U}{U}{U}
 Produces: Win the game at the beginning of your next upkeep
 Start: Mayael's Aria (battlefield); Body of Research (hand)
 Prerequisites: Your library size is at least nineteen.
@@ -12534,13 +12583,16 @@ Steps: Declare the creature with Breath of Fury attached and Myrel as attackers.
 Cards: Bruce Banner // The Incredible Hulk + Goblin Bombardment + Myrel, Shield of Argive
 Color identity: RGWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite combat phases; Infinite creature tokens; Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Bruce Banner // The Incredible Hulk (battlefield: without summoning sickness); Goblin Bombardment (battlefield); Myrel, Shield of Argive (battlefield)
-Prerequisites: An opponent cannot block and kill creatures you control.
-Steps: Declare The Incredible Hulk and Myrel as attackers.
-  Myrel triggers, creating a number of creature tokens.
-  Holding priority, activate Goblin Bombardment by sacrificing a creature token, dealing 1 damage to The Incredible Hulk.
+Start: Bruce Banner // The Incredible Hulk (battlefield); Goblin Bombardment (battlefield); Myrel, Shield of Argive (battlefield)
+Prerequisites: The Incredible Hulk does not have summoning sickness.
+  An opponent cannot block and kill creatures you control.
+  You have a way to grant Myrel vigilance.
+Steps: Give Myrel vigilance using any method.
+  Declare The Incredible Hulk and Myrel as attackers.
+  Myrel triggers, creating at least one creature token.
+  Before the combat phase is over, activate Goblin Bombardment by sacrificing a creature token, dealing 1 damage to The Incredible Hulk.
   The Incredible Hulk triggers, putting a +1/+1 counter on it, then untapping it and causing you to get an additional combat phase after this one.
-  Repeat each combat phase.
+  Repeat from step 2 each combat phase.
 
 ## Combo 826-1486-1753-7014
 Cards: Samut, Voice of Dissent + Magda, Brazen Outlaw + North Pole Patrol + Amoeboid Changeling
@@ -14221,7 +14273,7 @@ Steps: Activate Scaled Herbalist by tapping it, putting Azorius Chancery from yo
 
 ## Combo 872-5233-7857
 Cards: Boros Garrison + Scaled Herbalist + Elven Raft-Steerer
-Color identity: RGWU | Bracket: 1+ (Exhibition) | Popularity: 55 | Commander: legal
+Color identity: RGWU | Bracket: 1+ (Exhibition) | Popularity: 56 | Commander: legal
 Produces: Infinite landfall triggers
 Start: Boros Garrison (hand); Scaled Herbalist (battlefield: without summoning sickness); Elven Raft-Steerer (battlefield)
 Steps: Activate Scaled Herbalist by tapping it, putting Boros Garrison from your hand onto the battlefield.
@@ -14318,7 +14370,7 @@ Steps: Play Selesnya Sanctuary.
 
 ## Combo 907-1479-6517
 Cards: Kodama of the East Tree + Selesnya Sanctuary + Dragonback Assault
-Color identity: RGWU | Bracket: 1+ (Exhibition) | Popularity: 820 | Commander: legal
+Color identity: RGWU | Bracket: 1+ (Exhibition) | Popularity: 830 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Selesnya Sanctuary (hand); Dragonback Assault (battlefield)
 Prerequisites: You are able to play a land this turn.
@@ -16067,7 +16119,7 @@ Steps: Cast a copy of Scrollboost by paying {1}{W}.
 
 ## Combo 969-2933-4013-5798
 Cards: Path of Annihilation + Eldrazi Displacer + Drowner of Hope + Fervor
-Color identity: RGWU | Bracket: 1+ (Exhibition) | Popularity: 17 | Commander: legal | Mana needed: {2}{C}
+Color identity: RGWU | Bracket: 1+ (Exhibition) | Popularity: 16 | Commander: legal | Mana needed: {2}{C}
 Produces: Infinite colored mana; Infinite colorless mana; Infinite creature tokens with haste; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite blinking of most creatures; Infinite blinking
 Start: Path of Annihilation (battlefield); Eldrazi Displacer (battlefield); Drowner of Hope (battlefield); Fervor (battlefield)
 Steps: Activate Eldrazi Displacer by paying {2}{C}, blinking Drowner of Hope.
@@ -21938,7 +21990,7 @@ Steps: Activate Emiel the Blessed by paying {1}, blinking another nontoken creat
 
 ## Combo 1459-2713-4499
 Cards: Galadriel, Light of Valinor + Emiel the Blessed + Zirda, the Dawnwaker
-Color identity: RGWU | Bracket: 3-4+ (Spicy) | Popularity: 12 | Commander: legal | Mana needed: {1}
+Color identity: RGWU | Bracket: 3-4+ (Spicy) | Popularity: 13 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Infinite green mana; Infinite +1/+1 counters on creatures you control; Infinite blinking; Infinite draw triggers; Infinite creature ETB; Infinite creature LTB
 Start: Galadriel, Light of Valinor (battlefield); Emiel the Blessed (battlefield); Zirda, the Dawnwaker (battlefield)
 Steps: Activate Emiel the Blessed by paying {1}, blinking any other nontoken creature you control except Galadriel.
@@ -22044,7 +22096,7 @@ Steps: Create a nonlegendary copy of Kodama of the East Tree using Cadric (this 
 
 ## Combo 1479-1817-5233
 Cards: Kodama of the East Tree + Double Major + Boros Garrison
-Color identity: RGWU | Bracket: 1+ (Exhibition) | Popularity: 80 | Commander: legal | Mana needed: {4}{G}{G}{G}{U}
+Color identity: RGWU | Bracket: 1+ (Exhibition) | Popularity: 82 | Commander: legal | Mana needed: {4}{G}{G}{G}{U}
 Produces: Infinite landfall triggers
 Start: Kodama of the East Tree (hand); Double Major (hand); Boros Garrison (hand)
 Prerequisites: You are able to play a land this turn.
@@ -22064,7 +22116,7 @@ Steps: Cast Kodama of the East Tree by paying {4}{G}{G}.
 
 ## Combo 1479-2374-3756
 Cards: Kodama of the East Tree + Izzet Boilerworks + Maja, Bretagard Protector
-Color identity: RGWU | Bracket: 1+ (Exhibition) | Popularity: 92 | Commander: legal
+Color identity: RGWU | Bracket: 1+ (Exhibition) | Popularity: 93 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Izzet Boilerworks (hand); Maja, Bretagard Protector (battlefield)
 Prerequisites: You are able to play a land this turn.
@@ -22110,7 +22162,7 @@ Steps: Play Boros Garrison.
 
 ## Combo 1479-2783-3147
 Cards: Kodama of the East Tree + Azorius Chancery + Nesting Dragon
-Color identity: RGWU | Bracket: 1+ (Exhibition) | Popularity: 92 | Commander: legal
+Color identity: RGWU | Bracket: 1+ (Exhibition) | Popularity: 93 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Azorius Chancery (hand); Nesting Dragon (battlefield)
 Prerequisites: You are able to play a land this turn.
@@ -22187,7 +22239,7 @@ Steps: Play Azorius Chancery.
 
 ## Combo 1479-3147-8293
 Cards: Kodama of the East Tree + Azorius Chancery + Cleveland Booker, Empath
-Color identity: RGWU | Bracket: 3-4+ (Spicy) | Popularity: 6 | Commander: legal
+Color identity: RGWU | Bracket: 3-4+ (Spicy) | Popularity: 5 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Azorius Chancery (hand); Cleveland Booker, Empath (battlefield)
 Steps: Play Azorius Chancery.
@@ -25894,7 +25946,7 @@ Steps: Activate Boros Garrison by tapping it, adding {R}{R}{R}{W}{W}{W} due to N
 
 ## Combo 1719-4785-7163
 Cards: Mister Fantastic + Dynaheir, Invoker Adept + Vizier of Tumbling Sands
-Color identity: RGWU | Bracket: 2-3+ (Oddball) | Popularity: 1 | Commander: legal | Mana needed: {R}{R}{G}{G}{W}{W}{U}{U}
+Color identity: RGWU | Bracket: 2-3+ (Oddball) | Popularity: 2 | Commander: legal | Mana needed: {R}{R}{G}{G}{W}{W}{U}{U}
 Produces: Infinite copies of triggered abilities you control on the stack
 Start: Mister Fantastic (battlefield); Dynaheir, Invoker Adept (battlefield); Vizier of Tumbling Sands (battlefield: without summoning sickness)
 Prerequisites: You are able to put a triggered ability on the stack.
@@ -27556,7 +27608,7 @@ Steps: Cast a copy of Scrollboost by paying {1}{W}.
 
 ## Combo 1879-2933-4013-5798
 Cards: Path of Annihilation + Eldrazi Displacer + Drowner of Hope + Rising of the Day
-Color identity: RGWU | Bracket: 1+ (Exhibition) | Popularity: 39 | Commander: legal | Mana needed: {2}{C}
+Color identity: RGWU | Bracket: 1+ (Exhibition) | Popularity: 38 | Commander: legal | Mana needed: {2}{C}
 Produces: Infinite colored mana; Infinite colorless mana; Infinite creature tokens with haste; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite blinking of most creatures; Infinite blinking
 Start: Path of Annihilation (battlefield); Eldrazi Displacer (battlefield); Drowner of Hope (battlefield); Rising of the Day (battlefield)
 Steps: Activate Eldrazi Displacer by paying {2}{C}, blinking Drowner of Hope.
@@ -30150,42 +30202,6 @@ Cards: Aragorn, the Uniter + Yarus, Roar of the Old Gods + A Realm Reborn + Whit
 Color identity: RGWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{W}
 Produces: Infinite tapped creature tokens; Infinite creature ETB; Infinite creature LTB; Infinite storm count
 Start: Aragorn, the Uniter (battlefield); Yarus, Roar of the Old Gods (battlefield); A Realm Reborn (battlefield); Whitemane Lion (hand)
-Steps: Cast Whitemane Lion by paying its mana cost.
-  Aragorn triggers, creating a 1/1 Human Soldier creature token.
-  When Whitemane Lion enters, it triggers.
-  Holding priority, activate Whitemane Lion and the Human Soldier token by tapping them, adding {1}{W}.
-  Resolve the Whitemane Lion ability, returning it from the battlefield to your hand.
-  Repeat.
-
-## Combo 2023-4770-6006-6633
-Cards: Aragorn, the Uniter + The Fire Crystal + Enduring Vitality + Whitemane Lion
-Color identity: RGWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{W}
-Produces: Infinite tapped creature tokens; Infinite creature ETB; Infinite creature LTB; Infinite storm count
-Start: Aragorn, the Uniter (battlefield); The Fire Crystal (battlefield); Enduring Vitality (battlefield); Whitemane Lion (hand)
-Steps: Cast Whitemane Lion by paying its mana cost.
-  Aragorn triggers, creating a 1/1 Human Soldier creature token.
-  When Whitemane Lion enters, it triggers.
-  Holding priority, activate Whitemane Lion and the Human Soldier token by tapping them, adding {1}{W}.
-  Resolve the Whitemane Lion ability, returning it from the battlefield to your hand.
-  Repeat.
-
-## Combo 2023-4770-6006-6791
-Cards: Aragorn, the Uniter + Tannuk, Steadfast Second + Enduring Vitality + Whitemane Lion
-Color identity: RGWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{W}
-Produces: Infinite tapped creature tokens; Infinite creature ETB; Infinite creature LTB; Infinite storm count
-Start: Aragorn, the Uniter (battlefield); Tannuk, Steadfast Second (battlefield); Enduring Vitality (battlefield); Whitemane Lion (hand)
-Steps: Cast Whitemane Lion by paying its mana cost.
-  Aragorn triggers, creating a 1/1 Human Soldier creature token.
-  When Whitemane Lion enters, it triggers.
-  Holding priority, activate Whitemane Lion and the Human Soldier token by tapping them, adding {1}{W}.
-  Resolve the Whitemane Lion ability, returning it from the battlefield to your hand.
-  Repeat.
-
-## Combo 2023-4770-6006-6965
-Cards: Aragorn, the Uniter + Frostcliff Siege + Enduring Vitality + Whitemane Lion
-Color identity: RGWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{W}
-Produces: Infinite tapped creature tokens; Infinite creature ETB; Infinite creature LTB; Infinite storm count
-Start: Aragorn, the Uniter (battlefield); Frostcliff Siege (battlefield: with "Temur" chosen); Enduring Vitality (battlefield); Whitemane Lion (hand)
 Steps: Cast Whitemane Lion by paying its mana cost.
   Aragorn triggers, creating a 1/1 Human Soldier creature token.
   When Whitemane Lion enters, it triggers.

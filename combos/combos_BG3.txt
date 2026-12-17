@@ -1,3 +1,714 @@
+## Combo 4419-5641-5662
+Cards: Basking Broodscale + Renata, Called to the Hunt + Reyhan, Last of the Abzan
+Color identity: BG | Bracket: 3-4+ (Spicy) | Popularity: 140 | Commander: legal | Mana needed: {1}{G}
+Produces: Infinite colorless mana; Infinite +1/+1 counters on a creature; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Basking Broodscale (hand); Renata, Called to the Hunt (battlefield); Reyhan, Last of the Abzan (battlefield)
+Steps: Cast Basking Broodscale by paying {1}{G}, causing it to enter with a +1/+1 counter due to Renata.
+  When Basking Broodscale enters, it triggers, creating an 0/1 Eldrazi Spawn creature token that enters with a +1/+1 counter due to Renata.
+  Activate the Eldrazi Spawn by sacrificing it, adding {C}.
+  When the Eldrazi Spawn dies, Reyhan triggers, putting at least one +1/+1 counter on Basking Broodscale.
+  Basking Broodscale triggers, creating an 0/1 Eldrazi Spawn creature token that enters with a +1/+1 counter due to Renata.
+  Repeat from step 3.
+
+## Combo 4419-5641-6854
+Cards: Basking Broodscale + Renata, Called to the Hunt + Host of the Hereafter
+Color identity: BG | Bracket: 3-4+ (Spicy) | Popularity: 120 | Commander: legal | Mana needed: {1}{G}
+Produces: Infinite colorless mana; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Basking Broodscale (hand); Renata, Called to the Hunt (battlefield); Host of the Hereafter (battlefield)
+Steps: Cast Basking Broodscale by paying {1}{G}, which enters with a +1/+1 counter on it due to Renata.
+  Basking Broodscale triggers, creating a 0/1 Eldrazi Spawn creature token that enters with a +1/+1 counter on it due to Renata.
+  Activate the Eldrazi Spawn by sacrificing it, adding {C}.
+  When the Eldrazi Spawn dies, Host of the Hereafter triggers, putting a +1/+1 counter on Basking Broodscale.
+  Repeat from step 2.
+
+## Combo 4419-6797--5
+Cards: Phantom Train + Renata, Called to the Hunt
+Color identity: BG | Bracket: 2-3+ (Oddball) | Popularity: 44 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
+Requires: Persist Creature (battlefield: without a -1/-1 counter on it)
+Start: Phantom Train (battlefield); Renata, Called to the Hunt (battlefield)
+Steps: Activate Phantom Train by sacrificing the persist creature.
+  When the persist creature dies, its persist ability triggers, returning it from your graveyard to the battlefield without a -1/-1 counter on it due to Renata
+  Resolve the Phantom Train ability.
+  Repeat
+
+## Combo 4419-6798--5
+Cards: Umbral Collar Zealot + Renata, Called to the Hunt
+Color identity: BG | Bracket: 3-4+ (Spicy) | Popularity: 360 | Commander: legal
+Produces: Infinite surveil; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
+Requires: Persist Creature (battlefield: without a -1/-1 counter on it)
+Start: Umbral Collar Zealot (battlefield); Renata, Called to the Hunt (battlefield)
+Steps: Activate Umbral Collar Zealot by sacrificing the persist creature.
+  When the persist creature dies, its persist ability triggers, returning it from your graveyard to the battlefield without a -1/-1 counter on it due to Renata
+  Resolve the Umbral Collar Zealot ability.
+  Repeat
+
+## Combo 4419-8095--5
+Cards: Hammerhead, Maggia Boss + Renata, Called to the Hunt
+Color identity: BG | Bracket: 2-3+ (Oddball) | Popularity: 14 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Requires: Persist Creature (battlefield)
+Start: Hammerhead, Maggia Boss (battlefield); Renata, Called to the Hunt (battlefield)
+Steps: Activate Hammerhead by sacrificing the persist creature.
+  When the persist creature dies, its persist ability triggers, returning it from your graveyard to the battlefield with a -1/-1 counter on it and at least one +1/+1 counter on it due to Renata.
+  Remove a -1/-1 counter and a +1/+1 counter from that creature as a state-based action.
+  Resolve the Hammerhead ability.
+  Repeat
+
+## Combo 4444-4798-5632
+Cards: Ovalchase Daredevil + Chalk Outline + Noose Constrictor
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 5 | Commander: legal
+Produces: Infinite creature tokens; Infinite artifact tokens; Infinitely large creature until end of turn; Infinite self-discard triggers; Infinite Clue tokens
+Start: Ovalchase Daredevil (graveyard); Chalk Outline (battlefield); Noose Constrictor (battlefield)
+Prerequisites: You have a way to cause an artifact to enter the battlefield under your control.
+Steps: Cause an artifact to enter the battlefield under your control.
+  Ovalchase Daredevil triggers, returning itself from your graveyard to your hand.
+  Chalk Outline triggers. Holding priority, activate Noose Constrictor by discarding Ovalchase Daredevil.
+  Resolve the Chalk Outline trigger, creating a 2/2 Detective creature token and a Clue token.
+  Repeat from step 2.
+
+## Combo 4446-5220-6505-6900
+Cards: Mortuary + Spore Frog + Relic Vial + Gwenom, Remorseless
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite lifeloss; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite storm count
+Start: Mortuary (battlefield); Spore Frog (battlefield); Relic Vial (battlefield); Gwenom, Remorseless (battlefield)
+Prerequisites: You control at least one Cleric
+  Gwenom has attacked this turn.
+Steps: Activate Spore Frog by sacrificing it.
+  When Spore Frog dies, Mortuary and Relic Vial trigger.
+  Resolve the Mortuary trigger, putting Spore Frog from your graveyard onto the top of your library.
+  Resolve the Relic Vial trigger, causing you to gain 1 life and each opponent to lose 1 life.
+  Resolve the Spore Frog ability.
+  Cast Spore Frog from the top of your library by paying 1 life.
+  Repeat.
+
+## Combo 4446-5670-6705
+Cards: Warren Soultrader + Relic Vial + Quina, Qu Gourmet
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal
+Produces: Infinite colored mana; Infinite lifeloss; Infinite Treasure tokens; Infinite artifact tokens; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Warren Soultrader (battlefield); Relic Vial (battlefield); Quina, Qu Gourmet (battlefield)
+Prerequisites: You control at least one additional creature.
+  Your life total is at least 2.
+  You control at least one Cleric
+Steps: Activate Warren Soultrader by paying 1 life and sacrificing another creature.
+  When the creature dies, Relic Vial triggers, causing you to gain 1 life and each opponent to lose 1 life.
+  Resolve the Warren Soultrader ability, creating a Treasure token and a creature token.
+  Repeat.
+
+## Combo 4455-5641
+Cards: Basking Broodscale + Ghost Lantern // Bind Spirit
+Color identity: BG | Bracket: 3-4+ (Spicy) | Popularity: 1100 | Commander: legal | Mana needed: {1}{G}
+Produces: Infinite colorless mana; Infinite +1/+1 counters on a creature; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
+Start: Basking Broodscale (battlefield); Ghost Lantern // Bind Spirit (battlefield)
+Prerequisites: Basking Broodscale does not have a +1/+1 counter on it.
+  Ghost Lantern attached to Basking Broodscale.
+Steps: Activate Basking Broodscale's adapt ability by paying {1}{G}, putting a +1/+1 counter on it.
+  Basking Broodscale triggers, creating a 0/1 Eldrazi Spawn creature token.
+  Activate the Eldrazi Spawn by sacrificing it, adding {C}.
+  When the Eldrazi Spawn dies, Ghost Lantern triggers, putting a +1/+1 counter on Basking Broodscale.
+  Repeat from step 2.
+
+## Combo 4475-6109
+Cards: Aphelia, Viper Whisperer + Wound Reflection
+Color identity: BG | Bracket: 3-4+ (Spicy) | Popularity: 3200 | Commander: legal | Mana needed: {4}{B}
+Produces: Target opponent loses the game; Infinite lifeloss for target opponent
+Start: Aphelia, Viper Whisperer (battlefield); Wound Reflection (battlefield)
+Prerequisites: You control a Gorgon and/or Snake that does not have summoning sickness and that cannot be blocked by an opponent
+Steps: Activate Aphelia by paying {4}{B}, causing an opponent to lose half their life total, rounded up, whenever they are dealt combat damage by a Gorgon or Snake this turn.
+  Deal combat damage to the opponent using a Gorgon and/or Snake.
+  Aphelia triggers, causing the opponent to lose half their life total, rounded up.
+  At the beginning of your end step, Wound Reflection triggers, causing the opponent to lose life equal to the life they've lost this turn.
+  The opponent loses the game due to having 0 or less life.
+
+## Combo 4484-4772-4871-6518
+Cards: The Sibsig Ceremony + Pitiless Plunderer + Ebondeath, Dracolich + Doubling Season
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {B}{B}
+Produces: Infinite creature tokens; Infinite creature LTB; Infinite creature ETB; Infinite death triggers; Infinite storm count
+Start: The Sibsig Ceremony (battlefield); Pitiless Plunderer (battlefield); Ebondeath, Dracolich (graveyard); Doubling Season (battlefield)
+Prerequisites: A creature not named Ebondeath, Dracolich has died this turn.
+Steps: Cast Ebondeath from your graveyard by paying {B}{B}.
+  When Ebondeath enters, The Sibsig Ceremony triggers, destroying Ebondeath and creating two 2/2 Zombie Druid creature tokens.
+  When Ebondeath dies, Pitiless Plunderer triggers, creating two Treasure tokens.
+  Activate two Treasures by tapping and sacrificing them, adding {B}{B}.
+  Repeat.
+
+## Combo 4487-4616-5220
+Cards: Mortuary + Moldervine Reclamation + Phyrexian Marauder
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 150 | Commander: legal
+Produces: Infinite lifegain; Infinite lifegain triggers; Infinite draw triggers; Infinite creature LTB; Infinite creature ETB; Infinite death triggers; Infinite storm count
+Start: Mortuary (battlefield); Moldervine Reclamation (battlefield); Phyrexian Marauder (hand)
+Steps: Cast Phyrexian Marauder by paying {0}.
+  Phyrexian Marauder enters and dies as a state-based action due to having 0 toughness, triggering Mortuary and Moldervine Reclamation.
+  Resolve the Mortuary trigger, putting Phyrexian Marauder from your graveyard onto the top of your library.
+  Resolve the Moldervine Reclamation trigger, causing you to draw a card, thus drawing Phyrexian Marauder from your library, and gain 1 life.
+  Repeat.
+
+## Combo 4487-5113-5220
+Cards: Mortuary + Realmwalker + Phyrexian Marauder
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite storm count
+Start: Mortuary (battlefield); Realmwalker (battlefield); Phyrexian Marauder (hand, library)
+Prerequisites: "Phyrexian" or "Construct" chosen with Realmwalker.
+Steps: Cast Phyrexian Marauder either from your hand or from the top of your library by paying {0}.
+  Phyrexian Marauder enters the battlefield and dies as a state-based action due to having zero toughness.
+  Mortuary triggers, putting Phyrexian Marauder on top of your library from your graveyard.
+  Repeat.
+
+## Combo 4487-5660-6872
+Cards: Long Feng, Grand Secretariat + Evolution Witness + Phyrexian Marauder
+Color identity: BG | Bracket: 2-3+ (Oddball) | Popularity: 0 | Commander: legal
+Produces: Infinite proliferate; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite storm count
+Start: Long Feng, Grand Secretariat (battlefield); Evolution Witness (battlefield: with a +1/+1 counter on it); Phyrexian Marauder (hand)
+Steps: Cast Phyrexian Marauder by paying {0}.
+  Phyrexian Marauder enters and dies as a state-based action due to having 0 toughness.
+  Long Feng triggers, putting a +1/+1 counter on Evolution Witness.
+  Evolution Witness triggers, returning Phyrexian Marauder from your graveyard to your hand.
+  Repeat.
+
+## Combo 4488-5256-7084
+Cards: Beifong's Bounty Hunters + Altar of Dementia + Rampaging Baloths
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 100 | Commander: legal
+Produces: Infinite creature tokens; Infinite mill; Infinite self-mill; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers
+Start: Beifong's Bounty Hunters (battlefield); Altar of Dementia (battlefield); Rampaging Baloths (battlefield)
+Prerequisites: You control a land.
+  You control another nonland creature.
+Steps: Activate Altar of Dementia by sacrificing another nonland creature you control.
+  When the creature dies, Beifong's Bounty Hunters triggers, earthbending a land.
+  Resolve the Altar of Dementia ability.
+  Activate Altar of Dementia by sacrificing the land.
+  When the land dies, Beifong's Bounty Hunters triggers, returning the land from your graveyard to the battlefield tapped.
+  When the land enters, Rampaging Baloths triggers, creating a creature token.
+  Resolve the Altar of Dementia ability.
+  Repeat.
+
+## Combo 4488-6797-7084
+Cards: Beifong's Bounty Hunters + Phantom Train + Rampaging Baloths
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 11 | Commander: legal
+Produces: Infinite creature tokens; Infinite +1/+1 counters on a creature; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers
+Start: Beifong's Bounty Hunters (battlefield); Phantom Train (battlefield); Rampaging Baloths (battlefield)
+Prerequisites: You control a land.
+  You control another nonland creature.
+Steps: Activate Phantom Train by sacrificing another nonland creature you control.
+  When the creature dies, Beifong's Bounty Hunters triggers, earthbending a land.
+  Resolve the Phantom Train ability.
+  Activate Phantom Train by sacrificing the land.
+  When the land dies, Beifong's Bounty Hunters triggers, returning the land from your graveyard to the battlefield tapped.
+  When the land enters, Rampaging Baloths triggers, creating a creature token.
+  Resolve the Phantom Train ability.
+  Repeat.
+
+## Combo 4488-6798-7084
+Cards: Beifong's Bounty Hunters + Umbral Collar Zealot + Rampaging Baloths
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 180 | Commander: legal
+Produces: Infinite creature tokens; Infinite surveil; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers
+Start: Beifong's Bounty Hunters (battlefield); Umbral Collar Zealot (battlefield); Rampaging Baloths (battlefield)
+Prerequisites: You control a land.
+  You control another nonland creature.
+Steps: Activate Umbral Collar Zealot by sacrificing another nonland creature you control.
+  When the creature dies, Beifong's Bounty Hunters triggers, earthbending a land.
+  Resolve the Umbral Collar Zealot ability.
+  Activate Umbral Collar Zealot by sacrificing the land.
+  When the land dies, Beifong's Bounty Hunters triggers, returning the land from your graveyard to the battlefield tapped.
+  When the land enters, Rampaging Baloths triggers, creating a creature token.
+  Resolve the Umbral Collar Zealot ability.
+  Repeat.
+
+## Combo 4488-7084-8095
+Cards: Beifong's Bounty Hunters + Hammerhead, Maggia Boss + Rampaging Baloths
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal
+Produces: Infinite creature tokens; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers
+Start: Beifong's Bounty Hunters (battlefield); Hammerhead, Maggia Boss (battlefield); Rampaging Baloths (battlefield)
+Prerequisites: You control a land.
+  You control another nonland creature.
+Steps: Activate Hammerhead by sacrificing another nonland creature you control.
+  When the creature dies, Beifong's Bounty Hunters triggers, earthbending a land.
+  Resolve the Hammerhead ability.
+  Activate Hammerhead by sacrificing the land.
+  When the land dies, Beifong's Bounty Hunters triggers, returning the land from your graveyard to the battlefield tapped.
+  When the land enters, Rampaging Baloths triggers, creating a creature token.
+  Resolve the Hammerhead ability.
+  Repeat.
+
+## Combo 4488-7084-8227
+Cards: Beifong's Bounty Hunters + Loot, the Anomaly + Rampaging Baloths
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite creature tokens; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers; Infinitely powerful creature until end of turn
+Start: Beifong's Bounty Hunters (battlefield); Loot, the Anomaly (battlefield); Rampaging Baloths (battlefield)
+Prerequisites: You control a land.
+  You have at least seven cards in your graveyard.
+  You control another nonland creature.
+Steps: Activate Loot by sacrificing another nonland creature you control
+  When the creature dies, Beifong's Bounty Hunters triggers, earthbending a land.
+  Resolve Loot's ability, giving them -2/-0 until end of turn.
+  Activate Loot by sacrificing the land
+  When the land dies, Beifong's Bounty Hunters triggers, returning the land from your graveyard to the battlefield tapped.
+  When the land enters, Rampaging Baloths triggers, creating a 4/4 green Beast creature token
+  Resolve Loot's ability, giving them -2/-0 until end of turn.
+  Repeat.
+
+## Combo 4488-7084-8249
+Cards: Beifong's Bounty Hunters + Defiant Salvager + Rampaging Baloths
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
+Produces: Infinite creature tokens; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers
+Start: Beifong's Bounty Hunters (battlefield); Defiant Salvager (battlefield); Rampaging Baloths (battlefield)
+Prerequisites: You control a land.
+  You control another nonland creature.
+Steps: Activate Defiant Salvager by sacrificing another nonland creature you control.
+  When the creature dies, Beifong's Bounty Hunters triggers, earthbending a land.
+  Resolve the Defiant Salvager ability.
+  Activate Defiant Salvager by sacrificing the land.
+  When the land dies, Beifong's Bounty Hunters triggers, returning the land from your graveyard to the battlefield tapped.
+  When the land enters, Rampaging Baloths triggers, creating a creature token.
+  Resolve the Defiant Salvager ability.
+  Repeat.
+
+## Combo 4496-4616-5220-6900
+Cards: Mortuary + Accursed Centaur + Moldervine Reclamation + Gwenom, Remorseless
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {B}
+Produces: Infinite card draw; Near-infinite lifegain triggers; Infinite draw triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers; Near-infinite storm count
+Start: Mortuary (battlefield); Accursed Centaur (hand); Moldervine Reclamation (battlefield); Gwenom, Remorseless (battlefield)
+Prerequisites: Gwenom has attacked this turn.
+Steps: Cast Accursed Centaur by paying its mana cost.
+  Activate Accursed Centaur by sacrificing it.
+  When Accursed Centaur dies, Mortuary and Moldervine Reclamation trigger.
+  Resolve the Mortuary trigger, putting Accursed Centaur from your graveyard onto the top of your library.
+  Resolve the Moldervine Reclamation trigger, causing you to gain at least 1 life and draw a card.
+  Cast Accursed Centaur from the top of your library by paying 1 life.
+  Repeat from step 2.
+
+## Combo 4496-4699-5220-6900
+Cards: Mortuary + Accursed Centaur + Overgrowth Elemental + Gwenom, Remorseless
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {B}
+Produces: Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite storm count
+Start: Mortuary (battlefield); Accursed Centaur (hand); Overgrowth Elemental (battlefield); Gwenom, Remorseless (battlefield)
+Prerequisites: Gwenom has attacked this turn.
+Steps: Cast Accursed Centaur by paying its mana cost.
+  Activate Accursed Centaur by sacrificing it.
+  When Accursed Centaur dies, Mortuary and Overgrowth Elemental trigger.
+  Resolve the Mortuary trigger, putting Accursed Centaur from your graveyard onto the top of your library.
+  Resolve the Overgrowth Elemental trigger, causing you to gain at least 1 life.
+  Cast Accursed Centaur from the top of your library by paying 1 life.
+  Repeat from step 2.
+
+## Combo 4496-5220-6900-7452
+Cards: Mortuary + Accursed Centaur + Cauldron of Essence + Gwenom, Remorseless
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {B}
+Produces: Infinite lifeloss; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite storm count
+Start: Mortuary (battlefield); Accursed Centaur (hand); Cauldron of Essence (battlefield); Gwenom, Remorseless (battlefield)
+Prerequisites: Gwenom has attacked this turn.
+Steps: Cast Accursed Centaur by paying its mana cost.
+  Activate Accursed Centaur by sacrificing it.
+  When Accursed Centaur dies, Mortuary and Cauldron of Essence trigger.
+  Resolve the Mortuary trigger, putting Accursed Centaur from your graveyard onto the top of your library.
+  Resolve the Cauldron of Essence trigger, causing each opponent to lose 1 life and you to gain 1 life.
+  Cast Accursed Centaur from the top of your library by paying 1 life.
+  Repeat from step 2.
+
+## Combo 4498-5017-5115
+Cards: Urban Daggertooth + Pestilence + Gemstone Array
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal | Mana needed: {B}
+Produces: Infinite damage; Infinite proliferate
+Start: Urban Daggertooth (battlefield); Pestilence (battlefield); Gemstone Array (battlefield)
+Prerequisites: Gemstone Array has at least one charge counter.
+  Urban Daggertooth has at least one +1/+1 counter.
+  You have the highest life total.
+Steps: Activate Pestilence by paying {B}, dealing 1 damage to each creature and each player.
+  Urban Daggertooth triggers, putting a +1/+1 counter on Urban Daggertooth and a charge counter on Gemstone Array.
+  Activate Gemstone Array's second ability by removing a charge counter from it, adding {B}.
+  Repeat.
+
+## Combo 4529-5256-6481
+Cards: Colossal Grave-Reaver + Altar of Dementia + God-Eternal Bontu
+Color identity: BG | Bracket: 3-4+ (Spicy) | Popularity: 120 | Commander: legal
+Produces: Infinite self-mill; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Colossal Grave-Reaver (battlefield); Altar of Dementia (battlefield); God-Eternal Bontu (battlefield)
+Steps: Activate Altar of Dementia by sacrificing God-Eternal Bontu.
+  When God-Eternal Bontu dies, it triggers, putting itself into your library third from the top.
+  Resolve the Altar of Dementia ability, causing you to mill cards equal to God-Eternal Bontu's power, ultimately milling God-Eternal Bontu.
+  Colossal Grave-Reaver's second ability triggers, putting God-Eternal Bontu from your graveyard onto the battlefield.
+  Repeat.
+
+## Combo 4556-5256-7084
+Cards: Beifong's Bounty Hunters + Altar of Dementia + Blight Mound
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 30 | Commander: legal
+Produces: Infinite lifegain; Infinite mill; Infinite self-mill; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
+Start: Beifong's Bounty Hunters (battlefield); Altar of Dementia (battlefield); Blight Mound (battlefield)
+Prerequisites: You control a land.
+  You control another nonland creature.
+Steps: Activate Altar of Dementia by sacrificing another nonland creature.
+  When the creature dies, Beifong's Bounty Hunters triggers, earthbending a land you control.
+  Resolve the Altar of Dementia ability.
+  Activate Altar of Dementia by sacrificing the earthbent land.
+  When the land dies, Blight Mound and Beifong's Bounty Hunters trigger.
+  Resolve the Beifong's Bounty Hunters trigger, returning the land from your graveyard to the battlefield.
+  Resolve the Blight Mound trigger, creating a creature token.
+  Resolve the Altar of Dementia ability.
+  Repeat.
+
+## Combo 4556-6797-7084
+Cards: Beifong's Bounty Hunters + Phantom Train + Blight Mound
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 13 | Commander: legal
+Produces: Infinite lifegain; Infinite lifegain triggers; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
+Start: Beifong's Bounty Hunters (battlefield); Phantom Train (battlefield); Blight Mound (battlefield)
+Prerequisites: You control a land.
+  You control another nonland creature.
+Steps: Activate Phantom Train by sacrificing another nonland creature.
+  When the creature dies, Beifong's Bounty Hunters triggers, earthbending a land you control.
+  Resolve the Phantom Train ability.
+  Activate Phantom Train by sacrificing the earthbent land.
+  When the land dies, Blight Mound and Beifong's Bounty Hunters trigger.
+  Resolve the Beifong's Bounty Hunters trigger, returning the land from your graveyard to the battlefield.
+  Resolve the Blight Mound trigger, creating a creature token.
+  Resolve the Phantom Train ability.
+  Repeat.
+
+## Combo 4556-6798-7084
+Cards: Beifong's Bounty Hunters + Umbral Collar Zealot + Blight Mound
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 300 | Commander: legal
+Produces: Infinite lifegain; Infinite surveil; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
+Start: Beifong's Bounty Hunters (battlefield); Umbral Collar Zealot (battlefield); Blight Mound (battlefield)
+Prerequisites: You control a land.
+  You control another nonland creature.
+Steps: Activate Umbral Collar Zealot by sacrificing another nonland creature.
+  When the creature dies, Beifong's Bounty Hunters triggers, earthbending a land you control.
+  Resolve the Umbral Collar Zealot ability.
+  Activate Umbral Collar Zealot by sacrificing the earthbent land.
+  When the land dies, Blight Mound and Beifong's Bounty Hunters trigger.
+  Resolve the Beifong's Bounty Hunters trigger, returning the land from your graveyard to the battlefield.
+  Resolve the Blight Mound trigger, creating a creature token.
+  Resolve the Umbral Collar Zealot ability.
+  Repeat.
+
+## Combo 4559-4659-7306-7430
+Cards: Metalwork Colossus + The Ooze + Gorma, the Gullet + Krark-Clan Ironworks
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
+Produces: Infinite +1/+1 counters on creatures you control; Infinite colorless mana; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite Mutagen tokens; Infinite death triggers; Infinite creature sacrifice triggers; Infinite storm count
+Start: Metalwork Colossus (hand); The Ooze (battlefield); Gorma, the Gullet (battlefield); Krark-Clan Ironworks (battlefield)
+Prerequisites: Noncreature artifacts you control have total mana value 11 or greater.
+  You've had two creatures die under your control this turn.
+Steps: Cast Metalwork Colossus by paying {0}, which enters with at least two +1/+1 counters on it due to Gorma.
+  Activate Krark-Clan Ironworks by sacrificing Metalwork Colossus.
+  When Metalwork Colossus dies, Gorma and The Ooze trigger.
+  Resolve The Ooze's trigger, creating a Mutagen token for each +1/+1 counter Metalwork Colossus had.
+  Resolve Gorma's trigger, putting a +1/+1 counter on it.
+  Activate Metalwork Colossus by sacrificing two Mutagens, returning it from your graveyard to your hand.
+  Repeat.
+
+## Combo 4559-4740-4772-5670
+Cards: Metalwork Colossus + Warren Soultrader + Aetherflux Reservoir + Doubling Season
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite damage; Infinite lifegain; Infinite lifegain triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
+Start: Metalwork Colossus (hand); Warren Soultrader (battlefield); Aetherflux Reservoir (battlefield); Doubling Season (battlefield)
+Prerequisites: The total mana value of noncreature artifacts you control is at least 10.
+Steps: Cast Metalwork Colossus by paying {0}.
+  Aetherflux Reservoir triggers, causing you to gain 1 life for each spell you've cast this turn.
+  Activate Warren Soultrader by paying 1 life and sacrificing Metalwork Colossus, creating two Treasure tokens.
+  Activate Metalwork Colossus by sacrificing the Treasures, returning Metalwork Colossus from your graveyard to your hand.
+  Repeat.
+  Once you have infinite life, you may activate Aetherflux Reservoir infinitely to deal infinite damage to any target(s).
+
+## Combo 4559-4740-5670-7810
+Cards: Metalwork Colossus + Warren Soultrader + Aetherflux Reservoir + Tippy-Toe, Terrific Partner
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite damage; Infinite lifegain; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite storm count
+Start: Metalwork Colossus (hand); Warren Soultrader (battlefield); Aetherflux Reservoir (battlefield); Tippy-Toe, Terrific Partner (battlefield)
+Prerequisites: The total mana value of noncreature artifacts you control is at least 10.
+Steps: Cast Metalwork Colossus by paying {0}.
+  Aetherflux Reservoir triggers, causing you to gain 1 life for each spell you've cast this turn.
+  Activate Warren Soultrader by paying 1 life and sacrificing Metalwork Colossus, creating a Treasure token plus at least one additional artifact token due to Tippy-Toe.
+  Activate Metalwork Colossus by sacrificing the two artifact tokens, returning Metalwork Colossus from your graveyard to your hand.
+  Repeat.
+  Once you have infinite life, you may activate Aetherflux Reservoir infinitely to deal infinite damage to any target(s).
+
+## Combo 4559-5256-7306-7430
+Cards: Metalwork Colossus + The Ooze + Gorma, the Gullet + Altar of Dementia
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
+Produces: Infinite mill; Infinite self-mill; Infinite artifact tokens; Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite Mutagen tokens; Infinite death triggers; Infinite creature sacrifice triggers; Infinite storm count
+Start: Metalwork Colossus (hand); The Ooze (battlefield); Gorma, the Gullet (battlefield); Altar of Dementia (battlefield)
+Prerequisites: Noncreature artifacts you control have total mana value 11 or greater.
+  You've had two creatures die under your control this turn.
+Steps: Cast Metalwork Colossus by paying {0}, which enters with at least two +1/+1 counters on it due to Gorma.
+  Activate Altar of Dementia by sacrificing Metalwork Colossus.
+  When Metalwork Colossus dies, Gorma and The Ooze trigger.
+  Resolve The Ooze's trigger, creating a Mutagen token for each +1/+1 counter Metalwork Colossus had.
+  Resolve Gorma's trigger, putting a +1/+1 counter on it.
+  Resolve the Altar of Dementia ability.
+  Activate Metalwork Colossus by sacrificing two Mutagens, returning it from your graveyard to your hand.
+  Repeat.
+
+## Combo 4559-6797-7096-7306
+Cards: Metalwork Colossus + The Ooze + Bioengineered Future + Phantom Train
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite artifact tokens; Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite Mutagen tokens; Infinite death triggers; Infinite creature sacrifice triggers; Infinite storm count
+Start: Metalwork Colossus (hand); The Ooze (battlefield); Bioengineered Future (battlefield); Phantom Train (battlefield)
+Prerequisites: You've had two or more lands enter this turn.
+  Noncreature artifacts you control have total mana value 11 or greater.
+Steps: Cast Metalwork Colossus by paying {0}, which enters with at least two +1/+1 counters on it due to Bioengineered Future.
+  Activate Phantom Train by sacrificing Metalwork Colossus.
+  When Metalwork Colossus dies, The Ooze triggers, creating a Mutagen token for each +1/+1 counter Metalwork Colossus had.
+  Resolve the Phantom Train ability.
+  Activate Metalwork Colossus by sacrificing two Mutagens, returning it from your graveyard to your hand.
+  Repeat.
+
+## Combo 4559-6797-7306-7430
+Cards: Metalwork Colossus + The Ooze + Gorma, the Gullet + Phantom Train
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite artifact tokens; Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite Mutagen tokens; Infinite death triggers; Infinite creature sacrifice triggers; Infinite storm count
+Start: Metalwork Colossus (hand); The Ooze (battlefield); Gorma, the Gullet (battlefield); Phantom Train (battlefield)
+Prerequisites: Noncreature artifacts you control have total mana value 11 or greater.
+  You've had two creatures die under your control this turn.
+Steps: Cast Metalwork Colossus by paying {0}, which enters with at least two +1/+1 counters on it due to Gorma.
+  Activate Phantom Train by sacrificing Metalwork Colossus.
+  When Metalwork Colossus dies, Gorma and The Ooze trigger.
+  Resolve The Ooze's trigger, creating a Mutagen token for each +1/+1 counter Metalwork Colossus had.
+  Resolve Gorma's trigger, putting a +1/+1 counter on it.
+  Resolve the Phantom Train ability.
+  Activate Metalwork Colossus by sacrificing two Mutagens, returning it from your graveyard to your hand.
+  Repeat.
+
+## Combo 4559-6798-7096-7306
+Cards: Metalwork Colossus + The Ooze + Bioengineered Future + Umbral Collar Zealot
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite surveil; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite Mutagen tokens; Infinite death triggers; Infinite creature sacrifice triggers; Infinite storm count
+Start: Metalwork Colossus (hand); The Ooze (battlefield); Bioengineered Future (battlefield); Umbral Collar Zealot (battlefield)
+Prerequisites: You've had two or more lands enter this turn.
+  Noncreature artifacts you control have total mana value 11 or greater.
+Steps: Cast Metalwork Colossus by paying {0}, which enters with at least two +1/+1 counters on it due to Bioengineered Future.
+  Activate Umbral Collar Zealot by sacrificing Metalwork Colossus.
+  When Metalwork Colossus dies, The Ooze triggers, creating a Mutagen token for each +1/+1 counter Metalwork Colossus had.
+  Resolve the Umbral Collar Zealot ability.
+  Activate Metalwork Colossus by sacrificing two Mutagens, returning it from your graveyard to your hand.
+  Repeat.
+
+## Combo 4559-6798-7306-7430
+Cards: Metalwork Colossus + The Ooze + Gorma, the Gullet + Umbral Collar Zealot
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
+Produces: Infinite surveil; Infinite artifact tokens; Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite Mutagen tokens; Infinite death triggers; Infinite creature sacrifice triggers; Infinite storm count
+Start: Metalwork Colossus (hand); The Ooze (battlefield); Gorma, the Gullet (battlefield); Umbral Collar Zealot (battlefield)
+Prerequisites: Noncreature artifacts you control have total mana value 11 or greater.
+  You've had two creatures die under your control this turn.
+Steps: Cast Metalwork Colossus by paying {0}, which enters with at least two +1/+1 counters on it due to Gorma.
+  Activate Umbral Collar Zealot by sacrificing Metalwork Colossus.
+  When Metalwork Colossus dies, Gorma and The Ooze trigger.
+  Resolve The Ooze's trigger, creating a Mutagen token for each +1/+1 counter Metalwork Colossus had.
+  Resolve Gorma's trigger, putting a +1/+1 counter on it.
+  Resolve the Umbral Collar Zealot ability.
+  Activate Metalwork Colossus by sacrificing two Mutagens, returning it from your graveyard to your hand.
+  Repeat.
+
+## Combo 4571-4772-5702
+Cards: Springheart Nantuko + Life // Death + Doubling Season
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 140 | Commander: legal | Mana needed: {2}{G}{G}{G}
+Produces: Infinite creature tokens; Infinite tapped Forest tokens; Infinite creature ETB; Infinite landfall triggers
+Start: Springheart Nantuko (hand); Life // Death (hand); Doubling Season (battlefield)
+Prerequisites: You control a Forest that enters the battlefield untapped.
+Steps: Animate a Forest that enters untapped using Life // Death
+  Cast Springheart Nantuko for its bestow cost by paying {1}{G}, attaching it to the animated Forest.
+  Play a land. When the land enters, Springheart Nantuko triggers, causing you to pay {1}{G} to create two token copies of the Forest that enters untapped.
+  When the Forest tokens enter, Springheart Nantuko triggers twice.
+  Holding priority, activate the Forest tokens by tapping them, adding {G}{G}.
+  Resolve the first Springheart Nantuko trigger, choosing not to pay and creating two 1/1 Insect creature tokens.
+  Resolve the second Springheart Nantuko trigger, causing you to pay {1}{G} to create two token copies of the Forest that enters untapped.
+  Repeat from step 4.
+
+## Combo 4613-4927-5310-5477-5627
+Cards: Wight of the Reliquary + Agatha's Soul Cauldron + Bloodghast + Insidious Roots + Tyvar, Jubilant Brawler
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 27 | Commander: legal
+Produces: Near-infinite tapped creature tokens; Put all lands from your library onto the battlefield tapped; Near-infinite +1/+1 counters on Plants you control; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite landfall triggers; Near-infinite creature sacrifice triggers
+Start: Wight of the Reliquary (exile: exiled by Agatha's Soul Cauldron); Agatha's Soul Cauldron (battlefield); Bloodghast (battlefield); Insidious Roots (battlefield); Tyvar, Jubilant Brawler (battlefield)
+Prerequisites: There is a land card in your library.
+  You control a creature other than Bloodghast that is untapped and that has a +1/+1 counter on it.
+Steps: Activate a creature you control that has a +1/+1 counter on it by tapping it and sacrificing Bloodghast, searching your library for a land card and putting it onto the battlefield tapped.
+  When the land enters, Bloodghast triggers, returning itself from your graveyard to the battlefield tapped.
+  Insidious Roots triggers, creating a 0/1 Plant creature token and then putting a +1/+1 counter on each Plant you control.
+  Repeat using the Plant instead until no lands are in your library.
+
+## Combo 4613-5295-5310-5477-5627
+Cards: Wight of the Reliquary + Agatha's Soul Cauldron + Bloodghast + Insidious Roots + Thousand-Year Elixir
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal
+Produces: Near-infinite tapped creature tokens; Put all lands from your library onto the battlefield tapped; Near-infinite +1/+1 counters on Plants you control; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite landfall triggers; Near-infinite creature sacrifice triggers
+Start: Wight of the Reliquary (exile: exiled by Agatha's Soul Cauldron); Agatha's Soul Cauldron (battlefield); Bloodghast (battlefield); Insidious Roots (battlefield); Thousand-Year Elixir (battlefield)
+Prerequisites: There is a land card in your library.
+  You control a creature other than Bloodghast that is untapped and that has a +1/+1 counter on it.
+Steps: Activate a creature you control that has a +1/+1 counter on it by tapping it and sacrificing Bloodghast, searching your library for a land card and putting it onto the battlefield tapped.
+  When the land enters, Bloodghast triggers, returning itself from your graveyard to the battlefield tapped.
+  Insidious Roots triggers, creating a 0/1 Plant creature token and then putting a +1/+1 counter on each Plant you control.
+  Repeat using the Plant instead until no lands are in your library.
+
+## Combo 4616-4771-5220-6900
+Cards: Mortuary + Myr Scrapling + Moldervine Reclamation + Gwenom, Remorseless
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
+Produces: Infinite card draw; Near-infinite +1/+1 counters on creatures you control; Near-infinite lifegain triggers; Near-infinite creature ETB; Infinite draw triggers; Near-infinite storm count; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
+Start: Mortuary (battlefield); Myr Scrapling (battlefield); Moldervine Reclamation (battlefield); Gwenom, Remorseless (battlefield)
+Prerequisites: Gwenom has attacked this turn.
+Steps: Activate Myr Scrapling by sacrificing it.
+  When Myr Scrapling dies, Mortuary and Moldervine Reclamation trigger.
+  Resolve the Mortuary trigger, putting Myr Scrapling from your graveyard onto the top of your library.
+  Resolve the Moldervine Reclamation trigger, causing you to gain 1 life and draw a card.
+  Resolve the Myr Scrapling ability.
+  Cast Myr Scrapling from the top of your library by paying 1 life.
+  Repeat.
+
+## Combo 4616-4809-5220
+Cards: Mortuary + Moldervine Reclamation + Shifting Wall
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 160 | Commander: legal
+Produces: Infinite lifegain; Infinite lifegain triggers; Infinite draw triggers; Infinite creature LTB; Infinite creature ETB; Infinite death triggers; Infinite storm count
+Start: Mortuary (battlefield); Moldervine Reclamation (battlefield); Shifting Wall (hand)
+Steps: Cast Shifting Wall by paying {0}.
+  Shifting Wall enters and dies as a state-based action due to having 0 toughness, triggering Mortuary and Moldervine Reclamation.
+  Resolve the Mortuary trigger, putting Shifting Wall from your graveyard onto the top of your library.
+  Resolve the Moldervine Reclamation trigger, causing you to draw a card, thus drawing Shifting Wall from your library, and gain 1 life.
+  Repeat.
+
+## Combo 4616-4929-5220
+Cards: Mortuary + Moldervine Reclamation + Cryptic Trilobite
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 160 | Commander: legal
+Produces: Infinite lifegain; Infinite lifegain triggers; Infinite draw triggers; Infinite creature LTB; Infinite creature ETB; Infinite death triggers; Infinite storm count
+Start: Mortuary (battlefield); Moldervine Reclamation (battlefield); Cryptic Trilobite (hand)
+Steps: Cast Cryptic Trilobite by paying {0}.
+  Cryptic Trilobite enters and dies as a state-based action due to having 0 toughness, triggering Mortuary and Moldervine Reclamation.
+  Resolve the Mortuary trigger, putting Cryptic Trilobite from your graveyard onto the top of your library.
+  Resolve the Moldervine Reclamation trigger, causing you to draw a card, thus drawing Cryptic Trilobite from your library, and gain 1 life.
+  Repeat.
+
+## Combo 4616-5220-6294
+Cards: Mortuary + Moldervine Reclamation + Marketback Walker
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 160 | Commander: legal
+Produces: Infinite lifegain; Infinite lifegain triggers; Infinite draw triggers; Infinite creature LTB; Infinite creature ETB; Infinite death triggers; Infinite storm count
+Start: Mortuary (battlefield); Moldervine Reclamation (battlefield); Marketback Walker (hand)
+Steps: Cast Marketback Walker by paying {0}.
+  Marketback Walker enters and dies as a state-based action due to having 0 toughness, triggering Mortuary and Moldervine Reclamation.
+  Resolve the Mortuary trigger, putting Marketback Walker from your graveyard onto the top of your library.
+  Resolve the Moldervine Reclamation trigger, causing you to draw a card, thus drawing Marketback Walker from your library, and gain 1 life.
+  Repeat.
+
+## Combo 4616-5220-6505-6900
+Cards: Mortuary + Spore Frog + Moldervine Reclamation + Gwenom, Remorseless
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite card draw; Near-infinite lifegain triggers; Infinite draw triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers; Near-infinite storm count
+Start: Mortuary (battlefield); Spore Frog (battlefield); Moldervine Reclamation (battlefield); Gwenom, Remorseless (battlefield)
+Prerequisites: Gwenom has attacked this turn.
+Steps: Activate Spore Frog by sacrificing it.
+  When Spore Frog dies, Mortuary and Moldervine Reclamation trigger.
+  Resolve the Mortuary trigger, putting Spore Frog from your graveyard onto the top of your library.
+  Resolve the Moldervine Reclamation trigger, causing you to gain 1 life and draw a card.
+  Resolve the Spore Frog ability.
+  Cast Spore Frog from the top of your library by paying 1 life.
+  Repeat.
+
+## Combo 4616-5670-6291
+Cards: Warren Soultrader + Moldervine Reclamation + Stridehangar Automaton
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 150 | Commander: legal
+Produces: Infinite colored mana; Infinite Treasure tokens; Infinite artifact tokens; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Warren Soultrader (battlefield); Moldervine Reclamation (battlefield); Stridehangar Automaton (battlefield)
+Prerequisites: You control at least one additional creature.
+  Your life total is at least 2.
+Steps: Activate Warren Soultrader by paying 1 life and sacrificing another creature.
+  When the creature dies, Moldervine Reclamation triggers, causing you to gain 1 life and draw a card.
+  Resolve the Warren Soultrader ability, creating a Treasure token and a 1/1 Thopter artifact creature token.
+  Repeat.
+
+## Combo 4631-4929-7743
+Cards: Heroic Feast + Essence Depleter + Cryptic Trilobite
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite lifegain; Infinite lifeloss; Infinite lifegain triggers
+Start: Heroic Feast (battlefield); Essence Depleter (battlefield); Cryptic Trilobite (battlefield)
+Steps: Activate Essence Depleter, causing you to gain 1 life and target opponent to lose 1 life
+  Heroic Feast triggers, putting a +1/+1 counter on Cryptic Trilobite.
+  Activate Cryptic Trilobite by removing a +1/+1 counter from it, adding at least {2}.
+  Repeat.
+
+## Combo 4651-5610
+Cards: Hydra Omnivore + Phyresis
+Color identity: BG | Bracket: 3-4+ (Spicy) | Popularity: 280 | Commander: legal
+Produces: Each opponent loses the game
+Start: Hydra Omnivore (battlefield); Phyresis (battlefield)
+Prerequisites: Phyresis attached to Hydra Omnivore.
+  An opponent cannot block Hydra Omnivore.
+  You have a way to increase Hydra Omnivore's power by 2 or more, or each opponent has at least two poison counters.
+Steps: Deal combat damage to an opponent using Hydra Omnivore, causing them to get at least eight poison counters.
+  The opponent loses the game as a state-based action due to having ten or more poison counters.
+  Hydra Omnivore triggers, causing each other opponent to get at least eight poison counters.
+  Each remaining opponent loses the game as a state-based action due to having ten or more poison counters.
+
+## Combo 4659-5003-5776-7273
+Cards: Unlucky Cabbage Merchant + Nim Deathmantle + Krark-Clan Ironworks + Ygra, Eater of All
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal | Mana needed: {2}
+Produces: Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Near-infinite landfall triggers; Put all basic lands from your library onto the battlefield tapped
+Start: Unlucky Cabbage Merchant (battlefield); Nim Deathmantle (battlefield); Krark-Clan Ironworks (battlefield); Ygra, Eater of All (battlefield)
+Steps: Activate Krark-Clan Ironworks by sacrificing Unlucky Cabbage Merchant, as it's an artifact due to Ygra, adding {C}{C}.
+  When Unlucky Cabbage Merchant dies, Ygra and Nim Deathmantle trigger.
+  Resolve the Ygra trigger, putting two +1/+1 counters on it.
+  Resolve the Nim Deathmantle trigger, causing you to pay {4} to return Unlucky Cabbage Merchant from your graveyard to the battlefield and attach Nim Deathmantle to it.
+  When Unlucky Cabbage Merchant enters, its first ability triggers, creating a Food token.
+  Activate Krark-Clan Ironworks by sacrificing the Food, adding {C}{C}.
+  Unlucky Cabbage Merchant's second ability and Ygra trigger.
+  Resolve the Ygra trigger, putting two +1/+1 counters on it.
+  Holding priority, repeat steps 1 through 5 one additional time.
+  Resolve the Unlucky Cabbage Merchant trigger from step 7, searching your library for a basic land card and putting it onto the battlefield tapped. You will not shuffle Unlucky Cabbage Merchant as it's a new object.
+  Repeat from step 6.
+
+## Combo 4659-5003-6554-7430
+Cards: Mister Gutsy + Nim Deathmantle + Krark-Clan Ironworks + Gorma, the Gullet
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {2} if Mister Gutsy doesn't have a +1/+1 counter on it
+Produces: Exile your library with the ability to play the exiled cards until end of turn; Infinite colorless mana; Infinite artifact tokens; Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite Junk tokens; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
+Start: Mister Gutsy (battlefield); Nim Deathmantle (battlefield); Krark-Clan Ironworks (battlefield); Gorma, the Gullet (battlefield)
+Steps: Activate Krark-Clan Ironworks by sacrificing Mister Gutsy, adding {C}{C}.
+  When Mister Gutsy dies, its second ability and Nim Deathmantle trigger.
+  Resolve the Mister Gutsy trigger, creating a number of Junk tokens equal to the number of +1/+1 counters that were on it.
+  If you created a Junk token, activate Krark-Clan Ironworks by sacrificing a Junk, adding {C}{C}.
+  Resolve the Nim Deathmantle trigger, causing you to pay {4} to return Mister Gutsy from your graveyard to the battlefield with a +1/+1 counter on it, and attaching Nim Deathmantle to it.
+  Repeat.
+
+## Combo 4659-5003-6644-6798
+Cards: Ancient Adamantoise + Nim Deathmantle + Krark-Clan Ironworks + Umbral Collar Zealot
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {4}
+Produces: Infinite colorless mana; Infinite tapped Treasure tokens; Infinite surveil; Infinite artifact tokens; Infinite artifact ETB; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Ancient Adamantoise (battlefield); Nim Deathmantle (battlefield); Krark-Clan Ironworks (battlefield); Umbral Collar Zealot (battlefield)
+Steps: Activate Umbral Collar Zealot by sacrificing Ancient Adamantoise.
+  When Ancient Adamantoise dies, it and Nim Deathmantle trigger.
+  Resolve the Nim Deathmantle trigger, causing you to pay {4} to return Ancient Adamantoise from your graveyard to the battlefield and attach Nim Deathmantle to it.
+  Resolve the Ancient Adamantoise trigger, creating ten tapped Treasure tokens.
+  Resolve the Umbral Collar Zealot ability.
+  Activate Krark-Clan Ironworks twice by sacrificing two Treasures, adding {C}{C}{C}{C}.
+  Repeat.
+
+## Combo 4659-5003-6644-8095
+Cards: Ancient Adamantoise + Nim Deathmantle + Krark-Clan Ironworks + Hammerhead, Maggia Boss
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {4}
+Produces: Infinite colorless mana; Infinite tapped Treasure tokens; Infinite +1/+1 counters on a creature; Infinite artifact tokens; Infinite artifact ETB; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Ancient Adamantoise (battlefield); Nim Deathmantle (battlefield); Krark-Clan Ironworks (battlefield); Hammerhead, Maggia Boss (battlefield)
+Steps: Activate Hammerhead by sacrificing Ancient Adamantoise.
+  When Ancient Adamantoise dies, it and Nim Deathmantle trigger.
+  Resolve the Nim Deathmantle trigger, causing you to pay {4} to return Ancient Adamantoise from your graveyard to the battlefield and attach Nim Deathmantle to it.
+  Resolve the Ancient Adamantoise trigger, creating ten tapped Treasure tokens.
+  Resolve the Hammerhead ability.
+  Activate Krark-Clan Ironworks twice by sacrificing two Treasures, adding {C}{C}{C}{C}.
+  Repeat.
+
+## Combo 4659-5086-6872
+Cards: Long Feng, Grand Secretariat + Krark-Clan Ironworks + Triskelavus
+Color identity: BG | Bracket: 3-4+ (Spicy) | Popularity: 2 | Commander: legal | Mana needed: {1}
+Produces: Infinite colorless mana; Infinite damage; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Long Feng, Grand Secretariat (battlefield); Krark-Clan Ironworks (battlefield); Triskelavus (battlefield)
+Steps: Activate Triskelavus by paying {1} and removing a +1/+1 counter from it, creating a creature token.
+  Activate Krark-Clan Ironworks by sacrificing the creature token, adding {C}{C}.
+  When the creature token dies, Lord Feng triggers, putting a +1/+1 counter on Triskelavus.
+  Repeat.
+Notes: If mana allows, you can instead sacrifice the Triskelavites to their own abilities.
+
+## Combo 4659-5113-5220
+Cards: Mortuary + Krark-Clan Ironworks + Realmwalker
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite colorless mana; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
+Start: Mortuary (battlefield); Krark-Clan Ironworks (battlefield); Realmwalker (battlefield)
+Prerequisites: You control another nontoken artifact creature that can be cast using {C}{C} or less.
+  Realmwalker has a creature type noted that is found on the nontoken creature mentioned above.
+Steps: Activate Krark-Clan Ironworks by sacrificing the nontoken creature, adding {C}{C}.
+  When the creature dies, Mortuary triggers, putting the creature from your graveyard onto the top of your library.
+  Cast the creature by paying its mana cost.
+  Repeat.
+
 ## Combo 4659-5220-5447
 Cards: Mortuary + Krark-Clan Ironworks + Case of the Locked Hothouse
 Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
@@ -69,7 +780,7 @@ Steps: Activate Krark-Clan Ironworks by sacrificing any other creature, adding {
 
 ## Combo 4659-5777-7810
 Cards: Camellia, the Seedmiser + Krark-Clan Ironworks + Tippy-Toe, Terrific Partner
-Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 410 | Commander: legal
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 420 | Commander: legal
 Produces: Infinite colorless mana; Infinite creature tokens; Infinite lifegain; Infinite artifact tokens; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite Food tokens
 Start: Camellia, the Seedmiser (battlefield); Krark-Clan Ironworks (battlefield); Tippy-Toe, Terrific Partner (battlefield)
 Prerequisites: You control at least one Food.
@@ -820,7 +1531,7 @@ Steps: Activate Hammerhead by sacrificing the nontoken creature.
 
 ## Combo 4871-5256-5695-6019
 Cards: Scourge of Nel Toth + Infested Thrinax + Pitiless Plunderer + Altar of Dementia
-Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 7 | Commander: legal | Mana needed: {3}{B}{G}
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 6 | Commander: legal | Mana needed: {3}{B}{G}
 Produces: Infinite colored mana; Infinite mill; Infinite self-mill; Infinite creature tokens; Infinite Treasure tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
 Start: Scourge of Nel Toth (battlefield); Infested Thrinax (hand); Pitiless Plunderer (battlefield); Altar of Dementia (battlefield)
 Steps: Cast Infested Thrinax by paying {3}{B}{G}
@@ -1065,7 +1776,7 @@ Notes: If the chosen land can enter untapped and produce mana, you may do so eac
 
 ## Combo 4927-5003-5256-7908
 Cards: The Notary Hobbits + Nim Deathmantle + Tyvar, Jubilant Brawler + Altar of Dementia
-Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {4}
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {4}
 Produces: Infinite colorless mana; Infinite mill; Infinite self-mill; Infinite creature tokens; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: The Notary Hobbits (battlefield); Nim Deathmantle (battlefield); Tyvar, Jubilant Brawler (battlefield); Altar of Dementia (battlefield)
 Steps: Activate Altar of Dementia by sacrificing The Notary Hobbits
@@ -1077,7 +1788,7 @@ Steps: Activate Altar of Dementia by sacrificing The Notary Hobbits
 
 ## Combo 4927-5003-6797-7908
 Cards: The Notary Hobbits + Nim Deathmantle + Tyvar, Jubilant Brawler + Phantom Train
-Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {4}
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {4}
 Produces: Infinite colorless mana; Infinite creature tokens; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: The Notary Hobbits (battlefield); Nim Deathmantle (battlefield); Tyvar, Jubilant Brawler (battlefield); Phantom Train (battlefield)
 Steps: Activate Phantom Train by sacrificing The Notary Hobbits
@@ -1089,7 +1800,7 @@ Steps: Activate Phantom Train by sacrificing The Notary Hobbits
 
 ## Combo 4927-5003-6798-7908
 Cards: The Notary Hobbits + Nim Deathmantle + Tyvar, Jubilant Brawler + Umbral Collar Zealot
-Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {4}
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {4}
 Produces: Infinite colorless mana; Infinite surveil; Infinite creature tokens; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: The Notary Hobbits (battlefield); Nim Deathmantle (battlefield); Tyvar, Jubilant Brawler (battlefield); Umbral Collar Zealot (battlefield)
 Steps: Activate Umbral Collar Zealot by sacrificing The Notary Hobbits
@@ -1101,7 +1812,7 @@ Steps: Activate Umbral Collar Zealot by sacrificing The Notary Hobbits
 
 ## Combo 4927-5003-7908-8095
 Cards: The Notary Hobbits + Nim Deathmantle + Tyvar, Jubilant Brawler + Hammerhead, Maggia Boss
-Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {4}
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {4}
 Produces: Infinite colorless mana; Infinite creature tokens; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: The Notary Hobbits (battlefield); Nim Deathmantle (battlefield); Tyvar, Jubilant Brawler (battlefield); Hammerhead, Maggia Boss (battlefield)
 Steps: Activate Hammerhead by sacrificing The Notary Hobbits
@@ -1126,7 +1837,7 @@ Steps: Activate Loot by sacrificing The Notary Hobbits
 
 ## Combo 4927-5003-7908-8249
 Cards: The Notary Hobbits + Nim Deathmantle + Tyvar, Jubilant Brawler + Defiant Salvager
-Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {4}
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {4}
 Produces: Infinite colorless mana; Infinite creature tokens; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: The Notary Hobbits (battlefield); Nim Deathmantle (battlefield); Tyvar, Jubilant Brawler (battlefield); Defiant Salvager (battlefield)
 Steps: Activate Defiant Salvager by sacrificing The Notary Hobbits
@@ -1138,7 +1849,7 @@ Steps: Activate Defiant Salvager by sacrificing The Notary Hobbits
 
 ## Combo 4927-5477-7686
 Cards: The Unbeatable Squirrel Girl + Insidious Roots + Tyvar, Jubilant Brawler
-Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 69 | Commander: legal | Mana needed: {1}{G}{G}{G}
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 70 | Commander: legal | Mana needed: {1}{G}{G}{G}
 Produces: Infinite colored mana; Infinite creature tokens; Infinite creature ETB
 Start: The Unbeatable Squirrel Girl (battlefield); Insidious Roots (battlefield); Tyvar, Jubilant Brawler (battlefield)
 Prerequisites: You control four or more Squirrels.
@@ -1269,7 +1980,7 @@ Steps: Activate Umbral Collar Zealot by sacrificing another nonland creature.
 
 ## Combo 5003-5295-6797-7908
 Cards: The Notary Hobbits + Nim Deathmantle + Thousand-Year Elixir + Phantom Train
-Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {4}
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {4}
 Produces: Infinite colorless mana; Infinite creature tokens; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: The Notary Hobbits (battlefield); Nim Deathmantle (battlefield); Thousand-Year Elixir (battlefield); Phantom Train (battlefield)
 Steps: Activate Phantom Train by sacrificing The Notary Hobbits
@@ -1281,7 +1992,7 @@ Steps: Activate Phantom Train by sacrificing The Notary Hobbits
 
 ## Combo 5003-5295-6798-7908
 Cards: The Notary Hobbits + Nim Deathmantle + Thousand-Year Elixir + Umbral Collar Zealot
-Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {4}
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {4}
 Produces: Infinite colorless mana; Infinite surveil; Infinite creature tokens; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: The Notary Hobbits (battlefield); Nim Deathmantle (battlefield); Thousand-Year Elixir (battlefield); Umbral Collar Zealot (battlefield)
 Steps: Activate Umbral Collar Zealot by sacrificing The Notary Hobbits
@@ -1293,7 +2004,7 @@ Steps: Activate Umbral Collar Zealot by sacrificing The Notary Hobbits
 
 ## Combo 5003-5295-7908-8095
 Cards: The Notary Hobbits + Nim Deathmantle + Thousand-Year Elixir + Hammerhead, Maggia Boss
-Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {4}
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {4}
 Produces: Infinite colorless mana; Infinite creature tokens; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: The Notary Hobbits (battlefield); Nim Deathmantle (battlefield); Thousand-Year Elixir (battlefield); Hammerhead, Maggia Boss (battlefield)
 Steps: Activate Hammerhead by sacrificing The Notary Hobbits
@@ -1318,7 +2029,7 @@ Steps: Activate Loot by sacrificing The Notary Hobbits
 
 ## Combo 5003-5295-7908-8249
 Cards: The Notary Hobbits + Nim Deathmantle + Thousand-Year Elixir + Defiant Salvager
-Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {4}
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {4}
 Produces: Infinite colorless mana; Infinite creature tokens; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: The Notary Hobbits (battlefield); Nim Deathmantle (battlefield); Thousand-Year Elixir (battlefield); Defiant Salvager (battlefield)
 Steps: Activate Defiant Salvager by sacrificing The Notary Hobbits
@@ -1475,7 +2186,7 @@ Steps: Cast Chthonian Nightmare by paying {B}.
 
 ## Combo 5075-5256-7084
 Cards: Beifong's Bounty Hunters + Altar of Dementia + Ogre Slumlord
-Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 10 | Commander: legal
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 11 | Commander: legal
 Produces: Infinite mill; Infinite self-mill; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
 Start: Beifong's Bounty Hunters (battlefield); Altar of Dementia (battlefield); Ogre Slumlord (battlefield)
 Prerequisites: You control a land.
@@ -1509,7 +2220,7 @@ Steps: Activate Phantom Train by sacrificing another nonland creature.
 
 ## Combo 5075-6798-7084
 Cards: Beifong's Bounty Hunters + Umbral Collar Zealot + Ogre Slumlord
-Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 27 | Commander: legal
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 28 | Commander: legal
 Produces: Infinite surveil; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
 Start: Beifong's Bounty Hunters (battlefield); Umbral Collar Zealot (battlefield); Ogre Slumlord (battlefield)
 Prerequisites: You control a land.
@@ -1538,7 +2249,7 @@ Steps: Activate Warren Soultrader by paying 1 life and sacrificing a creature to
 
 ## Combo 5170-5256-6132-7452
 Cards: Junji, the Midnight Sky + Altar of Dementia + Cauldron of Essence + Metamorphosis Fanatic
-Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 80 | Commander: legal
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 81 | Commander: legal
 Produces: Infinite lifeloss; Infinite mill; Infinite self-mill; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Junji, the Midnight Sky (battlefield); Altar of Dementia (battlefield); Cauldron of Essence (battlefield); Metamorphosis Fanatic (battlefield)
 Steps: Activate Altar of Dementia by sacrificing Metamorphosis Fanatic.
@@ -1602,7 +2313,7 @@ Steps: Activate Phantom Train by sacrificing Metamorphosis Fanatic.
 
 ## Combo 5170-6132-6798-7452
 Cards: Junji, the Midnight Sky + Umbral Collar Zealot + Cauldron of Essence + Metamorphosis Fanatic
-Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 73 | Commander: legal
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 72 | Commander: legal
 Produces: Infinite lifeloss; Infinite surveil; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Junji, the Midnight Sky (battlefield); Umbral Collar Zealot (battlefield); Cauldron of Essence (battlefield); Metamorphosis Fanatic (battlefield)
 Steps: Activate Umbral Collar Zealot by sacrificing Metamorphosis Fanatic.
@@ -1682,7 +2393,7 @@ Steps: Activate Defiant Salvager by sacrificing Metamorphosis Fanatic.
 
 ## Combo 5220-5256-6481
 Cards: Colossal Grave-Reaver + Altar of Dementia + Mortuary
-Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 61 | Commander: legal
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 62 | Commander: legal
 Produces: Infinite self-mill; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Colossal Grave-Reaver (battlefield); Altar of Dementia (battlefield); Mortuary (battlefield)
 Prerequisites: You control another nontoken creature whose power is 1 or greater.
@@ -2149,7 +2860,7 @@ Steps: Activate Altar of Dementia by sacrificing a persist creature that doesn't
 
 ## Combo 5256-6887-7084
 Cards: Beifong's Bounty Hunters + Altar of Dementia + The Skullspore Nexus
-Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 210 | Commander: legal
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 220 | Commander: legal
 Produces: Infinite mill; Infinite self-mill; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
 Start: Beifong's Bounty Hunters (battlefield); Altar of Dementia (battlefield); The Skullspore Nexus (battlefield)
 Prerequisites: You control a land.
@@ -2179,7 +2890,7 @@ Steps: Activate Altar of Dementia by sacrificing the creature with persist.
 
 ## Combo 5256-7083-7084
 Cards: Baloth Prime + Beifong's Bounty Hunters + Altar of Dementia
-Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 54 | Commander: legal
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 55 | Commander: legal
 Produces: Infinite mill; Infinite self-mill; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers
 Start: Baloth Prime (battlefield); Beifong's Bounty Hunters (battlefield); Altar of Dementia (battlefield)
 Prerequisites: You control a land.
@@ -2212,7 +2923,7 @@ Steps: Activate Altar of Dementia by sacrificing another nonland creature you co
 
 ## Combo 5256-7084-7316
 Cards: Beifong's Bounty Hunters + Altar of Dementia + Rat King, Pale Piper
-Color identity: BG | Bracket: 3-4+ (Spicy) | Popularity: 4 | Commander: legal
+Color identity: BG | Bracket: 3-4+ (Spicy) | Popularity: 5 | Commander: legal
 Produces: Infinite mill; Infinite self-mill; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
 Start: Beifong's Bounty Hunters (battlefield); Altar of Dementia (battlefield); Rat King, Pale Piper (battlefield)
 Prerequisites: You control a land.
@@ -2277,7 +2988,7 @@ Steps: Activate Altar of Dementia by sacrificing another nonland creature you co
 
 ## Combo 5256-7084-8347
 Cards: Beifong's Bounty Hunters + Altar of Dementia + Sela, Tal Shiar Paradox
-Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal
 Produces: Infinite mill; Infinite self-mill; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers
 Start: Beifong's Bounty Hunters (battlefield); Altar of Dementia (battlefield); Sela, Tal Shiar Paradox (battlefield)
 Prerequisites: You control a land.
@@ -2308,7 +3019,7 @@ Notes: Each loop, Gorma will place an additional +1/+1 counter on the persist cr
 
 ## Combo 5295-5477-7686
 Cards: The Unbeatable Squirrel Girl + Insidious Roots + Thousand-Year Elixir
-Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 28 | Commander: legal | Mana needed: {1}{G}{G}{G}
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 29 | Commander: legal | Mana needed: {1}{G}{G}{G}
 Produces: Infinite colored mana; Infinite creature tokens; Infinite creature ETB
 Start: The Unbeatable Squirrel Girl (battlefield); Insidious Roots (battlefield); Thousand-Year Elixir (battlefield)
 Prerequisites: You control four or more Squirrels.
@@ -2430,7 +3141,7 @@ Notes: You'll create double as many Squirrels each loop. All Squirrels beyond th
 
 ## Combo 5508-5641-6854
 Cards: Basking Broodscale + Railway Brawler + Host of the Hereafter
-Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 62 | Commander: legal | Mana needed: {1}{G}
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 61 | Commander: legal | Mana needed: {1}{G}
 Produces: Infinite colorless mana; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Basking Broodscale (hand); Railway Brawler (battlefield); Host of the Hereafter (battlefield)
 Steps: Cast Basking Broodscale by paying {1}{G}.
@@ -2443,7 +3154,7 @@ Steps: Cast Basking Broodscale by paying {1}{G}.
 
 ## Combo 5508-6797--5
 Cards: Phantom Train + Railway Brawler
-Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 24 | Commander: legal
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 25 | Commander: legal
 Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Requires: Persist Creature (battlefield: without a -1/-1 counter on it)
 Start: Phantom Train (battlefield); Railway Brawler (battlefield)
@@ -2506,7 +3217,7 @@ Steps: Cast Basking Broodscale by paying {1}{G}.
 
 ## Combo 5641-6258-6854
 Cards: Basking Broodscale + Thunderous Velocipede + Host of the Hereafter
-Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 46 | Commander: legal | Mana needed: {1}{G}
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 47 | Commander: legal | Mana needed: {1}{G}
 Produces: Infinite colorless mana; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Basking Broodscale (hand); Thunderous Velocipede (battlefield); Host of the Hereafter (battlefield)
 Steps: Cast Basking Broodscale by paying {1}{G}, which enters with a +1/+1 counter on it due to Thunderous Velocipede.
@@ -2635,7 +3346,7 @@ Steps: Activate Umbral Collar Zealot by sacrificing the persist creature that ha
 
 ## Combo 5662-8095--5--195
 Cards: Hammerhead, Maggia Boss + Reyhan, Last of the Abzan
-Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 53 | Commander: legal
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 54 | Commander: legal
 Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Requires: 2x Persist Creature (battlefield)
 Requires: Increases +1/+1 Counter Placement but not -1/-1 (battlefield)
@@ -2734,7 +3445,7 @@ Steps: Activate Warren Soultrader by paying 1 life and sacrificing another creat
 
 ## Combo 5670-6578-6705
 Cards: Warren Soultrader + Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel + Quina, Qu Gourmet
-Color identity: BG | Bracket: 3-4+ (Spicy) | Popularity: 590 | Commander: legal
+Color identity: BG | Bracket: 3-4+ (Spicy) | Popularity: 600 | Commander: legal
 Produces: Infinite colored mana; Infinite lifeloss; Infinite Treasure tokens; Infinite artifact tokens; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Warren Soultrader (battlefield); Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel (battlefield); Quina, Qu Gourmet (battlefield)
 Prerequisites: You control at least one additional creature.
@@ -3017,7 +3728,7 @@ Steps: Activate Mushroom Watchdogs by sacrificing a Food.
 
 ## Combo 5777-7810-8095
 Cards: Camellia, the Seedmiser + Hammerhead, Maggia Boss + Tippy-Toe, Terrific Partner
-Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 38 | Commander: legal
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 40 | Commander: legal
 Produces: Infinite creature tokens; Infinite artifact tokens; Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite Food tokens
 Start: Camellia, the Seedmiser (battlefield); Hammerhead, Maggia Boss (battlefield); Tippy-Toe, Terrific Partner (battlefield)
 Prerequisites: You control at least one Food.
@@ -3139,7 +3850,7 @@ Steps: Activate Hammerhead by sacrificing the persist creature.
 
 ## Combo 6323-7398
 Cards: Dina, Essence Brewer + Jumbo Cactuar
-Color identity: BG | Bracket: 4+ (Ruthless) | Popularity: 4500 | Commander: legal | Mana needed: {2}
+Color identity: BG | Bracket: 4+ (Ruthless) | Popularity: 4600 | Commander: legal | Mana needed: {2}
 Produces: Near-infinite lifegain; Near-infinite +1/+1 counters on a creature
 Start: Dina, Essence Brewer (battlefield: without summoning sickness); Jumbo Cactuar (battlefield: without summoning sickness)
 Prerequisites: Your deck size is at least 2 if Dina's first ability hasn't triggered this turn.
@@ -3282,7 +3993,7 @@ Steps: Activate Phantom Train by sacrificing another nonland creature you contro
 
 ## Combo 6529-6798-7084
 Cards: Beifong's Bounty Hunters + Umbral Collar Zealot + Curse of the Restless Dead
-Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 40 | Commander: legal
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 41 | Commander: legal
 Produces: Infinite creature tokens; Infinite surveil; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers
 Start: Beifong's Bounty Hunters (battlefield); Umbral Collar Zealot (battlefield); Curse of the Restless Dead (battlefield: attached to you)
 Prerequisites: You control a land.
@@ -3369,7 +4080,7 @@ Steps: Activate Umbral Collar Zealot by sacrificing the persist creature.
 
 ## Combo 6602-8095--5
 Cards: Hammerhead, Maggia Boss + Tromell, Seymour's Butler
-Color identity: BG | Bracket: 2-3+ (Oddball) | Popularity: 37 | Commander: legal
+Color identity: BG | Bracket: 2-3+ (Oddball) | Popularity: 38 | Commander: legal
 Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Requires: Persist Creature (battlefield)
 Start: Hammerhead, Maggia Boss (battlefield); Tromell, Seymour's Butler (battlefield)
@@ -3755,7 +4466,7 @@ Steps: Activate Phantom Train by sacrificing another nonland creature you contro
 
 ## Combo 6797-7084-8347
 Cards: Beifong's Bounty Hunters + Phantom Train + Sela, Tal Shiar Paradox
-Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
 Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers
 Start: Beifong's Bounty Hunters (battlefield); Phantom Train (battlefield); Sela, Tal Shiar Paradox (battlefield)
 Prerequisites: You control a land.
@@ -3866,7 +4577,7 @@ Steps: Activate Umbral Collar Zealot by sacrificing a persist creature that does
 
 ## Combo 6798-6887-7084
 Cards: Beifong's Bounty Hunters + Umbral Collar Zealot + The Skullspore Nexus
-Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 180 | Commander: legal
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 190 | Commander: legal
 Produces: Infinite surveil; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
 Start: Beifong's Bounty Hunters (battlefield); Umbral Collar Zealot (battlefield); The Skullspore Nexus (battlefield)
 Prerequisites: You control a land.
@@ -3896,7 +4607,7 @@ Steps: Activate Umbral Collar Zealot by sacrificing the creature with persist.
 
 ## Combo 6798-7083-7084
 Cards: Baloth Prime + Beifong's Bounty Hunters + Umbral Collar Zealot
-Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 89 | Commander: legal
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 88 | Commander: legal
 Produces: Infinite surveil; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers
 Start: Baloth Prime (battlefield); Beifong's Bounty Hunters (battlefield); Umbral Collar Zealot (battlefield)
 Prerequisites: You control a land.
@@ -3913,7 +4624,7 @@ Steps: Activate Umbral Collar Zealot by sacrificing another nonland creature you
 
 ## Combo 6798-7084-7201
 Cards: Beifong's Bounty Hunters + Umbral Collar Zealot + Sapling Nursery
-Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 53 | Commander: legal
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 54 | Commander: legal
 Produces: Infinite creature tokens; Infinite surveil; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
 Start: Beifong's Bounty Hunters (battlefield); Umbral Collar Zealot (battlefield); Sapling Nursery (battlefield)
 Prerequisites: You control a land.
@@ -3929,7 +4640,7 @@ Steps: Activate Umbral Collar Zealot by sacrificing another nonland creature you
 
 ## Combo 6798-7084-7316
 Cards: Beifong's Bounty Hunters + Umbral Collar Zealot + Rat King, Pale Piper
-Color identity: BG | Bracket: 3-4+ (Spicy) | Popularity: 17 | Commander: legal
+Color identity: BG | Bracket: 3-4+ (Spicy) | Popularity: 18 | Commander: legal
 Produces: Infinite surveil; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
 Start: Beifong's Bounty Hunters (battlefield); Umbral Collar Zealot (battlefield); Rat King, Pale Piper (battlefield)
 Prerequisites: You control a land.
@@ -3946,7 +4657,7 @@ Steps: Activate Umbral Collar Zealot by sacrificing another nonland creature.
 
 ## Combo 6798-7084-7705
 Cards: Beifong's Bounty Hunters + Umbral Collar Zealot + Mole Man, Moloid Master
-Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 200 | Commander: legal
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 210 | Commander: legal
 Produces: Infinite creature tokens; Infinite surveil; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
 Start: Beifong's Bounty Hunters (battlefield); Umbral Collar Zealot (battlefield); Mole Man, Moloid Master (battlefield)
 Prerequisites: You control a land.
@@ -3994,7 +4705,7 @@ Steps: Activate Umbral Collar Zealot by sacrificing another nonland creature you
 
 ## Combo 6798-7084-8347
 Cards: Beifong's Bounty Hunters + Umbral Collar Zealot + Sela, Tal Shiar Paradox
-Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 5 | Commander: legal
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 6 | Commander: legal
 Produces: Infinite surveil; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers
 Start: Beifong's Bounty Hunters (battlefield); Umbral Collar Zealot (battlefield); Sela, Tal Shiar Paradox (battlefield)
 Prerequisites: You control a land.
@@ -4063,7 +4774,7 @@ Steps: Activate Umbral Collar Zealot by sacrificing the persist creature.
 
 ## Combo 6798-7940--5
 Cards: Umbral Collar Zealot + Support Mission
-Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 18 | Commander: legal
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 19 | Commander: legal
 Produces: Infinite surveil; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Requires: Persist Creature (battlefield)
 Start: Umbral Collar Zealot (battlefield); Support Mission (battlefield)
@@ -4091,7 +4802,7 @@ Steps: Activate Hammerhead by sacrificing the persist creature that has a +1/+1 
 
 ## Combo 6872-8095--5
 Cards: Long Feng, Grand Secretariat + Hammerhead, Maggia Boss
-Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 220 | Commander: legal
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 230 | Commander: legal
 Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Requires: 2x Persist Creature (battlefield)
 Start: Long Feng, Grand Secretariat (battlefield); Hammerhead, Maggia Boss (battlefield)
@@ -4315,7 +5026,7 @@ Steps: Activate Defiant Salvager by sacrificing another nonland creature you con
 
 ## Combo 7084-8095-8347
 Cards: Beifong's Bounty Hunters + Hammerhead, Maggia Boss + Sela, Tal Shiar Paradox
-Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal
 Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers
 Start: Beifong's Bounty Hunters (battlefield); Hammerhead, Maggia Boss (battlefield); Sela, Tal Shiar Paradox (battlefield)
 Prerequisites: You control a land.
@@ -4348,7 +5059,7 @@ Steps: Activate Loot by sacrificing another nonland creature you control.
 
 ## Combo 7084-8249-8347
 Cards: Beifong's Bounty Hunters + Defiant Salvager + Sela, Tal Shiar Paradox
-Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: BG | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
 Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers
 Start: Beifong's Bounty Hunters (battlefield); Defiant Salvager (battlefield); Sela, Tal Shiar Paradox (battlefield)
 Prerequisites: You control a land.
@@ -4377,7 +5088,7 @@ Steps: Activate Hammerhead by sacrificing the persist creature.
 
 ## Combo 7388-8095--5
 Cards: Hammerhead, Maggia Boss + Rocksteady, Mutant Marauder
-Color identity: BG | Bracket: 2-3+ (Oddball) | Popularity: 33 | Commander: legal
+Color identity: BG | Bracket: 2-3+ (Oddball) | Popularity: 35 | Commander: legal
 Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Requires: Persist Creature (battlefield)
 Start: Hammerhead, Maggia Boss (battlefield); Rocksteady, Mutant Marauder (battlefield)
