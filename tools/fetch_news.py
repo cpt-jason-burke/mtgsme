@@ -22,6 +22,7 @@ SL_KEEP_DAYS = 180    # how long a Secret Lair item stays on the Secret Lair lis
 SL_KEEP = 40
 MAX_ARTICLE_FETCH = 25  # article pages read per run, for each of the news page and the archive search, to learn a Wizards article's date and picture (only new ones are read)
 WIZ = "https://magic.wizards.com"
+MIN_STORE_PAGE = 100_000   # the real store page is about 500 KB
 STORE = "https://secretlair.wizards.com/us"   # robots.txt allows /us; the "Coming Soon" teasers are in the page's upcoming_event_slides
 SL_RE = re.compile(r"secret[ -]?lair|superdrop", re.I)
 MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December"
@@ -245,7 +246,11 @@ def parse_store(page, prev=(), now=None):
         raise ValueError("not the Secret Lair store page (a queue or error page?)")
     arrays = [m.end() for m in re.finditer(r"upcoming_event_slides\s*=\s*(?=\[)", page)]
     if not arrays:
-        raise ValueError("no upcoming_event_slides on the store page (layout changed?)")
+        # With nothing teased the store leaves the whole block out (seen 2026-12-18, after Doomsdrop launched), so that is an answer,
+        # but only from a full store page: a short page is a queue or error page.
+        if len(page) < MIN_STORE_PAGE:
+            raise ValueError("the store page is too short to be the store (a queue or error page?)")
+        return []
     seen_at = {i.get("link"): i.get("seen") for i in prev}
     items, keys = [], set()
     for start in arrays:

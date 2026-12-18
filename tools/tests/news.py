@@ -215,6 +215,9 @@ class StoreTeasers(unittest.TestCase):
     def test_no_teasers_is_an_answer_but_a_broken_page_is_an_error(self):
         empty = "<title>Secret Lair | x</title><script>$scope.upcoming_event_slides = [];</script>"
         self.assertEqual(F.parse_store(empty, [], NOW), [])
+        full = "<title>Secret Lair | x</title>" + "<div>store</div>" * 10000   # a full page with no teaser block at all: nothing is teased
+        self.assertGreater(len(full), F.MIN_STORE_PAGE)
+        self.assertEqual(F.parse_store(full, [], NOW), [])
         for bad in ("<title>Queue-it</title>" + STORE_PAGE, "<title>Secret Lair</title> no data here",
                     "<title>Secret Lair</title><script>$scope.upcoming_event_slides = [{\"title\": oops}];</script>",
                     "<title>Secret Lair</title><script>$scope.upcoming_event_slides = [{\"title\": \"never closes\"</script>"):
