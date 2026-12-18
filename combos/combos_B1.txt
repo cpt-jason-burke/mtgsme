@@ -579,7 +579,7 @@ Steps: Activate Phantom Train twice by sacrificing Phyrexian Delver and Gray Mer
 
 ## Combo 122-328-2732-6798
 Cards: Prowling Geistcatcher + Phyrexian Delver + Gray Merchant of Asphodel + Umbral Collar Zealot
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 37 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 36 | Commander: legal
 Produces: Infinite lifegain; Infinite lifeloss; Infinite surveil; Each opponent loses the game; Infinite lifegain triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Prowling Geistcatcher (battlefield); Phyrexian Delver (battlefield); Gray Merchant of Asphodel (battlefield); Umbral Collar Zealot (battlefield)
 Steps: Activate Umbral Collar Zealot twice by sacrificing Phyrexian Delver and Gray Merchant.
@@ -748,8 +748,8 @@ Steps: Activate Phyrexian Altar by sacrificing Cadaver Imp, adding {B}.
 
 ## Combo 156-1642
 Cards: Scourge of the Skyclaves + Warlock Class
-Color identity: B | Bracket: 2-3+ (Oddball) | Popularity: 820 | Commander: legal | Mana needed: {5}{B}{B}
-Produces: Each opponent loses the game; Near-infinite lifeloss
+Color identity: B | Bracket: 2-3+ (Oddball) | Popularity: 830 | Commander: legal | Mana needed: {5}{B}{B}
+Produces: Each opponent loses the game; Near-infinite lifeloss; Infinite lifeloss
 Start: Scourge of the Skyclaves (hand); Warlock Class (battlefield)
 Prerequisites: Warlock Class is level three.
   Your life total is at least 2.
@@ -761,7 +761,7 @@ Steps: Cast Scourge of the Skyclaves with kicker by paying {5}{B}{B}.
 ## Combo 156-2607
 Cards: Scourge of the Skyclaves + Archfiend of Despair
 Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 2600 | Commander: legal | Mana needed: {B}
-Produces: Infinite lifeloss
+Produces: Infinite lifeloss; Each opponent loses the game
 Start: Scourge of the Skyclaves (hand); Archfiend of Despair (battlefield)
 Prerequisites: {5} {B}
 Steps: Cast Scourge of the Skyclaves kicked for {5}{B}{B}.
@@ -771,7 +771,7 @@ Steps: Cast Scourge of the Skyclaves kicked for {5}{B}{B}.
 ## Combo 156-4475
 Cards: Scourge of the Skyclaves + Wound Reflection
 Color identity: B | Bracket: 3+ (Powerful) | Popularity: 1700 | Commander: legal | Mana needed: {5}{B}{B}
-Produces: Infinite lifeloss
+Produces: Infinite lifeloss; Each opponent loses the game
 Start: Scourge of the Skyclaves (hand); Wound Reflection (battlefield)
 Steps: Cast Scourge of the Skyclaves kicked for {5}{B}{B}.
   When it enters the battlefield, each player loses half of their life, rounded up.
@@ -780,23 +780,13 @@ Steps: Cast Scourge of the Skyclaves kicked for {5}{B}{B}.
 ## Combo 156-5008
 Cards: Blitzwing, Cruel Tormentor // Blitzwing, Adaptive Assailant + Scourge of the Skyclaves
 Color identity: B | Bracket: 2-3+ (Oddball) | Popularity: 400 | Commander: legal | Mana needed: {5}{B}{B}
-Produces: Near-infinite lifeloss; Target opponent loses the game
+Produces: Near-infinite lifeloss; Target opponent loses the game; Each opponent loses the game; Infinite lifeloss
 Start: Blitzwing, Cruel Tormentor // Blitzwing, Adaptive Assailant (battlefield); Scourge of the Skyclaves (hand)
 Prerequisites: Your life total is at least 2.
 Steps: Cast Scourge of the Skyclaves with kicker by paying {5}{B}{B}.
   Scourge of the Skyclaves triggers, causing each player to lose life equal to half their life total, rounded up.
   At the beginning of your end step, Blitzwing triggers, causing an opponent to lose life equal to the life they lost this turn.
   The opponent loses the game due to having zero or less life.
-
-## Combo 156-5342
-Cards: Bloodletter of Aclazotz + Scourge of the Skyclaves
-Color identity: B | Bracket: 2-3+ (Oddball) | Popularity: 3400 | Commander: legal | Mana needed: {5}{B}{B}
-Produces: Each opponent loses the game; Infinite lifeloss
-Start: Bloodletter of Aclazotz (battlefield); Scourge of the Skyclaves (hand)
-Prerequisites: Your life total is at least 2.
-Steps: Cast Scourge of the Skyclaves kicked by paying {5}{B}{B}.
-  Scourge of the Skyclaves triggers, causing you to lose half your life total, and then causing each opponent to lose their entire life total due to Bloodletter of Aclazotz.
-  Each opponent loses the game due to having 0 or less life.
 
 ## Combo 159-228-4871-6291
 Cards: Skullclamp + Pitiless Plunderer + Stridehangar Automaton + Geth, Thane of Contracts
@@ -882,7 +872,7 @@ Steps: At the beginning of your upkeep, Palace Siege triggers, returning Coretap
 
 ## Combo 180-905-4417
 Cards: Horobi, Death's Wail + Hex Parasite + Sangromancer
-Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 600 | Commander: legal | Mana needed: {B/P}
+Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 610 | Commander: legal | Mana needed: {B/P}
 Produces: Destroy each creature that enters the battlefield under an opponent's control; Destroy any number of creatures opponents control; Lock
 Start: Horobi, Death's Wail (battlefield); Hex Parasite (battlefield); Sangromancer (battlefield)
 Steps: Activate Hex Parasite by paying {B/P}, targeting a creature an opponent controls.
@@ -1097,7 +1087,7 @@ Steps: Cast Doomsday by paying {B}{B}{B}, searching your library and graveyard f
 
 ## Combo 202-2498
 Cards: Sheoldred, the Apocalypse + Lich
-Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 440 | Commander: legal
+Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 450 | Commander: legal
 Produces: Infinite card draw; Infinite draw triggers
 Start: Sheoldred, the Apocalypse (battlefield); Lich (battlefield)
 Prerequisites: You have a way to draw a card.
@@ -1142,7 +1132,7 @@ Steps: Activate Workhorse by removing a +1/+1 counter from it, adding {C}.
 
 ## Combo 228-1742-2577
 Cards: Gravecrawler + Skirge Familiar + Skullclamp
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 570 | Commander: legal | Mana needed: {1}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 580 | Commander: legal | Mana needed: {1}
 Produces: Infinite looting; Infinite self-discard triggers; Near-infinite creature ETB; Infinite draw triggers; Near-infinite storm count; Near-infinite creature LTB; Near-infinite death triggers
 Start: Gravecrawler (battlefield); Skirge Familiar (battlefield); Skullclamp (battlefield)
 Prerequisites: You control another Zombie.
@@ -1277,7 +1267,7 @@ Steps: Cast Endless One by paying {0}.
 
 ## Combo 229-5220-6900
 Cards: Mortuary + Endless One + Gwenom, Remorseless
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 19 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 20 | Commander: legal
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite death triggers; Infinite storm count
 Start: Mortuary (battlefield); Endless One (hand, library: on top of your library); Gwenom, Remorseless (battlefield)
 Prerequisites: Gwenom has attacked this turn.
@@ -1312,7 +1302,7 @@ Steps: When a land enters the battlefield, it becomes a Swamp due to Kormus Bell
 
 ## Combo 233-714-7688
 Cards: Kormus Bell + Urborg, Tomb of Yawgmoth + M.O.D.O.K.
-Color identity: B | Bracket: 4+ (Ruthless) | Popularity: 110 | Commander: legal
+Color identity: B | Bracket: 4+ (Ruthless) | Popularity: 120 | Commander: legal
 Produces: Destroy all lands; Destroy all lands that enter the battlefield; Lock; Mass Land Denial
 Start: Kormus Bell (battlefield); Urborg, Tomb of Yawgmoth (battlefield); M.O.D.O.K. (battlefield)
 Steps: When a land enters the battlefield, it becomes a Swamp due to Kormus Bell. This then causes it to become a 0/0 creature due to Urborg and M.O.D.O.K., and die as a state-based action due to having 0 toughness.
@@ -1633,7 +1623,7 @@ Notes: If the artifact can sacrifice itself, you can do so in lieu of sacrificin
 
 ## Combo 265-2073-6798--90
 Cards: Sly Requisitioner + Salvaging Station + Umbral Collar Zealot
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 61 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 60 | Commander: legal
 Produces: Infinite card draw; Near-infinite colorless mana; Infinite draw triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers
 Requires: Noncreature Artifact with MV<=1 (graveyard)
 Start: Sly Requisitioner (battlefield); Salvaging Station (battlefield); Umbral Collar Zealot (battlefield)
@@ -1692,7 +1682,7 @@ Steps: Activate Arcbound Ravager by sacrificing Sword of the Meek.
 
 ## Combo 265-2558-3698
 Cards: Sly Requisitioner + Sword of the Meek + Grinding Station
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 100 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 110 | Commander: legal
 Produces: Infinite creature tokens; Infinite mill; Infinite self-mill; Infinite artifact tokens; Infinite creature ETB; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Sly Requisitioner (battlefield); Sword of the Meek (battlefield); Grinding Station (battlefield)
 Steps: Activate Grinding Station by tapping it and sacrificing Sword of the Meek.
@@ -1839,7 +1829,7 @@ Steps: Cast Viscid Lemures by paying {4}{B}
 
 ## Combo 301-345-1099
 Cards: Putrid Goblin + Metallic Mimic + Sling-Gang Lieutenant
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 4000 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 4100 | Commander: legal
 Produces: Infinite lifegain; Infinite lifeloss; Infinite lifegain triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Putrid Goblin (battlefield: without a -1/-1 counter on it); Metallic Mimic (battlefield: with "Goblin" or "Zombie" chosen); Sling-Gang Lieutenant (battlefield)
 Steps: Activate Sling-Gang Lieutenant by sacrificing Putrid Goblin.
@@ -2336,7 +2326,7 @@ Steps: Activate Phyrexian Altar by sacrificing Wurmcoil Engine, adding {B}.
 
 ## Combo 323-1580-2034-2530
 Cards: Carnival of Souls + Falkenrath Noble + Reassembling Skeleton + Ashnod's Altar
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 110 | Commander: legal | Mana needed: {B}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 100 | Commander: legal | Mana needed: {B}
 Produces: Infinite colorless mana; Infinite lifeloss; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Carnival of Souls (battlefield); Falkenrath Noble (battlefield); Reassembling Skeleton (battlefield); Ashnod's Altar (battlefield)
 Steps: Activate Ashnod's Altar by sacrificing Reassembling Skeleton, adding {C}{C}
@@ -2347,7 +2337,7 @@ Steps: Activate Ashnod's Altar by sacrificing Reassembling Skeleton, adding {C}{
 
 ## Combo 323-1580-2530-4050
 Cards: Carnival of Souls + Falkenrath Noble + Reassembling Skeleton + Phyrexian Altar
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 91 | Commander: legal | Mana needed: {1}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 90 | Commander: legal | Mana needed: {1}
 Produces: Infinite lifeloss; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Carnival of Souls (battlefield); Falkenrath Noble (battlefield); Reassembling Skeleton (battlefield); Phyrexian Altar (battlefield)
 Steps: Activate Phyrexian Altar by sacrificing Reassembling Skeleton, adding {B}
@@ -2770,7 +2760,7 @@ Steps: Activate Yahenni by sacrificing Metamorphosis Fanatic.
 
 ## Combo 323-3968-4050-4078
 Cards: Chainer, Dementia Master + Grave Titan + Phyrexian Altar + Falkenrath Noble
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 14 | Commander: legal | Mana needed: {B}{B}{B}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 13 | Commander: legal | Mana needed: {B}{B}{B}
 Produces: Infinite lifeloss; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Chainer, Dementia Master (battlefield); Grave Titan (battlefield); Phyrexian Altar (battlefield); Falkenrath Noble (battlefield)
 Prerequisites: Your life total is 4 or higher.
@@ -3020,7 +3010,7 @@ Steps: Activate Warren Soultrader by paying 1 life and sacrificing another creat
 
 ## Combo 323-6215
 Cards: Tombstone Stairwell + Falkenrath Noble
-Color identity: B | Bracket: 4+ (Ruthless) | Popularity: 470 | Commander: legal
+Color identity: B | Bracket: 4+ (Ruthless) | Popularity: 480 | Commander: legal
 Produces: Near-infinite lifeloss; Near-infinite lifegain; Near-infinite lifegain triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers
 Start: Tombstone Stairwell (battlefield); Falkenrath Noble (battlefield)
 Steps: At the beginning of each upkeep, Tombostone Stairwell's first ability triggers, causing each player to create a 2/2 Zombie creature token for each creature card in their graveyard.
@@ -3355,7 +3345,7 @@ Steps: Cast Gray Merchant either from your hand by paying {3}{B}{B} or from the 
 
 ## Combo 328-2173-3967-5220
 Cards: Mortuary + Gray Merchant of Asphodel + Yahenni, Undying Partisan + Bolas's Citadel
-Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 50 | Commander: legal
+Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 51 | Commander: legal
 Produces: Infinite lifegain; Infinite lifeloss; Each opponent loses the game; Infinite lifegain triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Mortuary (battlefield); Gray Merchant of Asphodel (hand, library: on top of your library); Yahenni, Undying Partisan (battlefield); Bolas's Citadel (battlefield)
 Prerequisites: Your life total is at least 6 if Gray Merchant is on the top of your library, or you have {3}{B}{B} available otherwise.
@@ -3519,7 +3509,7 @@ Steps: Cast Gray Merchant either from your hand by paying {3}{B}{B} or from the 
 
 ## Combo 328-2511-3260-4078
 Cards: Chainer, Dementia Master + K'rrik, Son of Yawgmoth + Gray Merchant of Asphodel + Bloodflow Connoisseur
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 44 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 43 | Commander: legal
 Produces: Infinite lifegain; Infinite lifeloss; Each opponent loses the game; Infinite +1/+1 counters on a creature; Infinite lifegain triggers; Return all creature cards from all graveyards to the battlefield under your control; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Chainer, Dementia Master (battlefield); K'rrik, Son of Yawgmoth (battlefield); Gray Merchant of Asphodel (battlefield); Bloodflow Connoisseur (battlefield)
 Prerequisites: Your life total is 10 or greater.
@@ -3572,7 +3562,7 @@ Notes: The additional gained life can be used by Chainer to return all creature 
 
 ## Combo 328-3260-4050-4078
 Cards: Chainer, Dementia Master + K'rrik, Son of Yawgmoth + Gray Merchant of Asphodel + Phyrexian Altar
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 2000 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 2100 | Commander: legal
 Produces: Infinite colored mana; Infinite lifegain; Infinite lifeloss; Each opponent loses the game; Infinite lifegain triggers; Return all creature cards from all graveyards to the battlefield under your control; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Chainer, Dementia Master (battlefield); K'rrik, Son of Yawgmoth (battlefield); Gray Merchant of Asphodel (battlefield); Phyrexian Altar (battlefield)
 Prerequisites: Your life total is 10 or greater.
@@ -3689,7 +3679,7 @@ Notes: The additional gained life can be used by Chainer to return all creature 
 
 ## Combo 328-3967-5220-6900
 Cards: Mortuary + Gray Merchant of Asphodel + Yahenni, Undying Partisan + Gwenom, Remorseless
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 40 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 41 | Commander: legal
 Produces: Infinite lifegain; Infinite lifeloss; Each opponent loses the game; Infinite lifegain triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Mortuary (battlefield); Gray Merchant of Asphodel (hand, library: on top of your library); Yahenni, Undying Partisan (battlefield); Gwenom, Remorseless (battlefield)
 Prerequisites: Your life total is at least 6 if Gray Merchant is on the top of your library, or you have {3}{B}{B} available otherwise.
@@ -3798,7 +3788,7 @@ Steps: Activate Viscera Seer by sacrificing the persist creature.
 
 ## Combo 345-2438--5
 Cards: Carrion Feeder + Metallic Mimic
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 4000 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 4100 | Commander: legal
 Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Requires: Persist Creature (battlefield: without a -1/-1 counter on it)
 Start: Carrion Feeder (battlefield); Metallic Mimic (battlefield: with a type chosen that matches a type of the persist creature)
@@ -3809,7 +3799,7 @@ Steps: Activate Carrion Feeder by sacrificing the persist creature.
 
 ## Combo 345-2511--5
 Cards: Bloodflow Connoisseur + Metallic Mimic
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 570 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 580 | Commander: legal
 Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Requires: Persist Creature (battlefield: without a -1/-1 counter on it)
 Start: Bloodflow Connoisseur (battlefield); Metallic Mimic (battlefield: with a type chosen that matches a type of the persist creature)
@@ -3831,7 +3821,7 @@ Steps: Activate Yahenni by sacrificing the persist creature.
 
 ## Combo 345-4247--5
 Cards: Bloodthrone Vampire + Metallic Mimic
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 310 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 320 | Commander: legal
 Produces: Infinitely large creature until end of turn; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Requires: Persist Creature (battlefield)
 Start: Bloodthrone Vampire (battlefield); Metallic Mimic (battlefield)
@@ -3855,7 +3845,7 @@ Steps: Activate Phantom Train by sacrificing the persist creature.
 
 ## Combo 345-6798--5
 Cards: Umbral Collar Zealot + Metallic Mimic
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 1300 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 1400 | Commander: legal
 Produces: Infinite surveil; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Requires: Persist Creature (battlefield: without a -1/-1 counter on it)
 Start: Umbral Collar Zealot (battlefield); Metallic Mimic (battlefield: with a type chosen that matches a type of the persist creature)
@@ -3879,7 +3869,7 @@ Steps: Activate Hammerhead by sacrificing the persist creature.
 
 ## Combo 348-394-1580-2178
 Cards: Priest of Forgotten Gods + Thornbite Staff + Reassembling Skeleton + Desecrated Tomb
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 27 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 28 | Commander: legal
 Produces: Infinite card draw; Near-infinite lifeloss; Infinite draw triggers; Near-infinite death triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers
 Start: Priest of Forgotten Gods (battlefield); Thornbite Staff (battlefield); Reassembling Skeleton (battlefield); Desecrated Tomb (battlefield)
 Prerequisites: Thornbite Staff attached to Priest of Forgotten Gods.
@@ -3924,7 +3914,7 @@ Steps: Activate Priest of Forgotten Gods, sacrificing Relentless Dead and Gravec
 
 ## Combo 348-1580-2178-2267
 Cards: Tormod, the Desecrator + Priest of Forgotten Gods + Thornbite Staff + Reassembling Skeleton
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 31 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 32 | Commander: legal
 Produces: Infinite card draw; Near-infinite lifeloss; Infinite draw triggers; Near-infinite death triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers
 Start: Tormod, the Desecrator (battlefield); Priest of Forgotten Gods (battlefield); Thornbite Staff (battlefield); Reassembling Skeleton (battlefield)
 Prerequisites: Thornbite Staff attached to Priest of Forgotten Gods.
@@ -4138,7 +4128,7 @@ Steps: Deal combat damage to an opponent using Withengar Unbound, causing them t
 
 ## Combo 386-6714
 Cards: Super State + Glistening Oil
-Color identity: B | Bracket: 4+ (Ruthless) | Popularity: 670 | Commander: legal
+Color identity: B | Bracket: 4+ (Ruthless) | Popularity: 660 | Commander: legal
 Produces: Each opponent loses the game
 Start: Super State (battlefield: attached to the same creature); Glistening Oil (battlefield: attached to the same creature)
 Prerequisites: An opponent cannot block the creature that has Super State and Glistening Oil attached.
@@ -4218,7 +4208,7 @@ Steps: Whenever you control seven or more Thrulls, Endrek Sahr's second ability 
 
 ## Combo 394-413-1445-4871
 Cards: Tortured Existence + Pitiless Plunderer + Desecrated Tomb + Blasting Station
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 43 | Commander: legal | Mana needed: {B}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 44 | Commander: legal | Mana needed: {B}
 Produces: Infinite damage; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite self-discard triggers
 Start: Tortured Existence (battlefield); Pitiless Plunderer (battlefield); Desecrated Tomb (battlefield); Blasting Station (battlefield)
 Prerequisites: You have a creature card in hand and a creature card in your graveyard.
@@ -4332,7 +4322,7 @@ Steps: Activate Tortured Existence by paying {B} and discarding a creature card,
 
 ## Combo 394-1445-3967-4871
 Cards: Tortured Existence + Pitiless Plunderer + Desecrated Tomb + Yahenni, Undying Partisan
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 45 | Commander: legal | Mana needed: {B}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 46 | Commander: legal | Mana needed: {B}
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite self-discard triggers
 Start: Tortured Existence (battlefield); Pitiless Plunderer (battlefield); Desecrated Tomb (battlefield); Yahenni, Undying Partisan (battlefield)
 Prerequisites: You have a creature card in hand and a creature card in your graveyard.
@@ -4483,7 +4473,7 @@ Steps: Activate Whisper by tapping it and sacrificing two other nontoken creatur
 
 ## Combo 394-2946-4050
 Cards: Phyrexian Altar + Desecrated Tomb + Cult Conscript
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 330 | Commander: legal | Mana needed: {1}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 340 | Commander: legal | Mana needed: {1}
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Phyrexian Altar (battlefield); Desecrated Tomb (battlefield); Cult Conscript (battlefield)
 Prerequisites: A non-Skeleton creature has died under your control this turn.
@@ -5292,7 +5282,7 @@ Steps: Activate Blasting Station by tapping it and sacrificing Gnarlback Elm.
 
 ## Combo 413-628-7217
 Cards: Mikaeus, the Unhallowed + Blasting Station + Moonshadow
-Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 78 | Commander: legal
+Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 79 | Commander: legal
 Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Mikaeus, the Unhallowed (battlefield); Blasting Station (battlefield); Moonshadow (battlefield: without a +1/+1 counter on it)
 Steps: Activate Blasting Station by tapping it and sacrificing Moonshadow.
@@ -5642,7 +5632,7 @@ Steps: Activate Blasting Station by tapping it and sacrificing Cult Conscript.
 
 ## Combo 413-1445-1913-4871
 Cards: Imotekh the Stormlord + Tortured Existence + Pitiless Plunderer + Blasting Station
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 85 | Commander: legal | Mana needed: {B}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 86 | Commander: legal | Mana needed: {B}
 Produces: Infinite colored mana; Infinite creature tokens; Infinite damage; Infinite Treasure tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite self-discard triggers
 Start: Imotekh the Stormlord (battlefield); Tortured Existence (battlefield); Pitiless Plunderer (battlefield); Blasting Station (battlefield)
 Prerequisites: You have at least one artifact creature card in hand.
@@ -5658,7 +5648,7 @@ Steps: Activate Tortured Existence by paying {B} and discarding an artifact crea
 
 ## Combo 413-1445-2267-4871
 Cards: Tortured Existence + Pitiless Plunderer + Tormod, the Desecrator + Blasting Station
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 65 | Commander: legal | Mana needed: {B}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 66 | Commander: legal | Mana needed: {B}
 Produces: Infinite damage; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite self-discard triggers
 Start: Tortured Existence (battlefield); Pitiless Plunderer (battlefield); Tormod, the Desecrator (battlefield); Blasting Station (battlefield)
 Prerequisites: You have a creature card in hand and a creature card in your graveyard.
@@ -5797,7 +5787,7 @@ Steps: Activate Blasting Station by tapping it and sacrificing Reassembling Skel
 
 ## Combo 413-1580-4871-6663
 Cards: Pitiless Plunderer + Reassembling Skeleton + The Masamune + Blasting Station
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 69 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 70 | Commander: legal
 Produces: Infinite damage; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Pitiless Plunderer (battlefield); Reassembling Skeleton (battlefield); The Masamune (battlefield: attached to Pitiless Plunderer); Blasting Station (battlefield)
 Steps: Activate Blasting Station by tapping it and sacrificing Reassembling Skeleton.
@@ -6484,7 +6474,7 @@ Steps: Activate Summoning Station by tapping it, creating a 2/2 Pincher creature
 
 ## Combo 413-3991-6132
 Cards: Blasting Station + Metamorphosis Fanatic + Faceless Butcher
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 14 | Commander: legal | Mana needed: {2}{B}{B}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 16 | Commander: legal | Mana needed: {2}{B}{B}
 Produces: Infinite damage; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Blasting Station (battlefield); Metamorphosis Fanatic (battlefield); Faceless Butcher (hand)
 Steps: Cast Faceless Butcher by paying its mana cost.
@@ -6672,7 +6662,7 @@ Steps: Activate Blasting Station by tapping it and sacrificing Fear of Lost Teet
 
 ## Combo 443-640-4279--216
 Cards: Yawgmoth, Thran Physician + Dross Harvester + Magus of the Bridge
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 96 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 97 | Commander: legal
 Produces: Infinite card draw; Near-infinite lifegain; Near-infinite lifegain triggers; Infinite draw triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers
 Requires: Creature with Undying (battlefield)
 Start: Yawgmoth, Thran Physician (battlefield); Dross Harvester (battlefield); Magus of the Bridge (battlefield)
@@ -7029,7 +7019,7 @@ Steps: Activate Yawgmoth by paying 1 life and sacrificing the undying creature.
 
 ## Combo 443-2034-5003
 Cards: Nim Deathmantle + Ashnod's Altar + Magus of the Bridge
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 37 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 38 | Commander: legal
 Produces: Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Nim Deathmantle (battlefield); Ashnod's Altar (battlefield); Magus of the Bridge (battlefield)
 Steps: Activate Ashnod's Altar by sacrificing Magus of the Bridge, adding {C}{C}.
@@ -7041,7 +7031,7 @@ Steps: Activate Ashnod's Altar by sacrificing Magus of the Bridge, adding {C}{C}
 
 ## Combo 443-2073-6808
 Cards: The Last Ride + Salvaging Station + Magus of the Bridge
-Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 16 | Commander: legal
+Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 17 | Commander: legal
 Produces: Infinite tapped creature tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB
 Start: The Last Ride (battlefield); Salvaging Station (battlefield); Magus of the Bridge (battlefield)
 Prerequisites: Your life total is 13 or higher.
@@ -7380,7 +7370,7 @@ Steps: Activate Yawgmoth by paying 1 life and sacrificing the undying creature.
 
 ## Combo 443-4279-5931--216
 Cards: Yawgmoth, Thran Physician + Funeral Room // Awakening Hall + Magus of the Bridge
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 110 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 120 | Commander: legal
 Produces: Infinite card draw; Near-infinite lifeloss; Near-infinite lifegain triggers; Infinite draw triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers
 Requires: Creature with Undying (battlefield)
 Start: Yawgmoth, Thran Physician (battlefield); Funeral Room // Awakening Hall (battlefield); Magus of the Bridge (battlefield)
@@ -7496,7 +7486,7 @@ Steps: Activate Yawgmoth by paying 1 life and sacrificing the undying creature.
 
 ## Combo 443-4279-6794--216
 Cards: Yawgmoth, Thran Physician + Susurian Voidborn + Magus of the Bridge
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 90 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 91 | Commander: legal
 Produces: Infinite card draw; Near-infinite lifeloss; Near-infinite lifegain triggers; Infinite draw triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers
 Requires: Creature with Undying (battlefield)
 Start: Yawgmoth, Thran Physician (battlefield); Susurian Voidborn (battlefield); Magus of the Bridge (battlefield)
@@ -7534,7 +7524,7 @@ Steps: Activate Yawgmoth by paying 1 life and sacrificing the undying creature.
 
 ## Combo 443-4279-7286--216
 Cards: Yawgmoth, Thran Physician + South Wind Avatar + Magus of the Bridge
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 21 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 22 | Commander: legal
 Produces: Infinite card draw; Near-infinite lifeloss; Near-infinite lifegain triggers; Infinite draw triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers
 Requires: Creature with Undying (battlefield)
 Start: Yawgmoth, Thran Physician (battlefield); South Wind Avatar (battlefield); Magus of the Bridge (battlefield)
@@ -7600,7 +7590,7 @@ Notes: This combo doesn't put infinite counters on Cryptic Trilobite.
 
 ## Combo 471-1189-3260
 Cards: K'rrik, Son of Yawgmoth + Pestilence Demon + Eldrazi Monument
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 33 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 32 | Commander: legal
 Produces: Infinite damage; Infinite lifegain; Infinite lifegain triggers
 Start: K'rrik, Son of Yawgmoth (battlefield); Pestilence Demon (battlefield); Eldrazi Monument (battlefield)
 Prerequisites: You have a way to give Pestilence Demon lifelink.
@@ -7647,7 +7637,7 @@ Steps: During your upkeep, activate Necrotic Ooze using Whisper's ability by tap
 
 ## Combo 482-2034-5003
 Cards: Nim Deathmantle + Ashnod's Altar + Eyeblight Cullers
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 32 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 33 | Commander: legal
 Produces: Infinite colorless mana; Infinite creature tokens; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Nim Deathmantle (battlefield); Ashnod's Altar (battlefield); Eyeblight Cullers (battlefield)
 Steps: Activate Ashnod's Altar by sacrificing Eyeblight Cullers, adding {C}{C}.
@@ -7659,7 +7649,7 @@ Steps: Activate Ashnod's Altar by sacrificing Eyeblight Cullers, adding {C}{C}.
 
 ## Combo 482-4050-5003
 Cards: Nim Deathmantle + Phyrexian Altar + Eyeblight Cullers
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 14 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 15 | Commander: legal
 Produces: Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Nim Deathmantle (battlefield); Phyrexian Altar (battlefield); Eyeblight Cullers (battlefield)
 Steps: Activate Phyrexian Altar by sacrificing Eyeblight Cullers, adding {1}.
@@ -7671,7 +7661,7 @@ Steps: Activate Phyrexian Altar by sacrificing Eyeblight Cullers, adding {1}.
 
 ## Combo 486-905-3263-4853
 Cards: Horobi, Death's Wail + Dross Scorpion + Mycosynth Lattice + Liquimetal Torque
-Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 2 | Commander: legal
+Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 3 | Commander: legal
 Produces: Destroy each creature that enters the battlefield under an opponent's control; Destroy any number of creatures opponents control; Lock
 Start: Horobi, Death's Wail (battlefield); Dross Scorpion (battlefield); Mycosynth Lattice (battlefield); Liquimetal Torque (battlefield)
 Steps: Activate Liquimetal Torque's second ability by tapping it, targeting any creature an opponent controls.
@@ -8498,7 +8488,7 @@ Steps: Activate Fain's third ability by tapping it and sacrificing an creature, 
 
 ## Combo 552-943-4235
 Cards: Rings of Brighthearth + Deserted Temple + Cabal Stronghold
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 600 | Commander: legal | Mana needed: {3}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 610 | Commander: legal | Mana needed: {3}
 Produces: Infinite black mana; Infinite mana lands you control can produce; Infinite untap of lands you control
 Start: Rings of Brighthearth (battlefield); Deserted Temple (battlefield); Cabal Stronghold (battlefield)
 Prerequisites: You control at least seven basic Swamps.
@@ -8523,7 +8513,7 @@ Steps: Activate Carrion Howler by paying 1 life.
 
 ## Combo 558-2656--84
 Cards: Repay in Kind + Carrion Howler
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 130 | Commander: legal | Mana needed: {5}{B}{B}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 120 | Commander: legal | Mana needed: {5}{B}{B}
 Produces: Each opponent loses the game; Near-infinite lifeloss for all players
 Requires: Permanent with "You don't lose the game due to having 0 or less life" (battlefield)
 Start: Repay in Kind (hand); Carrion Howler (battlefield)
@@ -8535,7 +8525,7 @@ Steps: Activate Carrion Howler by paying 1 life.
 
 ## Combo 564-628-2034
 Cards: Mikaeus, the Unhallowed + Monoskelion + Ashnod's Altar
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 77 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 78 | Commander: legal
 Produces: Infinite damage; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Mikaeus, the Unhallowed (battlefield); Monoskelion (battlefield); Ashnod's Altar (battlefield)
 Prerequisites: Monoskelion does not have a +1/+1 counter on it.
@@ -8966,7 +8956,7 @@ Steps: Activate Chthonian Nightmare by paying {E}{E}{E}, sacrificing a creature 
 
 ## Combo 586-4881-5626
 Cards: Chthonian Nightmare + Activated Sleeper + Priest of Gix
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 420 | Commander: legal | Mana needed: {1}{B}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 430 | Commander: legal | Mana needed: {1}{B}
 Produces: Infinite black mana; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
 Start: Chthonian Nightmare (hand); Activated Sleeper (graveyard); Priest of Gix (battlefield)
 Steps: Cast Chthonian Nightmare by paying {1}{B}.
@@ -8981,7 +8971,7 @@ Steps: Cast Chthonian Nightmare by paying {1}{B}.
 
 ## Combo 586-5004-5626
 Cards: Chthonian Nightmare + Priest of Gix + Cathodion
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 630 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 640 | Commander: legal
 Produces: Infinite black mana; Infinite colorless mana; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite storm count
 Start: Chthonian Nightmare (battlefield); Priest of Gix (graveyard); Cathodion (battlefield)
 Prerequisites: You have at least three energy counters.
@@ -9230,7 +9220,7 @@ Notes: You can sacrifice other creatures as desired to also exile and return the
 
 ## Combo 598-924-5173
 Cards: Liliana, Untouched by Death + Shambling Ghast + Phyrexian Ghoul
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 260 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 250 | Commander: legal
 Produces: Infinitely large creature until end of turn; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite storm count
 Start: Liliana, Untouched by Death (battlefield); Shambling Ghast (battlefield); Phyrexian Ghoul (battlefield)
 Prerequisites: Liliana has at least three loyalty counters.
@@ -9244,7 +9234,7 @@ Steps: Activate Liliana's third loyalty ability by removing three loyalty counte
 
 ## Combo 598-930-2034
 Cards: Liliana, Untouched by Death + Universal Automaton + Ashnod's Altar
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 66 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 67 | Commander: legal
 Produces: Infinite colorless mana; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite storm count
 Start: Liliana, Untouched by Death (battlefield); Universal Automaton (battlefield); Ashnod's Altar (battlefield)
 Prerequisites: Liliana has at least three loyalty counters.
@@ -9544,7 +9534,7 @@ Steps: Activate Skirge Familiar by discarding Cleaving Reaper, adding {B}.
 
 ## Combo 602-1742-4691
 Cards: Vilis, Broker of Blood + Feast of Sanity + Skirge Familiar
-Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 460 | Commander: legal
+Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 470 | Commander: legal
 Produces: Near-infinite black mana; Infinite looting; Near-infinite lifegain triggers; Infinite draw triggers; Infinite self-discard triggers
 Start: Vilis, Broker of Blood (battlefield); Feast of Sanity (battlefield); Skirge Familiar (battlefield)
 Prerequisites: You have a card in hand.
@@ -9567,7 +9557,7 @@ Steps: Activate Putrid Imp by discarding a card.
 
 ## Combo 602-4691-5436
 Cards: Vilis, Broker of Blood + Feast of Sanity + Witch-king of Angmar
-Color identity: B | Bracket: 2-3+ (Oddball) | Popularity: 26 | Commander: legal
+Color identity: B | Bracket: 2-3+ (Oddball) | Popularity: 25 | Commander: legal
 Produces: Infinite looting; Near-infinite lifegain triggers; Infinite draw triggers; Infinite self-discard triggers
 Start: Vilis, Broker of Blood (battlefield); Feast of Sanity (battlefield); Witch-king of Angmar (battlefield)
 Prerequisites: You have a card in hand.
@@ -9756,7 +9746,7 @@ Steps: Activate Woe Strider by sacrificing Gnarlbark Elm.
 
 ## Combo 628-997-7217
 Cards: Mikaeus, the Unhallowed + Woe Strider + Moonshadow
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 46 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 47 | Commander: legal
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite scry 1
 Start: Mikaeus, the Unhallowed (battlefield); Woe Strider (battlefield); Moonshadow (battlefield: without a +1/+1 counter on it)
 Steps: Activate Woe Strider by sacrificing Moonshadow.
@@ -10015,7 +10005,7 @@ Steps: If Triskelion has at least three +1/+1 counters on it, activate Triskelio
 
 ## Combo 628-2034--5
 Cards: Mikaeus, the Unhallowed + Ashnod's Altar
-Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 49000 | Commander: legal
+Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 50000 | Commander: legal
 Produces: Infinite colorless mana; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Requires: Persist Creature (battlefield)
 Start: Mikaeus, the Unhallowed (battlefield); Ashnod's Altar (battlefield)
@@ -10164,7 +10154,7 @@ Steps: Activate Ashnod's Altar by sacrifiicing Pith Driller, adding {C}{C}.
 
 ## Combo 628-2034-7188
 Cards: Mikaeus, the Unhallowed + Ashnod's Altar + Heirloom Auntie
-Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 60 | Commander: legal
+Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 61 | Commander: legal
 Produces: Infinite colorless mana; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Mikaeus, the Unhallowed (battlefield); Ashnod's Altar (battlefield); Heirloom Auntie (battlefield: without a +1/+1 counter on it)
 Steps: Activate Ashnod's Altar by sacrificing Heirloom Auntie.
@@ -10182,7 +10172,7 @@ Steps: Activate Ashnod's Altar by sacrificing Creakwood Safewright.
 
 ## Combo 628-2034-7215
 Cards: Mikaeus, the Unhallowed + Ashnod's Altar + Gnarlbark Elm
-Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 20 | Commander: legal
+Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 21 | Commander: legal
 Produces: Infinite colorless mana; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Mikaeus, the Unhallowed (battlefield); Ashnod's Altar (battlefield); Gnarlbark Elm (battlefield: without a +1/+1 counter on it)
 Steps: Activate Ashnod's Altar by sacrificing Gnarlbark Elm.
@@ -10200,7 +10190,7 @@ Steps: Activate Ashnod's Altar by sacrificing Moonshadow.
 
 ## Combo 628-2034-7865
 Cards: Mikaeus, the Unhallowed + Ashnod's Altar + Dream Seizer
-Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 16 | Commander: legal
+Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 17 | Commander: legal
 Produces: Infinite colorless mana; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Mikaeus, the Unhallowed (battlefield); Ashnod's Altar (battlefield); Dream Seizer (battlefield: without a +1/+1 counter on it)
 Steps: Activate Ashnod's Altar by sacrificing Dream Seizer.
@@ -10302,7 +10292,7 @@ Steps: Activate Arcbound Ravager by sacrificing Chainbreaker.
 
 ## Combo 628-2193-3698
 Cards: Mikaeus, the Unhallowed + Grinding Station + Chainbreaker
-Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 28 | Commander: legal
+Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 29 | Commander: legal
 Produces: Infinite mill; Infinite self-mill; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Mikaeus, the Unhallowed (battlefield); Grinding Station (battlefield); Chainbreaker (battlefield: without a +1/+1 counter on it)
 Steps: Activate Grinding Station by tapping it and sacrificing Chainbreaker.
@@ -10510,7 +10500,7 @@ Steps: Activate Viscera Seer by sacrificing Moonshadow.
 
 ## Combo 628-2292-7865
 Cards: Mikaeus, the Unhallowed + Viscera Seer + Dream Seizer
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 25 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 26 | Commander: legal
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite scry 1
 Start: Mikaeus, the Unhallowed (battlefield); Viscera Seer (battlefield); Dream Seizer (battlefield: without a +1/+1 counter on it)
 Steps: Activate Viscera Seer by sacrificing Dream Seizer.
@@ -10549,7 +10539,7 @@ Steps: Activate Carrion Feeder by sacrificing the creature with persist.
 
 ## Combo 628-2438-3108
 Cards: Mikaeus, the Unhallowed + Carrion Feeder + Grim Poppet
-Color identity: B | Bracket: 2-3+ (Oddball) | Popularity: 90 | Commander: legal
+Color identity: B | Bracket: 2-3+ (Oddball) | Popularity: 91 | Commander: legal
 Produces: Infinite +1/+1 counters on a creature; Infinite -1/-1 counters; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Mikaeus, the Unhallowed (battlefield); Carrion Feeder (battlefield); Grim Poppet (battlefield: without a +1/+1 counter on it)
 Steps: Activate Carrion Feeder by sacrificing Grim Poppet.
@@ -10593,7 +10583,7 @@ Steps: Activate Carrion Feeder by sacrifiicing Pith Driller.
 
 ## Combo 628-2438-7188
 Cards: Mikaeus, the Unhallowed + Carrion Feeder + Heirloom Auntie
-Color identity: B | Bracket: 2-3+ (Oddball) | Popularity: 45 | Commander: legal
+Color identity: B | Bracket: 2-3+ (Oddball) | Popularity: 46 | Commander: legal
 Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Mikaeus, the Unhallowed (battlefield); Carrion Feeder (battlefield); Heirloom Auntie (battlefield: without a +1/+1 counter on it)
 Steps: Activate Carrion Feeder by sacrificing Heirloom Auntie.
@@ -10956,7 +10946,7 @@ Steps: Activate Walking Ballista's last ability by removing a +1/+1 counter from
 
 ## Combo 628-3698-5490
 Cards: Mikaeus, the Unhallowed + Grinding Station + Pith Driller
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 13 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 14 | Commander: legal
 Produces: Infinite mill; Infinite self-mill; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Mikaeus, the Unhallowed (battlefield); Grinding Station (battlefield); Pith Driller (battlefield)
 Prerequisites: Pith Driller does not have a +1/+1 counter on it.
@@ -11349,7 +11339,7 @@ Steps: Activate Phyrexian Altar by sacrifiicing Pith Driller, adding one mana of
 
 ## Combo 628-4050-7188
 Cards: Mikaeus, the Unhallowed + Phyrexian Altar + Heirloom Auntie
-Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 60 | Commander: legal
+Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 61 | Commander: legal
 Produces: Infinite colored mana; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Mikaeus, the Unhallowed (battlefield); Phyrexian Altar (battlefield); Heirloom Auntie (battlefield: without a +1/+1 counter on it)
 Steps: Activate Phyrexian Altar by sacrificing Heirloom Auntie.
@@ -11367,7 +11357,7 @@ Steps: Activate Phyrexian Altar by sacrificing Creakwood Safewright.
 
 ## Combo 628-4050-7215
 Cards: Mikaeus, the Unhallowed + Phyrexian Altar + Gnarlbark Elm
-Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 18 | Commander: legal
+Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 19 | Commander: legal
 Produces: Infinite colored mana; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Mikaeus, the Unhallowed (battlefield); Phyrexian Altar (battlefield); Gnarlbark Elm (battlefield: without a +1/+1 counter on it)
 Steps: Activate Phyrexian Altar by sacrificing Gnarlbark Elm.
@@ -11444,7 +11434,7 @@ Steps: Activate Bloodthrone Vampire by sacrificing Soulstinger.
 
 ## Combo 628-4247-5490
 Cards: Mikaeus, the Unhallowed + Bloodthrone Vampire + Pith Driller
-Color identity: B | Bracket: 2-3+ (Oddball) | Popularity: 36 | Commander: legal
+Color identity: B | Bracket: 2-3+ (Oddball) | Popularity: 37 | Commander: legal
 Produces: Infinitely large creature until end of turn; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Mikaeus, the Unhallowed (battlefield); Bloodthrone Vampire (battlefield); Pith Driller (battlefield: without a +1/+1 counter on it)
 Steps: Activate Bloodthrone Vampire by sacrificing Pith Driller.
@@ -11517,7 +11507,7 @@ Steps: Activate Krark-Clan Ironworks by sacrifiicing Pith Driller, adding {C}{C}
 
 ## Combo 628-4907-5256
 Cards: Mikaeus, the Unhallowed + Altar of Dementia + Tatterkite
-Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 500 | Commander: legal
+Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 510 | Commander: legal
 Produces: Infinite mill; Infinite self-mill; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Mikaeus, the Unhallowed (battlefield); Altar of Dementia (battlefield); Tatterkite (battlefield)
 Steps: Activate Altar of Dementia by sacrificing Tatterkite.
@@ -11538,7 +11528,7 @@ Steps: Activate Cryptic Trilobite by removing a +1/+1 counter from it, adding {C
 
 ## Combo 628-4924-5296
 Cards: Mikaeus, the Unhallowed + Workhorse + Heartless Summoning
-Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 59 | Commander: legal
+Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 60 | Commander: legal
 Produces: Infinite colorless mana; Infinite death triggers; Infinite creature ETB; Infinite creature LTB
 Start: Mikaeus, the Unhallowed (battlefield); Workhorse (battlefield); Heartless Summoning (battlefield)
 Steps: Activate Workhorse by removing a +1/+1 counter from it, adding {C}.
@@ -11596,7 +11586,7 @@ Steps: Activate Altar of Dementia by sacrificing Soulstinger.
 
 ## Combo 628-5256-5490
 Cards: Mikaeus, the Unhallowed + Altar of Dementia + Pith Driller
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 54 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 55 | Commander: legal
 Produces: Infinite mill; Infinite self-mill; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Mikaeus, the Unhallowed (battlefield); Altar of Dementia (battlefield); Pith Driller (battlefield)
 Prerequisites: Pith Driller does not have a +1/+1 counter on it.
@@ -12320,7 +12310,7 @@ Steps: Activate Phyrexian Altar by sacrificing Wurmcoil Engine, adding {B}.
 
 ## Combo 640-1580-2034-2530
 Cards: Carnival of Souls + Dross Harvester + Reassembling Skeleton + Ashnod's Altar
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 24 | Commander: legal | Mana needed: {B}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 23 | Commander: legal | Mana needed: {B}
 Produces: Infinite colorless mana; Infinite lifegain; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Carnival of Souls (battlefield); Dross Harvester (battlefield); Reassembling Skeleton (graveyard); Ashnod's Altar (battlefield)
 Steps: Activate Ashnod's Altar by sacrificing Reassembling Skeleton, adding {C}{C}
@@ -12331,7 +12321,7 @@ Steps: Activate Ashnod's Altar by sacrificing Reassembling Skeleton, adding {C}{
 
 ## Combo 640-1580-2530-4050
 Cards: Carnival of Souls + Dross Harvester + Reassembling Skeleton + Phyrexian Altar
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 18 | Commander: legal | Mana needed: {1}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 17 | Commander: legal | Mana needed: {1}
 Produces: Infinite lifegain; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Carnival of Souls (battlefield); Dross Harvester (battlefield); Reassembling Skeleton (graveyard); Phyrexian Altar (battlefield)
 Steps: Activate Phyrexian Altar by sacrificing Reassembling Skeleton, adding {B}
@@ -13276,7 +13266,7 @@ Steps: Activate Woe Strider by sacrificing any other creature.
 
 ## Combo 643-1099-3413
 Cards: Sling-Gang Lieutenant + Maskwood Nexus + Xathrid Necromancer
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 15 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 16 | Commander: legal
 Produces: Infinite lifegain; Infinite lifeloss; Infinite lifegain triggers; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Sling-Gang Lieutenant (battlefield); Maskwood Nexus (battlefield); Xathrid Necromancer (battlefield)
 Prerequisites: You control at least one additional creature.
@@ -13508,7 +13498,7 @@ Steps: Activate Yahenni by sacrificing any other creature.
 
 ## Combo 643-4050-4338
 Cards: Rotlung Reanimator + Maskwood Nexus + Phyrexian Altar
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 90 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 89 | Commander: legal
 Produces: Infinite colored mana; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Rotlung Reanimator (battlefield); Maskwood Nexus (battlefield); Phyrexian Altar (battlefield)
 Prerequisites: You control an additional creature.
@@ -13654,7 +13644,7 @@ Steps: Cast Ugin's Conjurant by paying {0}.
 
 ## Combo 656-5220-6900
 Cards: Mortuary + Ugin's Conjurant + Gwenom, Remorseless
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 15 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 16 | Commander: legal
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite death triggers; Infinite storm count
 Start: Mortuary (battlefield); Ugin's Conjurant (hand, library: on top of your library); Gwenom, Remorseless (battlefield)
 Prerequisites: Gwenom has attacked this turn.
@@ -13665,7 +13655,7 @@ Steps: Cast Ugin's Conjurant either from your hand by paying {0} or from the top
 
 ## Combo 662-905-3263-4853
 Cards: Horobi, Death's Wail + Dross Scorpion + Mycosynth Lattice + Liquimetal Coating
-Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 2 | Commander: legal
+Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 3 | Commander: legal
 Produces: Destroy each creature that enters the battlefield under an opponent's control; Destroy any number of creatures opponents control; Lock
 Start: Horobi, Death's Wail (battlefield); Dross Scorpion (battlefield); Mycosynth Lattice (battlefield); Liquimetal Coating (battlefield)
 Steps: Activate Liquimetal Coating by tapping it, targeting any creature an opponent controls.
@@ -13728,7 +13718,7 @@ Steps: Gain life.
 
 ## Combo 690-5306-6649
 Cards: Disciple of Griselbrand + Sanguine Bond + Aettir and Priwen
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 24 | Commander: legal | Mana needed: {1}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 25 | Commander: legal | Mana needed: {1}
 Produces: Near-infinite lifegain; Near-infinite lifeloss for target opponent
 Start: Disciple of Griselbrand (battlefield); Sanguine Bond (battlefield); Aettir and Priwen (battlefield: attached to a creature you control)
 Prerequisites: Your life total is higher than or equal to an opponent's.
@@ -14261,7 +14251,7 @@ Steps: During your precombat main phase, cast Supernatural Stamina by paying {B}
 
 ## Combo 791-2057
 Cards: Ashiok, Wicked Manipulator + Unspeakable Symbol
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 65 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 66 | Commander: legal
 Produces: Exile your library
 Start: Ashiok, Wicked Manipulator (battlefield); Unspeakable Symbol (battlefield)
 Prerequisites: There is at least one creature on the battlefield.
@@ -14316,7 +14306,7 @@ Steps: Activate Viscera Seer by sacrificing Gravecrawler, causing you to scry 1.
 
 ## Combo 823-2438-2577-4740
 Cards: Defiler of Flesh + Aetherflux Reservoir + Gravecrawler + Carrion Feeder
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 79 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 80 | Commander: legal
 Produces: Infinite damage; Infinite lifegain; Infinitely large creatures you control until end of turn; Infinite +1/+1 counters on a creature; Infinite lifegain triggers; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite storm count
 Start: Defiler of Flesh (battlefield); Aetherflux Reservoir (battlefield); Gravecrawler (battlefield); Carrion Feeder (battlefield)
 Prerequisites: Your life total is at least 4.
@@ -14418,7 +14408,7 @@ Steps: Activate Woe Strider by sacrificing Cauldron Familiar
 
 ## Combo 856-997-5220-6900
 Cards: Mortuary + Cauldron Familiar + Woe Strider + Gwenom, Remorseless
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 53 | Commander: legal | Mana needed: {B} if Cauldron Familiar is in your hand
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 54 | Commander: legal | Mana needed: {B} if Cauldron Familiar is in your hand
 Produces: Infinite lifeloss; Infinite lifegain triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
 Start: Mortuary (battlefield); Cauldron Familiar (hand, library: on top of your library); Woe Strider (battlefield); Gwenom, Remorseless (battlefield)
 Prerequisites: You have a life total of at least 2 if Cauldron Familiar is on top of your library.
@@ -15018,7 +15008,7 @@ Steps: Activate Carrion Feeder by sacrificing Gravecrawler.
 
 ## Combo 884-1824-2925-2932-3260
 Cards: Acererak the Archlich + Ayara, First of Locthwain + Bontu's Monument + K'rrik, Son of Yawgmoth + Undead Warchief
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 710 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 720 | Commander: legal
 Produces: Infinite card draw; Near-infinite colored mana; Near-infinite creature tokens; Near-infinite lifegain; Near-infinite lifeloss; Near-infinite Treasure tokens; Near-infinite ventures into the dungeon; Near-infinite +1/+1 counters on creatures you control; Near-infinite lifegain triggers; Infinite draw triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite storm count
 Start: Acererak the Archlich (hand); Ayara, First of Locthwain (battlefield); Bontu's Monument (battlefield); K'rrik, Son of Yawgmoth (battlefield); Undead Warchief (battlefield)
 Prerequisites: You have not completed Tomb of Annihilation.
@@ -15158,7 +15148,7 @@ Steps: Activate Trazyn using Palladium Myr's ability by tapping it, adding {C}{C
 
 ## Combo 890-1978-2410-3852
 Cards: Myr Galvanizer + Palladium Myr + Voltaic Construct + Leaden Myr
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 320 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 330 | Commander: legal
 Produces: Infinite untap of Myr you control
 Start: Myr Galvanizer (battlefield); Palladium Myr (battlefield); Voltaic Construct (battlefield); Leaden Myr (battlefield)
 Prerequisites: Myr Galvanizer, Palladium Myr and Leaden Myr do not have summoning sickness.
@@ -15297,7 +15287,7 @@ Steps: Activate Jade Monolith by paying {1}, targeting any creature an opponent 
 
 ## Combo 905-2178-2407
 Cards: Horobi, Death's Wail + Thornbite Staff + Sorceress Queen
-Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 56 | Commander: legal
+Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 58 | Commander: legal
 Produces: Destroy each creature that enters the battlefield under an opponent's control; Destroy any number of creatures opponents control; Lock
 Start: Horobi, Death's Wail (battlefield); Thornbite Staff (battlefield); Sorceress Queen (battlefield)
 Prerequisites: Thornbite Staff attached to Sorceress Queen.
@@ -15928,7 +15918,7 @@ Steps: Activate Necrotic Ooze using Asmodeus's first ability by paying {B/P}{B/P
 
 ## Combo 970-1656-3260-5796
 Cards: Asmodeus the Archfiend + Necrotic Ooze + K'rrik, Son of Yawgmoth + Starving Revenant
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 80 | Commander: legal | Mana needed: {B/P}{B/P}{B/P}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 81 | Commander: legal | Mana needed: {B/P}{B/P}{B/P}
 Produces: Infinite card draw; Near-infinite lifeloss; Near-infinite lifegain triggers; Infinite draw triggers
 Start: Asmodeus the Archfiend (graveyard); Necrotic Ooze (battlefield); K'rrik, Son of Yawgmoth (battlefield); Starving Revenant (battlefield)
 Prerequisites: You have at least eight permanent cards in your graveyard.
@@ -15961,7 +15951,7 @@ Steps: Activate Woe Strider by sacrificing Matter Reshaper
 
 ## Combo 973-2034-5220
 Cards: Matter Reshaper + Mortuary + Ashnod's Altar
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 15 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 14 | Commander: legal
 Produces: Infinite colorless mana; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Matter Reshaper (battlefield); Mortuary (battlefield); Ashnod's Altar (battlefield)
 Steps: Activate Ashnod's Altar by sacrificing Matter Reshaper
@@ -15972,7 +15962,7 @@ Steps: Activate Ashnod's Altar by sacrificing Matter Reshaper
 
 ## Combo 973-2292-5220
 Cards: Matter Reshaper + Mortuary + Viscera Seer
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 32 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 31 | Commander: legal
 Produces: Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite scry 1
 Start: Matter Reshaper (battlefield); Mortuary (battlefield); Viscera Seer (battlefield)
 Steps: Activate Viscera Seer by sacrificing Matter Reshaper
@@ -15984,7 +15974,7 @@ Steps: Activate Viscera Seer by sacrificing Matter Reshaper
 
 ## Combo 973-2438-5220
 Cards: Matter Reshaper + Mortuary + Carrion Feeder
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 12 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 11 | Commander: legal
 Produces: Infinite +1/+1 counters on a creature; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Matter Reshaper (battlefield); Mortuary (battlefield); Carrion Feeder (battlefield)
 Steps: Activate Carrion Feeder by sacrificing Matter Reshaper
@@ -16020,7 +16010,7 @@ Steps: Activate Yahenni by sacrificing Matter Reshaper
 
 ## Combo 973-4050-5220
 Cards: Matter Reshaper + Mortuary + Phyrexian Altar
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 17 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 16 | Commander: legal
 Produces: Infinite colored mana; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Matter Reshaper (battlefield); Mortuary (battlefield); Phyrexian Altar (battlefield)
 Steps: Activate Phyrexian Altar by sacrificing Matter Reshaper
@@ -16041,7 +16031,7 @@ Steps: Sacrifice Matter Reshaper to Phyrexian Altar, adding {B}.
 
 ## Combo 973-5220-5256
 Cards: Matter Reshaper + Mortuary + Altar of Dementia
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 13 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 12 | Commander: legal
 Produces: Infinite mill; Infinite self-mill; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Matter Reshaper (battlefield); Mortuary (battlefield); Altar of Dementia (battlefield)
 Steps: Activate Altar of Dementia by sacrificing Matter Reshaper
@@ -16129,7 +16119,7 @@ Steps: Cast Omarthis either from your hand or from the top of your library by pa
 
 ## Combo 985-2034-5220
 Cards: Mortuary + Ashnod's Altar + Mystic Forge
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 61 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 60 | Commander: legal
 Produces: Infinite colorless mana; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
 Start: Mortuary (battlefield); Ashnod's Altar (battlefield); Mystic Forge (battlefield)
 Prerequisites: You control another nontoken artifact creature that can be cast using {C}{C} or less.
@@ -16160,7 +16150,7 @@ Steps: Cast Walking Ballista either from your hand or from the top of your libra
 
 ## Combo 985-4050-5220
 Cards: Mortuary + Phyrexian Altar + Mystic Forge
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 55 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 54 | Commander: legal
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
 Start: Mortuary (battlefield); Phyrexian Altar (battlefield); Mystic Forge (battlefield)
 Prerequisites: You control another nontoken artifact creature that can be cast using one colored mana or less.
@@ -16181,7 +16171,7 @@ Steps: Cast Phyrexian Marauder either from your hand or from the top of your lib
 
 ## Combo 985-4659-5220
 Cards: Mortuary + Krark-Clan Ironworks + Mystic Forge
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 27 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 26 | Commander: legal
 Produces: Infinite colorless mana; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
 Start: Mortuary (battlefield); Krark-Clan Ironworks (battlefield); Mystic Forge (battlefield)
 Prerequisites: You control another nontoken artifact creature that can be cast using {C}{C} or less.
@@ -16475,7 +16465,7 @@ Steps: Activate Tortured Existence by paying {B} and discarding a creature card,
 
 ## Combo 997-1445-4871-5631
 Cards: Tortured Existence + Pitiless Plunderer + Skeleton Crew + Woe Strider
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 56 | Commander: legal | Mana needed: {B}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 55 | Commander: legal | Mana needed: {B}
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite scry 1; Infinite self-discard triggers
 Start: Tortured Existence (battlefield); Pitiless Plunderer (battlefield); Skeleton Crew (battlefield); Woe Strider (battlefield)
 Prerequisites: You have a creature card in hand and a creature card in your graveyard.
@@ -16518,7 +16508,7 @@ Steps: Activate Woe Strider by sacrificing Reassembling Skeleton.
 
 ## Combo 997-1580-4871-4976
 Cards: Woe Strider + Open the Graves + Reassembling Skeleton + Pitiless Plunderer
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 910 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 920 | Commander: legal
 Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite scry 1
 Start: Woe Strider (battlefield); Open the Graves (battlefield); Reassembling Skeleton (graveyard); Pitiless Plunderer (battlefield)
 Steps: Activate Woe Strider by sacrificing Reassembling Skeleton.
@@ -16572,7 +16562,7 @@ Steps: Activate Woe Strider by sacrificing Reassembling Skeleton.
 
 ## Combo 997-1580-4871-6112
 Cards: Woe Strider + Fumulus, the Infestation + Reassembling Skeleton + Pitiless Plunderer
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 480 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 490 | Commander: legal
 Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite scry 1
 Start: Woe Strider (battlefield); Fumulus, the Infestation (battlefield); Reassembling Skeleton (graveyard); Pitiless Plunderer (battlefield)
 Steps: Activate Woe Strider by sacrificing Reassembling Skeleton.
@@ -17171,7 +17161,7 @@ Steps: Activate Woe Strider by sacrificing Tenacious Dead.
 
 ## Combo 997-2842-5170-6132
 Cards: Junji, the Midnight Sky + Woe Strider + Blood Artist + Metamorphosis Fanatic
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 97 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 96 | Commander: legal
 Produces: Infinite lifeloss; Infinite lifegain triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite scry 1
 Start: Junji, the Midnight Sky (battlefield); Woe Strider (battlefield); Blood Artist (battlefield); Metamorphosis Fanatic (battlefield)
 Steps: Activate Woe Strider by sacrificing Metamorphosis Fanatic.
@@ -17527,7 +17517,7 @@ Steps: Activate Woe Strider by sacrificing another creature.
 
 ## Combo 997-4881-5011
 Cards: Cavalier of Night + Activated Sleeper + Woe Strider
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 94 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 95 | Commander: legal
 Produces: Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite scry 1
 Start: Cavalier of Night (battlefield); Activated Sleeper (graveyard); Woe Strider (battlefield)
 Steps: Activate Woe Strider by sacrificing Cavalier of Night.
@@ -17660,7 +17650,7 @@ Steps: Activate Woe Strider by sacrificing Metamorphosis Fanatic.
 
 ## Combo 997-5170-6132-7286
 Cards: Junji, the Midnight Sky + Woe Strider + South Wind Avatar + Metamorphosis Fanatic
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 13 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 12 | Commander: legal
 Produces: Infinite lifegain; Infinite lifeloss; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite scry 1
 Start: Junji, the Midnight Sky (battlefield); Woe Strider (battlefield); South Wind Avatar (battlefield); Metamorphosis Fanatic (battlefield)
 Steps: Activate Woe Strider by sacrificing Metamorphosis Fanatic.
@@ -17722,7 +17712,7 @@ Steps: Activate Woe Strider by sacrificing Fear of Lost Teeth.
 
 ## Combo 997-6132-6981
 Cards: Perigee Beckoner + Woe Strider + Metamorphosis Fanatic
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 28 | Commander: legal | Mana needed: {1}{B}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 29 | Commander: legal | Mana needed: {1}{B}
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite scry 1
 Start: Perigee Beckoner (hand); Woe Strider (battlefield); Metamorphosis Fanatic (battlefield)
 Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
@@ -18035,7 +18025,7 @@ Steps: Activate Umbral Collar Zealot by sacrificing Phyrexian Walker
 
 ## Combo 1003-2292-5220-6900
 Cards: Mortuary + Phyrexian Walker + Gwenom, Remorseless + Viscera Seer
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 720 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 730 | Commander: legal
 Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite scry 1; Infinite storm count
 Start: Mortuary (battlefield); Phyrexian Walker (battlefield); Gwenom, Remorseless (battlefield); Viscera Seer (battlefield)
 Prerequisites: Gwenom has attacked this turn.
@@ -18654,7 +18644,7 @@ Steps: Activate Honor-Worn Shaku's first ability by tapping it, adding {C}.
 
 ## Combo 1074-1651-2392
 Cards: King Macar, the Gold-Cursed + Clock of Omens + Silverskin Armor
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 720 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 730 | Commander: legal
 Produces: Near-infinite colored mana; Exile all creatures that enter the battlefield under an opponent's control
 Start: King Macar, the Gold-Cursed (battlefield); Clock of Omens (battlefield); Silverskin Armor (battlefield)
 Prerequisites: Silverskin Armor attached to Macar.
@@ -18679,7 +18669,7 @@ Steps: Activate Clock of Omens by tapping itself and King Macar, untapping King 
 
 ## Combo 1099-2034-5003
 Cards: Nim Deathmantle + Ashnod's Altar + Sling-Gang Lieutenant
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 620 | Commander: legal | Mana needed: {2}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 630 | Commander: legal | Mana needed: {2}
 Produces: Infinite colorless mana; Infinite creature tokens; Infinite lifegain; Infinite lifeloss; Infinite lifegain triggers; Infinite death triggers; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite creature ETB
 Start: Nim Deathmantle (battlefield); Ashnod's Altar (battlefield); Sling-Gang Lieutenant (battlefield)
 Steps: Activate Ashnod's Altar by sacrificing Sling-Gang Lieutenant, adding {C}{C}.
@@ -18965,7 +18955,7 @@ Steps: Activate Phyrexian Altar by sacrificing all creatures you control, adding
 
 ## Combo 1126-3047-4871
 Cards: Xiahou Dun, the One-Eyed + Pitiless Plunderer + Feign Death
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 90 | Commander: legal | Mana needed: {B}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 91 | Commander: legal | Mana needed: {B}
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count; Infinite magecraft triggers
 Start: Xiahou Dun, the One-Eyed (battlefield); Pitiless Plunderer (battlefield); Feign Death (hand)
 Steps: During your precombat main phase, cast Feign Death by paying {B}, targeting Xiahou Dun.
@@ -19190,7 +19180,7 @@ Steps: Cast Stonecoil Serpent by paying {0}.
 
 ## Combo 1182-5220-6900
 Cards: Mortuary + Stonecoil Serpent + Gwenom, Remorseless
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 27 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 28 | Commander: legal
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite death triggers; Infinite storm count
 Start: Mortuary (battlefield); Stonecoil Serpent (hand, library: on top of your library); Gwenom, Remorseless (battlefield)
 Prerequisites: Gwenom has attacked this turn.
@@ -19371,7 +19361,7 @@ Steps: Activate Krark-Clan Ironworks by sacrificing Myr Moonvessel, adding {C}{C
 
 ## Combo 1209-1819-3244
 Cards: Syr Konrad, the Grim + Morality Shift + Kozilek, Butcher of Truth
-Color identity: B | Bracket: 3+ (Powerful) | Popularity: 420 | Commander: legal | Mana needed: {5}{B}{B}
+Color identity: B | Bracket: 3+ (Powerful) | Popularity: 410 | Commander: legal | Mana needed: {5}{B}{B}
 Produces: Near-infinite damage
 Start: Syr Konrad, the Grim (battlefield); Morality Shift (hand); Kozilek, Butcher of Truth (library)
 Steps: Cast Morality Shift by paying {5}{B}{B}, exchanging your graveyard and library.
@@ -19452,7 +19442,7 @@ Steps: Cast Tainted Strike by paying {B}, giving Syr Konrad +1/+0 and infect unt
 
 ## Combo 1218-1819-2503
 Cards: Syr Konrad, the Grim + Tainted Strike + Inverter of Truth
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 29 | Commander: legal | Mana needed: {2}{B}{B}{B}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 28 | Commander: legal | Mana needed: {2}{B}{B}{B}
 Produces: Each opponent loses the game
 Start: Syr Konrad, the Grim (battlefield); Tainted Strike (hand); Inverter of Truth (hand)
 Prerequisites: You have at least ten creature cards in your graveyard.
@@ -19585,7 +19575,7 @@ Steps: Activate Trazyn using Stonespeaker Crystal's ability by tapping it, addin
 
 ## Combo 1247-1656-2479
 Cards: Necrotic Ooze + Magus of the Coffers + Pili-Pala
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 210 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 220 | Commander: legal
 Produces: Infinite colored mana
 Start: Necrotic Ooze (battlefield); Magus of the Coffers (graveyard); Pili-Pala (graveyard)
 Prerequisites: Necrotic Ooze does not have summoning sickness.
@@ -19707,7 +19697,7 @@ Steps: Activate Trazyn using Nyx Lotus's ability by tapping it, adding at least 
 
 ## Combo 1247-3918-5034
 Cards: Trazyn the Infinite + Pili-Pala + Sol Ring
-Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 2700 | Commander: legal
+Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 2800 | Commander: legal
 Produces: Infinite colored mana; Infinite colorless mana
 Start: Trazyn the Infinite (battlefield: without summoning sickness); Pili-Pala (graveyard); Sol Ring (graveyard)
 Steps: Activate Trazyn using Sol Ring's ability by tapping it, adding {C}{C}.
@@ -20011,7 +20001,7 @@ Steps: Activate Phyrexian Altar by sacrificing Bloodsoaked Champion, adding {B}
 
 ## Combo 1263-1829-4871-5670
 Cards: Warren Soultrader + Pitiless Plunderer + Bloodsoaked Champion + Vindictive Vampire
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 310 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 320 | Commander: legal
 Produces: Infinite damage; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Warren Soultrader (battlefield); Pitiless Plunderer (battlefield); Bloodsoaked Champion (battlefield); Vindictive Vampire (battlefield)
 Prerequisites: Your life total is 2 or higher.
@@ -20321,7 +20311,7 @@ Steps: Activate Viscera Seer by sacrificing Bloodsoaked Champion.
 
 ## Combo 1263-2292-4871-7316
 Cards: Viscera Seer + Rat King, Pale Piper + Bloodsoaked Champion + Pitiless Plunderer
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 63 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 64 | Commander: legal
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite scry 1; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers
 Start: Viscera Seer (battlefield); Rat King, Pale Piper (battlefield); Bloodsoaked Champion (graveyard); Pitiless Plunderer (battlefield)
 Prerequisites: You have attacked this turn.
@@ -20916,7 +20906,7 @@ Steps: Activate Umbral Collar Zealot by sacrificing Bloodsoaked Champion.
 
 ## Combo 1263-4871-4976-5256
 Cards: Altar of Dementia + Open the Graves + Bloodsoaked Champion + Pitiless Plunderer
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 92 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 91 | Commander: legal
 Produces: Infinite mill; Infinite self-mill; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Altar of Dementia (battlefield); Open the Graves (battlefield); Bloodsoaked Champion (graveyard); Pitiless Plunderer (battlefield)
 Prerequisites: You have attacked this turn.
@@ -20948,7 +20938,7 @@ Steps: Activate Phantom Train by sacrificing Bloodsoaked Champion.
 
 ## Combo 1263-4871-4976-6798
 Cards: Umbral Collar Zealot + Open the Graves + Bloodsoaked Champion + Pitiless Plunderer
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 96 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 97 | Commander: legal
 Produces: Infinite surveil; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Umbral Collar Zealot (battlefield); Open the Graves (battlefield); Bloodsoaked Champion (graveyard); Pitiless Plunderer (battlefield)
 Prerequisites: You have attacked this turn.
@@ -21536,7 +21526,7 @@ Steps: Activate the creature by tapping it, dealing damage to an opponent's crea
 
 ## Combo 1290-7848
 Cards: Bloodchief Ascension + The Master of Lake-town
-Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 6500 | Commander: legal
+Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 6600 | Commander: legal
 Produces: Infinite mill; Near-infinite lifegain; Near-infinite lifeloss; Near-infinite lifegain triggers
 Start: Bloodchief Ascension (battlefield); The Master of Lake-town (battlefield)
 Prerequisites: Three or more quest counters on Bloodchief Ascension.
@@ -21604,7 +21594,7 @@ Steps: Activate Vat of Rebirth by paying {2}{B}, tapping it and removing four oi
 
 ## Combo 1325-2034-5170-6132
 Cards: Junji, the Midnight Sky + Ashnod's Altar + Kheru Bloodsucker + Metamorphosis Fanatic
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal
 Produces: Infinite colorless mana; Infinite lifeloss; Infinite lifegain; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Junji, the Midnight Sky (battlefield); Ashnod's Altar (battlefield); Kheru Bloodsucker (battlefield); Metamorphosis Fanatic (battlefield)
 Steps: Activate Ashnod's Altar by sacrificing Metamorphosis Fanatic.
@@ -21698,7 +21688,7 @@ Steps: Activate Yahenni by sacrificing Metamorphosis Fanatic.
 
 ## Combo 1325-4050-5170-6132
 Cards: Junji, the Midnight Sky + Phyrexian Altar + Kheru Bloodsucker + Metamorphosis Fanatic
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal
 Produces: Infinite colored mana; Infinite lifeloss; Infinite lifegain; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Junji, the Midnight Sky (battlefield); Phyrexian Altar (battlefield); Kheru Bloodsucker (battlefield); Metamorphosis Fanatic (battlefield)
 Steps: Activate Phyrexian Altar by sacrificing Metamorphosis Fanatic.
@@ -21741,7 +21731,7 @@ Steps: Activate Bloodthrone Vampire by sacrificing Metamorphosis Fanatic.
 
 ## Combo 1325-5170-5256-6132
 Cards: Junji, the Midnight Sky + Altar of Dementia + Kheru Bloodsucker + Metamorphosis Fanatic
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal
 Produces: Infinite lifeloss; Infinite mill; Infinite self-mill; Infinite lifegain; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Junji, the Midnight Sky (battlefield); Altar of Dementia (battlefield); Kheru Bloodsucker (battlefield); Metamorphosis Fanatic (battlefield)
 Steps: Activate Altar of Dementia by sacrificing Metamorphosis Fanatic.
@@ -22236,7 +22226,7 @@ Steps: Activate Ashnod's Altar by sacrificing Oathsworn Vampire, adding {2}.
 
 ## Combo 1385-2173-2292-5220
 Cards: Mortuary + Viscera Seer + Zulaport Cutthroat + Bolas's Citadel
-Color identity: B | Bracket: 3+ (Powerful) | Popularity: 630 | Commander: legal
+Color identity: B | Bracket: 3+ (Powerful) | Popularity: 640 | Commander: legal
 Produces: Infinite lifeloss; Infinite lifegain triggers; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite storm count
 Start: Mortuary (battlefield); Viscera Seer (battlefield); Zulaport Cutthroat (battlefield); Bolas's Citadel (battlefield)
 Steps: Activate Viscera Seer by sacrificing it.
@@ -22249,7 +22239,7 @@ Steps: Activate Viscera Seer by sacrificing it.
 
 ## Combo 1385-2173-2438-5220
 Cards: Mortuary + Carrion Feeder + Zulaport Cutthroat + Bolas's Citadel
-Color identity: B | Bracket: 3+ (Powerful) | Popularity: 280 | Commander: legal
+Color identity: B | Bracket: 3+ (Powerful) | Popularity: 290 | Commander: legal
 Produces: Infinite lifeloss; Infinite lifegain triggers; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite storm count
 Start: Mortuary (battlefield); Carrion Feeder (battlefield); Zulaport Cutthroat (battlefield); Bolas's Citadel (battlefield)
 Steps: Activate Carrion Feeder by sacrificing it.
@@ -22893,7 +22883,7 @@ Steps: Activate Ashnod's Altar by sacrificing a nontoken creature, adding {C}{C}
 
 ## Combo 1417-2073-6808
 Cards: The Last Ride + Salvaging Station + Bridge from Below
-Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 10 | Commander: legal
+Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 11 | Commander: legal
 Produces: Infinite tapped creature tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB
 Start: The Last Ride (battlefield); Salvaging Station (battlefield); Bridge from Below (graveyard)
 Prerequisites: Your life total is 13 or higher.
@@ -23157,7 +23147,7 @@ Steps: Activate Umbral Collar Zealot by sacrificing Cult Conscript.
 
 ## Combo 1417-3025-4279--216
 Cards: Yawgmoth, Thran Physician + Bastion of Remembrance + Bridge from Below
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 600 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 590 | Commander: legal
 Produces: Infinite card draw; Near-infinite lifeloss; Near-infinite lifegain triggers; Infinite draw triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers
 Requires: Creature with Undying (battlefield)
 Start: Yawgmoth, Thran Physician (battlefield); Bastion of Remembrance (battlefield); Bridge from Below (graveyard)
@@ -23386,7 +23376,7 @@ Steps: Activate Yawgmoth by paying 1 life and sacrificing the undying creature.
 
 ## Combo 1417-4279-7286--216
 Cards: Yawgmoth, Thran Physician + South Wind Avatar + Bridge from Below
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 97 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 98 | Commander: legal
 Produces: Infinite card draw; Near-infinite lifeloss; Near-infinite lifegain triggers; Infinite draw triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers
 Requires: Creature with Undying (battlefield)
 Start: Yawgmoth, Thran Physician (battlefield); South Wind Avatar (battlefield); Bridge from Below (graveyard)
@@ -23502,7 +23492,7 @@ Steps: Activate Tortured Existence by paying {B} and discarding an artifact crea
 
 ## Combo 1445-1913-2438-4871
 Cards: Imotekh the Stormlord + Tortured Existence + Pitiless Plunderer + Carrion Feeder
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 20 | Commander: legal | Mana needed: {B}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 21 | Commander: legal | Mana needed: {B}
 Produces: Infinite colored mana; Infinite creature tokens; Infinite Treasure tokens; Infinite +1/+1 counters on creatures you control; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite self-discard triggers
 Start: Imotekh the Stormlord (battlefield); Tortured Existence (battlefield); Pitiless Plunderer (battlefield); Carrion Feeder (battlefield)
 Prerequisites: You have at least one artifact creature card in hand.
@@ -23614,7 +23604,7 @@ Steps: Activate Tortured Existence by paying {B} and discarding a creature card,
 
 ## Combo 1445-1913-4871-6798
 Cards: Tortured Existence + Pitiless Plunderer + Imotekh the Stormlord + Umbral Collar Zealot
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 69 | Commander: legal | Mana needed: {B}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 70 | Commander: legal | Mana needed: {B}
 Produces: Infinite surveil; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite self-discard triggers
 Start: Tortured Existence (battlefield); Pitiless Plunderer (battlefield); Imotekh the Stormlord (battlefield); Umbral Collar Zealot (battlefield)
 Prerequisites: You have a creature card in hand and an artifact creature card in your graveyard.
@@ -23697,7 +23687,7 @@ Steps: Activate Tortured Existence by paying {B} and discarding a creature card,
 
 ## Combo 1445-2034-4871-8347
 Cards: Tortured Existence + Pitiless Plunderer + Sela, Tal Shiar Paradox + Ashnod's Altar
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 7 | Commander: legal | Mana needed: {B}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 8 | Commander: legal | Mana needed: {B}
 Produces: Infinite colorless mana; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite self-discard triggers
 Start: Tortured Existence (battlefield); Pitiless Plunderer (battlefield); Sela, Tal Shiar Paradox (battlefield); Ashnod's Altar (battlefield)
 Prerequisites: You have a creature card in hand and a creature card in your graveyard.
@@ -23752,7 +23742,7 @@ Steps: Activate Tortured Existence by paying {B} and discarding a creature card,
 
 ## Combo 1445-2267-3899-4871
 Cards: Tortured Existence + Pitiless Plunderer + Tormod, the Desecrator + Spawning Pit
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 22 | Commander: legal | Mana needed: {B}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 21 | Commander: legal | Mana needed: {B}
 Produces: Infinite charge counters on a permanent; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite self-discard triggers
 Start: Tortured Existence (battlefield); Pitiless Plunderer (battlefield); Tormod, the Desecrator (battlefield); Spawning Pit (battlefield)
 Prerequisites: You have a creature card in hand and a creature card in your graveyard.
@@ -23766,7 +23756,7 @@ Steps: Activate Tortured Existence by paying {B} and discarding a creature card,
 
 ## Combo 1445-2267-3967-4871
 Cards: Tortured Existence + Pitiless Plunderer + Tormod, the Desecrator + Yahenni, Undying Partisan
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 60 | Commander: legal | Mana needed: {B}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 61 | Commander: legal | Mana needed: {B}
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite self-discard triggers
 Start: Tortured Existence (battlefield); Pitiless Plunderer (battlefield); Tormod, the Desecrator (battlefield); Yahenni, Undying Partisan (battlefield)
 Prerequisites: You have a creature card in hand and a creature card in your graveyard.
@@ -23805,7 +23795,7 @@ Steps: Activate Tortured Existence by paying {B} and discarding a creature card,
 
 ## Combo 1445-2267-4871-5256
 Cards: Tortured Existence + Pitiless Plunderer + Tormod, the Desecrator + Altar of Dementia
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 580 | Commander: legal | Mana needed: {B}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 590 | Commander: legal | Mana needed: {B}
 Produces: Infinite mill; Infinite self-mill; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite self-discard triggers
 Start: Tortured Existence (battlefield); Pitiless Plunderer (battlefield); Tormod, the Desecrator (battlefield); Altar of Dementia (battlefield)
 Prerequisites: You have a creature card in hand and a creature card in your graveyard.
@@ -24083,7 +24073,7 @@ Steps: Activate Tortured Existence by paying {B} and discarding a creature card,
 
 ## Combo 1445-4871-5256-8347
 Cards: Tortured Existence + Pitiless Plunderer + Sela, Tal Shiar Paradox + Altar of Dementia
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 5 | Commander: legal | Mana needed: {B}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 6 | Commander: legal | Mana needed: {B}
 Produces: Infinite mill; Infinite self-mill; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite self-discard triggers
 Start: Tortured Existence (battlefield); Pitiless Plunderer (battlefield); Sela, Tal Shiar Paradox (battlefield); Altar of Dementia (battlefield)
 Prerequisites: You have a creature card in hand and a creature card in your graveyard.
@@ -24663,7 +24653,7 @@ Steps: Grant Bloodthirsty Aerialist lifelink using any method.
 
 ## Combo 1495-4350-4613
 Cards: Agatha's Soul Cauldron + Triskelion + Butcher Ghoul
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 34 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 35 | Commander: legal
 Produces: Infinite death triggers; Infinite creature ETB; Infinite creature LTB
 Start: Agatha's Soul Cauldron (battlefield); Triskelion (exile: exiled by Agatha's Soul Cauldron); Butcher Ghoul (battlefield)
 Prerequisites: Butcher Ghoul has at least one +1/+1 counter on it.
@@ -24716,7 +24706,7 @@ Steps: Grant Vampire Scrivener lifelink using any method.
 
 ## Combo 1495-4613-7862
 Cards: Agatha's Soul Cauldron + Citizen V, Helmut Zemo + Triskelion
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal
 Produces: Infinite damage; Infinite lifegain; Infinite lifegain triggers
 Start: Agatha's Soul Cauldron (battlefield); Citizen V, Helmut Zemo (battlefield); Triskelion (exile: exiled by Agatha's Soul Cauldron)
 Prerequisites: Citizen V has a +1/+1 counter on it.
@@ -25061,6 +25051,15 @@ Steps: Activate Defiant Salvager by sacrificing Metamorphosis Fanatic.
   Resolve the Defiant Salvager ability, putting a +1/+1 counter on Defiant Salvager
   Repeat.
 
+## Combo 1561-1642
+Cards: Warlock Class + Peer into the Abyss
+Color identity: B | Bracket: 2+ (Core) | Popularity: 0 | Commander: legal | Mana needed: {4}{B}{B}{B}
+Produces: Target opponent loses the game; Infinite lifeloss for target opponent
+Start: Warlock Class (battlefield: is level 3); Peer into the Abyss (hand)
+Steps: Cast Peer into the Abyss by paying {4}{B}{B}{B}, causing an opponent to draw half their library and lose half their life total, rounding up both times
+  At the beginning of your end step, Warlock Class triggers, causing each opponent to lose life equal to the life they lost this turn.
+  The opponent targeted in step 1 loses the game due to having 0 or less life.
+
 ## Combo 1561-1742-3245
 Cards: Skirge Familiar + Peer into the Abyss + Exsanguinate
 Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 5200 | Commander: legal | Mana needed: {4}{B}{B}{B}
@@ -25074,7 +25073,7 @@ Steps: Cast Peer into the Abyss by paying {4}{B}{B}{B}, causing you to draw card
 
 ## Combo 1561-1742-7433
 Cards: Skirge Familiar + Peer into the Abyss + Stensian Sanguinist // Exsanguinate
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 79 | Commander: legal | Mana needed: {4}{B}{B}{B}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 80 | Commander: legal | Mana needed: {4}{B}{B}{B}
 Produces: Near-infinite lifegain; Near-infinite lifeloss; Near-infinite looting; Near-infinite draw triggers; Near-infinite self-discard triggers
 Start: Skirge Familiar (battlefield); Peer into the Abyss (hand); Stensian Sanguinist // Exsanguinate (battlefield: is prepared)
 Prerequisites: You have at least 2 life.
@@ -25085,7 +25084,7 @@ Steps: Cast Peer into the Abyss by paying {4}{B}{B}{B}, causing you to draw card
 
 ## Combo 1561-2384
 Cards: Psychosis Crawler + Peer into the Abyss
-Color identity: B | Bracket: 3+ (Powerful) | Popularity: 33000 | Commander: legal | Mana needed: {4}{B}{B}{B}
+Color identity: B | Bracket: 3+ (Powerful) | Popularity: 34000 | Commander: legal | Mana needed: {4}{B}{B}{B}
 Produces: Near-infinite lifeloss; Near-infinite card draw; Near-infinite draw triggers
 Start: Psychosis Crawler (battlefield); Peer into the Abyss (hand)
 Prerequisites: Your life total is at least 2.
@@ -25102,6 +25101,15 @@ Steps: Cast Peer into the Abyss by paying {4}{B}{B}{B}, causing an opponent to d
   Sheoldred's second ability triggers for each card drawn this way.
   Resolve the first Sheoldred trigger, causing the opponent to lose 2 life.
   Repeat step 3 until the opponent loses the game due to having zero or less life.
+
+## Combo 1561-2607
+Cards: Archfiend of Despair + Peer into the Abyss
+Color identity: B | Bracket: 2+ (Core) | Popularity: 0 | Commander: legal | Mana needed: {4}{B}{B}{B}
+Produces: Target opponent loses the game; Infinite lifeloss for target opponent
+Start: Archfiend of Despair (battlefield); Peer into the Abyss (hand)
+Steps: Cast Peer into the Abyss by paying {4}{B}{B}{B}, causing an opponent to draw half their library and lose half their life total, rounding up both times
+  At the beginning of your end step, Archfiend of Despair triggers, causing each opponent to lose life equal to the life they lost this turn.
+  The opponent targeted in step 1 loses the game due to having 0 or less life.
 
 ## Combo 1561-2720
 Cards: Peer into the Abyss + Underworld Dreams
@@ -25134,14 +25142,23 @@ Prerequisites: Your life total is at least 2.
   Your deck size is even.
 Steps: Cast Peer into the Abyss by paying {4}{B}{B}{B}, causing you to lose half your life total rounded up and draw your library due to Alhammarret's Archive.
 
+## Combo 1561-4475
+Cards: Wound Reflection + Peer into the Abyss
+Color identity: B | Bracket: 2+ (Core) | Popularity: 0 | Commander: legal | Mana needed: {4}{B}{B}{B}
+Produces: Target opponent loses the game; Infinite lifeloss for target opponent
+Start: Wound Reflection (battlefield); Peer into the Abyss (hand)
+Steps: Cast Peer into the Abyss by paying {4}{B}{B}{B}, causing an opponent to draw half their library and lose half their life total, rounding up both times
+  At the beginning of your end step, Wound Reflection triggers, causing each opponent to lose life equal to the life they lost this turn.
+  The opponent targeted in step 1 loses the game due to having 0 or less life.
+
 ## Combo 1561-5008
 Cards: Blitzwing, Cruel Tormentor // Blitzwing, Adaptive Assailant + Peer into the Abyss
-Color identity: B | Bracket: 3+ (Powerful) | Popularity: 1300 | Commander: legal | Mana needed: {4}{B}{B}{B}
-Produces: Near-infinite card draw for target opponent; Near-infinite lifeloss for target opponent; Target opponent loses the game; Near-infinite draw triggers for target opponent
+Color identity: B | Bracket: 2+ (Core) | Popularity: 1300 | Commander: legal | Mana needed: {4}{B}{B}{B}
+Produces: Target opponent loses the game; Infinite lifeloss for target opponent
 Start: Blitzwing, Cruel Tormentor // Blitzwing, Adaptive Assailant (battlefield); Peer into the Abyss (hand)
-Steps: Cast Peer into the Abyss by paying {4}{B}{B}{B}, causing target opponent to draw cards equal to half their library size and lose half their life total, rounding up each time.
-  At the beginning of your end step, Blitzwing triggers, causing the opponent to lose life equal to the life they lost this turn.
-  The opponent loses the game due to having zero or less life.
+Steps: Cast Peer into the Abyss by paying {4}{B}{B}{B}, causing an opponent to draw half their library and lose half their life total, rounding up both times
+  At the beginning of your end step, Blitzwing triggers, causing each opponent to lose life equal to the life they lost this turn.
+  The opponent targeted in step 1 loses the game due to having 0 or less life.
 
 ## Combo 1561-5165
 Cards: Ob Nixilis, the Hate-Twisted + Peer into the Abyss
@@ -25152,13 +25169,14 @@ Prerequisites: Target player has cards in library equal to or greater than their
 Steps: With Ob Nixilis, the Hate-Twisted on the battlefield, cast Peer into the Abyss targeting an opponent.
   Peer into the Abyss would resolve (with card draw and life loss rounded up in instances of odd number of cards or life), and then the static ability on Ob Nixilis, the Hate-Twisted dealing damage for each card drawn.
 
-## Combo 1561-5342
-Cards: Peer into the Abyss + Bloodletter of Aclazotz
-Color identity: B | Bracket: 3+ (Powerful) | Popularity: 17000 | Commander: legal | Mana needed: {4}{B}{B}{B}
+## Combo 1561-8334
+Cards: Gul Dukat, Colonial Prefect + Peer into the Abyss
+Color identity: B | Bracket: 2+ (Core) | Popularity: 0 | Commander: legal | Mana needed: {4}{B}{B}{B}
 Produces: Target opponent loses the game; Infinite lifeloss for target opponent
-Start: Peer into the Abyss (hand); Bloodletter of Aclazotz (battlefield)
-Steps: Cast Peer into the Abyss by paying {4}{B}{B}{B}, causing target opponent to draw cards equal to half their deck size, rounded up, and lose at least their entire life total due to Bloodletter of Aclazotz.
-  The opponent loses the game due to having 0 or less life.
+Start: Gul Dukat, Colonial Prefect (battlefield); Peer into the Abyss (hand)
+Steps: Cast Peer into the Abyss by paying {4}{B}{B}{B}, causing an opponent to draw half their library and lose half their life total, rounding up both times
+  At the beginning of your end step, Gul Dukat triggers, causing each opponent to lose life equal to the life they lost this turn.
+  The opponent targeted in step 1 loses the game due to having 0 or less life.
 
 ## Combo 1565-3263-4659-5003
 Cards: Nim Deathmantle + Krark-Clan Ironworks + Mintstrosity + Mycosynth Lattice
@@ -25196,7 +25214,7 @@ Steps: Activate Umbral Collar Zealot by sacrificing a Food.
 
 ## Combo 1575-4231-8095
 Cards: Nuka-Cola Vending Machine + Academy Manufactor + Hammerhead, Maggia Boss
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 92 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 94 | Commander: legal
 Produces: Infinite tapped Treasure tokens; Infinite +1/+1 counters on a creature; Infinite artifact tokens; Infinite artifact ETB; Infinite tapped Clue tokens; Infinite tapped Food tokens
 Start: Nuka-Cola Vending Machine (battlefield); Academy Manufactor (battlefield); Hammerhead, Maggia Boss (battlefield)
 Prerequisites: You control at least one Food.
@@ -25231,7 +25249,7 @@ Steps: Activate Soldevi Adnate by tapping it and sacrificing Reassembling Skelet
 
 ## Combo 1580-1829-2034-2530
 Cards: Carnival of Souls + Vindictive Vampire + Reassembling Skeleton + Ashnod's Altar
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 95 | Commander: legal | Mana needed: {B}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 94 | Commander: legal | Mana needed: {B}
 Produces: Infinite colorless mana; Infinite damage; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Carnival of Souls (battlefield); Vindictive Vampire (battlefield); Reassembling Skeleton (battlefield); Ashnod's Altar (battlefield)
 Steps: Activate Ashnod's Altar by sacrificing Reassembling Skeleton, adding {C}{C}
@@ -25242,7 +25260,7 @@ Steps: Activate Ashnod's Altar by sacrificing Reassembling Skeleton, adding {C}{
 
 ## Combo 1580-1829-2530-4050
 Cards: Carnival of Souls + Vindictive Vampire + Reassembling Skeleton + Phyrexian Altar
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 74 | Commander: legal | Mana needed: {1}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 73 | Commander: legal | Mana needed: {1}
 Produces: Infinite damage; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Carnival of Souls (battlefield); Vindictive Vampire (battlefield); Reassembling Skeleton (battlefield); Phyrexian Altar (battlefield)
 Steps: Activate Phyrexian Altar by sacrificing Reassembling Skeleton, adding {B}
@@ -25302,7 +25320,7 @@ Steps: Activate Ashnod's Altar by sacrificing Reassembling Skeleton, adding {C}{
 
 ## Combo 1580-2034-2530-5708
 Cards: Carnival of Souls + Vein Ripper + Reassembling Skeleton + Ashnod's Altar
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 56 | Commander: legal | Mana needed: {B}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 55 | Commander: legal | Mana needed: {B}
 Produces: Infinite colorless mana; Infinite lifegain; Infinite lifeloss; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Carnival of Souls (battlefield); Vein Ripper (battlefield); Reassembling Skeleton (battlefield); Ashnod's Altar (battlefield)
 Steps: Activate Ashnod's Altar by sacrificing Reassembling Skeleton, adding {C}{C}
@@ -25325,7 +25343,7 @@ Steps: Activate Ashnod's Altar by sacrificing Reassembling Skeleton, adding {C}{
 
 ## Combo 1580-2034-2530-5933
 Cards: Carnival of Souls + Popular Egotist + Reassembling Skeleton + Ashnod's Altar
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 28 | Commander: legal | Mana needed: {B}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 27 | Commander: legal | Mana needed: {B}
 Produces: Infinite colorless mana; Infinite lifeloss; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Carnival of Souls (battlefield); Popular Egotist (battlefield); Reassembling Skeleton (battlefield); Ashnod's Altar (battlefield)
 Steps: Activate Ashnod's Altar by sacrificing Reassembling Skeleton, adding {C}{C}
@@ -25336,7 +25354,7 @@ Steps: Activate Ashnod's Altar by sacrificing Reassembling Skeleton, adding {C}{
 
 ## Combo 1580-2034-2530-6094
 Cards: Carnival of Souls + Vengeful Bloodwitch + Reassembling Skeleton + Ashnod's Altar
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 290 | Commander: legal | Mana needed: {B}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 280 | Commander: legal | Mana needed: {B}
 Produces: Infinite colorless mana; Infinite lifeloss; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Carnival of Souls (battlefield); Vengeful Bloodwitch (battlefield); Reassembling Skeleton (battlefield); Ashnod's Altar (battlefield)
 Steps: Activate Ashnod's Altar by sacrificing Reassembling Skeleton, adding {C}{C}
@@ -25563,7 +25581,7 @@ Steps: Activate Viscera Seer by sacrificing Reassembling Skeleton.
 
 ## Combo 1580-2292-4871-6663
 Cards: Pitiless Plunderer + Reassembling Skeleton + The Masamune + Viscera Seer
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 9500 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 9600 | Commander: legal
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite scry 1
 Start: Pitiless Plunderer (battlefield); Reassembling Skeleton (battlefield); The Masamune (battlefield: attached to Pitiless Plunderer); Viscera Seer (battlefield)
 Steps: Activate Viscera Seer by sacrificing Reassembling Skeleton.
@@ -25727,7 +25745,7 @@ Steps: Activate Bloodflow Connoisseur by sacrificing Reassembling Skeleton.
 
 ## Combo 1580-2511-4871-4976
 Cards: Bloodflow Connoisseur + Open the Graves + Reassembling Skeleton + Pitiless Plunderer
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 84 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 85 | Commander: legal
 Produces: Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Bloodflow Connoisseur (battlefield); Open the Graves (battlefield); Reassembling Skeleton (graveyard); Pitiless Plunderer (battlefield)
 Steps: Activate Bloodflow Connoisseur by sacrificing Reassembling Skeleton.
@@ -25857,7 +25875,7 @@ Steps: Activate Phyrexian Altar by sacrificing Reassembling Skeleton, adding {B}
 
 ## Combo 1580-2530-4050-5708
 Cards: Carnival of Souls + Vein Ripper + Reassembling Skeleton + Phyrexian Altar
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 50 | Commander: legal | Mana needed: {1}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 49 | Commander: legal | Mana needed: {1}
 Produces: Infinite lifegain; Infinite lifeloss; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Carnival of Souls (battlefield); Vein Ripper (battlefield); Reassembling Skeleton (battlefield); Phyrexian Altar (battlefield)
 Steps: Activate Phyrexian Altar by sacrificing Reassembling Skeleton, adding {B}
@@ -25880,7 +25898,7 @@ Steps: Activate Phyrexian Altar by sacrificing Reassembling Skeleton, adding {B}
 
 ## Combo 1580-2530-4050-5933
 Cards: Carnival of Souls + Popular Egotist + Reassembling Skeleton + Phyrexian Altar
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 31 | Commander: legal | Mana needed: {1}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 30 | Commander: legal | Mana needed: {1}
 Produces: Infinite lifeloss; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Carnival of Souls (battlefield); Popular Egotist (battlefield); Reassembling Skeleton (battlefield); Phyrexian Altar (battlefield)
 Steps: Activate Phyrexian Altar by sacrificing Reassembling Skeleton, adding {B}
@@ -25936,7 +25954,7 @@ Steps: Activate Phyrexian Altar by sacrificing Reassembling Skeleton, adding {B}
 
 ## Combo 1580-2530-4050-6794
 Cards: Carnival of Souls + Susurian Voidborn + Reassembling Skeleton + Phyrexian Altar
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 85 | Commander: legal | Mana needed: {1}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 86 | Commander: legal | Mana needed: {1}
 Produces: Infinite lifeloss; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Carnival of Souls (battlefield); Susurian Voidborn (battlefield); Reassembling Skeleton (battlefield); Phyrexian Altar (battlefield)
 Steps: Activate Phyrexian Altar by sacrificing Reassembling Skeleton, adding {B}
@@ -26077,7 +26095,7 @@ Steps: Activate Yahenni by sacrificing Reassembling Skeleton.
 
 ## Combo 1580-3967-4871-6112
 Cards: Yahenni, Undying Partisan + Fumulus, the Infestation + Reassembling Skeleton + Pitiless Plunderer
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 480 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 490 | Commander: legal
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers
 Start: Yahenni, Undying Partisan (battlefield); Fumulus, the Infestation (battlefield); Reassembling Skeleton (graveyard); Pitiless Plunderer (battlefield)
 Steps: Activate Yahenni by sacrificing Reassembling Skeleton.
@@ -26164,7 +26182,7 @@ Steps: Activate Phyrexian Altar by sacrificing Reassembling Skeleton, adding {B}
 
 ## Combo 1580-4050-8347
 Cards: Phyrexian Altar + Sela, Tal Shiar Paradox + Reassembling Skeleton
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 25 | Commander: legal | Mana needed: {1}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 26 | Commander: legal | Mana needed: {1}
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Phyrexian Altar (battlefield); Sela, Tal Shiar Paradox (battlefield); Reassembling Skeleton (battlefield)
 Steps: Activate Phyrexian Altar by sacrificing Reassembling Skeleton, adding {B}.
@@ -26206,7 +26224,7 @@ Steps: Activate Altar of Dementia by sacrificing Reassembling Skeleton.
 
 ## Combo 1580-4556-4871-6797
 Cards: Phantom Train + Blight Mound + Reassembling Skeleton + Pitiless Plunderer
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 38 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 39 | Commander: legal
 Produces: Infinite lifegain; Infinite +1/+1 counters on a creature; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Phantom Train (battlefield); Blight Mound (battlefield); Reassembling Skeleton (graveyard); Pitiless Plunderer (battlefield)
 Steps: Activate Phantom Train by sacrificing Reassembling Skeleton.
@@ -26266,7 +26284,7 @@ Steps: Activate Phantom Train by sacrificing Reassembling Skeleton.
 
 ## Combo 1580-4871-4976-6798
 Cards: Umbral Collar Zealot + Open the Graves + Reassembling Skeleton + Pitiless Plunderer
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 560 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 570 | Commander: legal
 Produces: Infinite surveil; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Umbral Collar Zealot (battlefield); Open the Graves (battlefield); Reassembling Skeleton (graveyard); Pitiless Plunderer (battlefield)
 Steps: Activate Umbral Collar Zealot by sacrificing Reassembling Skeleton.
@@ -26296,7 +26314,7 @@ Steps: Activate Altar of Dementia by sacrificing Reassembling Skeleton.
 
 ## Combo 1580-4871-5075-6797
 Cards: Phantom Train + Ogre Slumlord + Reassembling Skeleton + Pitiless Plunderer
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 68 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 69 | Commander: legal
 Produces: Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Phantom Train (battlefield); Ogre Slumlord (battlefield); Reassembling Skeleton (graveyard); Pitiless Plunderer (battlefield)
 Steps: Activate Phantom Train by sacrificing Reassembling Skeleton.
@@ -26440,7 +26458,7 @@ Steps: Activate Umbral Collar Zealot by sacrificing Reassembling Skeleton.
 
 ## Combo 1580-4871-5670-5708
 Cards: Warren Soultrader + Pitiless Plunderer + Reassembling Skeleton + Vein Ripper
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 2200 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 2300 | Commander: legal
 Produces: Infinite lifegain; Infinite lifeloss; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Warren Soultrader (battlefield); Pitiless Plunderer (battlefield); Reassembling Skeleton (battlefield); Vein Ripper (battlefield)
 Prerequisites: Your life total is 2 or higher.
@@ -26731,7 +26749,7 @@ Steps: Cast Mourning by paying 2 life, targeting K'rrik.
 
 ## Combo 1594-5173-5553-5626
 Cards: Chthonian Nightmare + Greedy Freebooter + Shambling Ghast + Helm of Awakening
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 41 | Commander: legal | Mana needed: {B}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 40 | Commander: legal | Mana needed: {B}
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite scry 1; Infinite storm count; Infinite energy counters
 Start: Chthonian Nightmare (hand); Greedy Freebooter (battlefield); Shambling Ghast (graveyard); Helm of Awakening (battlefield)
 Steps: Cast Chthonian Nightmare by paying {B}.
@@ -26840,44 +26858,40 @@ Steps: Activate Illuminor Szeras by tapping it and sacrificing another creature 
   Repeat.
 
 ## Combo 1612-1642
-Cards: Shard of the Nightbringer + Warlock Class
-Color identity: B | Bracket: 2-3+ (Oddball) | Popularity: 720 | Commander: legal | Mana needed: {5}{B}{B}{B}
+Cards: Warlock Class + Shard of the Nightbringer
+Color identity: B | Bracket: 2+ (Core) | Popularity: 710 | Commander: legal | Mana needed: {5}{B}{B}{B}
 Produces: Target opponent loses the game; Infinite lifeloss for target opponent
-Start: Shard of the Nightbringer (hand); Warlock Class (battlefield)
-Prerequisites: Warlock Class is level three.
-Steps: Cast Shard of the Nightbringer by paying {5}{B}{B}{B}.
-  Shard of the Nightbringer triggers, causing an opponent to lose half their life total, rounded up, and you to gain life equal to the life lost this way.
+Start: Warlock Class (battlefield: is level 3); Shard of the Nightbringer (hand)
+Steps: Cast Shard of the Nightbringer by paying {4}{B}{B}{B}. When it enters, it triggers, causing an opponent to lose half their life total rounded up, and you to gain life equal to life lost this way
   At the beginning of your end step, Warlock Class triggers, causing each opponent to lose life equal to the life they lost this turn.
-  The opponent targeted in step 2 loses the game due to having zero or less life.
+  The opponent targeted in step 1 loses the game due to having 0 or less life.
 
 ## Combo 1612-2607
-Cards: Shard of the Nightbringer + Archfiend of Despair
-Color identity: B | Bracket: 3+ (Powerful) | Popularity: 2600 | Commander: legal | Mana needed: {5}{B}{B}{B}
+Cards: Archfiend of Despair + Shard of the Nightbringer
+Color identity: B | Bracket: 2+ (Core) | Popularity: 2600 | Commander: legal | Mana needed: {5}{B}{B}{B}
 Produces: Target opponent loses the game; Infinite lifeloss for target opponent
-Start: Shard of the Nightbringer (hand); Archfiend of Despair (battlefield)
-Steps: Cast Shard of the Nightbringer by paying {5}{B}{B}{B}.
-  Shard of the Nightbringer triggers, causing an opponent to lose half their life total, rounded up, and you to gain life equal to the life lost this way.
+Start: Archfiend of Despair (battlefield); Shard of the Nightbringer (hand)
+Steps: Cast Shard of the Nightbringer by paying {4}{B}{B}{B}. When it enters, it triggers, causing an opponent to lose half their life total rounded up, and you to gain life equal to life lost this way
   At the beginning of your end step, Archfiend of Despair triggers, causing each opponent to lose life equal to the life they lost this turn.
-  The opponent targeted in step 2 loses the game due to having zero or less life.
+  The opponent targeted in step 1 loses the game due to having 0 or less life.
 
 ## Combo 1612-4475
-Cards: Shard of the Nightbringer + Wound Reflection
-Color identity: B | Bracket: 3+ (Powerful) | Popularity: 2700 | Commander: legal | Mana needed: {5}{B}{B}{B}
+Cards: Wound Reflection + Shard of the Nightbringer
+Color identity: B | Bracket: 2+ (Core) | Popularity: 2700 | Commander: legal | Mana needed: {5}{B}{B}{B}
 Produces: Target opponent loses the game; Infinite lifeloss for target opponent
-Start: Shard of the Nightbringer (hand); Wound Reflection (battlefield)
-Steps: Cast Shard of the Nightbringer by paying {5}{B}{B}{B}.
-  Shard of the Nightbringer triggers, causing an opponent to lose half their life total, rounded up, and you to gain life equal to the life lost this way.
+Start: Wound Reflection (battlefield); Shard of the Nightbringer (hand)
+Steps: Cast Shard of the Nightbringer by paying {4}{B}{B}{B}. When it enters, it triggers, causing an opponent to lose half their life total rounded up, and you to gain life equal to life lost this way
   At the beginning of your end step, Wound Reflection triggers, causing each opponent to lose life equal to the life they lost this turn.
-  The opponent targeted in step 2 loses the game due to having zero or less life.
+  The opponent targeted in step 1 loses the game due to having 0 or less life.
 
-## Combo 1612-5342
-Cards: Bloodletter of Aclazotz + Shard of the Nightbringer
-Color identity: B | Bracket: 3+ (Powerful) | Popularity: 6500 | Commander: legal | Mana needed: {5}{B}{B}{B}
-Produces: Near-infinite lifegain; Target opponent loses the game; Infinite lifeloss for target opponent
-Start: Bloodletter of Aclazotz (battlefield); Shard of the Nightbringer (hand)
-Steps: Cast Shard of the Nightbringer by paying {5}{B}{B}{B}.
-  When Shard of the Nightbringer enters the battlefield, it triggers, causing an opponent to lose their entire life total due to Bloodletter of Aclazotz and you to gain that much life.
-  The opponent loses the game due to having 0 or less life.
+## Combo 1612-5008
+Cards: Blitzwing, Cruel Tormentor // Blitzwing, Adaptive Assailant + Shard of the Nightbringer
+Color identity: B | Bracket: 2+ (Core) | Popularity: 0 | Commander: legal | Mana needed: {5}{B}{B}{B}
+Produces: Target opponent loses the game; Infinite lifeloss for target opponent
+Start: Blitzwing, Cruel Tormentor // Blitzwing, Adaptive Assailant (battlefield); Shard of the Nightbringer (hand)
+Steps: Cast Shard of the Nightbringer by paying {4}{B}{B}{B}. When it enters, it triggers, causing an opponent to lose half their life total rounded up, and you to gain life equal to life lost this way
+  At the beginning of your end step, Blitzwing triggers, causing each opponent to lose life equal to the life they lost this turn.
+  The opponent targeted in step 1 loses the game due to having 0 or less life.
 
 ## Combo 1612-5755
 Cards: Shard of the Nightbringer + Enduring Tenacity
@@ -26888,6 +26902,15 @@ Steps: Cast Shard of the Nightbringer by paying {5}{B}{B}{B}.
   Shard of the Nightbringer triggers, causing an opponent to lose half their life total, rounded up, and you to gain life equal to the life lost this way.
   Enduring Tenacity triggers, causing the opponent to lose life equal to the amount of life gained this way.
   The opponent loses the game due to having zero or less life.
+
+## Combo 1612-8334
+Cards: Gul Dukat, Colonial Prefect + Shard of the Nightbringer
+Color identity: B | Bracket: 2+ (Core) | Popularity: 0 | Commander: legal | Mana needed: {5}{B}{B}{B}
+Produces: Target opponent loses the game; Infinite lifeloss for target opponent
+Start: Gul Dukat, Colonial Prefect (battlefield); Shard of the Nightbringer (hand)
+Steps: Cast Shard of the Nightbringer by paying {4}{B}{B}{B}. When it enters, it triggers, causing an opponent to lose half their life total rounded up, and you to gain life equal to life lost this way
+  At the beginning of your end step, Gul Dukat triggers, causing each opponent to lose life equal to the life they lost this turn.
+  The opponent targeted in step 1 loses the game due to having 0 or less life.
 
 ## Combo 1626-2034-5003
 Cards: Nim Deathmantle + Ashnod's Altar + Headless Rider
@@ -26977,10 +27000,19 @@ Steps: Deal combat damage to an opponent with Raving Dead.
   At the beginning of your end step, Warlock Class triggers, causing the opponent to lose life equal to the life they lost this turn.
   The opponent loses the game due to having zero or less life.
 
+## Combo 1642-4141
+Cards: Warlock Class + Blood Tribute
+Color identity: B | Bracket: 3+ (Powerful) | Popularity: 0 | Commander: legal | Mana needed: {4}{B}{B}
+Produces: Target opponent loses the game; Infinite lifeloss for target opponent
+Start: Warlock Class (battlefield: is level 3); Blood Tribute (hand)
+Steps: Cast Blood Tribute by paying {4}{B}{B} and optionally paying its kicker cost, causing an opponent to lose half their life total rounded up, and you to gain that much life if you paid the kicker cost
+  At the beginning of your end step, Warlock Class triggers, causing each opponent to lose life equal to the life they lost this turn.
+  The opponent targeted in step 1 loses the game due to having 0 or less life.
+
 ## Combo 1642-4794
 Cards: Fraying Omnipotence + Warlock Class
 Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 1400 | Commander: legal | Mana needed: {3}{B}{B}
-Produces: Near-infinite lifeloss
+Produces: Near-infinite lifeloss; Each opponent loses the game; Infinite lifeloss
 Start: Fraying Omnipotence (hand); Warlock Class (battlefield)
 Prerequisites: Warlock Class is level three.
 Steps: Cast Fraying Omnipotence by paying {3}{B}{B}, causing each player to lose half their life, then discard half the cards in their hand, then sacrifice half the creatures they control, rounding up each time.
@@ -27000,17 +27032,23 @@ Steps: Deal combat damage to an opponent with Virtus.
   The opponent loses the game due to having zero or less life.
 
 ## Combo 1642-5136
-Cards: Quietus Spike + Warlock Class
+Cards: Warlock Class + Quietus Spike
 Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 1800 | Commander: legal
-Produces: Near-infinite lifeloss for target opponent; Target opponent loses the game
-Start: Quietus Spike (battlefield); Warlock Class (battlefield)
-Prerequisites: Quietus Spike attached to a creature that does not have summoning sickness.
-  An opponent is unable to block and kill the creature with Quietus Spike attached.
-  Warlock Class is level three.
-Steps: Deal combat damage to an opponent with the creature that has Quietus Spike attached.
-  Quietus Spike triggers, causing the opponent to lose half their life total, rounded up.
-  At the beginning of your end step, Warlock Class triggers, causing the opponent to lose life equal to the life they lost this turn.
-  The opponent loses the game due to having zero or less life.
+Produces: Target opponent loses the game; Infinite lifeloss for target opponent
+Start: Warlock Class (battlefield: is level 3); Quietus Spike (battlefield: attached to a creature you control that doesn't have summoning sickness)
+Prerequisites: [An opponent] cannot block the creature that has Quietus Spike attached.
+Steps: Deal combat damage to an opponent using the creature that has Quietus Spike attached. When you do, Quietus Spike triggers, causing that opponent to lose half their life total rounded up
+  At the beginning of your end step, Warlock Class triggers, causing each opponent to lose life equal to the life they lost this turn.
+  The opponent targeted in step 1 loses the game due to having 0 or less life.
+
+## Combo 1642-5460
+Cards: Warlock Class + Rush of Dread
+Color identity: B | Bracket: 3+ (Powerful) | Popularity: 0 | Commander: legal | Mana needed: {3}{B}{B}
+Produces: Target opponent loses the game; Infinite lifeloss for target opponent
+Start: Warlock Class (battlefield: is level 3); Rush of Dread (hand)
+Steps: Cast Rush of Dread by paying {1}{B}{B} plus an additional {2} to choose its third mode, causing an opponent to lose half their life total rounded up
+  At the beginning of your end step, Warlock Class triggers, causing each opponent to lose life equal to the life they lost this turn.
+  The opponent targeted in step 1 loses the game due to having 0 or less life.
 
 ## Combo 1642-5605
 Cards: Torgaar, Famine Incarnate + Warlock Class
@@ -27025,24 +27063,22 @@ Steps: Cast Torgaar either from your hand or from the command zone by paying at 
   The opponent loses the game as a state-based action due to having 0 or less life.
 
 ## Combo 1642-5944
-Cards: Unstoppable Slasher + Warlock Class
+Cards: Warlock Class + Unstoppable Slasher
 Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 2200 | Commander: legal
 Produces: Target opponent loses the game; Infinite lifeloss for target opponent
-Start: Unstoppable Slasher (battlefield: without summoning sickness); Warlock Class (battlefield: is level 3)
-Prerequisites: Unstoppable Slasher cannot be blocked by an opponent.
-Steps: Deal combat damage to an opponent using Unstoppable Slasher
-  Unstoppable Slasher triggers, causing the defending opponent to lose half their life total, rounded up.
-  At the beginning of your end step, Warlock Class triggers, causing each opponent to lose life equal to the life they've lost this turn.
-  The opponent dealt combat damage loses the game due to having 0 or less life.
+Start: Warlock Class (battlefield: is level 3); Unstoppable Slasher (battlefield: without summoning sickness)
+Prerequisites: An opponent cannot block Unstoppable Slasher.
+Steps: Deal combat damage to an opponent using Unstoppable Slasher. It's first ability then triggers, causing that opponent to lose half their life total rounded up
+  At the beginning of your end step, Warlock Class triggers, causing each opponent to lose life equal to the life they lost this turn.
+  The opponent targeted in step 1 loses the game due to having 0 or less life.
 
 ## Combo 1642-6004
-Cards: Grievous Wound + Warlock Class
+Cards: Warlock Class + Grievous Wound
 Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 2200 | Commander: legal
 Produces: Target opponent loses the game; Infinite lifeloss for target opponent
-Start: Grievous Wound (battlefield); Warlock Class (battlefield)
+Start: Warlock Class (battlefield: is level 3); Grievous Wound (battlefield)
 Prerequisites: Grievous Wound attached to an opponent.
   You have a way to deal damage to the opponent that has Grievous Wound attached to them.
-  Warlock Class is level 3.
 Steps: Deal damage to the opponent that has Grievous Wound attached to them.
   Grievous Wound triggers, causing the opponent to lose half their life total, rounded up.
   At the beginning of your end step, Warlock Class triggers, causing each opponent to lose life equal to the life they lost this turn.
@@ -27171,7 +27207,7 @@ Steps: Declare Burakos as an attacker.
 
 ## Combo 1651-4152-4231
 Cards: Academy Manufactor + Clock of Omens + Undercity Scrounger
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 250 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 260 | Commander: legal
 Produces: Infinite card draw; Infinite colored mana; Infinite lifegain; Infinite mana artifacts you control can produce; Infinite Treasure tokens; Infinite artifact tokens; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite Clue tokens; Infinite draw triggers; Infinite Food tokens; Infinite untap of artifacts you control
 Start: Academy Manufactor (battlefield); Clock of Omens (battlefield); Undercity Scrounger (battlefield)
 Prerequisites: Undercity Scrounger does not have summoning sickness.
@@ -27231,7 +27267,7 @@ Steps: Activate Ashnod's Altar by sacrificing another creature, adding {C}{C}.
 
 ## Combo 1675-2573-3357-4235
 Cards: Ob Nixilis, Unshackled + Field of Ruin + Rings of Brighthearth + Crucible of Worlds
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 28 | Commander: legal | Mana needed: {8}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 29 | Commander: legal | Mana needed: {8}
 Produces: Near-infinite lifeloss
 Start: Ob Nixilis, Unshackled (battlefield); Field of Ruin (battlefield); Rings of Brighthearth (battlefield); Crucible of Worlds (battlefield)
 Prerequisites: You must have a land drop available.
@@ -28127,7 +28163,7 @@ Notes: If your graveyard has six cards in it, you can count that as one of the g
 
 ## Combo 1742-2498-4691
 Cards: Sheoldred, the Apocalypse + Vilis, Broker of Blood + Skirge Familiar
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 8800 | Commander: legal | Mana needed: {B}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 8900 | Commander: legal | Mana needed: {B}
 Produces: Near-infinite black mana; Near-infinite card draw; Near-infinite lifegain; Near-infinite lifegain triggers; Near-infinite looting; Infinite draw triggers; Near-infinite self-discard triggers
 Start: Sheoldred, the Apocalypse (battlefield); Vilis, Broker of Blood (battlefield); Skirge Familiar (battlefield)
 Prerequisites: Your life total is at least three.
@@ -28921,7 +28957,7 @@ Steps: Cast Morality Shift.
 
 ## Combo 1819-3244-4651
 Cards: Syr Konrad, the Grim + Morality Shift + Phyresis
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 770 | Commander: legal | Mana needed: {5}{B}{B}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 780 | Commander: legal | Mana needed: {5}{B}{B}
 Produces: Each opponent loses the game
 Start: Syr Konrad, the Grim (battlefield); Morality Shift (hand); Phyresis (battlefield)
 Prerequisites: Phyresis attached to Syr Konrad.
@@ -29139,7 +29175,7 @@ Steps: Cast Acererak either from your hand or from the command zone by paying {B
 
 ## Combo 1824-2510-2530-7351
 Cards: Acererak the Archlich + Carnival of Souls + Prism Ring + Semblance Anvil
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 540 | Commander: legal | Mana needed: {B} plus enough mana to pay for commander tax, if applicable
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 550 | Commander: legal | Mana needed: {B} plus enough mana to pay for commander tax, if applicable
 Produces: Infinite card draw; Near-infinite Treasure tokens; Near-infinite colored mana; Near-infinite creature tokens; Near-infinite lifegain; Near-infinite lifeloss; Near-infinite ventures into the dungeon; Near-infinite +1/+1 counters on creatures you control; Near-infinite lifegain triggers; Infinite draw triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite storm count
 Start: Acererak the Archlich (hand, command zone); Carnival of Souls (battlefield); Prism Ring (battlefield: with "Black" chosen); Semblance Anvil (battlefield)
 Prerequisites: You have not completed Tomb of Annihilation, nor are currently venturing in it.
@@ -29219,7 +29255,7 @@ Steps: Cast Acererak either from your hand or from the command zone by paying {B
 
 ## Combo 1824-2530-3168-7349
 Cards: Acererak the Archlich + Carnival of Souls + Diamond Mare + Urza's Incubator
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 580 | Commander: legal | Mana needed: {B} plus enough mana to pay for commander tax, if applicable
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 590 | Commander: legal | Mana needed: {B} plus enough mana to pay for commander tax, if applicable
 Produces: Infinite card draw; Near-infinite Treasure tokens; Near-infinite colored mana; Near-infinite creature tokens; Near-infinite lifegain; Near-infinite lifeloss; Near-infinite ventures into the dungeon; Near-infinite +1/+1 counters on creatures you control; Near-infinite lifegain triggers; Infinite draw triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite storm count
 Start: Acererak the Archlich (hand, command zone); Carnival of Souls (battlefield); Diamond Mare (battlefield: with "Black" chosen); Urza's Incubator (battlefield: with "Zombie" or "Wizard" chosen)
 Prerequisites: You have not completed Tomb of Annihilation, nor are currently venturing in it.
@@ -29688,7 +29724,7 @@ Steps: Activate Yawgmoth by paying 1 life and sacrificing the undying creature.
 
 ## Combo 1829-4279-7316--216
 Cards: Yawgmoth, Thran Physician + Vindictive Vampire + Rat King, Pale Piper
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 14 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 15 | Commander: legal
 Produces: Infinite card draw; Near-infinite damage; Near-infinite lifegain triggers; Infinite draw triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers
 Requires: Creature with Undying (battlefield)
 Start: Yawgmoth, Thran Physician (battlefield); Vindictive Vampire (battlefield); Rat King, Pale Piper (battlefield)
@@ -29751,7 +29787,7 @@ Steps: Activate Defiant Salvager by sacrificing Metamorphosis Fanatic.
 
 ## Combo 1829-5670-6291
 Cards: Warren Soultrader + Vindictive Vampire + Stridehangar Automaton
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 57 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 58 | Commander: legal
 Produces: Infinite colored mana; Infinite damage; Infinite Treasure tokens; Infinite artifact tokens; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Warren Soultrader (battlefield); Vindictive Vampire (battlefield); Stridehangar Automaton (battlefield)
 Prerequisites: You control at least one additional creature.
@@ -29838,7 +29874,7 @@ Steps: Donate Blightbeetle to an opponent
 
 ## Combo 1844-3752-8193
 Cards: Phage the Untouchable + Avacyn, Angel of Horror + Fateful Handoff
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal | Mana needed: {3}{B}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 5 | Commander: legal | Mana needed: {3}{B}
 Produces: Target opponent loses the game
 Start: Phage the Untouchable (battlefield); Avacyn, Angel of Horror (battlefield); Fateful Handoff (hand)
 Prerequisites: Your deck size is at least 8.
@@ -30540,7 +30576,7 @@ Steps: Activate Umbral Collar Zealot by sacrificing the artifact with mana value
 
 ## Combo 1913-2073-6808
 Cards: The Last Ride + Salvaging Station + Imotekh the Stormlord
-Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 24 | Commander: legal
+Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 25 | Commander: legal
 Produces: Infinite creature tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite creature LTB; Infinite creature ETB; Infinite death triggers
 Start: The Last Ride (battlefield); Salvaging Station (battlefield); Imotekh the Stormlord (battlefield)
 Prerequisites: Your life total is 13 or higher.
@@ -30604,7 +30640,7 @@ Steps: Cause a 2/2 creature to enter the battlefield under your control, which e
 
 ## Combo 1913-3134-4050-4853
 Cards: Imotekh the Stormlord + Cryptek + Phyrexian Altar + Dross Scorpion
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 66 | Commander: legal | Mana needed: {1}{B}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 67 | Commander: legal | Mana needed: {1}{B}
 Produces: Infinite colored mana; Infinite creature tokens; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Imotekh the Stormlord (battlefield); Cryptek (battlefield); Phyrexian Altar (battlefield); Dross Scorpion (battlefield)
 Prerequisites: Cryptek does not have summoning sickness.
@@ -30619,7 +30655,7 @@ Steps: Activate Cryptek by paying {1}{B} and tapping it, targeting Dross Scorpio
 
 ## Combo 1913-4659-5003
 Cards: Imotekh the Stormlord + Nim Deathmantle + Krark-Clan Ironworks
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 3100 | Commander: legal | Mana needed: {2}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 3200 | Commander: legal | Mana needed: {2}
 Produces: Infinite colorless mana; Infinite creature tokens; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Imotekh the Stormlord (battlefield); Nim Deathmantle (battlefield); Krark-Clan Ironworks (battlefield)
 Prerequisites: You control at least one nontoken artifact creature.
@@ -30854,7 +30890,7 @@ Steps: Activate Coretapper's first ability by tapping it, putting a charge count
 
 ## Combo 1957-2842-4050--173
 Cards: Veinwitch Coven + Phyrexian Altar + Blood Artist
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 2100 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 2200 | Commander: legal
 Produces: Infinite lifegain; Infinite lifeloss; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
 Requires: Creature castable for {0} that survives (battlefield)
 Start: Veinwitch Coven (battlefield); Phyrexian Altar (battlefield); Blood Artist (battlefield)
@@ -30866,7 +30902,7 @@ Steps: Activate Phyrexian Altar by sacrificing the creature castable for {0}, ad
 
 ## Combo 1957-2842-4050--204
 Cards: Veinwitch Coven + Blood Artist + Phyrexian Altar
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 2100 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 2200 | Commander: legal
 Produces: Infinite lifegain; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Requires: One-drop creature with a second body (battlefield)
 Start: Veinwitch Coven (battlefield); Blood Artist (battlefield); Phyrexian Altar (battlefield)
@@ -31268,7 +31304,7 @@ Steps: Cast Omarthis by paying {0}.
 
 ## Combo 1965-5220-6900
 Cards: Mortuary + Omarthis, Ghostfire Initiate + Gwenom, Remorseless
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 9 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 10 | Commander: legal
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite death triggers; Infinite storm count
 Start: Mortuary (battlefield); Omarthis, Ghostfire Initiate (hand, library: on top of your library); Gwenom, Remorseless (battlefield)
 Prerequisites: Gwenom has attacked this turn.
@@ -31308,7 +31344,7 @@ Steps: Animate Mana Vault using Xenic Poltergeist.
 
 ## Combo 1978-2364-3918
 Cards: Trazyn the Infinite + Voltaic Construct + Mana Vault
-Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 630 | Commander: legal
+Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 640 | Commander: legal
 Produces: Infinite colorless mana; Infinite untap of artifact creatures you control
 Start: Trazyn the Infinite (battlefield: without summoning sickness); Voltaic Construct (battlefield, graveyard); Mana Vault (graveyard)
 Steps: Activate Trazyn using Mana Vault's ability by tapping it, adding {C}{C}{C}
@@ -31710,7 +31746,7 @@ Steps: Activate Ashnod's Altar by sacrificing Fear of Lost Teeth.
 
 ## Combo 2034-2178-2380
 Cards: Thornbite Staff + Bloodline Keeper // Lord of Lineage + Ashnod's Altar
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 41 | Commander: legal
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 42 | Commander: legal
 Produces: Infinite colorless mana; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Thornbite Staff (battlefield); Bloodline Keeper // Lord of Lineage (battlefield); Ashnod's Altar (battlefield)
 Prerequisites: Bloodline Keeper // Lord of Lineage doesn't have summoning sickness.
@@ -31844,7 +31880,7 @@ Steps: Activate Ashnod's Altar by sacrificing Ebondeath, adding {C}{C}.
 
 ## Combo 2034-2267-5058
 Cards: Screams from Within + Ashnod's Altar + Tormod, the Desecrator
-Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 69 | Commander: legal
+Color identity: B | Bracket: 3-4+ (Spicy) | Popularity: 70 | Commander: legal
 Produces: Infinite colorless mana; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Screams from Within (battlefield: attached to another creature you control); Ashnod's Altar (battlefield); Tormod, the Desecrator (battlefield)
 Prerequisites: You control an additional creature.
@@ -32011,7 +32047,7 @@ Steps: Activate Ashnod's Altar by sacrificing Cult Conscript, adding {C}{C}
 
 ## Combo 2034-2530-2946-5931
 Cards: Carnival of Souls + Funeral Room // Awakening Hall + Cult Conscript + Ashnod's Altar
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 40 | Commander: legal | Mana needed: {B}
+Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 39 | Commander: legal | Mana needed: {B}
 Produces: Infinite colorless mana; Infinite lifeloss; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Carnival of Souls (battlefield); Funeral Room // Awakening Hall (battlefield); Cult Conscript (battlefield); Ashnod's Altar (battlefield)
 Prerequisites: Funeral Room is unlocked.
@@ -32093,39 +32129,4 @@ Steps: Activate Ashnod's Altar by sacrificing Cult Conscript, adding {C}{C}
   When Cult Conscript dies, Susurian Voidborn triggers, causing you to gain 1 life and target opponent to lose 1 life
   Activate Cult Conscript by paying {1}{B}, returning it from your graveyard to the battlefield.
   When Cult Conscript enters, Carnival of Souls triggers, adding {B} and causing you to lose 1 life.
-  Repeat.
-
-## Combo 2034-2530-2946-7192
-Cards: Carnival of Souls + Grave Venerations + Cult Conscript + Ashnod's Altar
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal | Mana needed: {B}
-Produces: Infinite colorless mana; Infinite lifeloss; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Carnival of Souls (battlefield); Grave Venerations (battlefield); Cult Conscript (battlefield); Ashnod's Altar (battlefield)
-Prerequisites: A non-Skeleton creature has died under your control this turn.
-Steps: Activate Ashnod's Altar by sacrificing Cult Conscript, adding {C}{C}
-  When Cult Conscript dies, Grave Venerations triggers, causing you to gain 1 life and each opponent to lose 1 life
-  Activate Cult Conscript by paying {1}{B}, returning it from your graveyard to the battlefield.
-  When Cult Conscript enters, Carnival of Souls triggers, adding {B} and causing you to lose 1 life.
-  Repeat.
-
-## Combo 2034-2530-2946-7286
-Cards: Carnival of Souls + South Wind Avatar + Cult Conscript + Ashnod's Altar
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 5 | Commander: legal | Mana needed: {B}
-Produces: Infinite colorless mana; Infinite lifegain; Infinite lifeloss; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Carnival of Souls (battlefield); South Wind Avatar (battlefield); Cult Conscript (battlefield); Ashnod's Altar (battlefield)
-Prerequisites: A non-Skeleton creature has died under your control this turn.
-Steps: Activate Ashnod's Altar by sacrificing Cult Conscript, adding {C}{C}
-  When Cult Conscript dies, South Wind Avatar triggers, causing you to gain life. Its second ability then triggers, causing each opponent to lose 1 life
-  Activate Cult Conscript by paying {1}{B}, returning it from your graveyard to the battlefield.
-  When Cult Conscript enters, Carnival of Souls triggers, adding {B} and causing you to lose 1 life.
-  Repeat.
-
-## Combo 2034-2558-3490-6797
-Cards: Sword of the Meek + Animation Module + Ashnod's Altar + Phantom Train
-Color identity: B | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal | Mana needed: {1}
-Produces: Infinite colorless mana; Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Sword of the Meek (battlefield); Animation Module (battlefield); Ashnod's Altar (battlefield); Phantom Train (battlefield)
-Steps: Activate Phantom Train by sacrificing Sword of the Meek, putting a +1/+1 counter on it.
-  Animation Module triggers, causing you to pay {1} to create a 1/1 Servo artifact creature token.
-  When the Servo enters, Sword of the Meek triggers, returning itself from your graveyard to the battlefield attached to the Servo.
-  Activate Ashnod's Altar by sacrificing the Servo, adding {C}{C}.
   Repeat.

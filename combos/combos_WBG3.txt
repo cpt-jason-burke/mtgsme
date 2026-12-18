@@ -1,3 +1,29 @@
+## Combo 3817-4605-6797-7261
+Cards: Preston, the Vanisher + Chord of Calling + Sister Hospitaller + Phantom Train
+Color identity: WBG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {6}{G}{G}{G}{G} at most
+Produces: Infinite creature tokens; Infinite recursion of creature cards in your graveyard; Infinite lifegain; Infinite +1/+1 counters on a creature; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
+Start: Preston, the Vanisher (battlefield); Chord of Calling (hand); Sister Hospitaller (hand); Phantom Train (battlefield)
+Steps: Cast Chord of Calling by paying at most {6}{G}{G}{G}, searching your library for Sister Hospitaller and putting it onto the battlefield.
+  When Sister Hospitaller enters, it and Preston trigger.
+  Resolve the Sister Hospitaller trigger, returning an applicable target from your graveyard to the battlefield.
+  Holding priority, activate Phantom Train by sacrificing Sister Hospitaller.
+  Resolve the Preston trigger, creating a token copy of Sister Hospitaller that is a 0/1 Illusion.
+  When the Sister Hospitaller token enters, it triggers, returning Sister Hospitaller from your graveyard to the battlefield.
+  Repeat from step 2.
+
+## Combo 3817-4605-6798-7260
+Cards: Preston, the Vanisher + Nature's Rhythm + Sister Hospitaller + Umbral Collar Zealot
+Color identity: WBG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {6}{G}{G}{G}{G} at most
+Produces: Infinite creature tokens; Infinite recursion of creature cards in your graveyard; Infinite surveil; Infinite lifegain; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
+Start: Preston, the Vanisher (battlefield); Nature's Rhythm (hand, graveyard); Sister Hospitaller (hand); Umbral Collar Zealot (battlefield)
+Steps: Cast Nature's Rhythm from your hand by paying {6}{G}{G} or from your graveyard for its harmonize cost by paying at most {6}{G}{G}{G}{G}, searching your library for Sister Hospitaller and putting it onto the battlefield.
+  When Sister Hospitaller enters, it and Preston trigger.
+  Resolve the Sister Hospitaller trigger, returning an applicable target from your graveyard to the battlefield.
+  Holding priority, activate Umbral Collar Zealot by sacrificing Sister Hospitaller.
+  Resolve the Preston trigger, creating a token copy of Sister Hospitaller that is a 0/1 Illusion.
+  When the Sister Hospitaller token enters, it triggers, returning Sister Hospitaller from your graveyard to the battlefield.
+  Repeat from step 2.
+
 ## Combo 3817-4605-6798-7261
 Cards: Preston, the Vanisher + Chord of Calling + Sister Hospitaller + Umbral Collar Zealot
 Color identity: WBG | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal | Mana needed: {6}{G}{G}{G}{G} at most
@@ -1643,7 +1669,7 @@ Notes: Each loop, you can use mana from the previous loop and remove a +1/+1 cou
 
 ## Combo 4050-5662-6972
 Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Reyhan, Last of the Abzan + Phyrexian Altar
-Color identity: WBG | Bracket: 3-4+ (Spicy) | Popularity: 17 | Commander: legal
+Color identity: WBG | Bracket: 3-4+ (Spicy) | Popularity: 16 | Commander: legal
 Produces: Infinite colored mana; Infinite +1/+1 counters on creatures you control; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Reyhan, Last of the Abzan (battlefield: without a -1/-1 counter on it); Phyrexian Altar (battlefield)
 Steps: Activate Phyrexian Altar by sacrificing Reyhan.
@@ -2976,7 +3002,7 @@ Steps: Cast Yawgmoth by paying {2}{B}{B}.
 
 ## Combo 4186-4279-4506
 Cards: Yawgmoth, Thran Physician + Scurry Oak + Auriok Champion
-Color identity: WBG | Bracket: 3-4+ (Spicy) | Popularity: 12 | Commander: legal | Mana needed: {2}{B}{B}
+Color identity: WBG | Bracket: 3-4+ (Spicy) | Popularity: 11 | Commander: legal | Mana needed: {2}{B}{B}
 Produces: Infinite card draw; Near-infinite lifegain triggers; Infinite draw triggers; Near-infinite death triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers
 Start: Yawgmoth, Thran Physician (hand); Scurry Oak (battlefield); Auriok Champion (battlefield)
 Prerequisites: You control at least two additional creatures.
@@ -3737,7 +3763,7 @@ Steps: Cast Astrid by paying {1}{W}.
 
 ## Combo 4231-4321-5270-5682-8095
 Cards: Samwise Gamgee + Peregrin Took + Astrid Peth + Academy Manufactor + Hammerhead, Maggia Boss
-Color identity: WBG | Bracket: 1+ (Exhibition) | Popularity: 12 | Commander: legal | Mana needed: {1}{W}
+Color identity: WBG | Bracket: 1+ (Exhibition) | Popularity: 13 | Commander: legal | Mana needed: {1}{W}
 Produces: Infinite Treasure tokens; Infinite card draw; Infinite colored mana; Infinite lifegain; Infinite +1/+1 counters on a creature; Infinite artifact tokens; Infinite lifegain triggers; Infinite Clue tokens; Infinite Food tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite draw triggers; Infinite storm count
 Start: Samwise Gamgee (battlefield); Peregrin Took (battlefield); Astrid Peth (hand); Academy Manufactor (battlefield); Hammerhead, Maggia Boss (battlefield)
 Steps: Cast Astrid by paying {1}{W}.
@@ -4444,7 +4470,7 @@ Steps: Activate Noose Constrictor by discarding Ovalchase Daredevil, giving Noos
 ## Combo 4475-6439
 Cards: Betor, Kin to All + Wound Reflection
 Color identity: WBG | Bracket: 3-4+ (Spicy) | Popularity: 3600 | Commander: legal
-Produces: Infinite lifeloss
+Produces: Infinite lifeloss; Each opponent loses the game
 Start: Betor, Kin to All (battlefield); Wound Reflection (battlefield)
 Prerequisites: Creatures you control have total toughness 40 or greater.
 Steps: At the beginning of your end step, Betor and Wound Reflection trigger.
@@ -4519,7 +4545,7 @@ Steps: Activate Emiel the Blessed by paying {3}, blinking Kwia.
 
 ## Combo 4506-5670-6705
 Cards: Warren Soultrader + Auriok Champion + Quina, Qu Gourmet
-Color identity: WBG | Bracket: 3-4+ (Spicy) | Popularity: 1 | Commander: legal
+Color identity: WBG | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
 Produces: Infinite colored mana; Infinite Treasure tokens; Infinite artifact tokens; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Warren Soultrader (battlefield); Auriok Champion (battlefield); Quina, Qu Gourmet (battlefield)
 Prerequisites: Your life total is at least 2.
@@ -5672,7 +5698,7 @@ Steps: Activate Reaper of Flight Moonsilver by sacrificing The Notary Hobbits
 
 ## Combo 4929-5189-5319
 Cards: Ghave, Guru of Spores + Geralf's Messenger + Cryptic Trilobite
-Color identity: WBG | Bracket: 1+ (Exhibition) | Popularity: 890 | Commander: legal | Mana needed: {1}
+Color identity: WBG | Bracket: 1+ (Exhibition) | Popularity: 900 | Commander: legal | Mana needed: {1}
 Produces: Infinite creature tokens; Infinite lifeloss; Infinite +1/+1 counters on creatures you control; Infinite colorless mana that can only be spent to activate abilities; Infinite creature ETB; Infinite creature LTB
 Start: Ghave, Guru of Spores (battlefield); Geralf's Messenger (battlefield); Cryptic Trilobite (battlefield)
 Prerequisites: Geralf's Messenger does not have a +1/+1 counter on it.
@@ -6412,9 +6438,61 @@ Steps: Activate Altar of Dementia by sacrificing another nonland creature you co
   Resolve the Altar of Dementia ability, milling the targeted player a number of cards equal to the sacrificed creature's power.
   Repeat.
 
+## Combo 5270-6797-7826
+Cards: Bag End Banquet + Samwise Gamgee + Phantom Train
+Color identity: WBG | Bracket: 2-3+ (Oddball) | Popularity: 0 | Commander: legal | Mana needed: {6}
+Produces: Infinite colorless mana; Infinite +1/+1 counters on a creature; Infinite storm count; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers
+Start: Bag End Banquet (hand); Samwise Gamgee (battlefield); Phantom Train (battlefield)
+Prerequisites: You control at least three Foods.
+Steps: Cast Bag End Banquet by paying {6}.
+  When Bag End Banquet enters, it triggers, creating three Food tokens.
+  Activate Bag End Banquet by tapping it, adding at least six {C}.
+  Activate Phantom Train by sacrificing Bag End Banquet.
+  Activate Samwise by sacrificing three Foods, returning Bag End Banquet from your graveyard to your hand.
+  Repeat.
+
+## Combo 5270-6798-7826
+Cards: Bag End Banquet + Samwise Gamgee + Umbral Collar Zealot
+Color identity: WBG | Bracket: 2-3+ (Oddball) | Popularity: 0 | Commander: legal | Mana needed: {6}
+Produces: Infinite colorless mana; Infinite surveil; Infinite storm count; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers
+Start: Bag End Banquet (hand); Samwise Gamgee (battlefield); Umbral Collar Zealot (battlefield)
+Prerequisites: You control at least three Foods.
+Steps: Cast Bag End Banquet by paying {6}.
+  When Bag End Banquet enters, it triggers, creating three Food tokens.
+  Activate Bag End Banquet by tapping it, adding at least six {C}.
+  Activate Umbral Collar Zealot by sacrificing Bag End Banquet.
+  Activate Samwise by sacrificing three Foods, returning Bag End Banquet from your graveyard to your hand.
+  Repeat.
+
+## Combo 5270-7826-8095
+Cards: Bag End Banquet + Samwise Gamgee + Hammerhead, Maggia Boss
+Color identity: WBG | Bracket: 2-3+ (Oddball) | Popularity: 0 | Commander: legal | Mana needed: {6}
+Produces: Infinite colorless mana; Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite storm count
+Start: Bag End Banquet (hand); Samwise Gamgee (battlefield); Hammerhead, Maggia Boss (battlefield)
+Prerequisites: You control at least three Foods.
+Steps: Cast Bag End Banquet by paying {6}.
+  When Bag End Banquet enters, it triggers, creating three Food tokens.
+  Activate Bag End Banquet by tapping it, adding at least six {C}.
+  Activate Hammerhead by sacrificing Bag End Banquet.
+  Activate Samwise by sacrificing three Foods, returning Bag End Banquet from your graveyard to your hand.
+  Repeat.
+
+## Combo 5270-7826-8249
+Cards: Bag End Banquet + Samwise Gamgee + Defiant Salvager
+Color identity: WBG | Bracket: 2-3+ (Oddball) | Popularity: 0 | Commander: legal | Mana needed: {6}
+Produces: Infinite colorless mana; Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite storm count
+Start: Bag End Banquet (hand); Samwise Gamgee (battlefield); Defiant Salvager (battlefield)
+Prerequisites: You control at least three Foods.
+Steps: Cast Bag End Banquet by paying {6}.
+  When Bag End Banquet enters, it triggers, creating three Food tokens.
+  Activate Bag End Banquet by tapping it, adding at least six {C}.
+  Activate Defiant Salvager by sacrificing Bag End Banquet.
+  Activate Samwise by sacrificing three Foods, returning Bag End Banquet from your graveyard to your hand.
+  Repeat.
+
 ## Combo 5276-5776
 Cards: Leonin Relic-Warder + Ygra, Eater of All
-Color identity: WBG | Bracket: 1+ (Exhibition) | Popularity: 68 | Commander: legal | Mana needed: {W}{W}
+Color identity: WBG | Bracket: 1+ (Exhibition) | Popularity: 69 | Commander: legal | Mana needed: {W}{W}
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite artifact ETB; Infinite artifact LTB
 Start: Leonin Relic-Warder (hand); Ygra, Eater of All (battlefield)
 Prerequisites: You have at least 2 life.
@@ -6453,7 +6531,7 @@ Steps: Activate Warren Soultrader by paying 1 life and sacrificing another creat
 ## Combo 5342-6439
 Cards: Betor, Kin to All + Bloodletter of Aclazotz
 Color identity: WBG | Bracket: 3-4+ (Spicy) | Popularity: 5400 | Commander: legal
-Produces: Infinite lifeloss
+Produces: Infinite lifeloss; Each opponent loses the game
 Start: Betor, Kin to All (battlefield); Bloodletter of Aclazotz (battlefield)
 Prerequisites: Creatures you control have total toughness 40 or greater.
 Steps: At the beginning of your end step, Betor triggers, causing each opponent to lose their entire life total due to Bloodletter of Aclazotz.
@@ -6582,7 +6660,7 @@ Steps: Activate Warren Soultrader by paying 1 life and sacrificing another creat
 
 ## Combo 5670-6097-6705
 Cards: Warren Soultrader + Hinterland Sanctifier + Quina, Qu Gourmet
-Color identity: WBG | Bracket: 3-4+ (Spicy) | Popularity: 2 | Commander: legal
+Color identity: WBG | Bracket: 3-4+ (Spicy) | Popularity: 3 | Commander: legal
 Produces: Infinite colored mana; Infinite Treasure tokens; Infinite artifact tokens; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Warren Soultrader (battlefield); Hinterland Sanctifier (battlefield); Quina, Qu Gourmet (battlefield)
 Prerequisites: Your life total is at least 2.
@@ -6628,7 +6706,7 @@ Steps: Activate Warren Soultrader by paying 1 life and sacrificing another creat
 
 ## Combo 5670-6705-6752
 Cards: Warren Soultrader + Haliya, Guided by Light + Quina, Qu Gourmet
-Color identity: WBG | Bracket: 3-4+ (Spicy) | Popularity: 38 | Commander: legal
+Color identity: WBG | Bracket: 3-4+ (Spicy) | Popularity: 39 | Commander: legal
 Produces: Infinite colored mana; Infinite lifegain; Infinite Treasure tokens; Infinite artifact tokens; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Warren Soultrader (battlefield); Haliya, Guided by Light (battlefield); Quina, Qu Gourmet (battlefield)
 Prerequisites: Your life total is at least 2.
@@ -7627,7 +7705,7 @@ Steps: Kill Sporeback Troll.
 
 ## Combo 6128-7299
 Cards: Biorhythm + Damn
-Color identity: WBG | Bracket: 1+ (Exhibition) | Popularity: 81 | Commander: legal | Mana needed: {8}{G}{G}{W}{W}
+Color identity: WBG | Bracket: 1+ (Exhibition) | Popularity: 82 | Commander: legal | Mana needed: {8}{G}{G}{W}{W}
 Produces: Draw the game; Each opponent loses the game
 Start: Biorhythm (hand); Damn (hand)
 Steps: Cast Damn for its overload cost, destroying all creatures.

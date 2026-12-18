@@ -2902,7 +2902,7 @@ Notes: This combo can put infinite +1/+1 counters on each creature you control e
 
 ## Combo 222-2292-4647-4871
 Cards: Slimefoot and Squee + Pitiless Plunderer + Teysa Karlov + Viscera Seer
-Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 28 | Commander: legal
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 29 | Commander: legal
 Produces: Infinite colored mana; Infinite Treasure tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite scry 1
 Start: Slimefoot and Squee (battlefield); Pitiless Plunderer (battlefield); Teysa Karlov (battlefield); Viscera Seer (battlefield)
 Prerequisites: You control at least one Saproling.
@@ -2976,7 +2976,7 @@ Steps: Activate Bartolomé del Presidio twice by sacrificing Sporuting Thrinax a
 
 ## Combo 222-4647-4871-5147
 Cards: Slimefoot and Squee + Pitiless Plunderer + Teysa Karlov + Goblin Bombardment
-Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 48 | Commander: legal
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 49 | Commander: legal
 Produces: Infinite colored mana; Infinite damage; Infinite Treasure tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Slimefoot and Squee (battlefield); Pitiless Plunderer (battlefield); Teysa Karlov (battlefield); Goblin Bombardment (battlefield)
 Prerequisites: You control at least one Saproling, and at least one additional nontoken creature.
@@ -14884,6 +14884,23 @@ Steps: Activate any number of lands by tapping them, adding an amount of mana.
   Repeat.
 Notes: The starting cost can be reduced by the lands you control and can tap to start, as well as those in your graveyard.
 
+## Combo 574-4033-4980-5220
+Cards: Anje Falkenrath + Mortuary + Basking Rootwalla + Vish Kal, Blood Arbiter
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Destroy all creatures opponents control; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite draw triggers; Infinite self-discard triggers; Infinite storm count
+Start: Anje Falkenrath (battlefield); Mortuary (battlefield); Basking Rootwalla (hand); Vish Kal, Blood Arbiter (battlefield)
+Prerequisites: Anje does not have summoning sickness.
+Steps: Activate Anje by tapping it and discarding Basking Rootwalla into exile.
+  Anje and Basking Rootwalla trigger.
+  Resolve the Anje trigger, untapping it.
+  Resolve the Basking Rootwalla trigger, causing you to pay {0} to cast it from exile.
+  Activate Vish Kal by sacrificing Basking Rootwalla.
+  When Basking Rootwalla dies, Mortuary triggers, putting Basking Rootwalla on top of your library from your graveyard.
+  Resolve Vish Kal's ability, putting a number of +1/+1 counters on them equal to the sacrificed creature's power.
+  Resolve the Anje ability from step 1, causing you to draw Basking Rootwalla from the top of your library.
+  Repeat.
+Notes: Once Vish Kal has infinite +1/+1 counters, you may activate its last ability any number of times to reduce the toughnesses of any number of creatures to 0.
+
 ## Combo 574-4068-5003-7908
 Cards: The Notary Hobbits + Nim Deathmantle + Anger + Vish Kal, Blood Arbiter
 Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {4}
@@ -17002,7 +17019,7 @@ Steps: Cast Auramancer from your graveyard for its retrace cost by paying {W} an
 
 ## Combo 668-3858
 Cards: Mayael's Aria + Willowdusk, Essence Seer
-Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 11 | Commander: legal
+Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 10 | Commander: legal
 Produces: Win the game at the beginning of your next upkeep
 Start: Mayael's Aria (battlefield); Willowdusk, Essence Seer (battlefield)
 Prerequisites: You control a creature with power nine or greater.
@@ -27994,25 +28011,6 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
   Activate Bartolomé del Presidio by sacrificing Power Depot.
   When Power Depot dies, its modular ability and Toph trigger.
   Resolve the modular trigger, putting the +1/+1 counters that were on Power Depot onto Crystalline Crawler, increased by Shang-Chi.
-  Resolve the Toph trigger, returning Power Depot from your graveyard to the battlefield tapped. Power Depot will enter with a +1/+1 counter on it due to its modular ability
-  Resolve the Bartolomé del Presidio ability.
-  Activate Bartolomé del Presidio by sacrificing Toph. Choose to return Toph from your graveyard to the command zone.
-  Activate Crystalline Crawler by removing a +1/+1 counter from it, adding {R/G}.
-  Repeat step 10 until you have enough mana to cast Toph.
-  Repeat from step 2.
-
-## Combo 1394-2060-2921-7038-7803
-Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Brad Boimler, Eager Ensign + Bartolomé del Presidio
-Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G}
-Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand); Power Depot (hand); Crystalline Crawler (battlefield); Brad Boimler, Eager Ensign (battlefield); Bartolomé del Presidio (battlefield)
-Prerequisites: Brad Boimler has been tapped this turn.
-Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
-  Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
-  When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Brad Boimler.
-  Activate Bartolomé del Presidio by sacrificing Power Depot.
-  When Power Depot dies, its modular ability and Toph trigger.
-  Resolve the modular trigger, putting the +1/+1 counters that were on Power Depot onto Crystalline Crawler, increased by Brad Boimler.
   Resolve the Toph trigger, returning Power Depot from your graveyard to the battlefield tapped. Power Depot will enter with a +1/+1 counter on it due to its modular ability
   Resolve the Bartolomé del Presidio ability.
   Activate Bartolomé del Presidio by sacrificing Toph. Choose to return Toph from your graveyard to the command zone.

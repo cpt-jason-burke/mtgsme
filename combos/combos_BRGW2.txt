@@ -1,3 +1,22 @@
+## Combo 1394-2060-2921-7038-7803
+Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Brad Boimler, Eager Ensign + Bartolomé del Presidio
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G}
+Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
+Start: Toph, Greatest Earthbender (hand); Power Depot (hand); Crystalline Crawler (battlefield); Brad Boimler, Eager Ensign (battlefield); Bartolomé del Presidio (battlefield)
+Prerequisites: Brad Boimler has been tapped this turn.
+Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
+  Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
+  When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Brad Boimler.
+  Activate Bartolomé del Presidio by sacrificing Power Depot.
+  When Power Depot dies, its modular ability and Toph trigger.
+  Resolve the modular trigger, putting the +1/+1 counters that were on Power Depot onto Crystalline Crawler, increased by Brad Boimler.
+  Resolve the Toph trigger, returning Power Depot from your graveyard to the battlefield tapped. Power Depot will enter with a +1/+1 counter on it due to its modular ability
+  Resolve the Bartolomé del Presidio ability.
+  Activate Bartolomé del Presidio by sacrificing Toph. Choose to return Toph from your graveyard to the command zone.
+  Activate Crystalline Crawler by removing a +1/+1 counter from it, adding {R/G}.
+  Repeat step 10 until you have enough mana to cast Toph.
+  Repeat from step 2.
+
 ## Combo 1394-2060-3967-7038-7803
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Brad Boimler, Eager Ensign + Yahenni, Undying Partisan
 Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G}
@@ -3902,7 +3921,7 @@ Steps: Cast Murderous Redcap by paying {2}{B/R}{B/R}.
 
 ## Combo 1657-2034-4535
 Cards: Murderous Redcap + Good-Fortune Unicorn + Ashnod's Altar
-Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 36 | Commander: legal
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 37 | Commander: legal
 Produces: Infinite colorless mana; Infinite damage; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Murderous Redcap (battlefield); Good-Fortune Unicorn (battlefield); Ashnod's Altar (battlefield)
 Steps: Sacrifice Murderous Redcap to Ashnod's Altar to add {C}{C}.
@@ -3935,7 +3954,7 @@ Steps: Sacrifice Murderous Redcap to Martyr's Cause to prevent all damage to a c
 
 ## Combo 1657-4535
 Cards: Murderous Redcap + Good-Fortune Unicorn
-Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 92 | Commander: legal | Mana needed: {2}{B/R}{B/R}
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 91 | Commander: legal | Mana needed: {2}{B/R}{B/R}
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite death triggers
 Start: Murderous Redcap (hand); Good-Fortune Unicorn (battlefield)
 Steps: Cast Murderous Redcap by paying {2}{B/R}{B/R}.
@@ -4707,7 +4726,7 @@ Steps: Activate Emiel by paying {3}, blinking Garna.
 
 ## Combo 1749-2182-3858
 Cards: Mayael's Aria + Dark Depths + Vampire Hexmage
-Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 30 | Commander: legal
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 31 | Commander: legal
 Produces: Win the game at the beginning of your next upkeep
 Start: Mayael's Aria (battlefield); Dark Depths (battlefield); Vampire Hexmage (battlefield)
 Steps: Activate Vampire Hexmage by sacrificing it, removing all counters from Dark Depths.
@@ -9488,7 +9507,7 @@ Steps: Cast any artifact creature by paying its mana cost.
 
 ## Combo 2034-5007-6972
 Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Morselhoarder + Ashnod's Altar
-Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 48 | Commander: legal
+Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 49 | Commander: legal
 Produces: Infinite colored mana; Infinite colorless mana; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Morselhoarder (battlefield); Ashnod's Altar (battlefield)
 Steps: If Morselhoarder has any -1/-1 counters on it, activate it by removing a -1/-1 counter from it, adding one mana of any color.
@@ -10070,6 +10089,19 @@ Steps: Cast any artifact creature by paying its mana cost.
   When the creature enters as an Ally due to Conspiracy, Haru triggers, earthbending the creature, as it's a land due to Toph.
   Resolve the Sarcatog ability, giving Sarcatog +1/+1 until end of turn.
   Repeat from step 3.
+
+## Combo 2099-5270-7826
+Cards: Bag End Banquet + Samwise Gamgee + Sarcatog
+Color identity: BRGW | Bracket: 2-3+ (Oddball) | Popularity: 0 | Commander: legal | Mana needed: {6}
+Produces: Infinite colorless mana; Infinitely large creature until end of turn; Infinite storm count; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers
+Start: Bag End Banquet (hand); Samwise Gamgee (battlefield); Sarcatog (battlefield)
+Prerequisites: You control at least three Foods.
+Steps: Cast Bag End Banquet by paying {6}.
+  When Bag End Banquet enters, it triggers, creating three Food tokens.
+  Activate Bag End Banquet by tapping it, adding at least six {C}.
+  Activate Sarcatog by sacrificing Bag End Banquet.
+  Activate Samwise by sacrificing three Foods, returning Bag End Banquet from your graveyard to your hand.
+  Repeat.
 
 ## Combo 2099-5795-6871-6879
 Cards: Toph, the First Metalbender + Haru, Hidden Talent + Sarcatog + Barkform Harvester
@@ -15838,6 +15870,22 @@ Steps: Cast the artifact by paying {0}.
   Resolve the Bartolomé del Presidio ability
   Repeat.
 
+## Combo 2921-4033-4980-5220
+Cards: Anje Falkenrath + Mortuary + Basking Rootwalla + Bartolomé del Presidio
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite draw triggers; Infinite self-discard triggers; Infinite storm count
+Start: Anje Falkenrath (battlefield); Mortuary (battlefield); Basking Rootwalla (hand); Bartolomé del Presidio (battlefield)
+Prerequisites: Anje does not have summoning sickness.
+Steps: Activate Anje by tapping it and discarding Basking Rootwalla into exile.
+  Anje and Basking Rootwalla trigger.
+  Resolve the Anje trigger, untapping it.
+  Resolve the Basking Rootwalla trigger, causing you to pay {0} to cast it from exile.
+  Activate Bartolomé del Presidio by sacrificing Basking Rootwalla.
+  When Basking Rootwalla dies, Mortuary triggers, putting Basking Rootwalla on top of your library from your graveyard.
+  Resolve the Bartolomé del Presidio ability, putting a +1/+1 counter on them.
+  Resolve the Anje ability from step 1, causing you to draw Basking Rootwalla from the top of your library.
+  Repeat.
+
 ## Combo 2921-4068-5003-7908
 Cards: The Notary Hobbits + Nim Deathmantle + Anger + Bartolomé del Presidio
 Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {4}
@@ -16708,7 +16756,7 @@ Steps: Cast Chatterfang by paying its mana cost.
 
 ## Combo 3000-3868-4231
 Cards: Chatterfang, Squirrel General + Prosperous Partnership + Academy Manufactor
-Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 80 | Commander: legal
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 81 | Commander: legal
 Produces: Infinite card draw; Infinite colored mana; Infinite lifegain; Infinite tapped creature tokens; Infinite Treasure tokens; Infinite artifact tokens; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite Clue tokens; Infinite draw triggers; Infinite creature ETB; Infinite Food tokens
 Start: Chatterfang, Squirrel General (battlefield); Prosperous Partnership (battlefield); Academy Manufactor (battlefield)
 Prerequisites: You control at least three untapped creatures.
@@ -20597,6 +20645,39 @@ Steps: Cast Gatta and Luzzu by paying {2}{W}.
   Repeat from step 3.
 Notes: You can forego step 4 to simply put infinite +1/+1 counters on Deathbringer Thoctar if desired.
 
+## Combo 4033-4980-5220-5686
+Cards: Anje Falkenrath + Mortuary + Basking Rootwalla + Shilgengar, Sire of Famine
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite artifact tokens; Infinite Blood tokens; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite draw triggers; Infinite self-discard triggers; Infinite storm count
+Start: Anje Falkenrath (battlefield); Mortuary (battlefield); Basking Rootwalla (hand); Shilgengar, Sire of Famine (battlefield)
+Prerequisites: Anje does not have summoning sickness.
+Steps: Activate Anje by tapping it and discarding Basking Rootwalla into exile.
+  Anje and Basking Rootwalla trigger.
+  Resolve the Anje trigger, untapping it.
+  Resolve the Basking Rootwalla trigger, causing you to pay {0} to cast it from exile.
+  Activate Shilgengar by sacrificing Basking Rootwalla.
+  When Basking Rootwalla dies, Mortuary triggers, putting Basking Rootwalla on top of your library from your graveyard.
+  Resolve the Shilgengar ability, creating a Blood token.
+  Resolve the Anje ability from step 1, causing you to draw Basking Rootwalla from the top of your library.
+  Repeat.
+
+## Combo 4033-4980-5220-7272
+Cards: Anje Falkenrath + Mortuary + Basking Rootwalla + Reaper of Flight Moonsilver
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinitely large creature until end of turn; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite draw triggers; Infinite self-discard triggers; Infinite storm count
+Start: Anje Falkenrath (battlefield); Mortuary (battlefield); Basking Rootwalla (hand); Reaper of Flight Moonsilver (battlefield)
+Prerequisites: You have at least four card types in your graveyard.
+  Anje does not have summoning sickness.
+Steps: Activate Anje by tapping it and discarding Basking Rootwalla into exile.
+  Anje and Basking Rootwalla trigger.
+  Resolve the Anje trigger, untapping it.
+  Resolve the Basking Rootwalla trigger, causing you to pay {0} to cast it from exile.
+  Activate Reaper of Flight Moonsilver by sacrificing Basking Rootwalla.
+  When Basking Rootwalla dies, Mortuary triggers, putting Basking Rootwalla on top of your library from your graveyard.
+  Resolve Reaper of Flight Moonsilver's ability, giving it +2/+1 until end of turn.
+  Resolve the Anje ability from step 1, causing you to draw Basking Rootwalla from the top of your library.
+  Repeat.
+
 ## Combo 4050-4394-4875-5470
 Cards: Ghired, Mirror of the Wilds + Everquill Phoenix + Conspiracy + Phyrexian Altar
 Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {3}{R}
@@ -23072,7 +23153,7 @@ Steps: Activate Goblin Bombardment by sacrificing Ghave.
 
 ## Combo 5147-5662-6972
 Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Reyhan, Last of the Abzan + Goblin Bombardment
-Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 4 | Commander: legal
+Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 5 | Commander: legal
 Produces: Infinite damage; Infinite +1/+1 counters on creatures you control; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Reyhan, Last of the Abzan (battlefield: without a -1/-1 counter on it); Goblin Bombardment (battlefield)
 Steps: Activate Goblin Bombardment by sacrificing Reyhan.
@@ -24250,6 +24331,20 @@ Steps: Activate Altar of Dementia by sacrificing another nonland creature you co
   Resolve the Altar of Dementia ability.
   Repeat.
 
+## Combo 5270-6495-7826
+Cards: Bag End Banquet + Samwise Gamgee + Evereth, Viceroy of Plunder
+Color identity: BRGW | Bracket: 2-3+ (Oddball) | Popularity: 0 | Commander: legal | Mana needed: {6}
+Produces: Infinite colorless mana; Infinite damage; Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite storm count
+Start: Bag End Banquet (hand); Samwise Gamgee (battlefield); Evereth, Viceroy of Plunder (battlefield)
+Prerequisites: You control at least three Foods.
+Steps: Cast Bag End Banquet by paying {6}.
+  When Bag End Banquet enters, it triggers, creating three Food tokens.
+  Activate Bag End Banquet by tapping it, adding at least six {C}.
+  Activate Evereth by sacrificing Bag End Banquet.
+  Activate Samwise by sacrificing three Foods, returning Bag End Banquet from your graveyard to your hand.
+  Repeat.
+Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so after putting a significant amount of +1/+1 counters on it to deal damage to each opponent using its second ability.
+
 ## Combo 5284-5756-8483
 Cards: Havi, the All-Father + Ezri Dax, Newly Joined + Blood Vassal
 Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {1}{W}
@@ -25360,3 +25455,15 @@ Steps: Activate Scarland Thrinax by sacrificing another nonland creature you con
   When the land enters, Shuttlecraft Galileo triggers, creating a 1/1 red Officer creature token
   Resolve Scarland Thrinax's ability, putting a +1/+1 counter on it.
   Repeat.
+
+## Combo 8250-8499--5
+Cards: Scarland Thrinax + Deanna Troi, Psychic Counsel
+Color identity: BRGW | Bracket: 2-3+ (Oddball) | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Requires: Persist Creature (battlefield)
+Start: Scarland Thrinax (battlefield); Deanna Troi, Psychic Counsel (battlefield)
+Steps: Activate Scarland Thrinax by sacrificing the persist creature
+  When the persist creature dies, its persist ability triggers, returning it from your graveyard to the battlefield with a -1/-1 counter on it and at least one +1/+1 counter on it due to Deanna Troi.
+  Remove a -1/-1 counter and a +1/+1 counter from that creature as a state-based action.
+  Resolve Scarland Thrinax's ability, putting a +1/+1 counter on it.
+  Repeat

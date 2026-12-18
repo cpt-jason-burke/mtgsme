@@ -816,7 +816,7 @@ Steps: Cause a permanent to enter the battlefield under your control.
 
 ## Combo 1462-1671-2929
 Cards: Composer of Spring + Enchanted Evening + Simic Growth Chamber
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 210 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 200 | Commander: legal
 Produces: Infinite landfall triggers
 Start: Composer of Spring (battlefield); Enchanted Evening (battlefield); Simic Growth Chamber (hand)
 Steps: Play Simic Growth Chamber.
@@ -1146,7 +1146,7 @@ Steps: Play Simic Growth Chamber.
 
 ## Combo 1479-1692-3147
 Cards: Kodama of the East Tree + Helm of the Host + Azorius Chancery
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 94 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 95 | Commander: legal
 Produces: Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Helm of the Host (battlefield); Azorius Chancery (hand)
 Prerequisites: Helm of the Host attached to Kodama of the East Tree.
@@ -1263,7 +1263,7 @@ Steps: Play Azorius Chancery.
 
 ## Combo 1479-2692-3147
 Cards: Kodama of the East Tree + Azorius Chancery + Felidar Retreat
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 2600 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 2700 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Azorius Chancery (hand); Felidar Retreat (battlefield)
 Prerequisites: You are able to play a land this turn.
@@ -2831,7 +2831,7 @@ Steps: Activate a basic Island by tapping it, adding {U}.
 
 ## Combo 1512-3525-3755
 Cards: Stonybrook Schoolmaster + Elven Chorus + Pemmin's Aura
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 17 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 18 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB
 Start: Stonybrook Schoolmaster (battlefield: without summoning sickness); Elven Chorus (battlefield); Pemmin's Aura (battlefield: attached to Stonybrook Schoolmaster)
 Steps: Activate Stonybrook Schoolmaster by tapping it, adding {U}.
@@ -2881,7 +2881,7 @@ Steps: Activate Stonybrook Schoolmaster by tapping it, adding {U}.
 
 ## Combo 1512-3755-4222
 Cards: Stonybrook Schoolmaster + Elven Chorus + Freed from the Real
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 24 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 25 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB
 Start: Stonybrook Schoolmaster (battlefield: without summoning sickness); Elven Chorus (battlefield); Freed from the Real (battlefield: attached to Stonybrook Schoolmaster)
 Steps: Activate Stonybrook Schoolmaster by tapping it, adding {U}.
@@ -3683,13 +3683,14 @@ Steps: Cast Momentary Blink by paying {1}{W}, blinking Lagrella.
 Cards: Wan Shi Tong, All-Knowing + Sage of the Falls + Wheel of Sun and Moon
 Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 1 | Commander: legal | Mana needed: {4}{U}
 Produces: Near-infinite creature tokens; Infinite looting; Infinite self-discard triggers; Near-infinite creature ETB; Infinite draw triggers
-Start: Wan Shi Tong, All-Knowing (battlefield); Sage of the Falls (hand); Wheel of Sun and Moon (battlefield: attached to you)
+Start: Wan Shi Tong, All-Knowing (battlefield); Sage of the Falls (hand); Wheel of Sun and Moon (battlefield)
+Prerequisites: Wheel of Sun and Moon is attached to you.
 Steps: Cast Sage of the Falls by paying {4}{U}.
-  When Sage of the Falls enters, it triggers, causing you to loot. The discarded card will be put on top of your library instead of into your graveyard due to Wheel of Sun and Moon.
+  When Sage of the Falls enters, it triggers, causing you to loot. The discarded card will be put on the bottom of your library instead of into your graveyard due to Wheel of Sun and Moon.
   Wan Shi Tong's second ability triggers, creating two 1/1 Spirit creature tokens.
   When the Spirits enter, Sage of the Falls triggers twice.
   Resolve the first trigger, choosing not to draw a card.
-  Resolve the second trigger, causing you to loot. The discarded card will be put on top of your library instead of into your graveyard due to Wheel of Sun and Moon.
+  Resolve the second trigger, causing you to loot. The discarded card will be put on the bottom of your library instead of into your graveyard due to Wheel of Sun and Moon.
   Repeat from step 3.
 
 ## Combo 1586-4191
@@ -5346,7 +5347,7 @@ Steps: Activate Karoo by tapping it, adding {C}{C}{C}{W}{W}{W} due to Nyxbloom A
 
 ## Combo 1669-2366-5929-6879
 Cards: Haru, Hidden Talent + Dryad Arbor + Leyline of Transformation + Thaumatog
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
 Produces: Infinitely large creature until end of turn; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers
 Start: Haru, Hidden Talent (battlefield); Dryad Arbor (hand); Leyline of Transformation (battlefield); Thaumatog (battlefield)
 Prerequisites: You are able to play a land this turn.
@@ -5551,7 +5552,7 @@ Notes: Due to differences in card templating between the various banisher effect
 
 ## Combo 1734-1938-3086
 Cards: Fiend Hunter + Glorious Protector + Lagrella, the Magpie
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 420 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 430 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
 Produces: Infinite creature ETB; Infinite creature LTB
 Start: Fiend Hunter (hand, battlefield, exile: Exiled by the creature on the battlefield); Glorious Protector (hand, battlefield, exile: Exiled by the creature on the battlefield); Lagrella, the Magpie (hand, battlefield, exile: Exiled by the creature on the battlefield)
 Prerequisites: Lagrella must be exiled by Glorious Protector, and Fiend Hunter must begin in hand. (This starting order is not fixed, and their initial positions may be interchanged as necessary.)
@@ -5583,7 +5584,7 @@ Notes: Due to differences in card templating between the various banisher effect
 
 ## Combo 1734-1971-3742
 Cards: Fiend Hunter + Yannik, Scavenging Sentinel + Phantom Steed
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 96 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 97 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
 Produces: Infinite +1/+1 counters on creatures you control; Infinite creature ETB; Infinite creature LTB
 Start: Fiend Hunter (hand, battlefield, exile: Exiled by the creature on the battlefield); Yannik, Scavenging Sentinel (hand, battlefield, exile: Exiled by the creature on the battlefield); Phantom Steed (hand, battlefield, exile: Exiled by the creature on the battlefield)
 Prerequisites: Phantom Steed must be exiled by Fiend Hunter, and Yannik must begin in hand. (This starting order is not fixed, and their initial positions may be interchanged as necessary.)
@@ -5615,7 +5616,7 @@ Notes: Due to differences in card templating between the various banisher effect
 
 ## Combo 1734-3086-3839
 Cards: Fiend Hunter + Lagrella, the Magpie + Changeling Hero
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 40 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 41 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
 Produces: Infinite creature ETB; Infinite creature LTB
 Start: Fiend Hunter (hand, battlefield, exile: Exiled by the creature on the battlefield); Lagrella, the Magpie (hand, battlefield, exile: Exiled by the creature on the battlefield); Changeling Hero (hand, battlefield, exile: Exiled by the creature on the battlefield)
 Prerequisites: Changeling Hero must be exiled by Lagrella, and Fiend Hunter must begin in hand. (This starting order is not fixed, and their initial positions may be interchanged as necessary.)
@@ -5647,7 +5648,7 @@ Notes: Due to differences in card templating between the various banisher effect
 
 ## Combo 1734-3086-5887
 Cards: Fiend Hunter + Lagrella, the Magpie + Werefox Bodyguard
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 260 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 270 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
 Produces: Infinite creature ETB; Infinite creature LTB
 Start: Fiend Hunter (hand, battlefield, exile: Exiled by the creature on the battlefield); Lagrella, the Magpie (hand, battlefield, exile: Exiled by the creature on the battlefield); Werefox Bodyguard (hand, battlefield, exile: Exiled by the creature on the battlefield)
 Prerequisites: Werefox Bodyguard must be exiled by Lagrella, and Fiend Hunter must begin in hand. (This starting order is not fixed, and their initial positions may be interchanged as necessary.)
@@ -5752,7 +5753,7 @@ Notes: If Market Festival is attached to a land that can produce {C} and/or you 
 
 ## Combo 1741-4499-4893
 Cards: Cloud of Faeries + Emiel the Blessed + Training Grounds
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 4900 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 5000 | Commander: legal
 Produces: Infinite mana lands you control can produce; Infinite untap of lands you control; Infinite creature LTB; Infinite creature ETB; Infinite blinking
 Start: Cloud of Faeries (battlefield); Emiel the Blessed (battlefield); Training Grounds (battlefield)
 Prerequisites: You control up to two lands that can tap to produce at least {1}.
@@ -5933,7 +5934,7 @@ Steps: Activate up to six permanents by tapping them, adding at least {1}{G}{W}{
 
 ## Combo 1770-2608-5168--108
 Cards: Derevi, Empyrial Tactician + Bloom Tender + Elesh Norn, Mother of Machines
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 880 | Commander: legal | Mana needed: {1}
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 890 | Commander: legal | Mana needed: {1}
 Produces: Infinite green mana; Infinite blue mana; Infinite mana permanents you control can produce; Infinite white mana; Infinite untap of permanents you control; Infinite creature LTB; Infinite creature ETB; Infinite death triggers
 Requires: Card That Copies a Creature (battlefield)
 Start: Derevi, Empyrial Tactician (command zone: must be your commander); Bloom Tender (battlefield); Elesh Norn, Mother of Machines (battlefield)
@@ -7179,7 +7180,7 @@ Steps: Activate Avatar Kuruk by paying {20} minus {1} for each creature and/or a
 
 ## Combo 1902-2608-4499
 Cards: Derevi, Empyrial Tactician + Emiel the Blessed + Wirewood Channeler
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 13 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 12 | Commander: legal
 Produces: Infinite colored mana; Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite creature LTB; Infinite creature ETB; Infinite blinking
 Start: Derevi, Empyrial Tactician (battlefield); Emiel the Blessed (battlefield); Wirewood Channeler (battlefield)
 Prerequisites: Wirewood Channeler does not have summoning sickness. There are at least three Elves on the battlefield.
@@ -8278,7 +8279,7 @@ Notes: Due to differences in card templating between the various banisher effect
 
 ## Combo 1938-1971-3742
 Cards: Glorious Protector + Yannik, Scavenging Sentinel + Phantom Steed
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 100 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 110 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
 Produces: Infinite +1/+1 counters on creatures you control; Infinite creature ETB; Infinite creature LTB
 Start: Glorious Protector (hand, battlefield, exile: Exiled by the creature on the battlefield); Yannik, Scavenging Sentinel (hand, battlefield, exile: Exiled by the creature on the battlefield); Phantom Steed (hand, battlefield, exile: Exiled by the creature on the battlefield)
 Prerequisites: Phantom Steed must be exiled by Glorious Protector, and Yannik must begin in hand. (This starting order is not fixed, and their initial positions may be interchanged as necessary.)
@@ -8310,7 +8311,7 @@ Notes: Due to differences in card templating between the various banisher effect
 
 ## Combo 1938-3086-3839
 Cards: Glorious Protector + Lagrella, the Magpie + Changeling Hero
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 41 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 42 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
 Produces: Infinite creature ETB; Infinite creature LTB
 Start: Glorious Protector (hand, battlefield, exile: Exiled by the creature on the battlefield); Lagrella, the Magpie (hand, battlefield, exile: Exiled by the creature on the battlefield); Changeling Hero (hand, battlefield, exile: Exiled by the creature on the battlefield)
 Prerequisites: Changeling Hero must be exiled by Lagrella, and Glorious Protector must begin in hand. (This starting order is not fixed, and their initial positions may be interchanged as necessary.)
@@ -8342,7 +8343,7 @@ Notes: Due to differences in card templating between the various banisher effect
 
 ## Combo 1938-3086-5887
 Cards: Glorious Protector + Lagrella, the Magpie + Werefox Bodyguard
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 260 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 270 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
 Produces: Infinite creature ETB; Infinite creature LTB
 Start: Glorious Protector (hand, battlefield, exile: Exiled by the creature on the battlefield); Lagrella, the Magpie (hand, battlefield, exile: Exiled by the creature on the battlefield); Werefox Bodyguard (hand, battlefield, exile: Exiled by the creature on the battlefield)
 Prerequisites: Werefox Bodyguard must be exiled by Lagrella, and Glorious Protector must begin in hand. (This starting order is not fixed, and their initial positions may be interchanged as necessary.)
@@ -8512,7 +8513,7 @@ Notes: Due to differences in card templating between the various banisher effect
 
 ## Combo 1971-3086-3839
 Cards: Yannik, Scavenging Sentinel + Lagrella, the Magpie + Changeling Hero
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 36 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 37 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
 Produces: Infinite +1/+1 counters on creatures you control; Infinite creature ETB; Infinite creature LTB
 Start: Yannik, Scavenging Sentinel (hand, battlefield, exile: Exiled by the creature on the battlefield); Lagrella, the Magpie (hand, battlefield, exile: Exiled by the creature on the battlefield); Changeling Hero (hand, battlefield, exile: Exiled by the creature on the battlefield)
 Prerequisites: Changeling Hero must be exiled by Lagrella, and Yannik must begin in hand. (This starting order is not fixed, and their initial positions may be interchanged as necessary.)
@@ -8560,7 +8561,7 @@ Notes: Due to differences in card templating between the various banisher effect
 
 ## Combo 1971-3086-6966
 Cards: Yannik, Scavenging Sentinel + Lagrella, the Magpie + All-Fates Stalker
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 68 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 69 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
 Produces: Infinite +1/+1 counters on creatures you control; Infinite creature ETB; Infinite creature LTB
 Start: Yannik, Scavenging Sentinel (hand, battlefield, exile: Exiled by the creature on the battlefield); Lagrella, the Magpie (hand, battlefield, exile: Exiled by the creature on the battlefield); All-Fates Stalker (hand, battlefield, exile: Exiled by the creature on the battlefield)
 Prerequisites: All-Fates Stalker must be exiled by Lagrella, and Yannik must begin in hand. (This starting order is not fixed, and their initial positions may be interchanged as necessary.)
@@ -8576,7 +8577,7 @@ Notes: Due to differences in card templating between the various banisher effect
 
 ## Combo 1971-3742-3839
 Cards: Yannik, Scavenging Sentinel + Phantom Steed + Changeling Hero
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 27 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 28 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
 Produces: Infinite +1/+1 counters on creatures you control; Infinite creature ETB; Infinite creature LTB
 Start: Yannik, Scavenging Sentinel (hand, battlefield, exile: Exiled by the creature on the battlefield); Phantom Steed (hand, battlefield, exile: Exiled by the creature on the battlefield); Changeling Hero (hand, battlefield, exile: Exiled by the creature on the battlefield)
 Prerequisites: Changeling Hero must be exiled by Phantom Steed, and Yannik must begin in hand. (This starting order is not fixed, and their initial positions may be interchanged as necessary.)
@@ -8592,7 +8593,7 @@ Notes: Due to differences in card templating between the various banisher effect
 
 ## Combo 1971-3742-4344
 Cards: Yannik, Scavenging Sentinel + Phantom Steed + Lumbering Battlement
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 86 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 87 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
 Produces: Infinite +1/+1 counters on creatures you control; Infinite creature ETB; Infinite creature LTB
 Start: Yannik, Scavenging Sentinel (hand, battlefield, exile: Exiled by the creature on the battlefield); Phantom Steed (hand, battlefield, exile: Exiled by the creature on the battlefield); Lumbering Battlement (hand, battlefield, exile: Exiled by the creature on the battlefield)
 Prerequisites: Lumbering Battlement must be exiled by Phantom Steed, and Yannik must begin in hand. (This starting order is not fixed, and their initial positions may be interchanged as necessary.)
@@ -8608,7 +8609,7 @@ Notes: Due to differences in card templating between the various banisher effect
 
 ## Combo 1971-3742-5887
 Cards: Yannik, Scavenging Sentinel + Phantom Steed + Werefox Bodyguard
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 83 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 84 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
 Produces: Infinite +1/+1 counters on creatures you control; Infinite creature ETB; Infinite creature LTB
 Start: Yannik, Scavenging Sentinel (hand, battlefield, exile: Exiled by the creature on the battlefield); Phantom Steed (hand, battlefield, exile: Exiled by the creature on the battlefield); Werefox Bodyguard (hand, battlefield, exile: Exiled by the creature on the battlefield)
 Prerequisites: Werefox Bodyguard must be exiled by Phantom Steed, and Yannik must begin in hand. (This starting order is not fixed, and their initial positions may be interchanged as necessary.)
@@ -8624,7 +8625,7 @@ Notes: Due to differences in card templating between the various banisher effect
 
 ## Combo 1971-3742-6966
 Cards: Yannik, Scavenging Sentinel + Phantom Steed + All-Fates Stalker
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 52 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 53 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
 Produces: Infinite +1/+1 counters on creatures you control; Infinite creature ETB; Infinite creature LTB
 Start: Yannik, Scavenging Sentinel (hand, battlefield, exile: Exiled by the creature on the battlefield); Phantom Steed (hand, battlefield, exile: Exiled by the creature on the battlefield); All-Fates Stalker (hand, battlefield, exile: Exiled by the creature on the battlefield)
 Prerequisites: All-Fates Stalker must be exiled by Phantom Steed, and Yannik must begin in hand. (This starting order is not fixed, and their initial positions may be interchanged as necessary.)
@@ -9327,7 +9328,7 @@ Steps: Activate Mossbridge Troll by tapping any other creatures you control exce
 
 ## Combo 2018-2034-3532-5078
 Cards: Falco Spara, Pactweaver + Sensei's Divining Top + Luminous Broodmoth + Ashnod's Altar
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 57 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 58 | Commander: legal
 Produces: Infinite card draw; Near-infinite colorless mana; Near-infinite creature ETB; Infinite draw triggers; Near-infinite storm count; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Start: Falco Spara, Pactweaver (battlefield); Sensei's Divining Top (battlefield); Luminous Broodmoth (battlefield); Ashnod's Altar (battlefield)
 Prerequisites: You control at least one additional creature that does not have flying.
@@ -10446,7 +10447,7 @@ Steps: Activate Lotus Vale by tapping it, adding {W}{W}{W}, {U}{U}{U}, or {G}{G}
 
 ## Combo 2034-2608-3664
 Cards: Derevi, Empyrial Tactician + Lotus Field + Ashnod's Altar
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 85 | Commander: legal | Mana needed: {G}
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 86 | Commander: legal | Mana needed: {G}
 Produces: Infinite colorless mana; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Derevi, Empyrial Tactician (command zone: must be your commander); Lotus Field (battlefield); Ashnod's Altar (battlefield)
 Prerequisites: {1} plus three additional mana in at least two colors among {W}, {U}, or
@@ -10459,7 +10460,7 @@ Steps: Activate Lotus Field by tapping it, adding {W}{W}{W}, {U}{U}{U}, or {G}{G
 
 ## Combo 2034-2608-5116
 Cards: Derevi, Empyrial Tactician + Gilded Lotus + Ashnod's Altar
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 52 | Commander: legal | Mana needed: {G}
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 54 | Commander: legal | Mana needed: {G}
 Produces: Infinite colorless mana; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Derevi, Empyrial Tactician (command zone: must be your commander); Gilded Lotus (battlefield); Ashnod's Altar (battlefield)
 Prerequisites: {1} plus three additional mana in at least two colors among {W}, {U}, or
@@ -10704,7 +10705,7 @@ Notes: The starting cost can be reduced by the lands you control and can tap to 
 
 ## Combo 2034-3532-5078--73
 Cards: Falco Spara, Pactweaver + Sensei's Divining Top + Ashnod's Altar
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 93 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 94 | Commander: legal
 Produces: Infinite card draw; Near-infinite colorless mana; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite creature ETB; Infinite draw triggers; Near-infinite storm count; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Requires: Creature with Persist or Undying (battlefield)
 Start: Falco Spara, Pactweaver (battlefield); Sensei's Divining Top (battlefield); Ashnod's Altar (battlefield)
@@ -13968,7 +13969,7 @@ Notes: If you have enough leftover mana to cast the creature, you can instead su
 
 ## Combo 2248-3147-7857
 Cards: Azorius Chancery + Skyshroud Ranger + Elven Raft-Steerer
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 73 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 74 | Commander: legal
 Produces: Infinite landfall triggers
 Start: Azorius Chancery (hand); Skyshroud Ranger (battlefield: without summoning sickness); Elven Raft-Steerer (battlefield)
 Steps: Activate Skyshroud Ranger by tapping it, putting Azorius Chancery from your hand onto the battlefield.
@@ -14856,7 +14857,7 @@ Steps: Activate up to six permanents by tapping them, adding at least {1}{G}{W}{
 
 ## Combo 2397-2608-5168--108
 Cards: Derevi, Empyrial Tactician + Bloom Tender + Panharmonicon
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 400 | Commander: legal | Mana needed: {1}
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 410 | Commander: legal | Mana needed: {1}
 Produces: Infinite green mana; Infinite blue mana; Infinite mana permanents you control can produce; Infinite white mana; Infinite untap of permanents you control; Infinite creature LTB; Infinite creature ETB; Infinite death triggers
 Requires: Card That Copies a Creature (battlefield)
 Start: Derevi, Empyrial Tactician (command zone: must be your commander); Bloom Tender (battlefield); Panharmonicon (battlefield)
@@ -15005,7 +15006,7 @@ Notes: Once you would like to break the combo, you may use Rosie's trigger to pu
 
 ## Combo 2436-2608-4499
 Cards: Derevi, Empyrial Tactician + Emiel the Blessed + Marwyn, the Nurturer
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 75 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 74 | Commander: legal
 Produces: Infinite green mana; Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite creature LTB; Infinite creature ETB; Infinite blinking
 Start: Derevi, Empyrial Tactician (battlefield); Emiel the Blessed (battlefield); Marwyn, the Nurturer (battlefield)
 Prerequisites: Marwyn does not have summoning sickness, and has power 3 or greater.
@@ -16365,7 +16366,7 @@ Steps: Activate Axebane Guardian by tapping it, adding at least three mana of an
 
 ## Combo 2608-3151-4499
 Cards: Derevi, Empyrial Tactician + Emiel the Blessed + Elvish Archdruid
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 72 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 71 | Commander: legal
 Produces: Infinite green mana; Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite creature LTB; Infinite creature ETB; Infinite blinking
 Start: Derevi, Empyrial Tactician (battlefield); Emiel the Blessed (battlefield); Elvish Archdruid (battlefield)
 Prerequisites: Elvish Archdruid does not have summoning sickness. You control at least three Elves.
@@ -16484,7 +16485,7 @@ Steps: Activate Basalt Monolith by tapping it, adding {C}{C}{C}.
 
 ## Combo 2608-4188-4499
 Cards: Derevi, Empyrial Tactician + Emiel the Blessed + Accomplished Alchemist
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 27 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 28 | Commander: legal
 Produces: Infinite colored mana; Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite creature LTB; Infinite creature ETB; Infinite blinking
 Start: Derevi, Empyrial Tactician (battlefield); Emiel the Blessed (battlefield); Accomplished Alchemist (battlefield)
 Prerequisites: Accomplished Alchemist does not have summoning sickness. You have gained at least 3 life this turn.
@@ -16729,7 +16730,7 @@ Steps: Activate up to six permanents by tapping them, adding at least {1}{G}{W}{
 
 ## Combo 2608-5168-5256-5542
 Cards: Derevi, Empyrial Tactician + Bloom Tender + Delney, Streetwise Lookout + Altar of Dementia
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 47 | Commander: legal | Mana needed: {1} if you don't control a black or red permanent
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 48 | Commander: legal | Mana needed: {1} if you don't control a black or red permanent
 Produces: Infinite mana permanents you control can produce; Infinite mill; Infinite self-mill; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Derevi, Empyrial Tactician (battlefield: must be your commander); Bloom Tender (battlefield); Delney, Streetwise Lookout (battlefield); Altar of Dementia (battlefield)
 Prerequisites: Bloom Tender does not have summoning sickness.
@@ -17170,7 +17171,7 @@ Steps: At the beginning of your upkeep, Progenitor Mimic triggers, creating two 
 
 ## Combo 2665-2781
 Cards: Progenitor Mimic + Felidar Guardian
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 180 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 190 | Commander: legal
 Produces: Infinite creature LTB; Infinite creature ETB
 Start: Progenitor Mimic (hand); Felidar Guardian (battlefield)
 Prerequisites: You have enough mana to cast Progenitor Mimic.
@@ -17974,7 +17975,7 @@ Steps: At the beginning of your upkeep, Azor's Elocutors triggers.
 
 ## Combo 2757-5285-7824
 Cards: Earthcraft + Bard, King of Dale + Luminarch Ascension
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 1 | Commander: legal | Mana needed: {1}{W}
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {1}{W}
 Produces: Infinite tapped creature tokens; Infinite creature ETB
 Start: Earthcraft (battlefield); Bard, King of Dale (battlefield); Luminarch Ascension (battlefield: with four or more quest counters on it)
 Prerequisites: You control a basic Plains.
@@ -18633,7 +18634,7 @@ Steps: Activate Emiel the Blessed by paying {3}, blinking Drowner of Hope.
 
 ## Combo 2933-3499-4013-5798
 Cards: Path of Annihilation + Eldrazi Displacer + Drowner of Hope + Akroma's Memorial
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 81 | Commander: legal | Mana needed: {2}{C}
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 80 | Commander: legal | Mana needed: {2}{C}
 Produces: Infinite colored mana; Infinite colorless mana; Infinite creature tokens with haste; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite blinking of most creatures; Infinite blinking
 Start: Path of Annihilation (battlefield); Eldrazi Displacer (battlefield); Drowner of Hope (battlefield); Akroma's Memorial (battlefield)
 Steps: Activate Eldrazi Displacer by paying {2}{C}, blinking Drowner of Hope.
@@ -19228,7 +19229,7 @@ Steps: Cast Cloudshift by paying {W}, blinking Lagrella.
 
 ## Combo 3086-3742-3839
 Cards: Lagrella, the Magpie + Phantom Steed + Changeling Hero
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 30 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 31 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
 Produces: Infinite creature ETB; Infinite creature LTB
 Start: Lagrella, the Magpie (hand, battlefield, exile: Exiled by the creature on the battlefield); Phantom Steed (hand, battlefield, exile: Exiled by the creature on the battlefield); Changeling Hero (hand, battlefield, exile: Exiled by the creature on the battlefield)
 Prerequisites: Changeling Hero must be exiled by Phantom Steed, and Lagrella must begin in hand. (This starting order is not fixed, and their initial positions may be interchanged as necessary.)
@@ -19276,7 +19277,7 @@ Notes: Due to differences in card templating between the various banisher effect
 
 ## Combo 3086-3742-6966
 Cards: Lagrella, the Magpie + Phantom Steed + All-Fates Stalker
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 71 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 72 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
 Produces: Infinite creature ETB; Infinite creature LTB
 Start: Lagrella, the Magpie (hand, battlefield, exile: Exiled by the creature on the battlefield); Phantom Steed (hand, battlefield, exile: Exiled by the creature on the battlefield); All-Fates Stalker (hand, battlefield, exile: Exiled by the creature on the battlefield)
 Prerequisites: All-Fates Stalker must be exiled by Phantom Steed, and Lagrella must begin in hand. (This starting order is not fixed, and their initial positions may be interchanged as necessary.)
@@ -19292,7 +19293,7 @@ Notes: Due to differences in card templating between the various banisher effect
 
 ## Combo 3086-3839-4344
 Cards: Lagrella, the Magpie + Changeling Hero + Lumbering Battlement
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 36 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 37 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
 Produces: Infinite creature ETB; Infinite creature LTB
 Start: Lagrella, the Magpie (hand, battlefield, exile: Exiled by the creature on the battlefield); Changeling Hero (hand, battlefield, exile: Exiled by the creature on the battlefield); Lumbering Battlement (hand, battlefield, exile: Exiled by the creature on the battlefield)
 Prerequisites: Lumbering Battlement must be exiled by Changeling Hero, and Lagrella must begin in hand. (This starting order is not fixed, and their initial positions may be interchanged as necessary.)
@@ -19308,7 +19309,7 @@ Notes: Due to differences in card templating between the various banisher effect
 
 ## Combo 3086-3839-5887
 Cards: Lagrella, the Magpie + Changeling Hero + Werefox Bodyguard
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 21 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 22 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
 Produces: Infinite creature ETB; Infinite creature LTB
 Start: Lagrella, the Magpie (hand, battlefield, exile: Exiled by the creature on the battlefield); Changeling Hero (hand, battlefield, exile: Exiled by the creature on the battlefield); Werefox Bodyguard (hand, battlefield, exile: Exiled by the creature on the battlefield)
 Prerequisites: Werefox Bodyguard must be exiled by Changeling Hero, and Lagrella must begin in hand. (This starting order is not fixed, and their initial positions may be interchanged as necessary.)
@@ -19324,7 +19325,7 @@ Notes: Due to differences in card templating between the various banisher effect
 
 ## Combo 3086-3839-6966
 Cards: Lagrella, the Magpie + Changeling Hero + All-Fates Stalker
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 12 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 13 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
 Produces: Infinite creature ETB; Infinite creature LTB
 Start: Lagrella, the Magpie (hand, battlefield, exile: Exiled by the creature on the battlefield); Changeling Hero (hand, battlefield, exile: Exiled by the creature on the battlefield); All-Fates Stalker (hand, battlefield, exile: Exiled by the creature on the battlefield)
 Prerequisites: All-Fates Stalker must be exiled by Changeling Hero, and Lagrella must begin in hand. (This starting order is not fixed, and their initial positions may be interchanged as necessary.)
@@ -19371,7 +19372,7 @@ Notes: Due to differences in card templating between the various banisher effect
 
 ## Combo 3086-4344-6966
 Cards: Lagrella, the Magpie + Lumbering Battlement + All-Fates Stalker
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 81 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 82 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
 Produces: Infinite creature ETB; Infinite creature LTB
 Start: Lagrella, the Magpie (hand, battlefield, exile: Exiled by the creature on the battlefield); Lumbering Battlement (hand, battlefield, exile: Exiled by the creature on the battlefield); All-Fates Stalker (hand, battlefield, exile: Exiled by the creature on the battlefield)
 Prerequisites: All-Fates Stalker must be exiled by Lumbering Battlement, and Lagrella must begin in hand. (This starting order is not fixed, and their initial positions may be interchanged as necessary.)
@@ -19425,7 +19426,7 @@ Steps: Cast Ephemerate by paying {W}, blinking Lagrella.
 
 ## Combo 3086-5887-6966
 Cards: Lagrella, the Magpie + Werefox Bodyguard + All-Fates Stalker
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 120 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 130 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
 Produces: Infinite creature ETB; Infinite creature LTB
 Start: Lagrella, the Magpie (hand, battlefield, exile: Exiled by the creature on the battlefield); Werefox Bodyguard (hand, battlefield, exile: Exiled by the creature on the battlefield); All-Fates Stalker (hand, battlefield, exile: Exiled by the creature on the battlefield)
 Prerequisites: All-Fates Stalker must be exiled by Werefox Bodyguard, and Lagrella must begin in hand. (This starting order is not fixed, and their initial positions may be interchanged as necessary.)
@@ -21717,7 +21718,7 @@ Steps: Activate Warchanter Skald by tapping it, adding {U}.
 
 ## Combo 3525-3755-5251
 Cards: Emmara, Soul of the Accord + Elven Chorus + Pemmin's Aura
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 21 | Commander: legal
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 22 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB
 Start: Emmara, Soul of the Accord (battlefield: without summoning sickness); Elven Chorus (battlefield); Pemmin's Aura (battlefield: attached to Emmara)
 Steps: Activate Emmara by tapping it, adding {U}.
@@ -21727,7 +21728,7 @@ Steps: Activate Emmara by tapping it, adding {U}.
 
 ## Combo 3525-3755-5467
 Cards: Elven Chorus + Wylie Duke, Atiin Hero + Pemmin's Aura
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 16 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 17 | Commander: legal
 Produces: Infinite card draw; Near-infinite lifegain; Near-infinite lifegain triggers; Infinite draw triggers
 Start: Elven Chorus (battlefield); Wylie Duke, Atiin Hero (battlefield); Pemmin's Aura (battlefield)
 Prerequisites: Pemmin's Aura attached to Wylie Duke.
@@ -23563,7 +23564,7 @@ Steps: Activate Sensei's Divining Top's second ability by tapping it, causing yo
 
 ## Combo 3532-4928-5078-7052
 Cards: Falco Spara, Pactweaver + Sensei's Divining Top + Forgotten Ancient + Savvy Trader
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 25 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 26 | Commander: legal
 Produces: Infinite card draw; Near-infinite artifact ETB; Near-infinite artifact LTB; Infinite draw triggers; Near-infinite storm count
 Start: Falco Spara, Pactweaver (battlefield); Sensei's Divining Top (battlefield); Forgotten Ancient (battlefield); Savvy Trader (battlefield)
 Prerequisites: There is a removable counter on a creature you control.
@@ -23574,7 +23575,7 @@ Steps: Activate Sensei's Divining Top's second ability by tapping it, causing yo
 
 ## Combo 3532-4928-5078-7650
 Cards: Falco Spara, Pactweaver + Sensei's Divining Top + Forgotten Ancient + Bilbo, Thief in the Night
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 18 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 19 | Commander: legal
 Produces: Infinite card draw; Near-infinite artifact ETB; Near-infinite artifact LTB; Infinite draw triggers; Near-infinite storm count
 Start: Falco Spara, Pactweaver (battlefield); Sensei's Divining Top (battlefield); Forgotten Ancient (battlefield); Bilbo, Thief in the Night (battlefield)
 Prerequisites: There is a removable counter on a creature you control.
@@ -26489,7 +26490,7 @@ Steps: Tap Sunstrike Legionnaire to add {G}.
 
 ## Combo 3755-4222-5251
 Cards: Emmara, Soul of the Accord + Elven Chorus + Freed from the Real
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 33 | Commander: legal
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 34 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB
 Start: Emmara, Soul of the Accord (battlefield: without summoning sickness); Elven Chorus (battlefield); Freed from the Real (battlefield: attached to Emmara)
 Steps: Activate Emmara by tapping it, adding {U}.
@@ -26499,7 +26500,7 @@ Steps: Activate Emmara by tapping it, adding {U}.
 
 ## Combo 3755-4222-5467
 Cards: Elven Chorus + Wylie Duke, Atiin Hero + Freed from the Real
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 27 | Commander: legal
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 28 | Commander: legal
 Produces: Infinite card draw; Near-infinite lifegain; Near-infinite lifegain triggers; Infinite draw triggers
 Start: Elven Chorus (battlefield); Wylie Duke, Atiin Hero (battlefield); Freed from the Real (battlefield)
 Prerequisites: Freed from the Real attached to Wylie Duke.
@@ -28126,7 +28127,7 @@ Steps: Cast Spider-Byte by paying its mana cost.
 
 ## Combo 4477-4872-5144
 Cards: Ephemerate + Greenwarden of Murasa + Time Warp
-Color identity: GWU | Bracket: 4+ (Ruthless) | Popularity: 12 | Commander: legal | Mana needed: {3}{W}{U}{U} each turn
+Color identity: GWU | Bracket: 4+ (Ruthless) | Popularity: 11 | Commander: legal | Mana needed: {3}{W}{U}{U} each turn
 Produces: Infinite turns; Lock
 Start: Ephemerate (hand); Greenwarden of Murasa (battlefield); Time Warp (hand)
 Steps: Cast Time Warp by paying its mana cost, causing you to take an extra turn after this one.
@@ -29034,7 +29035,7 @@ Steps: Cast Cryptic Trilobite by paying {0}, causing it to enter the battlefield
 
 ## Combo 4802-5641-6012
 Cards: Basking Broodscale + Master Biomancer + Reluctant Role Model
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 78 | Commander: legal | Mana needed: {1}{G}
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 79 | Commander: legal | Mana needed: {1}{G}
 Produces: Infinite colorless mana; Infinite +1/+1 counters on a creature; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Basking Broodscale (hand); Master Biomancer (battlefield); Reluctant Role Model (battlefield)
 Steps: Cast Basking Broodscale by paying {1}{G}, which enters with a +1/+1 counter on it due to Master Biomancer.
