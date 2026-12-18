@@ -165,20 +165,6 @@ Steps: Cast Hangar Scrounger by paying {2}{R}.
   Resolve the Seeker of Skybreak ability from step 3, untapping it.
   Repeat from step 3.
 
-## Combo 38-206-659
-Cards: Krenko, Mob Boss + Skirk Prospector + Samut, Tyrant Smasher
-Color identity: RG | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
-Produces: Infinite creature tokens with haste; Infinite red mana; Infinite commander casts; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite storm count
-Start: Krenko, Mob Boss (battlefield: must be your commander); Skirk Prospector (battlefield); Samut, Tyrant Smasher (battlefield)
-Prerequisites: You control a number of Goblins that is equal to or greater than six plus Krenko's commander tax.
-Steps: Activate Krenko by tapping it, creating a number of 1/1 Goblin creature tokens equal to the number of Goblins you control.
-  Activate Skirk Prospector by sacrificing Krenko, adding {R}.
-  Choose to return Krenko to the command zone from your graveyard.
-  Activate Skirk Prospector by sacrificing a Goblin, adding {R}.
-  Repeat step 4 until you have enough mana to cast Krenko.
-  Cast Krenko from the command zone by paying {2}{R}{R} plus commander tax.
-  Repeat.
-
 ## Combo 38-254-2420
 Cards: Skirk Prospector + Scuzzback Marauders + First Day of Class
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 150 | Commander: legal | Mana needed: {1}{R}
@@ -200,20 +186,6 @@ Prerequisites: "Goblin" or "Warrior" chosen with Metallic Mimic.
   Scuzzback Marauders does not have a -1/-1 counter on it.
 Steps: Activate Skirk Prospector by sacrificing Scuzzback Marauders, adding {R}.
   When Scuzzback Marauders dies, its persist ability triggers, returning it from your graveyard to the battlefield without a -1/-1 counter on it due to Metallic Mimic.
-  Repeat.
-
-## Combo 38-659-5434
-Cards: Krenko, Mob Boss + Skirk Prospector + Yarus, Roar of the Old Gods
-Color identity: RG | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
-Produces: Infinite creature tokens with haste; Infinite red mana; Infinite commander casts; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite storm count
-Start: Krenko, Mob Boss (battlefield: must be your commander); Skirk Prospector (battlefield); Yarus, Roar of the Old Gods (battlefield)
-Prerequisites: You control a number of Goblins that is equal to or greater than six plus Krenko's commander tax.
-Steps: Activate Krenko by tapping it, creating a number of 1/1 Goblin creature tokens equal to the number of Goblins you control.
-  Activate Skirk Prospector by sacrificing Krenko, adding {R}.
-  Choose to return Krenko to the command zone from your graveyard.
-  Activate Skirk Prospector by sacrificing a Goblin, adding {R}.
-  Repeat step 4 until you have enough mana to cast Krenko.
-  Cast Krenko from the command zone by paying {2}{R}{R} plus commander tax.
   Repeat.
 
 ## Combo 38-713-2420
@@ -934,7 +906,7 @@ Steps: Activate Smoldering Crater's cycling ability by paying {0} and discarding
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Kami of Whispered Hopes + Ashnod's Altar
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite colorless mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Kami of Whispered Hopes (battlefield); Ashnod's Altar (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Kami of Whispered Hopes (battlefield); Ashnod's Altar (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Kami of Whispered Hopes.
@@ -951,7 +923,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Kami of Whispered Hopes + Phyrexian Altar
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Kami of Whispered Hopes (battlefield); Phyrexian Altar (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Kami of Whispered Hopes (battlefield); Phyrexian Altar (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Kami of Whispered Hopes.
@@ -968,7 +940,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Kami of Whispered Hopes + Goblin Bombardment
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite damage; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Kami of Whispered Hopes (battlefield); Goblin Bombardment (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Kami of Whispered Hopes (battlefield); Goblin Bombardment (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Kami of Whispered Hopes.
@@ -986,7 +958,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Kami of Whispered Hopes + Thermopod
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Kami of Whispered Hopes (battlefield); Thermopod (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Kami of Whispered Hopes (battlefield); Thermopod (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Kami of Whispered Hopes.
@@ -1003,7 +975,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Kami of Whispered Hopes + Altar of Dementia
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite mill; Infinite self-mill; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Kami of Whispered Hopes (battlefield); Altar of Dementia (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Kami of Whispered Hopes (battlefield); Altar of Dementia (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Kami of Whispered Hopes.
@@ -1049,7 +1021,7 @@ Steps: Cast Lightning Volley by paying {3}{R}.
 
 ## Combo 97-2308-2440
 Cards: Trudge Garden + Mana Echoes + Ravenous Baloth
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {2}
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal | Mana needed: {2}
 Produces: Infinite colorless mana; Infinite lifegain; Infinite lifegain triggers; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Trudge Garden (battlefield); Mana Echoes (battlefield); Ravenous Baloth (battlefield)
 Prerequisites: You control at least one additional Beast.
@@ -3214,7 +3186,7 @@ Steps: Activate Selvala by paying {G} and tapping it, adding at least {2}{G}{G}{
 
 ## Combo 215-527-6633
 Cards: Temur Sabertooth + The Fire Crystal + Selvala, Heart of the Wilds
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 330 | Commander: legal | Mana needed: {G}
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 320 | Commander: legal | Mana needed: {G}
 Produces: Infinite colored mana; Infinite creature ETB; Infinite creature LTB; Infinite blinking; Infinite storm count
 Start: Temur Sabertooth (battlefield); The Fire Crystal (battlefield); Selvala, Heart of the Wilds (battlefield)
 Prerequisites: You control a creature with power 6 or greater.
@@ -3269,7 +3241,7 @@ Steps: Activate Selvala by paying {G} and tapping it, adding at least {2}{G}{G}{
 
 ## Combo 215-527-7296
 Cards: Temur Sabertooth + Gimli's Reckless Might + Selvala, Heart of the Wilds
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 47 | Commander: legal | Mana needed: {G}
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 49 | Commander: legal | Mana needed: {G}
 Produces: Infinite colored mana; Infinite creature ETB; Infinite creature LTB; Infinite blinking; Infinite storm count
 Start: Temur Sabertooth (battlefield); Gimli's Reckless Might (battlefield); Selvala, Heart of the Wilds (battlefield)
 Prerequisites: You control a creature with power 6 or greater.
@@ -3565,7 +3537,7 @@ Steps: Activate Overgrown Battlement by tapping it, adding an amount of {G}.
 
 ## Combo 215-850-4068
 Cards: Temur Sabertooth + Anger + Overgrown Battlement
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 5 | Commander: legal
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 6 | Commander: legal
 Produces: Infinite green mana; Infinite creature ETB; Infinite creature LTB; Infinite blinking of some creatures; Infinite storm count
 Start: Temur Sabertooth (battlefield); Anger (graveyard); Overgrown Battlement (battlefield)
 Prerequisites: You control at least one Mountain.
@@ -4421,7 +4393,7 @@ Steps: Activate Priest of Titania by tapping it, adding an amount of {G}.
 
 ## Combo 215-1376-4068
 Cards: Temur Sabertooth + Anger + Priest of Titania
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 66 | Commander: legal
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 67 | Commander: legal
 Produces: Infinite green mana; Infinite creature ETB; Infinite creature LTB; Infinite blinking of some creatures; Infinite storm count
 Start: Temur Sabertooth (battlefield); Anger (graveyard); Priest of Titania (battlefield)
 Prerequisites: You control at least one Mountain.
@@ -4801,7 +4773,7 @@ Steps: Activate Accomplished Alchemist by tapping it, adding an amount of {G}.
 
 ## Combo 215-1849-5614
 Cards: Temur Sabertooth + Mass Hysteria + Bighorner Rancher
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 34 | Commander: legal
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 35 | Commander: legal
 Produces: Infinite green mana; Infinite creature ETB; Infinite creature LTB; Infinite blinking of some creatures; Infinite storm count
 Start: Temur Sabertooth (battlefield); Mass Hysteria (battlefield); Bighorner Rancher (battlefield)
 Prerequisites: You control a creature with power 7 or greater.
@@ -5223,7 +5195,7 @@ Steps: Cast Realm-Scorcher Hellkite by paying {4}{R}{R} and sacrificing another 
 
 ## Combo 215-2397-4939
 Cards: Temur Sabertooth + Burning-Tree Emissary + Panharmonicon
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 44 | Commander: legal | Mana needed: {1}{R/G}{R/G}{G}
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 45 | Commander: legal | Mana needed: {1}{R/G}{R/G}{G}
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite storm count
 Start: Temur Sabertooth (battlefield); Burning-Tree Emissary (battlefield); Panharmonicon (battlefield)
 Steps: Activate Temur Sabertooth by paying {1}{G}, returning Burning-Tree Emissary to your hand from the battlefield.
@@ -5841,7 +5813,7 @@ Steps: Activate Rofellos by tapping it, adding an amount of {G}.
 
 ## Combo 215-4068-5711
 Cards: Temur Sabertooth + Anger + Fanatic of Rhonas
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 300 | Commander: legal
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 310 | Commander: legal
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite storm count
 Start: Temur Sabertooth (battlefield); Anger (graveyard); Fanatic of Rhonas (battlefield)
 Prerequisites: You control at least one Mountain.
@@ -6377,7 +6349,7 @@ Steps: Activate Fanatic of Rhonas by tapping it, adding {G}{G}{G}{G}
 
 ## Combo 215-5711-6791
 Cards: Temur Sabertooth + Tannuk, Steadfast Second + Fanatic of Rhonas
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 74 | Commander: legal
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 73 | Commander: legal
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite storm count
 Start: Temur Sabertooth (battlefield); Tannuk, Steadfast Second (battlefield); Fanatic of Rhonas (battlefield)
 Steps: Activate Fanatic of Rhonas by tapping it, adding {G}{G}{G}{G}
@@ -6417,7 +6389,7 @@ Steps: Activate Fanatic of Rhonas by tapping it, adding {G}{G}{G}{G}
 
 ## Combo 215-5711-7296
 Cards: Temur Sabertooth + Gimli's Reckless Might + Fanatic of Rhonas
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 72 | Commander: legal
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 74 | Commander: legal
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite storm count
 Start: Temur Sabertooth (battlefield); Gimli's Reckless Might (battlefield); Fanatic of Rhonas (battlefield)
 Steps: Activate Fanatic of Rhonas by tapping it, adding {G}{G}{G}{G}
@@ -6680,7 +6652,7 @@ Steps: Activate Llanowar Scout by tapping it, putting Gruul Turf from your hand 
 
 ## Combo 225-539-573-872
 Cards: Ashaya, Soul of the Wild + Stone-Seeder Hierophant + Gruul Turf + Scaled Herbalist
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 21 | Commander: legal
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 22 | Commander: legal
 Produces: Infinite landfall triggers
 Start: Ashaya, Soul of the Wild (battlefield); Stone-Seeder Hierophant (battlefield: without summoning sickness); Gruul Turf (hand); Scaled Herbalist (battlefield: without summoning sickness)
 Steps: Activate Scaled Herbalist by tapping it, putting Gruul Turf from your hand onto the battlefield.
@@ -6717,7 +6689,7 @@ Steps: Activate Budoka Gardener by tapping it, putting Gruul Turf from your hand
 
 ## Combo 225-539-573-2248
 Cards: Ashaya, Soul of the Wild + Stone-Seeder Hierophant + Gruul Turf + Skyshroud Ranger
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 23 | Commander: legal
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 24 | Commander: legal
 Produces: Infinite landfall triggers
 Start: Ashaya, Soul of the Wild (battlefield); Stone-Seeder Hierophant (battlefield: without summoning sickness); Gruul Turf (hand); Skyshroud Ranger (battlefield: without summoning sickness)
 Steps: Activate Skyshroud Ranger by tapping it, putting Gruul Turf from your hand onto the battlefield.
@@ -6741,7 +6713,7 @@ Steps: Activate Sakura-Tribe Scout by tapping it, putting Gruul Turf from your h
 
 ## Combo 225-539-573-6628
 Cards: Ashaya, Soul of the Wild + Stone-Seeder Hierophant + Gruul Turf + PuPu UFO
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 25 | Commander: legal
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 26 | Commander: legal
 Produces: Infinite landfall triggers
 Start: Ashaya, Soul of the Wild (battlefield); Stone-Seeder Hierophant (battlefield: without summoning sickness); Gruul Turf (hand); PuPu UFO (battlefield: without summoning sickness)
 Steps: Activate PuPu UFO by tapping it, putting Gruul Turf from your hand onto the battlefield.
@@ -8626,7 +8598,7 @@ Notes: If you can generate infinite {C} once you have all the lands on the battl
 
 ## Combo 282-573-1479
 Cards: Kodama of the East Tree + Delina, Wild Mage + Gruul Turf
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 140 | Commander: legal
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 150 | Commander: legal
 Produces: Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Delina, Wild Mage (battlefield); Gruul Turf (hand)
 Steps: Create a nonlegendary copy of Kodama of the East Tree using Delina (this may involve additional steps depending on the card used).
@@ -8933,7 +8905,7 @@ Steps: Activate Tough Cookie's first ability by paying at most {1}{G}, causing B
 
 ## Combo 305-3457-7791
 Cards: Battlemage's Bracers + Llanowar Tribe + Seeker of Skybreak
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 16 | Commander: legal
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 17 | Commander: legal
 Produces: Infinite green mana; Infinite mana creatures you control can produce; Infinite untap of creatures you control
 Start: Battlemage's Bracers (battlefield: attached to Seeker of Skybreak); Llanowar Tribe (battlefield: without summoning sickness); Seeker of Skybreak (battlefield)
 Steps: Activate Llanowar Tribe by tapping it, adding {G}{G}{G}.
@@ -9789,7 +9761,7 @@ Steps: Activate Yidaro's cycling ability by paying {1}{R} and discarding it.
 ## Combo 411-4191
 Cards: Aluren + Grinning Ignus
 Color identity: RG | Bracket: 4+ (Ruthless) | Popularity: 170 | Commander: legal | Mana needed: {R}
-Produces: Infinite colorless mana; Infinite lifegain; Infinite lifeloss; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite storm count
+Produces: Infinite colorless mana; Infinite creature ETB; Infinite creature LTB; Infinite storm count
 Start: Aluren (battlefield); Grinning Ignus (hand)
 Steps: Cast Grinning Ignus without paying its mana cost.
   Activate Grinning Ignus by paying {R}, returning it to your hand and adding {C}{C}{R}.
@@ -10493,7 +10465,7 @@ Steps: Give Sporeweb Weaver indestructible, if needed, then cause a creature to 
 ## Combo 487-2723
 Cards: Sporeweb Weaver + Blazing Sunsteel
 Color identity: RG | Bracket: 3-4+ (Spicy) | Popularity: 580 | Commander: legal
-Produces: Infinite damage; Infinite creature tokens; Infinite lifegain; Infinite lifegain triggers; Infinite creature ETB
+Produces: Infinite creature tokens; Infinite lifegain; Infinite lifegain triggers; Infinite creature ETB
 Start: Sporeweb Weaver (battlefield); Blazing Sunsteel (battlefield)
 Prerequisites: Blazing Sunsteel attached to Sporeweb Weaver.
   You have a way to give Sporeweb Weaver indestructible.
@@ -10832,10 +10804,10 @@ Steps: Activate Selvala by paying {G} and tapping it, adding at least {2}{G}
   Repeat.
 
 ## Combo 527-3750
-Cards: Aggravated Assault + Selvala, Heart of the Wilds
+Cards: Selvala, Heart of the Wilds + Aggravated Assault
 Color identity: RG | Bracket: 3-4+ (Spicy) | Popularity: 19000 | Commander: legal | Mana needed: {G}
 Produces: Infinite colored mana; Infinite combat phases; Infinite mana creatures you control can produce; Infinite untap of creatures you control
-Start: Aggravated Assault (battlefield); Selvala, Heart of the Wilds (battlefield)
+Start: Selvala, Heart of the Wilds (battlefield); Aggravated Assault (battlefield)
 Prerequisites: Selvala does not have summoning sickness.
   You control a creature with power seven or greater.
 Steps: Activate Selvala to add {3}{R}{R}{G}.
@@ -10984,7 +10956,7 @@ Steps: Activate Ashnod's Altar by sacrificing Ashaya, adding {C}{C}.
 
 ## Combo 539-2034-4862-5003
 Cards: Nim Deathmantle + Ashnod's Altar + Ashaya, Soul of the Wild + Omnath, Locus of Rage
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 11 | Commander: legal | Mana needed: {2}
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 10 | Commander: legal | Mana needed: {2}
 Produces: Infinite creature tokens; Infinite colorless mana; Infinite green mana; Infinite damage; Infinite death triggers; Infinite creature ETB; Infinite landfall triggers; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Nim Deathmantle (battlefield); Ashnod's Altar (battlefield); Ashaya, Soul of the Wild (battlefield); Omnath, Locus of Rage (battlefield)
 Steps: Activate Ashnod's Altar by sacrificing Ashaya, adding {C}{C}.
@@ -11106,7 +11078,7 @@ Steps: Activate Howlsquad Heavy by tapping it, adding at least {R}{R}{R}.
 
 ## Combo 539-4657-7175
 Cards: Ashaya, Soul of the Wild + Magus of the Candelabra + Lavaleaper
-Color identity: RG | Bracket: 3-4+ (Spicy) | Popularity: 51 | Commander: legal
+Color identity: RG | Bracket: 3-4+ (Spicy) | Popularity: 52 | Commander: legal
 Produces: Infinite green mana; Infinite mana lands you control can produce
 Start: Ashaya, Soul of the Wild (battlefield); Magus of the Candelabra (battlefield: without summoning sickness); Lavaleaper (battlefield)
 Prerequisites: You control two mana-producing lands other than Magus of the Candelabra.
@@ -11117,7 +11089,7 @@ Steps: Activate two lands by tapping them, adding at least {2}.
 
 ## Combo 539-5147-7008
 Cards: Ashaya, Soul of the Wild + Goblin Bombardment + Badgermole Cub
-Color identity: RG | Bracket: 3-4+ (Spicy) | Popularity: 790 | Commander: legal | Mana needed: {1}{G}
+Color identity: RG | Bracket: 3-4+ (Spicy) | Popularity: 800 | Commander: legal | Mana needed: {1}{G}
 Produces: Infinite damage; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers
 Start: Ashaya, Soul of the Wild (battlefield); Goblin Bombardment (battlefield); Badgermole Cub (hand)
 Steps: Cast Badgermole Cub by paying its mana cost
@@ -11156,7 +11128,7 @@ Steps: Cast Bumi by paying its mana cost
 
 ## Combo 539-5147-7035
 Cards: Ashaya, Soul of the Wild + Goblin Bombardment + Earthbending Student
-Color identity: RG | Bracket: 3-4+ (Spicy) | Popularity: 260 | Commander: legal | Mana needed: {2}{G}
+Color identity: RG | Bracket: 3-4+ (Spicy) | Popularity: 270 | Commander: legal | Mana needed: {2}{G}
 Produces: Infinite damage; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers
 Start: Ashaya, Soul of the Wild (battlefield); Goblin Bombardment (battlefield); Earthbending Student (hand)
 Steps: Cast Earthbending Student by paying its mana cost
@@ -11532,7 +11504,7 @@ Steps: Play Gruul Turf. When it enters, Amulet of Vigor, Gruul Turf and Springhe
 
 ## Combo 573-654-5702-6850
 Cards: Springheart Nantuko + Gruul Turf + Icetill Explorer + Amulet of Vigor
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 2100 | Commander: legal
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 2200 | Commander: legal
 Produces: Infinite self-mill; Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Springheart Nantuko (battlefield: attached to Icetill Explorer); Gruul Turf (hand); Icetill Explorer (battlefield); Amulet of Vigor (battlefield)
 Prerequisites: You are able to play a land this turn
@@ -11944,7 +11916,7 @@ Steps: Play Gruul Turf.
 
 ## Combo 573-1479-7705
 Cards: Kodama of the East Tree + Gruul Turf + Mole Man, Moloid Master
-Color identity: RG | Bracket: 3-4+ (Spicy) | Popularity: 930 | Commander: legal
+Color identity: RG | Bracket: 3-4+ (Spicy) | Popularity: 940 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Gruul Turf (hand); Mole Man, Moloid Master (battlefield)
 Steps: Play Gruul Turf.
@@ -11972,7 +11944,7 @@ Steps: Play Gruul Turf.
 
 ## Combo 573-1479-7889
 Cards: Kodama of the East Tree + Gruul Turf + Dancing from Dark to Dawn
-Color identity: RG | Bracket: 3-4+ (Spicy) | Popularity: 270 | Commander: legal
+Color identity: RG | Bracket: 3-4+ (Spicy) | Popularity: 280 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Gruul Turf (hand); Dancing from Dark to Dawn (battlefield)
 Steps: Play Gruul Turf.
@@ -11986,7 +11958,7 @@ Steps: Play Gruul Turf.
 
 ## Combo 573-1479-8293
 Cards: Kodama of the East Tree + Gruul Turf + Cleveland Booker, Empath
-Color identity: RG | Bracket: 3-4+ (Spicy) | Popularity: 88 | Commander: legal
+Color identity: RG | Bracket: 3-4+ (Spicy) | Popularity: 89 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Gruul Turf (hand); Cleveland Booker, Empath (battlefield)
 Steps: Play Gruul Turf.
@@ -12028,10 +12000,10 @@ Steps: Activate Gruul Turf by tapping it, adding {R}{R}{R}{G}{G}{G} due to Nyxbl
   Repeat.
 
 ## Combo 573-2092-4954
-Cards: Silvanus's Invoker + Agatha of the Vile Cauldron + Gruul Turf
+Cards: Silvanus's Invoker + Gruul Turf + Agatha of the Vile Cauldron
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 1400 | Commander: legal
 Produces: Infinite power and toughness for most creatures you control until end of turn; Infinite mana lands you control can produce; Infinite red mana; Infinite green mana; Infinite untap of lands you control
-Start: Silvanus's Invoker (battlefield); Agatha of the Vile Cauldron (battlefield); Gruul Turf (battlefield)
+Start: Silvanus's Invoker (battlefield); Gruul Turf (battlefield); Agatha of the Vile Cauldron (battlefield)
 Prerequisites: Agatha of the Vile Cauldron has power 7 or greater.
 Steps: Activate Gruul Turf by tapping it, adding {R}{G}.
   Activate Silvanus's Invoker by paying {1}, untapping Gruul Turf and causing it to become an 8/8 Elemental with trample and haste in addition to its other types until end of turn.
@@ -12133,7 +12105,7 @@ Notes: You can remove as many +1/+1 counters from Mossborn Hydra to then place c
 
 ## Combo 573-4572-5478-5702
 Cards: Springheart Nantuko + Gruul Turf + Dryad of the Ilysian Grove + Spelunking
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 4000 | Commander: legal
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 4100 | Commander: legal
 Produces: Infinite creature tokens; Infinite green mana; Infinite red mana; Infinite landfall triggers; Infinite creature ETB
 Start: Springheart Nantuko (battlefield: attached to Dryad of the Ilysian Grove); Gruul Turf (hand); Dryad of the Ilysian Grove (battlefield); Spelunking (battlefield)
 Prerequisites: You are able to play a land this turn
@@ -12657,7 +12629,7 @@ Steps: Play a land. When the land enters, Springheart Nantuko triggers, causing 
 
 ## Combo 579-1978-2347-5793
 Cards: Bello, Bard of the Brambles + Voltaic Construct + Mana Reflection + Firemind Vessel
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 5 | Commander: legal
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 6 | Commander: legal
 Produces: Infinite mana artifact creatures you control can produce; Infinite mana most artifacts you control can produce; Infinite colored mana; Infinite mana artifacts you control can produce; Infinite untap of artifacts you control
 Start: Bello, Bard of the Brambles (battlefield); Voltaic Construct (battlefield); Mana Reflection (battlefield); Firemind Vessel (battlefield)
 Steps: Activate Firemind Vessel by tapping it, adding four mana due to Mana Reflection.
@@ -12878,20 +12850,20 @@ Steps: Activate Torchling by tapping it, adding {R}{R} due to Mana Reflection
   Repeat.
 
 ## Combo 579-3360-4289
-Cards: Torchling + Cryptolith Rite + Mana Reflection
+Cards: Mana Reflection + Torchling + Cryptolith Rite
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal
 Produces: Infinite colored mana
-Start: Torchling (battlefield); Cryptolith Rite (battlefield); Mana Reflection (battlefield)
+Start: Mana Reflection (battlefield); Torchling (battlefield); Cryptolith Rite (battlefield)
 Prerequisites: Torchling does not have summoning sickness.
 Steps: Activate Torchling's first ability by tapping it, adding {R}{R}.
   Activate Torchling by paying {R}, untapping it.
   Repeat.
 
 ## Combo 579-3360-4474
-Cards: Torchling + Paradise Mantle + Mana Reflection
+Cards: Mana Reflection + Torchling + Paradise Mantle
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite colored mana
-Start: Torchling (battlefield); Paradise Mantle (battlefield); Mana Reflection (battlefield)
+Start: Mana Reflection (battlefield); Torchling (battlefield); Paradise Mantle (battlefield)
 Prerequisites: Mantle attached to Torchling.
 Steps: Equip Paradise Mantle onto Torchling.
   Tap Torchling to add {R}{R}.
@@ -13923,10 +13895,10 @@ Steps: Activate Dormant Volcano by tapping it, adding {C}{C}{C}{R}{R}{R} due to 
   Repeat.
 
 ## Combo 619-2092-4954
-Cards: Agatha of the Vile Cauldron + Silvanus's Invoker + Dormant Volcano
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 63 | Commander: legal
+Cards: Silvanus's Invoker + Dormant Volcano + Agatha of the Vile Cauldron
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 64 | Commander: legal
 Produces: Infinite power and toughness for most creatures you control until end of turn; Infinite mana lands you control can produce; Infinite colorless mana; Infinite red mana; Infinite untap of lands you control
-Start: Agatha of the Vile Cauldron (battlefield); Silvanus's Invoker (battlefield); Dormant Volcano (battlefield)
+Start: Silvanus's Invoker (battlefield); Dormant Volcano (battlefield); Agatha of the Vile Cauldron (battlefield)
 Prerequisites: Agatha of the Vile Cauldron has power 7 or greater.
 Steps: Activate Dormant Volcano by tapping it, adding {C}{R}.
   Activate Silvanus's Invoker by paying {1}, untapping Dormant Volcano and causing it to become an 8/8 Elemental with trample and haste in addition to its other types until end of turn.
@@ -16194,7 +16166,7 @@ Steps: Cause Leafkin Avenger to become an artifact using Liquimetal Coating.
 
 ## Combo 681-5226-5478-6621
 Cards: Mirrorpool + Splendid Reclamation + Lithatog + Spelunking
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 20 | Commander: legal | Mana needed: {3}{G}
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 21 | Commander: legal | Mana needed: {3}{G}
 Produces: Infinite mana lands you control can produce; Infinitely large creature until end of turn; Infinite magecraft triggers; Infinite landfall triggers
 Start: Mirrorpool (battlefield); Splendid Reclamation (hand); Lithatog (battlefield); Spelunking (battlefield)
 Prerequisites: Lands you control excluding Mirrorpool can tap to produce at least {2}{C}
@@ -16208,7 +16180,7 @@ Steps: Cast Splendid Reclamation by paying {3}{G}.
 
 ## Combo 681-5226-6621-6763
 Cards: Mirrorpool + Splendid Reclamation + Lithatog + Horizon Explorer
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 23 | Commander: legal | Mana needed: {3}{G}
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 25 | Commander: legal | Mana needed: {3}{G}
 Produces: Infinite mana lands you control can produce; Infinitely large creature until end of turn; Infinite magecraft triggers; Infinite landfall triggers
 Start: Mirrorpool (battlefield); Splendid Reclamation (hand); Lithatog (battlefield); Horizon Explorer (battlefield)
 Prerequisites: Lands you control excluding Mirrorpool can tap to produce at least {2}{C}
@@ -16350,7 +16322,7 @@ Steps: Pay {2} to Mirage Mirror to have it become a copy of Myth Unbound until e
 Cards: Rograkh, Son of Rohgahh + Myth Unbound + Mirage Mirror + Goblin Bombardment
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 37 | Commander: legal
 Produces: Infinite card draw; Near-infinite damage; Near-infinite commander casts; Near-infinite death triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite storm count; Infinite draw triggers
-Start: Rograkh, Son of Rohgahh (battlefield); Myth Unbound (battlefield); Mirage Mirror (battlefield); Goblin Bombardment (battlefield)
+Start: Rograkh, Son of Rohgahh (battlefield: must be your commander); Myth Unbound (battlefield); Mirage Mirror (battlefield); Goblin Bombardment (battlefield)
 Steps: Activate Goblin Bombardment by sacrificing Rograkh.
   Myth Unbound and Mirage Mirror trigger, drawing you two cards.
   Resolve the Goblin Bombardment ability, dealing 1 damage to any target.
@@ -16362,7 +16334,7 @@ Steps: Activate Goblin Bombardment by sacrificing Rograkh.
 Cards: Rograkh, Son of Rohgahh + Myth Unbound + Mirage Mirror + Thermopod
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 17 | Commander: legal | Mana needed: {2}
 Produces: Infinite card draw; Near-infinite red mana; Near-infinite commander casts; Near-infinite death triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite storm count; Infinite draw triggers
-Start: Rograkh, Son of Rohgahh (battlefield); Myth Unbound (battlefield); Mirage Mirror (battlefield); Thermopod (battlefield)
+Start: Rograkh, Son of Rohgahh (battlefield: must be your commander); Myth Unbound (battlefield); Mirage Mirror (battlefield); Thermopod (battlefield)
 Steps: Activate Mirage Mirror by paying {2}, causing it to become a copy of Myth Unbound until end of turn.
   Activate Thermopod's second ability by sacrificing Rograkh, adding {R}.
   Choose to have Rograkh returned to the command zone from your graveyard.
@@ -16444,7 +16416,7 @@ Steps: Activate Goblin Bombardment by sacrificing the persist creature.
 
 ## Combo 713-5231--5
 Cards: Thermopod + Surrak and Goreclaw
-Color identity: RG | Bracket: 3-4+ (Spicy) | Popularity: 44 | Commander: legal
+Color identity: RG | Bracket: 3-4+ (Spicy) | Popularity: 45 | Commander: legal
 Produces: Infinite red mana; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Requires: Persist Creature (battlefield: without a -1/-1 counter on it)
 Start: Thermopod (battlefield); Surrak and Goreclaw (battlefield)
@@ -16474,7 +16446,7 @@ Steps: Activate Felhide Spiritbinder by tapping it, dealing 1 damage to any targ
 
 ## Combo 729-2136
 Cards: Orthion, Hero of Lavabrink + Great Oak Guardian
-Color identity: RG | Bracket: 3-4+ (Spicy) | Popularity: 87 | Commander: legal
+Color identity: RG | Bracket: 3-4+ (Spicy) | Popularity: 88 | Commander: legal
 Produces: Infinite creature tokens with haste; Infinite mana creatures you control can produce; Infinitely large creatures you control until end of turn; Infinite copies of creatures you control with haste; Infinite creature ETB; Infinite untap of creatures you control
 Start: Orthion, Hero of Lavabrink (battlefield); Great Oak Guardian (battlefield)
 Prerequisites: Orthion does not have summoning sickness.
@@ -16572,7 +16544,7 @@ Steps: Play Guildless Commons.
 
 ## Combo 765-1479-8293
 Cards: Kodama of the East Tree + Guildless Commons + Cleveland Booker, Empath
-Color identity: RG | Bracket: 3-4+ (Spicy) | Popularity: 29 | Commander: legal
+Color identity: RG | Bracket: 3-4+ (Spicy) | Popularity: 31 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Guildless Commons (hand); Cleveland Booker, Empath (battlefield)
 Steps: Play Guildless Commons.
@@ -16669,10 +16641,10 @@ Steps: Activate Sensei's Divining Top's second ability by tapping it, causing yo
   Repeat.
 
 ## Combo 783-2092-4954
-Cards: Silvanus's Invoker + Agatha of the Vile Cauldron + Jungle Basin
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 81 | Commander: legal
+Cards: Silvanus's Invoker + Jungle Basin + Agatha of the Vile Cauldron
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 82 | Commander: legal
 Produces: Infinite power and toughness for most creatures you control until end of turn; Infinite mana lands you control can produce; Infinite colorless mana; Infinite green mana; Infinite untap of lands you control
-Start: Silvanus's Invoker (battlefield); Agatha of the Vile Cauldron (battlefield); Jungle Basin (battlefield)
+Start: Silvanus's Invoker (battlefield); Jungle Basin (battlefield); Agatha of the Vile Cauldron (battlefield)
 Prerequisites: Agatha of the Vile Cauldron has power 7 or greater.
 Steps: Activate Jungle Basin by tapping it, adding {C}{G}.
   Activate Silvanus's Invoker by paying {1}, untapping Jungle Basin and causing it to become an 8/8 Elemental with trample and haste in addition to its other types until end of turn.
@@ -16872,7 +16844,7 @@ Steps: Cast Twinflame by paying {3}{R}{R}, creating a token copy of Dockside Ext
 
 ## Combo 864-974-1235
 Cards: There and Back Again + Twinflame + Eternal Witness
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 94 | Commander: legal | Mana needed: {3}{R}{R}
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 95 | Commander: legal | Mana needed: {3}{R}{R}
 Produces: Infinite Treasure tokens; Infinite colored mana; Infinite copies of creatures you control with haste; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite death triggers; Infinite storm count; Infinite magecraft triggers
 Start: There and Back Again (battlefield: with exactly two lore counters on it); Twinflame (hand); Eternal Witness (battlefield)
 Steps: At the beginning of your precombat main phase, There and Back Again triggers, putting a lore counter on it.
@@ -16912,7 +16884,7 @@ Steps: Cast Mana Geyser by paying {3}{R}{R}, adding {R} for each tapped land you
 
 ## Combo 864-7493-7494
 Cards: Choreographed Sparks + Blazing Firesinger // Seething Song + Eternal Witness
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 74 | Commander: legal | Mana needed: {3}{R}{R}{R}{G}{G}
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 73 | Commander: legal | Mana needed: {3}{R}{R}{R}{G}{G}
 Produces: Infinite creature tokens with haste; Infinite red mana; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite magecraft triggers; Infinite creature sacrifice triggers; Infinite storm count
 Start: Choreographed Sparks (hand); Blazing Firesinger // Seething Song (battlefield); Eternal Witness (hand)
 Prerequisites: Blazing Firesinger is prepared.
@@ -16980,7 +16952,7 @@ Steps: Activate Perilous Forays by paying {1} and sacrificing a creature.
 
 ## Combo 880-2653-4862
 Cards: Perilous Forays + Nissa, Resurgent Animist + Omnath, Locus of Rage
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 690 | Commander: legal | Mana needed: {1}
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 700 | Commander: legal | Mana needed: {1}
 Produces: Near-infinite damage; Put all lands with a basic land type from your library onto the battlefield tapped
 Start: Perilous Forays (battlefield); Nissa, Resurgent Animist (battlefield); Omnath, Locus of Rage (battlefield)
 Prerequisites: You control an additional creature.
@@ -17653,10 +17625,10 @@ Steps: Deal combat damage using the creature that has Breath of Fury attached an
   Repeat each combat phase.
 
 ## Combo 969-1991-3259
-Cards: Tana, the Bloodsower + Breath of Fury + Fervor
+Cards: Breath of Fury + Tana, the Bloodsower + Fervor
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 19 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature tokens with haste; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite untap of creatures you control
-Start: Tana, the Bloodsower (battlefield); Breath of Fury (battlefield: attached to any other creature you control  ); Fervor (battlefield)
+Start: Breath of Fury (battlefield: attached to any other creature you control  ); Tana, the Bloodsower (battlefield); Fervor (battlefield)
 Prerequisites: Breath of Fury attached to any other creature you control that can attack this turn.
   Tana does not have summoning sickness.
   An opponent is unable to block and kill your creatures.
@@ -18271,7 +18243,7 @@ Notes: Once you have infinite mana, you may copy any other token(s) you control 
 
 ## Combo 974-3750-5446
 Cards: Esika's Chariot + There and Back Again + Aggravated Assault
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 39 | Commander: legal
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 38 | Commander: legal
 Produces: Infinite colored mana; Infinite combat phases; Infinite mana creatures you control can produce; Infinite Treasure tokens; Infinite artifact tokens; Infinite copies of tokens you control; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite death triggers; Infinite untap of creatures you control
 Start: Esika's Chariot (battlefield); There and Back Again (battlefield); Aggravated Assault (battlefield)
 Prerequisites: There and Back Again has exactly two lore counters on it.
@@ -19933,7 +19905,7 @@ Steps: Fetch a land using Terramorphic Expanse.
 
 ## Combo 1168-1479-2841-6155
 Cards: Kodama of the East Tree + Ghost Town + Toggo, Goblin Weaponsmith + Arid Mesa
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 87 | Commander: legal
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 86 | Commander: legal
 Produces: Infinite colorless mana; Infinite artifact tokens; Infinite landfall triggers; Infinite Rock tokens
 Start: Kodama of the East Tree (battlefield); Ghost Town (hand); Toggo, Goblin Weaponsmith (battlefield); Arid Mesa (battlefield)
 Prerequisites: It is not your turn.
@@ -20101,7 +20073,7 @@ Steps: Fetch a land using Wooded Foothills.
 
 ## Combo 1168-1479-2841-8102
 Cards: Kodama of the East Tree + Ghost Town + Toggo, Goblin Weaponsmith + Windswept Heath
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 94 | Commander: legal
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 95 | Commander: legal
 Produces: Infinite colorless mana; Infinite artifact tokens; Infinite Rock tokens; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Ghost Town (hand); Toggo, Goblin Weaponsmith (battlefield); Windswept Heath (battlefield)
 Prerequisites: It is not your turn.
@@ -20120,7 +20092,7 @@ Steps: Fetch a land using Windswept Heath.
 
 ## Combo 1168-1479-2841-8103
 Cards: Kodama of the East Tree + Ghost Town + Toggo, Goblin Weaponsmith + Verdant Catacombs
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 74 | Commander: legal
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 75 | Commander: legal
 Produces: Infinite colorless mana; Infinite artifact tokens; Infinite Rock tokens; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Ghost Town (hand); Toggo, Goblin Weaponsmith (battlefield); Verdant Catacombs (battlefield)
 Prerequisites: It is not your turn.
@@ -20805,7 +20777,7 @@ Steps: Activate Jade Mage by paying {3}, creating a 1/1 Saproling creature token
 
 ## Combo 1272-2051-2546-3178
 Cards: Life from the Loam + Surly Badgersaur + Seismic Assault + Forgotten Cave
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 460 | Commander: legal | Mana needed: {R}
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 470 | Commander: legal | Mana needed: {R}
 Produces: Infinite self-mill; Near-infinite damage; Near-infinite magecraft triggers; Near-infinite self-discard triggers; Near-infinite storm count
 Start: Life from the Loam (graveyard); Surly Badgersaur (battlefield); Seismic Assault (battlefield); Forgotten Cave (hand)
 Prerequisites: You have at least two additional land cards in hand.
@@ -20942,7 +20914,7 @@ Steps: Cast Abby from the command zone by paying {3} plus commander tax if appli
 
 ## Combo 1283-2092-5685
 Cards: Agatha of the Vile Cauldron + Propagator Drone + Chromatic Orrery
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 10 | Commander: legal | Mana needed: {1}
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 9 | Commander: legal | Mana needed: {1}
 Produces: Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Agatha of the Vile Cauldron (battlefield); Propagator Drone (battlefield); Chromatic Orrery (battlefield)
 Prerequisites: Agatha of the Vile Cauldron has power 3 or greater.
@@ -22995,7 +22967,7 @@ Steps: Cast Malevolent Rumble for its escape cost by paying {1}{G} and exiling t
 
 ## Combo 1368-5195-6321
 Cards: Underworld Breach + Malevolent Rumble + Storm-Kiln Artist
-Color identity: RG | Bracket: 3+ (Powerful) | Popularity: 350 | Commander: legal | Mana needed: {1}{G}
+Color identity: RG | Bracket: 3+ (Powerful) | Popularity: 360 | Commander: legal | Mana needed: {1}{G}
 Produces: Infinite self-mill; Near-infinite magecraft triggers; Near-infinite creature ETB; Near-infinite death triggers; Near-infinite creature LTB; Near-infinite storm count
 Start: Underworld Breach (battlefield); Malevolent Rumble (graveyard); Storm-Kiln Artist (battlefield)
 Prerequisites: You have at least three other cards in your graveyard.
@@ -23409,7 +23381,7 @@ Steps: Play Glacial Chasm either from your hand or from your graveyard.
 
 ## Combo 1373-3946-7705
 Cards: Glacial Chasm + Mina and Denn, Wildborn + Mole Man, Moloid Master
-Color identity: RG | Bracket: 3-4+ (Spicy) | Popularity: 310 | Commander: legal
+Color identity: RG | Bracket: 3-4+ (Spicy) | Popularity: 320 | Commander: legal
 Produces: Lock; Prevent all damage that would be dealt to you
 Start: Glacial Chasm (battlefield); Mina and Denn, Wildborn (battlefield); Mole Man, Moloid Master (battlefield)
 Prerequisites: You control another land.
@@ -23434,7 +23406,7 @@ Steps: Activate Priest of Titania by tapping it, adding at least {G}{G}.
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Vorinclex, Monstrous Raider + Ashnod's Altar
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite colorless mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Vorinclex, Monstrous Raider (battlefield); Ashnod's Altar (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Vorinclex, Monstrous Raider (battlefield); Ashnod's Altar (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Vorinclex.
@@ -23451,7 +23423,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Vorinclex, Monstrous Raider + Phyrexian Altar
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Vorinclex, Monstrous Raider (battlefield); Phyrexian Altar (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Vorinclex, Monstrous Raider (battlefield); Phyrexian Altar (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Vorinclex.
@@ -23468,7 +23440,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Vorinclex, Monstrous Raider + Goblin Bombardment
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite damage; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Vorinclex, Monstrous Raider (battlefield); Goblin Bombardment (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Vorinclex, Monstrous Raider (battlefield); Goblin Bombardment (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Vorinclex.
@@ -23486,7 +23458,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Vorinclex, Monstrous Raider + Thermopod
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Vorinclex, Monstrous Raider (battlefield); Thermopod (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Vorinclex, Monstrous Raider (battlefield); Thermopod (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Vorinclex.
@@ -23503,7 +23475,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Vorinclex, Monstrous Raider + Altar of Dementia
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite mill; Infinite self-mill; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Vorinclex, Monstrous Raider (battlefield); Altar of Dementia (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Vorinclex, Monstrous Raider (battlefield); Altar of Dementia (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Vorinclex.
@@ -23521,7 +23493,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Hardened Scales + Ashnod's Altar
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite colorless mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Hardened Scales (battlefield); Ashnod's Altar (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Hardened Scales (battlefield); Ashnod's Altar (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Hardened Scales.
@@ -23538,7 +23510,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Branching Evolution + Ashnod's Altar
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite colorless mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Branching Evolution (battlefield); Ashnod's Altar (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Branching Evolution (battlefield); Ashnod's Altar (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Branching Evolution.
@@ -23555,7 +23527,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Pir, Imaginative Rascal + Ashnod's Altar
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite colorless mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Pir, Imaginative Rascal (battlefield); Ashnod's Altar (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Pir, Imaginative Rascal (battlefield); Ashnod's Altar (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Pir.
@@ -23572,7 +23544,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Primal Vigor + Ashnod's Altar
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite colorless mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Primal Vigor (battlefield); Ashnod's Altar (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Primal Vigor (battlefield); Ashnod's Altar (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Primal Vigor.
@@ -23589,7 +23561,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Benevolent Hydra + Ashnod's Altar
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite colorless mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Benevolent Hydra (battlefield); Ashnod's Altar (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Benevolent Hydra (battlefield); Ashnod's Altar (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Benevolent Hydra.
@@ -23606,7 +23578,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Ozolith, the Shattered Spire + Ashnod's Altar
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite colorless mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Ozolith, the Shattered Spire (battlefield); Ashnod's Altar (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Ozolith, the Shattered Spire (battlefield); Ashnod's Altar (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Ozolith, the Shattered Spire.
@@ -23623,7 +23595,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Doubling Season + Ashnod's Altar
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite colorless mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Doubling Season (battlefield); Ashnod's Altar (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Doubling Season (battlefield); Ashnod's Altar (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Doubling Season.
@@ -23640,7 +23612,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Innkeeper's Talent + Ashnod's Altar
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite colorless mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Innkeeper's Talent (battlefield: is level 3); Ashnod's Altar (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Innkeeper's Talent (battlefield: is level 3); Ashnod's Altar (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Innkeeper's Talent.
@@ -23657,7 +23629,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + The Earth Crystal + Ashnod's Altar
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite colorless mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); The Earth Crystal (battlefield); Ashnod's Altar (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); The Earth Crystal (battlefield); Ashnod's Altar (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by The Earth Crystal.
@@ -23674,7 +23646,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Loading Zone + Ashnod's Altar
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite colorless mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Loading Zone (battlefield); Ashnod's Altar (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Loading Zone (battlefield); Ashnod's Altar (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Loading Zone.
@@ -23691,7 +23663,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Solid Ground + Ashnod's Altar
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite colorless mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Solid Ground (battlefield); Ashnod's Altar (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Solid Ground (battlefield); Ashnod's Altar (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Solid Ground.
@@ -23708,7 +23680,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Michelangelo, Weirdness to 11 + Ashnod's Altar
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite colorless mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Michelangelo, Weirdness to 11 (battlefield); Ashnod's Altar (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Michelangelo, Weirdness to 11 (battlefield); Ashnod's Altar (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Michelangelo.
@@ -23725,7 +23697,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + High Score + Ashnod's Altar
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite colorless mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); High Score (battlefield); Ashnod's Altar (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); High Score (battlefield); Ashnod's Altar (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by High Score.
@@ -23742,7 +23714,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Doc Samson, Super Psychiatrist + Ashnod's Altar
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite colorless mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Doc Samson, Super Psychiatrist (battlefield); Ashnod's Altar (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Doc Samson, Super Psychiatrist (battlefield); Ashnod's Altar (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Doc Samson.
@@ -23759,7 +23731,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Shang-Chi, Martial Mentor + Ashnod's Altar
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite colorless mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Shang-Chi, Martial Mentor (battlefield); Ashnod's Altar (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Shang-Chi, Martial Mentor (battlefield); Ashnod's Altar (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Shang-Chi.
@@ -23776,7 +23748,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Hardened Scales + Phyrexian Altar
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Hardened Scales (battlefield); Phyrexian Altar (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Hardened Scales (battlefield); Phyrexian Altar (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Hardened Scales.
@@ -23793,7 +23765,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Hardened Scales + Goblin Bombardment
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite damage; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Hardened Scales (battlefield); Goblin Bombardment (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Hardened Scales (battlefield); Goblin Bombardment (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Hardened Scales.
@@ -23811,7 +23783,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Hardened Scales + Thermopod
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Hardened Scales (battlefield); Thermopod (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Hardened Scales (battlefield); Thermopod (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Hardened Scales.
@@ -23828,7 +23800,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Hardened Scales + Altar of Dementia
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite mill; Infinite self-mill; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Hardened Scales (battlefield); Altar of Dementia (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Hardened Scales (battlefield); Altar of Dementia (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Hardened Scales.
@@ -23846,7 +23818,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Branching Evolution + Phyrexian Altar
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Branching Evolution (battlefield); Phyrexian Altar (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Branching Evolution (battlefield); Phyrexian Altar (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Branching Evolution.
@@ -23863,7 +23835,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Branching Evolution + Goblin Bombardment
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite damage; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Branching Evolution (battlefield); Goblin Bombardment (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Branching Evolution (battlefield); Goblin Bombardment (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Branching Evolution.
@@ -23881,7 +23853,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Branching Evolution + Thermopod
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Branching Evolution (battlefield); Thermopod (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Branching Evolution (battlefield); Thermopod (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Branching Evolution.
@@ -23898,7 +23870,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Branching Evolution + Altar of Dementia
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite mill; Infinite self-mill; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Branching Evolution (battlefield); Altar of Dementia (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Branching Evolution (battlefield); Altar of Dementia (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Branching Evolution.
@@ -23916,7 +23888,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Pir, Imaginative Rascal + Phyrexian Altar
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Pir, Imaginative Rascal (battlefield); Phyrexian Altar (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Pir, Imaginative Rascal (battlefield); Phyrexian Altar (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Pir.
@@ -23933,7 +23905,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Pir, Imaginative Rascal + Goblin Bombardment
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite damage; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Pir, Imaginative Rascal (battlefield); Goblin Bombardment (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Pir, Imaginative Rascal (battlefield); Goblin Bombardment (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Pir.
@@ -23951,7 +23923,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Pir, Imaginative Rascal + Thermopod
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Pir, Imaginative Rascal (battlefield); Thermopod (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Pir, Imaginative Rascal (battlefield); Thermopod (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Pir.
@@ -23968,7 +23940,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Pir, Imaginative Rascal + Altar of Dementia
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite mill; Infinite self-mill; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Pir, Imaginative Rascal (battlefield); Altar of Dementia (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Pir, Imaginative Rascal (battlefield); Altar of Dementia (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Pir.
@@ -23986,7 +23958,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Primal Vigor + Phyrexian Altar
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Primal Vigor (battlefield); Phyrexian Altar (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Primal Vigor (battlefield); Phyrexian Altar (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Primal Vigor.
@@ -24003,7 +23975,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Primal Vigor + Goblin Bombardment
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite damage; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Primal Vigor (battlefield); Goblin Bombardment (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Primal Vigor (battlefield); Goblin Bombardment (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Primal Vigor.
@@ -24021,7 +23993,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Primal Vigor + Thermopod
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Primal Vigor (battlefield); Thermopod (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Primal Vigor (battlefield); Thermopod (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Primal Vigor.
@@ -24038,7 +24010,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Primal Vigor + Altar of Dementia
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite mill; Infinite self-mill; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Primal Vigor (battlefield); Altar of Dementia (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Primal Vigor (battlefield); Altar of Dementia (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Primal Vigor.
@@ -24056,7 +24028,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Benevolent Hydra + Phyrexian Altar
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Benevolent Hydra (battlefield); Phyrexian Altar (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Benevolent Hydra (battlefield); Phyrexian Altar (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Benevolent Hydra.
@@ -24073,7 +24045,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Benevolent Hydra + Goblin Bombardment
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite damage; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Benevolent Hydra (battlefield); Goblin Bombardment (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Benevolent Hydra (battlefield); Goblin Bombardment (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Benevolent Hydra.
@@ -24091,7 +24063,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Benevolent Hydra + Thermopod
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Benevolent Hydra (battlefield); Thermopod (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Benevolent Hydra (battlefield); Thermopod (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Benevolent Hydra.
@@ -24108,7 +24080,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Benevolent Hydra + Altar of Dementia
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite mill; Infinite self-mill; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Benevolent Hydra (battlefield); Altar of Dementia (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Benevolent Hydra (battlefield); Altar of Dementia (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Benevolent Hydra.
@@ -24126,7 +24098,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Ozolith, the Shattered Spire + Phyrexian Altar
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Ozolith, the Shattered Spire (battlefield); Phyrexian Altar (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Ozolith, the Shattered Spire (battlefield); Phyrexian Altar (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Ozolith, the Shattered Spire.
@@ -24143,7 +24115,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Doubling Season + Phyrexian Altar
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Doubling Season (battlefield); Phyrexian Altar (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Doubling Season (battlefield); Phyrexian Altar (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Doubling Season.
@@ -24160,7 +24132,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Innkeeper's Talent + Phyrexian Altar
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Innkeeper's Talent (battlefield: is level 3); Phyrexian Altar (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Innkeeper's Talent (battlefield: is level 3); Phyrexian Altar (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Innkeeper's Talent.
@@ -24177,7 +24149,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + The Earth Crystal + Phyrexian Altar
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); The Earth Crystal (battlefield); Phyrexian Altar (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); The Earth Crystal (battlefield); Phyrexian Altar (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by The Earth Crystal.
@@ -24194,7 +24166,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Loading Zone + Phyrexian Altar
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Loading Zone (battlefield); Phyrexian Altar (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Loading Zone (battlefield); Phyrexian Altar (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Loading Zone.
@@ -24211,7 +24183,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Solid Ground + Phyrexian Altar
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Solid Ground (battlefield); Phyrexian Altar (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Solid Ground (battlefield); Phyrexian Altar (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Solid Ground.
@@ -24228,7 +24200,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Michelangelo, Weirdness to 11 + Phyrexian Altar
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Michelangelo, Weirdness to 11 (battlefield); Phyrexian Altar (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Michelangelo, Weirdness to 11 (battlefield); Phyrexian Altar (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Michelangelo.
@@ -24245,7 +24217,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + High Score + Phyrexian Altar
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); High Score (battlefield); Phyrexian Altar (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); High Score (battlefield); Phyrexian Altar (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by High Score.
@@ -24262,7 +24234,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Doc Samson, Super Psychiatrist + Phyrexian Altar
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Doc Samson, Super Psychiatrist (battlefield); Phyrexian Altar (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Doc Samson, Super Psychiatrist (battlefield); Phyrexian Altar (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Doc Samson.
@@ -24279,7 +24251,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Shang-Chi, Martial Mentor + Phyrexian Altar
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Shang-Chi, Martial Mentor (battlefield); Phyrexian Altar (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Shang-Chi, Martial Mentor (battlefield); Phyrexian Altar (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Shang-Chi.
@@ -24296,7 +24268,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Ozolith, the Shattered Spire + Goblin Bombardment
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite damage; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Ozolith, the Shattered Spire (battlefield); Goblin Bombardment (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Ozolith, the Shattered Spire (battlefield); Goblin Bombardment (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Ozolith, the Shattered Spire.
@@ -24314,7 +24286,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Ozolith, the Shattered Spire + Thermopod
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Ozolith, the Shattered Spire (battlefield); Thermopod (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Ozolith, the Shattered Spire (battlefield); Thermopod (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Ozolith, the Shattered Spire.
@@ -24331,7 +24303,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Ozolith, the Shattered Spire + Altar of Dementia
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite mill; Infinite self-mill; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Ozolith, the Shattered Spire (battlefield); Altar of Dementia (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Ozolith, the Shattered Spire (battlefield); Altar of Dementia (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Ozolith, the Shattered Spire.
@@ -24349,7 +24321,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Doubling Season + Goblin Bombardment
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite damage; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Doubling Season (battlefield); Goblin Bombardment (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Doubling Season (battlefield); Goblin Bombardment (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Doubling Season.
@@ -24367,7 +24339,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Doubling Season + Thermopod
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Doubling Season (battlefield); Thermopod (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Doubling Season (battlefield); Thermopod (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Doubling Season.
@@ -24384,7 +24356,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Doubling Season + Altar of Dementia
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite mill; Infinite self-mill; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Doubling Season (battlefield); Altar of Dementia (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Doubling Season (battlefield); Altar of Dementia (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Doubling Season.
@@ -24402,7 +24374,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Innkeeper's Talent + Goblin Bombardment
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite damage; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Innkeeper's Talent (battlefield: is level 3); Goblin Bombardment (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Innkeeper's Talent (battlefield: is level 3); Goblin Bombardment (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Innkeeper's Talent.
@@ -24420,7 +24392,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + The Earth Crystal + Goblin Bombardment
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite damage; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); The Earth Crystal (battlefield); Goblin Bombardment (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); The Earth Crystal (battlefield); Goblin Bombardment (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by The Earth Crystal.
@@ -24438,7 +24410,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Loading Zone + Goblin Bombardment
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite damage; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Loading Zone (battlefield); Goblin Bombardment (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Loading Zone (battlefield); Goblin Bombardment (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Loading Zone.
@@ -24456,7 +24428,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Solid Ground + Goblin Bombardment
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite damage; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Solid Ground (battlefield); Goblin Bombardment (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Solid Ground (battlefield); Goblin Bombardment (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Solid Ground.
@@ -24474,7 +24446,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Michelangelo, Weirdness to 11 + Goblin Bombardment
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite damage; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Michelangelo, Weirdness to 11 (battlefield); Goblin Bombardment (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Michelangelo, Weirdness to 11 (battlefield); Goblin Bombardment (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Michelangelo.
@@ -24492,7 +24464,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + High Score + Goblin Bombardment
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite damage; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); High Score (battlefield); Goblin Bombardment (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); High Score (battlefield); Goblin Bombardment (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by High Score.
@@ -24510,7 +24482,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Doc Samson, Super Psychiatrist + Goblin Bombardment
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite damage; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Doc Samson, Super Psychiatrist (battlefield); Goblin Bombardment (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Doc Samson, Super Psychiatrist (battlefield); Goblin Bombardment (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Doc Samson.
@@ -24528,7 +24500,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Shang-Chi, Martial Mentor + Goblin Bombardment
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite damage; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Shang-Chi, Martial Mentor (battlefield); Goblin Bombardment (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Shang-Chi, Martial Mentor (battlefield); Goblin Bombardment (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Shang-Chi.
@@ -24546,7 +24518,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Innkeeper's Talent + Thermopod
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Innkeeper's Talent (battlefield: is level 3); Thermopod (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Innkeeper's Talent (battlefield: is level 3); Thermopod (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Innkeeper's Talent.
@@ -24563,7 +24535,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + The Earth Crystal + Thermopod
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); The Earth Crystal (battlefield); Thermopod (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); The Earth Crystal (battlefield); Thermopod (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by The Earth Crystal.
@@ -24580,7 +24552,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Loading Zone + Thermopod
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Loading Zone (battlefield); Thermopod (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Loading Zone (battlefield); Thermopod (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Loading Zone.
@@ -24597,7 +24569,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Solid Ground + Thermopod
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Solid Ground (battlefield); Thermopod (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Solid Ground (battlefield); Thermopod (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Solid Ground.
@@ -24614,7 +24586,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Michelangelo, Weirdness to 11 + Thermopod
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Michelangelo, Weirdness to 11 (battlefield); Thermopod (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Michelangelo, Weirdness to 11 (battlefield); Thermopod (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Michelangelo.
@@ -24631,7 +24603,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + High Score + Thermopod
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); High Score (battlefield); Thermopod (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); High Score (battlefield); Thermopod (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by High Score.
@@ -24648,7 +24620,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Doc Samson, Super Psychiatrist + Thermopod
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Doc Samson, Super Psychiatrist (battlefield); Thermopod (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Doc Samson, Super Psychiatrist (battlefield); Thermopod (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Doc Samson.
@@ -24665,7 +24637,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Shang-Chi, Martial Mentor + Thermopod
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Shang-Chi, Martial Mentor (battlefield); Thermopod (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Shang-Chi, Martial Mentor (battlefield); Thermopod (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Shang-Chi.
@@ -24682,7 +24654,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Innkeeper's Talent + Altar of Dementia
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite mill; Infinite self-mill; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Innkeeper's Talent (battlefield: is level 3); Altar of Dementia (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Innkeeper's Talent (battlefield: is level 3); Altar of Dementia (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Innkeeper's Talent.
@@ -24700,7 +24672,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + The Earth Crystal + Altar of Dementia
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite mill; Infinite self-mill; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); The Earth Crystal (battlefield); Altar of Dementia (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); The Earth Crystal (battlefield); Altar of Dementia (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by The Earth Crystal.
@@ -24718,7 +24690,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Loading Zone + Altar of Dementia
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite mill; Infinite self-mill; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Loading Zone (battlefield); Altar of Dementia (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Loading Zone (battlefield); Altar of Dementia (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Loading Zone.
@@ -24736,7 +24708,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Solid Ground + Altar of Dementia
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite mill; Infinite self-mill; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Solid Ground (battlefield); Altar of Dementia (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Solid Ground (battlefield); Altar of Dementia (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Solid Ground.
@@ -24754,7 +24726,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Michelangelo, Weirdness to 11 + Altar of Dementia
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite mill; Infinite self-mill; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Michelangelo, Weirdness to 11 (battlefield); Altar of Dementia (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Michelangelo, Weirdness to 11 (battlefield); Altar of Dementia (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Michelangelo.
@@ -24772,7 +24744,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + High Score + Altar of Dementia
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite mill; Infinite self-mill; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); High Score (battlefield); Altar of Dementia (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); High Score (battlefield); Altar of Dementia (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by High Score.
@@ -24790,7 +24762,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Doc Samson, Super Psychiatrist + Altar of Dementia
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite mill; Infinite self-mill; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Doc Samson, Super Psychiatrist (battlefield); Altar of Dementia (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Doc Samson, Super Psychiatrist (battlefield); Altar of Dementia (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Doc Samson.
@@ -24808,7 +24780,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Shang-Chi, Martial Mentor + Altar of Dementia
 Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite mill; Infinite self-mill; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Shang-Chi, Martial Mentor (battlefield); Altar of Dementia (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Shang-Chi, Martial Mentor (battlefield); Altar of Dementia (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Shang-Chi.
@@ -25438,7 +25410,7 @@ Steps: Fetch a land using Riveteers Overlook.
 
 ## Combo 1479-2443-2783-2841
 Cards: Kodama of the East Tree + Ghost Town + Nesting Dragon + Evolving Wilds
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 78 | Commander: legal
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 79 | Commander: legal
 Produces: Infinite colorless mana; Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Ghost Town (hand); Nesting Dragon (battlefield); Evolving Wilds (battlefield)
 Prerequisites: It is not your turn.
@@ -25492,7 +25464,7 @@ Steps: Fetch a land using Evolving Wilds.
 
 ## Combo 1479-2443-2841-8293
 Cards: Kodama of the East Tree + Ghost Town + Cleveland Booker, Empath + Evolving Wilds
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 5 | Commander: legal
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 6 | Commander: legal
 Produces: Infinite colorless mana; Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Ghost Town (hand); Cleveland Booker, Empath (battlefield); Evolving Wilds (battlefield)
 Prerequisites: It is not your turn.
@@ -25510,7 +25482,7 @@ Steps: Fetch a land using Evolving Wilds.
 
 ## Combo 1479-2783-2841-3318
 Cards: Kodama of the East Tree + Ghost Town + Nesting Dragon + Fabled Passage
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 54 | Commander: legal
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 55 | Commander: legal
 Produces: Infinite colorless mana; Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Ghost Town (hand); Nesting Dragon (battlefield); Fabled Passage (battlefield)
 Prerequisites: It is not your turn.
@@ -25601,7 +25573,7 @@ Steps: Fetch a land using Bant Panorama.
 
 ## Combo 1479-2783-2841-6159
 Cards: Kodama of the East Tree + Ghost Town + Nesting Dragon + Bloodstained Mire
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 13 | Commander: legal
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 14 | Commander: legal
 Produces: Infinite colorless mana; Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Ghost Town (hand); Nesting Dragon (battlefield); Bloodstained Mire (battlefield)
 Prerequisites: It is not your turn.
@@ -25695,7 +25667,7 @@ Steps: Fetch a land using Elven Passage.
 
 ## Combo 1479-2783-2841-8101
 Cards: Kodama of the East Tree + Ghost Town + Nesting Dragon + Wooded Foothills
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 42 | Commander: legal
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 43 | Commander: legal
 Produces: Infinite colorless mana; Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Ghost Town (hand); Nesting Dragon (battlefield); Wooded Foothills (battlefield)
 Prerequisites: It is not your turn.
@@ -25733,7 +25705,7 @@ Steps: Fetch a land using Windswept Heath.
 
 ## Combo 1479-2783-2841-8103
 Cards: Kodama of the East Tree + Ghost Town + Nesting Dragon + Verdant Catacombs
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 17 | Commander: legal
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 18 | Commander: legal
 Produces: Infinite colorless mana; Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Ghost Town (hand); Nesting Dragon (battlefield); Verdant Catacombs (battlefield)
 Prerequisites: It is not your turn.
@@ -25752,7 +25724,7 @@ Steps: Fetch a land using Verdant Catacombs.
 
 ## Combo 1479-2783-2841-8104
 Cards: Kodama of the East Tree + Ghost Town + Nesting Dragon + Misty Rainforest
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 17 | Commander: legal
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 18 | Commander: legal
 Produces: Infinite colorless mana; Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Ghost Town (hand); Nesting Dragon (battlefield); Misty Rainforest (battlefield)
 Prerequisites: It is not your turn.
@@ -25934,7 +25906,7 @@ Steps: Fetch a land using Fabled Passage.
 
 ## Combo 1479-2841-3318-8293
 Cards: Kodama of the East Tree + Ghost Town + Cleveland Booker, Empath + Fabled Passage
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 6 | Commander: legal
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 8 | Commander: legal
 Produces: Infinite colorless mana; Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Ghost Town (hand); Cleveland Booker, Empath (battlefield); Fabled Passage (battlefield)
 Prerequisites: It is not your turn.
@@ -25988,7 +25960,7 @@ Steps: Fetch a land using Terramorphic Expanse.
 
 ## Combo 1479-2841-3897-8293
 Cards: Kodama of the East Tree + Ghost Town + Cleveland Booker, Empath + Terramorphic Expanse
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 5 | Commander: legal
 Produces: Infinite colorless mana; Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Ghost Town (hand); Cleveland Booker, Empath (battlefield); Terramorphic Expanse (battlefield)
 Prerequisites: It is not your turn.
@@ -26437,7 +26409,7 @@ Steps: Fetch a land using Bloodstained Mire.
 
 ## Combo 1479-2841-4862-6926
 Cards: Kodama of the East Tree + Ghost Town + Omnath, Locus of Rage + Vibrant Cityscape
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 65 | Commander: legal
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 66 | Commander: legal
 Produces: Infinite colorless mana; Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Ghost Town (hand); Omnath, Locus of Rage (battlefield); Vibrant Cityscape (battlefield)
 Prerequisites: It is not your turn.
@@ -26512,7 +26484,7 @@ Steps: Fetch a land using Elven Passage.
 
 ## Combo 1479-2841-4862-8101
 Cards: Kodama of the East Tree + Ghost Town + Omnath, Locus of Rage + Wooded Foothills
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 970 | Commander: legal
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 980 | Commander: legal
 Produces: Infinite colorless mana; Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Ghost Town (hand); Omnath, Locus of Rage (battlefield); Wooded Foothills (battlefield)
 Prerequisites: It is not your turn.
@@ -26794,7 +26766,7 @@ Steps: Fetch a land using Bloodstained Mire.
 
 ## Combo 1479-2841-6926-8293
 Cards: Kodama of the East Tree + Ghost Town + Cleveland Booker, Empath + Vibrant Cityscape
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
 Produces: Infinite colorless mana; Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Ghost Town (hand); Cleveland Booker, Empath (battlefield); Vibrant Cityscape (battlefield)
 Prerequisites: It is not your turn.
@@ -26869,7 +26841,7 @@ Steps: Fetch a land using Elven Passage.
 
 ## Combo 1479-2841-8101-8293
 Cards: Kodama of the East Tree + Ghost Town + Cleveland Booker, Empath + Wooded Foothills
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 6 | Commander: legal
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 7 | Commander: legal
 Produces: Infinite colorless mana; Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Ghost Town (hand); Cleveland Booker, Empath (battlefield); Wooded Foothills (battlefield)
 Prerequisites: Your life total is 2 or higher.
@@ -26888,7 +26860,7 @@ Steps: Fetch a land using Wooded Foothills.
 
 ## Combo 1479-2841-8102-8293
 Cards: Kodama of the East Tree + Ghost Town + Cleveland Booker, Empath + Windswept Heath
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal
 Produces: Infinite colorless mana; Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Ghost Town (hand); Cleveland Booker, Empath (battlefield); Windswept Heath (battlefield)
 Prerequisites: Your life total is 2 or higher.
@@ -26907,7 +26879,7 @@ Steps: Fetch a land using Windswept Heath.
 
 ## Combo 1479-2841-8103-8293
 Cards: Kodama of the East Tree + Ghost Town + Cleveland Booker, Empath + Verdant Catacombs
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 5 | Commander: legal
 Produces: Infinite colorless mana; Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Ghost Town (hand); Cleveland Booker, Empath (battlefield); Verdant Catacombs (battlefield)
 Prerequisites: Your life total is 2 or higher.
@@ -26926,7 +26898,7 @@ Steps: Fetch a land using Verdant Catacombs.
 
 ## Combo 1479-2841-8104-8293
 Cards: Kodama of the East Tree + Ghost Town + Cleveland Booker, Empath + Misty Rainforest
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal
 Produces: Infinite colorless mana; Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Ghost Town (hand); Cleveland Booker, Empath (battlefield); Misty Rainforest (battlefield)
 Prerequisites: Your life total is 2 or higher.
@@ -26945,7 +26917,7 @@ Steps: Fetch a land using Misty Rainforest.
 
 ## Combo 1479-2841-8105-8293
 Cards: Kodama of the East Tree + Ghost Town + Cleveland Booker, Empath + Escape Tunnel
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal
 Produces: Infinite colorless mana; Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Ghost Town (hand); Cleveland Booker, Empath (battlefield); Escape Tunnel (battlefield)
 Prerequisites: It is not your turn.
@@ -27201,7 +27173,7 @@ Steps: Play Petrified Field.
 
 ## Combo 1479-5621-8293
 Cards: Kodama of the East Tree + Arid Archway + Cleveland Booker, Empath
-Color identity: RG | Bracket: 3-4+ (Spicy) | Popularity: 25 | Commander: legal
+Color identity: RG | Bracket: 3-4+ (Spicy) | Popularity: 27 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Arid Archway (hand); Cleveland Booker, Empath (battlefield)
 Steps: Play Arid Archway.
@@ -29370,7 +29342,7 @@ Steps: Activate Spawning Pit's second ability by paying {1} and removing two cha
 
 ## Combo 1563-4068-7686
 Cards: The Unbeatable Squirrel Girl + Jaheira, Friend of the Forest + Anger
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 29 | Commander: legal | Mana needed: {1}{G}{G}{G}
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 28 | Commander: legal | Mana needed: {1}{G}{G}{G}
 Produces: Infinite colored mana; Infinite creature tokens with haste; Infinite creature ETB
 Start: The Unbeatable Squirrel Girl (battlefield); Jaheira, Friend of the Forest (battlefield); Anger (graveyard)
 Prerequisites: You control four or more Squirrels.
@@ -29580,7 +29552,7 @@ Steps: Activate Ravenous Intruder by sacrificing an artifact, which is a Food du
 
 ## Combo 1575-5330-5903
 Cards: Nuka-Cola Vending Machine + Gourmand's Talent + Atog
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 17 | Commander: legal
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 18 | Commander: legal
 Produces: Infinitely large creature until end of turn; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers
 Start: Nuka-Cola Vending Machine (battlefield); Gourmand's Talent (battlefield); Atog (battlefield)
 Prerequisites: You control another artifact.
@@ -30052,7 +30024,7 @@ Steps: Activate Boxing Ring by tapping it, creating two Treasure artifact tokens
 
 ## Combo 1651-2097-7318
 Cards: Clock of Omens + Coin of Mastery + Jolene, the Plunder Queen
-Color identity: RG | Bracket: 3-4+ (Spicy) | Popularity: 65 | Commander: legal
+Color identity: RG | Bracket: 3-4+ (Spicy) | Popularity: 66 | Commander: legal
 Produces: Infinite tapped Treasure tokens; Infinite artifact tokens; Infinite +1/+1 counters on a creature; Infinite artifact ETB
 Start: Clock of Omens (battlefield); Coin of Mastery (battlefield); Jolene, the Plunder Queen (battlefield)
 Steps: Activate Coin of Mastery by tapping it, creating two Treasure tokens due to Jolene.
@@ -30795,7 +30767,7 @@ Steps: Activate Prototype Portal by paying {3} and tapping it, creating a token 
 
 ## Combo 1751-3355
 Cards: Storm King's Thunder + Infectious Bite
-Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 53 | Commander: legal | Mana needed: {10}{R}{R}{R}{G}
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 54 | Commander: legal | Mana needed: {10}{R}{R}{R}{G}
 Produces: Each opponent loses the game
 Start: Storm King's Thunder (hand); Infectious Bite (hand)
 Prerequisites: You control a creature.
@@ -31240,3 +31212,63 @@ Steps: Cast Reins of the Vinesteed by paying {3}{G}, attaching it to a Spirit.
   The creature dies, triggering Reins of the Vinesteed, returning Reins of the Vinesteed from your graveyard to the battlefield attached to a Spirit.
   Reins of the Vinesteed enters the battlefield, triggering Chishiro, creating a 2/2 Spirit token.
   Repeat from step 3.
+
+## Combo 1765-3161-5147
+Cards: Chishiro, the Shattered Blade + Reins of the Vinesteed + Goblin Bombardment
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 150 | Commander: legal | Mana needed: {3}{G}
+Produces: Infinite damage; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
+Start: Chishiro, the Shattered Blade (battlefield); Reins of the Vinesteed (hand); Goblin Bombardment (battlefield)
+Prerequisites: You control at least one Spirit.
+Steps: Cast Reins of the Vinesteed by paying {3}{G}, attaching it to a Spirit.
+  Reins of the Vinesteed enters the battlefield, triggering Chishiro, creating a 2/2 Spirit token.
+  Activate Goblin Bombardment by sacrificing the creature with Reins of the Vinesteed attached.
+  The creature dies, triggering Reins of the Vinesteed, returning Reins of the Vinesteed from your graveyard to the battlefield attached to a Spirit.
+  Reins of the Vinesteed enters the battlefield, triggering Chishiro, creating a 2/2 Spirit token.
+  Resolve the Goblin Bombardment ability, dealing 1 damage to any target.
+  Repeat from step 3.
+
+## Combo 1765-3161-5256
+Cards: Chishiro, the Shattered Blade + Reins of the Vinesteed + Altar of Dementia
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 13 | Commander: legal | Mana needed: {3}{G}
+Produces: Infinite mill; Infinite self-mill; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
+Start: Chishiro, the Shattered Blade (battlefield); Reins of the Vinesteed (hand); Altar of Dementia (battlefield)
+Prerequisites: You control at least one Spirit.
+Steps: Cast Reins of the Vinesteed by paying {3}{G}, attaching it to a Spirit.
+  Reins of the Vinesteed enters the battlefield, triggering Chishiro, creating a 2/2 Spirit token.
+  Activate Altar of Dementia by sacrificing the creature with Reins of the Vinesteed attached.
+  The creature dies, triggering Reins of the Vinesteed, returning Reins of the Vinesteed from your graveyard to the battlefield attached to a Spirit.
+  Reins of the Vinesteed enters the battlefield, triggering Chishiro, creating a 2/2 Spirit token.
+  Resolve the Altar of Dementia ability, causing target player to mill cards equal to the Spirit's power.
+  Repeat from step 3.
+
+## Combo 1765-3263-4124-4659
+Cards: Chishiro, the Shattered Blade + Whip Silk + Krark-Clan Ironworks + Mycosynth Lattice
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {1}
+Produces: Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite storm count
+Start: Chishiro, the Shattered Blade (battlefield); Whip Silk (hand); Krark-Clan Ironworks (battlefield); Mycosynth Lattice (battlefield)
+Steps: Cast Whip Silk by paying {1}, attaching it to Chishiro.
+  When Whip Silk enters the battlefield, Chishiro triggers, creating a 2/2 Spirit creature token.
+  Activate Krark-Clan Ironworks by sacrificing the Spirit, adding {2}.
+  Activate Whip Silk's second ability by paying {1}, returning it from the battlefield to your hand.
+  Repeat.
+
+## Combo 1765-4050-4124-4772
+Cards: Chishiro, the Shattered Blade + Whip Silk + Phyrexian Altar + Doubling Season
+Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 20 | Commander: legal | Mana needed: {G}
+Produces: Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite storm count
+Start: Chishiro, the Shattered Blade (battlefield); Whip Silk (hand); Phyrexian Altar (battlefield); Doubling Season (battlefield)
+Steps: Cast Whip Silk by paying {G}, attaching it to any creature you control.
+  Whip Silk enters the battlefield, triggering Chishiro, creating two 2/2 Spirit creature tokens.
+  Activate Phyrexian Altar twice by sacrificing both Spirit tokens, adding {G}{G}.
+  Activate Whip Silk' second ability by paying {G}, returning it from the battlefield to your hand.
+  Repeat.
+
+## Combo 1765-4321-6213
+Cards: Peregrin Took + Dan Lewis + Chishiro, the Shattered Blade
+Color identity: RG | Bracket: 3-4+ (Spicy) | Popularity: 250 | Commander: legal
+Produces: Infinite creature tokens; Draw the game; Infinite card draw; Infinite artifact tokens; Infinite creature ETB; Infinite draw triggers; Infinite Food tokens; Infinite artifact ETB
+Start: Peregrin Took (battlefield); Dan Lewis (battlefield); Chishiro, the Shattered Blade (battlefield)
+Steps: Cause a noncreature artifact to enter the battlefield under your control, which will be an Equipment due to Dan Lewis if it isn't an Equipment already, causing Chishiro to trigger.
+  Resolve Chishiro's first ability, creating a 2/2 red Spirit creature token with menace plus an additional artifact token through Peregrin Took, which will be an Equipment due to Dan Lewis. Each relevant ability of Chishiro triggers.
+  Repeat from step 2.
+Notes: The combo creates a mandatory infinite loop in step 2. This must be stopped at some point or the game ends in a draw.

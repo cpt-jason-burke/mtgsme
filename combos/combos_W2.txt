@@ -289,7 +289,7 @@ Steps: Gain life.
 
 ## Combo 2919-6823-7690--165
 Cards: Archangel of Thune + Aunt May + Invisible Woman, Sue Storm
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 81 | Commander: legal
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 82 | Commander: legal
 Produces: Infinite +1/+1 counters on creatures you control; Infinite creature tokens; Infinite lifegain; Infinite lifegain triggers; Infinite creature ETB
 Requires: Hero Creature (battlefield)
 Start: Archangel of Thune (battlefield); Aunt May (battlefield); Invisible Woman, Sue Storm (battlefield)
@@ -348,7 +348,7 @@ Steps: At the beginning of your upkeep, Axis of Mortality triggers.
 
 ## Combo 2952-3957
 Cards: Famished Paladin + Sorcerer's Wand
-Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 470 | Commander: legal
+Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 460 | Commander: legal
 Produces: Infinite damage; Infinite lifegain; Infinite lifegain triggers
 Start: Famished Paladin (battlefield); Sorcerer's Wand (battlefield)
 Prerequisites: Sorcerer's Wand attached to Famished Paladin.
@@ -539,7 +539,7 @@ Steps: Gain life.
 
 ## Combo 3002-5065
 Cards: Helm of Obedience + Rest in Peace
-Color identity: W | Bracket: 4+ (Ruthless) | Popularity: 4500 | Commander: legal | Mana needed: {1}
+Color identity: W | Bracket: 4+ (Ruthless) | Popularity: 4600 | Commander: legal | Mana needed: {1}
 Produces: Exile target opponent's library
 Start: Helm of Obedience (battlefield); Rest in Peace (battlefield)
 Steps: Activate Helm of Obedience by paying {1} and tapping it, causing target opponent to mill a card.
@@ -1234,10 +1234,10 @@ Start: Null Rod (battlefield); Mycosynth Lattice (battlefield); Archangel of Tit
 Steps: Players cannot generate mana from activated abilities, making it nearly impossible to pay Archangel of Tithe's additional cost.
 
 ## Combo 3263-4325
-Cards: Stony Silence + Mycosynth Lattice
-Color identity: W | Bracket: 4+ (Ruthless) | Popularity: 330 | Commander: legal
+Cards: Mycosynth Lattice + Stony Silence
+Color identity: W | Bracket: 4+ (Ruthless) | Popularity: 340 | Commander: legal
 Produces: Activated abilities can't be activated; Lock; Mass Land Denial
-Start: Stony Silence (battlefield); Mycosynth Lattice (battlefield)
+Start: Mycosynth Lattice (battlefield); Stony Silence (battlefield)
 Steps: Mycosynth Lattice turns all permanents into artifacts.
   Activated abilities can not be activated due to Stony Silence.
 
@@ -1304,7 +1304,7 @@ Steps: Activate Aethergeode Miner by paying {E}{E}, blinking it.
 
 ## Combo 3334-3484-5391-6291
 Cards: Decoction Module + Automated Assembly Line + Stridehangar Automaton + Lae'zel, Vlaakith's Champion
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 42 | Commander: legal
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 43 | Commander: legal
 Produces: Infinite tapped creature tokens; Infinite creature ETB; Infinite energy counters
 Start: Decoction Module (battlefield); Automated Assembly Line (battlefield); Stridehangar Automaton (battlefield); Lae'zel, Vlaakith's Champion (battlefield)
 Prerequisites: You have at least three energy counters.
@@ -3399,7 +3399,7 @@ Steps: Grant Elenda's Hierophant lifelink using any method.
 
 ## Combo 3693-4613-6107
 Cards: Agatha's Soul Cauldron + Exemplar of Light + Walking Ballista
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 610 | Commander: legal
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 620 | Commander: legal
 Produces: Infinite damage; Infinite lifegain; Infinite lifegain triggers
 Start: Agatha's Soul Cauldron (battlefield); Exemplar of Light (battlefield); Walking Ballista (exile: exiled by Agatha's Soul Cauldron)
 Prerequisites: Exemplar of Light has a +1/+1 counter on it.
@@ -3527,7 +3527,7 @@ Steps: Grant Dr. Beverly Crusher lifelink using any method.
 
 ## Combo 3693-4613-8173
 Cards: Agatha's Soul Cauldron + Lyra, Archangel of Dawn + Walking Ballista
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 15 | Commander: legal
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 16 | Commander: legal
 Produces: Infinite damage; Infinite lifegain; Infinite +1/+1 counters on certain creatures; Infinite lifegain triggers
 Start: Agatha's Soul Cauldron (battlefield); Lyra, Archangel of Dawn (battlefield); Walking Ballista (exile: exiled by Agatha's Soul Cauldron)
 Prerequisites: Lyra has a +1/+1 counter on it.
@@ -3576,7 +3576,7 @@ Steps: Cast Walking Ballista by paying {2}.
 
 ## Combo 3693-4659-5224-6289
 Cards: Together Forever + Walking Ballista + Voyager Quickwelder + Krark-Clan Ironworks
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 79 | Commander: legal | Mana needed: {2}
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 80 | Commander: legal | Mana needed: {2}
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
 Start: Together Forever (battlefield); Walking Ballista (hand); Voyager Quickwelder (battlefield); Krark-Clan Ironworks (battlefield)
 Steps: Cast Walking Ballista by paying {1} due to Voyager Quickwelder, causing it to enter the battlefield with a +1/+1 counter on it.
@@ -3753,10 +3753,10 @@ Steps: Cast Changeling Hero for its mana cost.
 Notes: Due to differences in card templating between the various banisher effects (linked triggered abilities vs "until" clause), steps 3, 5, and 7 may return the creature to the battlefield during the resolution of the preceding step rather than creating a separate event. This should not affect the overall execution of the combo, only how many objects pass through the stack (and thus rounds of priority available per loop).
 
 ## Combo 3839-4681-7272
-Cards: Changeling Hero + Karmic Guide + Reaper of Flight Moonsilver
+Cards: Reaper of Flight Moonsilver + Karmic Guide + Changeling Hero
 Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal | Mana needed: {4}{W}
 Produces: Infinitely large creature until end of turn; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Changeling Hero (hand); Karmic Guide (battlefield); Reaper of Flight Moonsilver (battlefield)
+Start: Reaper of Flight Moonsilver (battlefield); Karmic Guide (battlefield); Changeling Hero (hand)
 Prerequisites: There are four or more card types among cards in your graveyard
 Steps: Cast Changeling Hero by paying {4}{W}.
   Changeling Hero enters the battlefield, championing Karmic Guide.
@@ -3844,7 +3844,7 @@ Steps: Activate Spawning Pit by sacrificing the persist creature that has a +1/+
 
 ## Combo 3899-8499--5
 Cards: Spawning Pit + Deanna Troi, Psychic Counsel
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 22 | Commander: legal
 Produces: Infinite charge counters on a permanent; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Requires: Persist Creature (battlefield)
 Start: Spawning Pit (battlefield); Deanna Troi, Psychic Counsel (battlefield)
@@ -4227,7 +4227,7 @@ Steps: Gain life.
 
 ## Combo 4017-6823-7690--165
 Cards: Sunbond + Aunt May + Invisible Woman, Sue Storm
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 20 | Commander: legal
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 21 | Commander: legal
 Produces: Infinite creature tokens; Infinite lifegain; Infinite +1/+1 counters on a creature; Infinite lifegain triggers; Infinite creature ETB
 Requires: Hero Creature (battlefield)
 Start: Sunbond (battlefield: attached to the other Hero); Aunt May (battlefield); Invisible Woman, Sue Storm (battlefield)
@@ -4463,7 +4463,7 @@ Steps: Activate Triskelavus by paying {1} and removing a +1/+1 counter from it, 
 
 ## Combo 4050-4518-4986--44
 Cards: Teshar, Ancestor's Apostle + Phyrexian Altar + Kor Skyfisher
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 56 | Commander: legal
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 57 | Commander: legal
 Produces: Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite storm count
 Requires: 2x Artifact Castable for {0} that survives (hand, battlefield)
 Start: Teshar, Ancestor's Apostle (battlefield); Phyrexian Altar (battlefield); Kor Skyfisher (graveyard)
@@ -4539,7 +4539,7 @@ Steps: Activate Phyrexian Altar by sacrificing Wingmantle Chaplain, adding {1}.
 
 ## Combo 4050-4952-5003
 Cards: Nim Deathmantle + Phyrexian Altar + Darksteel Splicer
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 42 | Commander: legal | Mana needed: {3}
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 43 | Commander: legal | Mana needed: {3}
 Produces: Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Nim Deathmantle (battlefield); Phyrexian Altar (battlefield); Darksteel Splicer (battlefield)
 Prerequisites: You have at least three opponents.
@@ -4718,7 +4718,7 @@ Steps: Activate Phyrexian Altar by sacrificing the persist creature that has a +
 
 ## Combo 4050-8499--5
 Cards: Phyrexian Altar + Deanna Troi, Psychic Counsel
-Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 110 | Commander: legal
 Produces: Infinite colored mana; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Requires: Persist Creature (battlefield)
 Start: Phyrexian Altar (battlefield); Deanna Troi, Psychic Counsel (battlefield)
@@ -4838,7 +4838,7 @@ Steps: Any damage that would be dealt to you is redirected to Cho-Manno due to P
 
 ## Combo 4131-4365-7282
 Cards: Chrome Dome + Mondrak, Glory Dominus + Basalt Monolith
-Color identity: W | Bracket: 2-3+ (Oddball) | Popularity: 0 | Commander: legal | Mana needed: {5}
+Color identity: W | Bracket: 2-3+ (Oddball) | Popularity: 38 | Commander: legal | Mana needed: {5}
 Produces: Infinite colorless mana; Infinite copies of artifacts you control with haste; Infinite creature tokens with haste; Infinite mana artifacts you control can produce; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Chrome Dome (battlefield); Mondrak, Glory Dominus (battlefield); Basalt Monolith (battlefield)
 Steps: Activate Chrome Dome by paying {5}, creating two token copies of Basalt Monolith due to Mondrak.
@@ -4847,7 +4847,7 @@ Steps: Activate Chrome Dome by paying {5}, creating two token copies of Basalt M
 
 ## Combo 4131-6441-7282
 Cards: Chrome Dome + Elspeth, Storm Slayer + Basalt Monolith
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {5}
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 15 | Commander: legal | Mana needed: {5}
 Produces: Infinite colorless mana; Infinite copies of artifacts you control with haste; Infinite creature tokens with haste; Infinite mana artifacts you control can produce; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Chrome Dome (battlefield); Elspeth, Storm Slayer (battlefield); Basalt Monolith (battlefield)
 Steps: Activate Chrome Dome by paying {5}, creating two token copies of Basalt Monolith due to Elspeth, Storm Slayer.
@@ -4856,7 +4856,7 @@ Steps: Activate Chrome Dome by paying {5}, creating two token copies of Basalt M
 
 ## Combo 4131-6753-7282
 Cards: Chrome Dome + Exalted Sunborn + Basalt Monolith
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {5}
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 20 | Commander: legal | Mana needed: {5}
 Produces: Infinite colorless mana; Infinite copies of artifacts you control with haste; Infinite creature tokens with haste; Infinite mana artifacts you control can produce; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Chrome Dome (battlefield); Exalted Sunborn (battlefield); Basalt Monolith (battlefield)
 Steps: Activate Chrome Dome by paying {5}, creating two token copies of Basalt Monolith due to Exalted Sunborn.
@@ -4995,7 +4995,7 @@ Steps: Gain life.
 
 ## Combo 4302-4509-5256
 Cards: Bishop of Wings + Divine Visitation + Altar of Dementia
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 360 | Commander: legal
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 370 | Commander: legal
 Produces: Infinite lifegain; Infinite mill; Infinite self-mill; Infinite lifegain triggers; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Bishop of Wings (battlefield); Divine Visitation (battlefield); Altar of Dementia (battlefield)
 Prerequisites: You control another Angel.
@@ -5084,7 +5084,7 @@ Notes: If you sacrifice a creature to start using Krark-Clan Ironworks, the star
 
 ## Combo 4365-4682-7890
 Cards: Gleaming Splendor + Smothering Tithe + Mondrak, Glory Dominus
-Color identity: W | Bracket: 3+ (Powerful) | Popularity: 8200 | Commander: legal | Mana needed: {2}{W}
+Color identity: W | Bracket: 3+ (Powerful) | Popularity: 8300 | Commander: legal | Mana needed: {2}{W}
 Produces: Infinite card draw for any number of players; Near-infinite Treasure tokens; Near-infinite colored mana; Infinite draw triggers for any number of players; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers
 Start: Gleaming Splendor (battlefield); Smothering Tithe (battlefield); Mondrak, Glory Dominus (battlefield)
 Prerequisites: At least two opponents cannot pay for Smothering Tithe's trigger.
@@ -5108,7 +5108,7 @@ Steps: Cast Whitemane Lion by paying {1}{W}.
 
 ## Combo 4365-5116-7282
 Cards: Chrome Dome + Mondrak, Glory Dominus + Gilded Lotus
-Color identity: W | Bracket: 2-3+ (Oddball) | Popularity: 0 | Commander: legal | Mana needed: {5}
+Color identity: W | Bracket: 2-3+ (Oddball) | Popularity: 29 | Commander: legal | Mana needed: {5}
 Produces: Infinite colored mana; Infinite copies of artifacts you control with haste; Infinite creature tokens with haste; Infinite mana artifacts you control can produce; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Chrome Dome (battlefield); Mondrak, Glory Dominus (battlefield); Gilded Lotus (battlefield)
 Steps: Activate Chrome Dome by paying {5}, creating two token copies of Gilded Lotus due to Mondrak.
@@ -5150,7 +5150,7 @@ Steps: Activate Aethergeode Miner by paying {E}{E}, blinking it.
 
 ## Combo 4399-4518-6626--228
 Cards: Defiler of Faith + Kor Skyfisher + The Wind Crystal
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 230 | Commander: legal | Mana needed: {W/P}
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 220 | Commander: legal | Mana needed: {W/P}
 Produces: Infinite creature tokens; Infinite lifegain; Infinite lifeloss; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite energy counters; Infinite storm count
 Requires: Soul Sister (Gain life when a creature enters) (battlefield)
 Start: Defiler of Faith (battlefield); Kor Skyfisher (hand); The Wind Crystal (battlefield)
@@ -5358,7 +5358,7 @@ Notes: If the other creature has mana value 1 or less, this combo nets infinite 
 
 ## Combo 4518-5554-6441
 Cards: Oltec Matterweaver + Kor Skyfisher + Elspeth, Storm Slayer
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 81 | Commander: legal | Mana needed: {1}{W}
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 80 | Commander: legal | Mana needed: {1}{W}
 Produces: Infinite artifact ETB; Infinite creature LTB; Infinite creature ETB; Infinite storm count
 Start: Oltec Matterweaver (battlefield); Kor Skyfisher (hand); Elspeth, Storm Slayer (battlefield)
 Prerequisites: You control at least one Treasure or Gold token.
@@ -5370,7 +5370,7 @@ Steps: Cast Kor Skyfisher by paying {1}{W}.
 
 ## Combo 4518-5554-6753
 Cards: Oltec Matterweaver + Kor Skyfisher + Exalted Sunborn
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 93 | Commander: legal | Mana needed: {1}{W}
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 92 | Commander: legal | Mana needed: {1}{W}
 Produces: Infinite artifact ETB; Infinite creature LTB; Infinite creature ETB; Infinite storm count
 Start: Oltec Matterweaver (battlefield); Kor Skyfisher (hand); Exalted Sunborn (battlefield)
 Prerequisites: You control at least one Treasure or Gold token.
@@ -5969,7 +5969,7 @@ Steps: Gain life.
 
 ## Combo 5078-5642-6289
 Cards: Sensei's Divining Top + Echoes of Eternity + Voyager Quickwelder
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 160 | Commander: legal
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 150 | Commander: legal
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite storm count
 Start: Sensei's Divining Top (hand); Echoes of Eternity (battlefield); Voyager Quickwelder (battlefield)
 Steps: Cast Sensei's Divining Top by paying {0}.
@@ -6031,7 +6031,7 @@ Steps: Animate Isochron Scepter using Living Brain.
 
 ## Combo 5116-6441-7282
 Cards: Chrome Dome + Elspeth, Storm Slayer + Gilded Lotus
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {5}
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 17 | Commander: legal | Mana needed: {5}
 Produces: Infinite colored mana; Infinite copies of artifacts you control with haste; Infinite creature tokens with haste; Infinite mana artifacts you control can produce; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Chrome Dome (battlefield); Elspeth, Storm Slayer (battlefield); Gilded Lotus (battlefield)
 Steps: Activate Chrome Dome by paying {5}, creating two token copies of Gilded Lotus due to Elspeth, Storm Slayer.
@@ -6040,7 +6040,7 @@ Steps: Activate Chrome Dome by paying {5}, creating two token copies of Gilded L
 
 ## Combo 5116-6753-7282
 Cards: Chrome Dome + Exalted Sunborn + Gilded Lotus
-Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {5}
+Color identity: W | Bracket: 1+ (Exhibition) | Popularity: 14 | Commander: legal | Mana needed: {5}
 Produces: Infinite colored mana; Infinite copies of artifacts you control with haste; Infinite creature tokens with haste; Infinite mana artifacts you control can produce; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Chrome Dome (battlefield); Exalted Sunborn (battlefield); Gilded Lotus (battlefield)
 Steps: Activate Chrome Dome by paying {5}, creating two token copies of Gilded Lotus due to Exalted Sunborn.
@@ -6105,7 +6105,7 @@ Steps: Activate Altar of Dementia by sacrificing the persist creature that has a
 
 ## Combo 5256-8499--5
 Cards: Altar of Dementia + Deanna Troi, Psychic Counsel
-Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 85 | Commander: legal
 Produces: Infinite mill; Infinite self-mill; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Requires: Persist Creature (battlefield)
 Start: Altar of Dementia (battlefield); Deanna Troi, Psychic Counsel (battlefield)
@@ -6182,7 +6182,7 @@ Notes: This effect will persist so long as you have 30 or more life.
 
 ## Combo 5789-6824-7690
 Cards: Invisible Woman, Sue Storm + Spider-Man, Peter Parker + Lifecreed Duo
-Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 29 | Commander: legal
+Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 30 | Commander: legal
 Produces: Infinite creature tokens; Infinite lifegain; Infinite +1/+1 counters on certain creatures; Infinite lifegain triggers; Infinite creature ETB
 Start: Invisible Woman, Sue Storm (battlefield); Spider-Man, Peter Parker (battlefield); Lifecreed Duo (battlefield)
 Prerequisites: You have a way to gain life.
@@ -6256,7 +6256,7 @@ Steps: Activate Dissection Tools' equip ability by sacrificing the creature it i
 
 ## Combo 6097-6824-7690
 Cards: Invisible Woman, Sue Storm + Spider-Man, Peter Parker + Hinterland Sanctifier
-Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 53 | Commander: legal
+Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 54 | Commander: legal
 Produces: Infinite creature tokens; Infinite lifegain; Infinite +1/+1 counters on certain creatures; Infinite lifegain triggers; Infinite creature ETB
 Start: Invisible Woman, Sue Storm (battlefield); Spider-Man, Peter Parker (battlefield); Hinterland Sanctifier (battlefield)
 Prerequisites: You have a way to gain life.
@@ -6438,7 +6438,7 @@ Steps: Any damage that would be dealt to you is redirected to Cho-Manno due to W
 
 ## Combo 7070-8182
 Cards: Emrakul, the Exigent Doom + Monk Gyatso
-Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 380 | Commander: legal
+Color identity: W | Bracket: 3-4+ (Spicy) | Popularity: 390 | Commander: legal
 Produces: Infinite mana lands you control can produce; Infinite untap of lands you control; Infinite creature ETB; Infinite creature LTB; Infinite storm count
 Start: Emrakul, the Exigent Doom (battlefield); Monk Gyatso (battlefield)
 Prerequisites: You have a card with an ability that only costs mana and that can repeatedly target Emrakul.

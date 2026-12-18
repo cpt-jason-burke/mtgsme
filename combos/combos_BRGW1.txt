@@ -2902,7 +2902,7 @@ Notes: This combo can put infinite +1/+1 counters on each creature you control e
 
 ## Combo 222-2292-4647-4871
 Cards: Slimefoot and Squee + Pitiless Plunderer + Teysa Karlov + Viscera Seer
-Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 29 | Commander: legal
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 27 | Commander: legal
 Produces: Infinite colored mana; Infinite Treasure tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite scry 1
 Start: Slimefoot and Squee (battlefield); Pitiless Plunderer (battlefield); Teysa Karlov (battlefield); Viscera Seer (battlefield)
 Prerequisites: You control at least one Saproling.
@@ -2918,7 +2918,7 @@ Steps: Activate Viscera Seer twice by sacrificing a nontoken creature you contro
 
 ## Combo 222-2438-4647-4871
 Cards: Slimefoot and Squee + Pitiless Plunderer + Teysa Karlov + Carrion Feeder
-Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 8 | Commander: legal
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 7 | Commander: legal
 Produces: Infinite colored mana; Infinite Treasure tokens; Infinite artifact tokens; Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Slimefoot and Squee (battlefield); Pitiless Plunderer (battlefield); Teysa Karlov (battlefield); Carrion Feeder (battlefield)
 Prerequisites: You control at least one Saproling.
@@ -2976,7 +2976,7 @@ Steps: Activate Bartolomé del Presidio twice by sacrificing Sporuting Thrinax a
 
 ## Combo 222-4647-4871-5147
 Cards: Slimefoot and Squee + Pitiless Plunderer + Teysa Karlov + Goblin Bombardment
-Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 49 | Commander: legal
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 47 | Commander: legal
 Produces: Infinite colored mana; Infinite damage; Infinite Treasure tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Slimefoot and Squee (battlefield); Pitiless Plunderer (battlefield); Teysa Karlov (battlefield); Goblin Bombardment (battlefield)
 Prerequisites: You control at least one Saproling, and at least one additional nontoken creature.
@@ -3810,7 +3810,7 @@ Notes: The combo can continue as long as there are creature cards in your librar
 
 ## Combo 240-643-2292
 Cards: Atla Palani, Nest Tender + Viscera Seer + Maskwood Nexus
-Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 13 | Commander: legal
+Color identity: BRGW | Bracket: 3-4+ (Spicy) | Popularity: 14 | Commander: legal
 Produces: Put all creature cards in your library onto the battlefield, then into your graveyard; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers; Near-infinite scry 1
 Start: Atla Palani, Nest Tender (battlefield); Viscera Seer (battlefield); Maskwood Nexus (battlefield)
 Prerequisites: You control another creature.
@@ -10423,19 +10423,17 @@ Steps: Cast the artifact by paying {0}.
   Resolve the Woe Strider ability
   Repeat.
 
-## Combo 280-1315-6871-7115--44
+## Combo 280-1315-6871-7115
 Cards: Toph, the First Metalbender + Toph, Hardheaded Teacher + Golgari Rot Farm + Zuran Orb
-Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 15 | Commander: legal
-Produces: Infinite lifegain; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers; Infinite storm count; Infinite artifact ETB; Infinite artifact LTB
-Requires: Artifact Castable for {0} that survives (hand)
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 16 | Commander: legal
+Produces: Infinite lifegain; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers; Infinite storm count
 Start: Toph, the First Metalbender (battlefield); Toph, Hardheaded Teacher (battlefield); Golgari Rot Farm (battlefield); Zuran Orb (battlefield)
-Steps: Cast the artifact by paying {0}.
+Steps: Cast Zuran Orb by paying {0}.
   Toph, Hardheaded Teacher triggers, earthbending Golgari Rot Farm.
-  Resolve the artifact spell.
   Activate Zuran Orb by sacrificing Golgari Rot Farm.
   When Golgari Rot Farm dies, Toph, Hardheaded Teach triggers, returning Golgari Rot Farm from your graveyard to the battlefield tapped.
-  When Golgari Rot Farm enters, it triggers, returning the artifact cast in step 1 from the battlefield to your hand, as it's a land due to Toph, the First Metalbender.
-  Resolve the Zuran Orb ability
+  When Golgari Rot Farm enters, it triggers, returning Zuran Orb to your hand, as it's a land due to Toph, the First Metalbender.
+  Resolve the Zuran Orb ability, gaining 2 life.
   Repeat.
 
 ## Combo 280-1479-3604
@@ -21697,36 +21695,6 @@ Steps: Activate any number of lands by tapping them, adding an amount of mana.
   Repeat.
 Notes: The starting cost can be reduced by the lands you control and can tap to start, as well as those in your graveyard.
 
-## Combo 866-2921-5220--66
-Cards: Henzie "Toolbox" Torre + Mortuary + Bartolomé del Presidio
-Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite +1/+1 counters on a creature; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count; Infinite draw triggers
-Requires: Creature with MV>=4 that has a generic mana cost (hand)
-Start: Henzie "Toolbox" Torre (battlefield: must be your commander); Mortuary (battlefield); Bartolomé del Presidio (battlefield)
-Prerequisites: You have cast your commander from the command zone enough times to cast the creature with MV>=4  for its blitz cost by paying {0}.
-Steps: Cast the creature with MV>=4 for its blitz cost by paying {0}.
-  Activate Bartolomé del Presidio by sacrificing the creature.
-  When the creature dies, it and Mortuary trigger.
-  Resolve the Mortuary trigger, putting it from your graveyard on top of your library.
-  Resolve the creature's trigger, causing you to draw it from the top of your library.
-  Resolve the Bartolomé del Presidio ability, putting a +1/+1 counter on it.
-  Repeat.
-
-## Combo 866-5220-5686--66
-Cards: Henzie "Toolbox" Torre + Mortuary + Shilgengar, Sire of Famine
-Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite artifact tokens; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count; Infinite draw triggers; Infinite Blood tokens
-Requires: Creature with MV>=4 that has a generic mana cost (hand)
-Start: Henzie "Toolbox" Torre (battlefield: must be your commander); Mortuary (battlefield); Shilgengar, Sire of Famine (battlefield)
-Prerequisites: You have cast your commander from the command zone enough times to cast the creature with MV>=4  for its blitz cost by paying {0}.
-Steps: Cast the creature with MV>=4 for its blitz cost by paying {0}.
-  Activate Shilgengar by sacrificing the creature.
-  When the creature dies, it and Mortuary trigger.
-  Resolve the Mortuary trigger, putting it from your graveyard on top of your library.
-  Resolve the creature's trigger, causing you to draw it from the top of your library.
-  Resolve the Shilgengar ability
-  Repeat.
-
 ## Combo 872-3259-3861--85--106
 Cards: Breath of Fury + Orzhov Basilica + Scaled Herbalist
 Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
@@ -26127,7 +26095,7 @@ Steps: Activate Agatha of the Vile Cauldron by paying {R}{G}, giving all other c
 
 ## Combo 1245-2837-4871
 Cards: Jinnie Fay, Jetmir's Second + Tooth and Claw + Pitiless Plunderer
-Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
 Produces: Infinite colored mana; Infinite creature tokens with haste; Infinite Treasure tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Jinnie Fay, Jetmir's Second (battlefield); Tooth and Claw (battlefield); Pitiless Plunderer (battlefield)
 Prerequisites: You control at least two additional creatures.
@@ -27356,34 +27324,30 @@ Steps: Activate Zuran Orb by sacrificing a land.
 Notes: You can return all nonland permanents in your graveyard and library to the battlefield if you control there are two or more Plains between your graveyard, library and battlefield. To do this, have all triggers from Emeria Shepherd target desired permanents. Then, resolve the Plains triggers first to return those cards to the battlefield, causing all other triggers to fizzle on the stack.
   If you have a way to kill Evereth and {1}{B/R} available, you can do so after putting a significant amount of +1/+1 counters on it to deal damage to each opponent using its second ability.
 
-## Combo 1315-3257-6871-7115--44
+## Combo 1315-3257-6871-7115
 Cards: Toph, the First Metalbender + Toph, Hardheaded Teacher + Rakdos Carnarium + Zuran Orb
 Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 5 | Commander: legal
-Produces: Infinite lifegain; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers; Infinite storm count; Infinite artifact ETB; Infinite artifact LTB
-Requires: Artifact Castable for {0} that survives (hand)
+Produces: Infinite lifegain; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers; Infinite storm count
 Start: Toph, the First Metalbender (battlefield); Toph, Hardheaded Teacher (battlefield); Rakdos Carnarium (battlefield); Zuran Orb (battlefield)
-Steps: Cast the artifact by paying {0}.
+Steps: Cast Zuran Orb by paying {0}.
   Toph, Hardheaded Teacher triggers, earthbending Rakdos Carnarium.
-  Resolve the artifact spell.
   Activate Zuran Orb by sacrificing Rakdos Carnarium.
   When Rakdos Carnarium dies, Toph, Hardheaded Teach triggers, returning Rakdos Carnarium from your graveyard to the battlefield tapped.
-  When Rakdos Carnarium enters, it triggers, returning the artifact cast in step 1 from the battlefield to your hand, as it's a land due to Toph, the First Metalbender.
-  Resolve the Zuran Orb ability
+  When Rakdos Carnarium enters, it triggers, returning Zuran Orb to your hand, as it's a land due to Toph, the First Metalbender.
+  Resolve the Zuran Orb ability, gaining 2 life.
   Repeat.
 
-## Combo 1315-3861-6871-7115--44
+## Combo 1315-3861-6871-7115
 Cards: Toph, the First Metalbender + Toph, Hardheaded Teacher + Orzhov Basilica + Zuran Orb
 Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 6 | Commander: legal
-Produces: Infinite lifegain; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers; Infinite storm count; Infinite artifact ETB; Infinite artifact LTB
-Requires: Artifact Castable for {0} that survives (hand)
+Produces: Infinite lifegain; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers; Infinite storm count
 Start: Toph, the First Metalbender (battlefield); Toph, Hardheaded Teacher (battlefield); Orzhov Basilica (battlefield); Zuran Orb (battlefield)
-Steps: Cast the artifact by paying {0}.
+Steps: Cast Zuran Orb by paying {0}.
   Toph, Hardheaded Teacher triggers, earthbending Orzhov Basilica.
-  Resolve the artifact spell.
   Activate Zuran Orb by sacrificing Orzhov Basilica.
   When Orzhov Basilica dies, Toph, Hardheaded Teach triggers, returning Orzhov Basilica from your graveyard to the battlefield tapped.
-  When Orzhov Basilica enters, it triggers, returning the artifact cast in step 1 from the battlefield to your hand, as it's a land due to Toph, the First Metalbender.
-  Resolve the Zuran Orb ability
+  When Orzhov Basilica enters, it triggers, returning Zuran Orb to your hand, as it's a land due to Toph, the First Metalbender.
+  Resolve the Zuran Orb ability, gaining 2 life.
   Repeat.
 
 ## Combo 1315-4875-6871-6879
@@ -27986,7 +27950,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Doc Samson, Super Psychiatrist + Bartolomé del Presidio
 Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Doc Samson, Super Psychiatrist (battlefield); Bartolomé del Presidio (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Doc Samson, Super Psychiatrist (battlefield); Bartolomé del Presidio (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Doc Samson.
@@ -28004,7 +27968,7 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
 Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Shang-Chi, Martial Mentor + Bartolomé del Presidio
 Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G} plus commander tax if applicable
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Toph, Greatest Earthbender (hand, command zone: must be your commander); Power Depot (hand); Crystalline Crawler (battlefield); Shang-Chi, Martial Mentor (battlefield); Bartolomé del Presidio (battlefield)
+Start: Toph, Greatest Earthbender (hand, command zone); Power Depot (hand); Crystalline Crawler (battlefield); Shang-Chi, Martial Mentor (battlefield); Bartolomé del Presidio (battlefield)
 Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
   Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
   When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Shang-Chi.
@@ -28014,6 +27978,44 @@ Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its 
   Resolve the Toph trigger, returning Power Depot from your graveyard to the battlefield tapped. Power Depot will enter with a +1/+1 counter on it due to its modular ability
   Resolve the Bartolomé del Presidio ability.
   Activate Bartolomé del Presidio by sacrificing Toph. Choose to return Toph from your graveyard to the command zone.
+  Activate Crystalline Crawler by removing a +1/+1 counter from it, adding {R/G}.
+  Repeat step 10 until you have enough mana to cast Toph.
+  Repeat from step 2.
+
+## Combo 1394-2060-2921-7038-7803
+Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Brad Boimler, Eager Ensign + Bartolomé del Presidio
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G}
+Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
+Start: Toph, Greatest Earthbender (hand); Power Depot (hand); Crystalline Crawler (battlefield); Brad Boimler, Eager Ensign (battlefield); Bartolomé del Presidio (battlefield)
+Prerequisites: Brad Boimler has been tapped this turn.
+Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
+  Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
+  When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Brad Boimler.
+  Activate Bartolomé del Presidio by sacrificing Power Depot.
+  When Power Depot dies, its modular ability and Toph trigger.
+  Resolve the modular trigger, putting the +1/+1 counters that were on Power Depot onto Crystalline Crawler, increased by Brad Boimler.
+  Resolve the Toph trigger, returning Power Depot from your graveyard to the battlefield tapped. Power Depot will enter with a +1/+1 counter on it due to its modular ability
+  Resolve the Bartolomé del Presidio ability.
+  Activate Bartolomé del Presidio by sacrificing Toph. Choose to return Toph from your graveyard to the command zone.
+  Activate Crystalline Crawler by removing a +1/+1 counter from it, adding {R/G}.
+  Repeat step 10 until you have enough mana to cast Toph.
+  Repeat from step 2.
+
+## Combo 1394-2060-3967-7038-7803
+Cards: Toph, Greatest Earthbender + Power Depot + Crystalline Crawler + Brad Boimler, Eager Ensign + Yahenni, Undying Partisan
+Color identity: BRGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{G}
+Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
+Start: Toph, Greatest Earthbender (hand); Power Depot (hand); Crystalline Crawler (battlefield); Brad Boimler, Eager Ensign (battlefield); Yahenni, Undying Partisan (battlefield)
+Prerequisites: Brad Boimler has been tapped this turn.
+Steps: Play Power Depot, which will enter with a +1/+1 counter on it due to its modular ability
+  Cast Toph either from your hand or from the command zone by paying {2}{R}{G} plus commander tax if applicable.
+  When Toph enters, it triggers, earthbending Power Depot and putting a number of +1/+1 counters on Power Depot equal to the mana spent to cast Toph, increased by Brad Boimler.
+  Activate Yahenni by sacrificing Power Depot.
+  When Power Depot dies, its modular ability and Toph trigger.
+  Resolve the modular trigger, putting the +1/+1 counters that were on Power Depot onto Crystalline Crawler, increased by Brad Boimler.
+  Resolve the Toph trigger, returning Power Depot from your graveyard to the battlefield tapped. Power Depot will enter with a +1/+1 counter on it due to its modular ability
+  Resolve the Yahenni ability.
+  Activate Yahenni by sacrificing Toph. Choose to return Toph from your graveyard to the command zone.
   Activate Crystalline Crawler by removing a +1/+1 counter from it, adding {R/G}.
   Repeat step 10 until you have enough mana to cast Toph.
   Repeat from step 2.

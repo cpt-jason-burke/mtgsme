@@ -90,7 +90,7 @@ Notes: You may pay an additional {U}{R} to copy the extra turn spell, and only n
 
 ## Combo 11-957-5257
 Cards: Riku of Two Reflections + Narset's Reversal + Time Stretch
-Color identity: GUR | Bracket: 4+ (Ruthless) | Popularity: 39 | Commander: legal | Mana needed: {8}{U}{U}{U}{U}{U}{R} each other turn
+Color identity: GUR | Bracket: 4+ (Ruthless) | Popularity: 38 | Commander: legal | Mana needed: {8}{U}{U}{U}{U}{U}{R} each other turn
 Produces: Infinite turns; Lock
 Start: Riku of Two Reflections (battlefield); Narset's Reversal (hand); Time Stretch (hand)
 Steps: Cast Time Stretch by paying {8}{U}{U}.
@@ -225,7 +225,7 @@ Notes: You may pay an additional {U}{R} to copy the extra turn spell, and only n
 
 ## Combo 11-4377-5257
 Cards: Riku of Two Reflections + Narset's Reversal + Walk the Aeons
-Color identity: GUR | Bracket: 4+ (Ruthless) | Popularity: 16 | Commander: legal | Mana needed: {4}{U}{U}{U}{U}{U}{R} each turn
+Color identity: GUR | Bracket: 4+ (Ruthless) | Popularity: 15 | Commander: legal | Mana needed: {4}{U}{U}{U}{U}{U}{R} each turn
 Produces: Infinite turns; Lock
 Start: Riku of Two Reflections (battlefield); Narset's Reversal (hand); Walk the Aeons (hand)
 Steps: Cast Walk the Aeons by paying {4}{U}{U}.
@@ -2402,7 +2402,7 @@ Steps: Activate Deadeye Navigator by tapping it, adding {U}.
 
 ## Combo 129-1409-2079-6006
 Cards: Deadeye Navigator + Kinnan, Bonder Prodigy + Enduring Vitality + Temur Ascendancy
-Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 53 | Commander: legal
+Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 54 | Commander: legal
 Produces: Infinite creature ETB; Infinite creature LTB
 Start: Deadeye Navigator (battlefield: is paired with another creature); Kinnan, Bonder Prodigy (battlefield); Enduring Vitality (battlefield); Temur Ascendancy (battlefield)
 Steps: Activate Deadeye Navigator by tapping it, adding {U}.
@@ -3140,10 +3140,10 @@ Steps: Activate Torchling by tapping it, adding {R}.
   Repeat.
 
 ## Combo 129-3360-4474
-Cards: Torchling + Paradise Mantle + Kinnan, Bonder Prodigy
+Cards: Kinnan, Bonder Prodigy + Torchling + Paradise Mantle
 Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal
 Produces: Infinite colored mana
-Start: Torchling (battlefield); Paradise Mantle (battlefield); Kinnan, Bonder Prodigy (battlefield)
+Start: Kinnan, Bonder Prodigy (battlefield); Torchling (battlefield); Paradise Mantle (battlefield)
 Prerequisites: Mantle attached to Torchling.
 Steps: Equip Paradise Mantle onto Torchling.
   Tap Torchling to add {R}{R}.
@@ -3254,8 +3254,8 @@ Steps: Cast Whirlwind Technique by paying its mana cost reduced by Temur Battlec
 
 ## Combo 142-6320
 Cards: Saheeli, Radiant Creator + Saheeli Rai
-Color identity: GUR | Bracket: 4+ (Ruthless) | Popularity: 650 | Commander: legal
-Produces: Infinite creature tokens with haste; Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB
+Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 660 | Commander: legal
+Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB
 Start: Saheeli, Radiant Creator (battlefield); Saheeli Rai (battlefield)
 Prerequisites: You have at least {E}{E}{E}.
 Steps: At the beginning of your combat phase, Saheeli, Radiant Collector triggers, causing you to pay {E}{E}{E} to create a token copy of Saheeli Rai that is a 5/5 artifact creature with haste in addition to its other types.
@@ -3551,7 +3551,7 @@ Steps: Cast Quandrix Command by paying its mana cost, choosing its first and thi
 
 ## Combo 147-3280
 Cards: Dualcaster Mage + Croaking Counterpart
-Color identity: GUR | Bracket: 3-4+ (Spicy) | Popularity: 230 | Commander: legal | Mana needed: {1}{R}{R}
+Color identity: GUR | Bracket: 3-4+ (Spicy) | Popularity: 240 | Commander: legal | Mana needed: {1}{R}{R}
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite magecraft triggers
 Start: Dualcaster Mage (hand); Croaking Counterpart (hand)
 Prerequisites: You control at least one creature.
@@ -4784,22 +4784,6 @@ Steps: Deal combat damage using the creature that has Breath of Fury attached an
   Resolve the Breath of Fury trigger, causing you to sacrifice the creature it is attached to, then attach Breath of Fury to a creature token, then causing you to untap all creatures you control and to get an additional combat phase after this one. 
   Repeat each combat phase.
 
-## Combo 206-3519-5696
-Cards: Jyoti, Moag Ancient + Food Chain + Samut, Tyrant Smasher
-Color identity: GUR | Bracket: 4+ (Ruthless) | Popularity: 0 | Commander: legal | Mana needed: {2}{G}{U} plus enough mana to pay for commander tax, if applicable
-Produces: Infinite Forest tokens; Infinite colored mana that can only be spent to cast creature spells; Infinite creature tokens with haste; Infinite green mana; Infinite commander casts; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite storm count
-Start: Jyoti, Moag Ancient (command zone: must be your commander); Food Chain (battlefield); Samut, Tyrant Smasher (battlefield)
-Steps: Cast Jyoti from the command zone by paying {2}{G}{U} plus commander tax, if applicable.
-  When Jyoti enters the battlefield, its first ability triggers, creating a 1/1 Forest Dryad creature token for each time you've cast Jyoti from the command zone this game.
-  Activate a Forest Dryad by tapping it, adding {G}.
-  Repeat steps 3 for each Forest Dryad token created in step 2.
-  Activate Food Chain by exiling Jyoti, adding {G}{G}{G}{G}{G} that can only be spent to cast creature spells.
-  Choose to return Jyoti from exile to the command zone.
-  Activate Food Chain by exiling a Forest Dryad token, adding {U} that can only be spent to cast creature spells.
-  Repeat step 8 for each remaining Forest Dryad token.
-  Repeat from step 1.
-  Once you have infinite mana, you may forego exiling or tapping the Forest Dryads.
-
 ## Combo 206-4947-5078-6766
 Cards: Mm'menon, the Right Hand + Sai, Master Thopterist + Sensei's Divining Top + Samut, Tyrant Smasher
 Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}
@@ -4901,7 +4885,7 @@ Steps: Cast Realm-Scorcher Hellkite by paying {4}{R}{R} and sacrificing another 
 
 ## Combo 215-527-955
 Cards: Maelstrom Wanderer + Selvala, Heart of the Wilds + Temur Sabertooth
-Color identity: GUR | Bracket: 3-4+ (Spicy) | Popularity: 4500 | Commander: legal | Mana needed: {G}
+Color identity: GUR | Bracket: 3-4+ (Spicy) | Popularity: 4600 | Commander: legal | Mana needed: {G}
 Produces: Infinite colored mana; Cast a subset of spells in your library; Infinite creature ETB; Infinite creature LTB; Infinite storm count; Infinite blinking
 Start: Maelstrom Wanderer (battlefield); Selvala, Heart of the Wilds (battlefield); Temur Sabertooth (battlefield)
 Steps: Tap Selvala for 7 mana.
@@ -5133,7 +5117,7 @@ Steps: Activate Arbor Adherent by tapping it, adding an amount of {G}.
 
 ## Combo 215-955-8190
 Cards: Temur Sabertooth + Maelstrom Wanderer + Loot, the Nexus
-Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 64 | Commander: legal
+Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 66 | Commander: legal
 Produces: Infinite colored mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite storm count
 Start: Temur Sabertooth (battlefield); Maelstrom Wanderer (battlefield); Loot, the Nexus (battlefield)
 Prerequisites: You control at least five creatures with different powers.
@@ -5199,7 +5183,7 @@ Steps: Activate Priest of Titania by tapping it, adding an amount of {G}.
 
 ## Combo 215-1376-6965
 Cards: Temur Sabertooth + Frostcliff Siege + Priest of Titania
-Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 10 | Commander: legal
+Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 11 | Commander: legal
 Produces: Infinite green mana; Infinite creature ETB; Infinite creature LTB; Infinite blinking of some creatures; Infinite storm count
 Start: Temur Sabertooth (battlefield); Frostcliff Siege (battlefield: with "Temur" chosen); Priest of Titania (battlefield)
 Prerequisites: There are at least four Elves on the battlefield.
@@ -5237,7 +5221,7 @@ Steps: Cast Realm-Scorcher Hellkite by paying {4}{R}{R} and sacrificing another 
 
 ## Combo 215-1526-2079
 Cards: Temur Sabertooth + Temur Ascendancy + Circle of Dreams Druid
-Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 69 | Commander: legal
+Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 68 | Commander: legal
 Produces: Infinite green mana; Infinite creature ETB; Infinite creature LTB; Infinite blinking of some creatures; Infinite storm count
 Start: Temur Sabertooth (battlefield); Temur Ascendancy (battlefield); Circle of Dreams Druid (battlefield)
 Prerequisites: You control at least five creatures.
@@ -5393,7 +5377,7 @@ Steps: Activate Arbor Adherent by tapping it, adding an amount of {G}.
 
 ## Combo 215-2079-8190
 Cards: Temur Sabertooth + Temur Ascendancy + Loot, the Nexus
-Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 36 | Commander: legal
+Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 37 | Commander: legal
 Produces: Infinite colored mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite storm count
 Start: Temur Sabertooth (battlefield); Temur Ascendancy (battlefield); Loot, the Nexus (battlefield)
 Prerequisites: You control at least five creatures with different powers.
@@ -5584,7 +5568,7 @@ Steps: Activate Arbor Adherent by tapping it, adding an amount of {G}.
 
 ## Combo 215-6965-8190
 Cards: Temur Sabertooth + Frostcliff Siege + Loot, the Nexus
-Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal
+Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 5 | Commander: legal
 Produces: Infinite colored mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite storm count
 Start: Temur Sabertooth (battlefield); Frostcliff Siege (battlefield: with "Temur" chosen); Loot, the Nexus (battlefield)
 Prerequisites: You control at least five creatures with different powers.
@@ -5737,7 +5721,7 @@ Steps: Cast Gravitic Punch by paying its mana cost, targeting Kalamax.
 
 ## Combo 223-2655
 Cards: Kalamax, the Stormsire + Fury Storm
-Color identity: GUR | Bracket: 2-3+ (Oddball) | Popularity: 830 | Commander: legal | Mana needed: {2}{R}{R} plus the cost of the additional sorcery
+Color identity: GUR | Bracket: 2-3+ (Oddball) | Popularity: 820 | Commander: legal | Mana needed: {2}{R}{R} plus the cost of the additional sorcery
 Produces: Infinite +1/+1 counters on a creature; Infinite magecraft triggers
 Start: Kalamax, the Stormsire (battlefield: tapped); Fury Storm (hand)
 Prerequisites: You have an additional castable sorcery.
@@ -5770,7 +5754,7 @@ Notes: If you've cast your commander this game, Fury Storm will create additiona
 
 ## Combo 223-3368
 Cards: Kalamax, the Stormsire + Reiterate
-Color identity: GUR | Bracket: 2-3+ (Oddball) | Popularity: 870 | Commander: legal | Mana needed: {1}{R}{R} plus the cost of the additional sorcery
+Color identity: GUR | Bracket: 2-3+ (Oddball) | Popularity: 860 | Commander: legal | Mana needed: {1}{R}{R} plus the cost of the additional sorcery
 Produces: Infinite +1/+1 counters on a creature; Infinite magecraft triggers
 Start: Kalamax, the Stormsire (battlefield: tapped); Reiterate (hand)
 Prerequisites: You have an additional castable sorcery.
@@ -6102,7 +6086,7 @@ Steps: Activate Llanowar Scout by tapping it, putting a land from your hand onto
 
 ## Combo 224-433-1525-3848
 Cards: Omnath, Locus of the Roil + Abundance + Retreat to Coralhelm + Llanowar Scout
-Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 93 | Commander: legal
+Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 92 | Commander: legal
 Produces: Put all lands from your hand and library onto the battlefield; Near-infinite landfall triggers
 Start: Omnath, Locus of the Roil (battlefield); Abundance (battlefield); Retreat to Coralhelm (battlefield); Llanowar Scout (battlefield)
 Prerequisites: Llanowar Scout does not have summoning sickness.
@@ -6706,7 +6690,7 @@ Steps: Activate Budoka Gardener by tapping it, putting a land from your hand ont
 
 ## Combo 224-1373-2248-2653-4482
 Cards: Ancient Greenwarden + Mina and Denn, Wildborn + Nissa, Resurgent Animist + Retreat to Coralhelm + Skyshroud Ranger
-Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 36 | Commander: legal
+Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 35 | Commander: legal
 Produces: Infinite mana creatures you control can produce; Infinite landfall triggers; Infinite scry 1; Infinite untap of creatures you control
 Start: Ancient Greenwarden (battlefield); Mina and Denn, Wildborn (battlefield); Nissa, Resurgent Animist (battlefield); Retreat to Coralhelm (battlefield); Skyshroud Ranger (battlefield)
 Prerequisites: You have a land card in hand.
@@ -7068,7 +7052,7 @@ Notes: Once you have infinite mana, Stone-Seeder Hierophant can either tap for {
 
 ## Combo 225-539-872-3756
 Cards: Ashaya, Soul of the Wild + Stone-Seeder Hierophant + Izzet Boilerworks + Scaled Herbalist
-Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 18 | Commander: legal
+Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 19 | Commander: legal
 Produces: Infinite landfall triggers
 Start: Ashaya, Soul of the Wild (battlefield); Stone-Seeder Hierophant (battlefield: without summoning sickness); Izzet Boilerworks (hand); Scaled Herbalist (battlefield: without summoning sickness)
 Steps: Activate Scaled Herbalist by tapping it, putting Izzet Boilerworks from your hand onto the battlefield.
@@ -7167,7 +7151,7 @@ Steps: Activate Budoka Gardener by tapping it, putting Izzet Boilerworks from yo
 
 ## Combo 225-539-2248-3756
 Cards: Ashaya, Soul of the Wild + Stone-Seeder Hierophant + Izzet Boilerworks + Skyshroud Ranger
-Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 8 | Commander: legal
+Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 9 | Commander: legal
 Produces: Infinite landfall triggers
 Start: Ashaya, Soul of the Wild (battlefield); Stone-Seeder Hierophant (battlefield: without summoning sickness); Izzet Boilerworks (hand); Skyshroud Ranger (battlefield: without summoning sickness)
 Steps: Activate Skyshroud Ranger by tapping it, putting Izzet Boilerworks from your hand onto the battlefield.
@@ -7204,7 +7188,7 @@ Steps: Activate Sakura-Tribe Scout by tapping it, putting Izzet Boilerworks from
 
 ## Combo 225-539-3756-6628
 Cards: Ashaya, Soul of the Wild + Stone-Seeder Hierophant + Izzet Boilerworks + PuPu UFO
-Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 11 | Commander: legal
+Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 12 | Commander: legal
 Produces: Infinite landfall triggers
 Start: Ashaya, Soul of the Wild (battlefield); Stone-Seeder Hierophant (battlefield: without summoning sickness); Izzet Boilerworks (hand); PuPu UFO (battlefield: without summoning sickness)
 Steps: Activate PuPu UFO by tapping it, putting Izzet Boilerworks from your hand onto the battlefield.
@@ -7370,7 +7354,7 @@ Steps: Activate Patron of the Moon by paying {1}, putting Izzet Boilerworks from
 
 ## Combo 225-880-6517
 Cards: Perilous Forays + Dragonback Assault + Stone-Seeder Hierophant
-Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 13 | Commander: legal | Mana needed: {2}
+Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 12 | Commander: legal | Mana needed: {2}
 Produces: Put all lands with a basic land type from your library onto the battlefield tapped
 Start: Perilous Forays (battlefield); Dragonback Assault (battlefield); Stone-Seeder Hierophant (battlefield)
 Prerequisites: Stone-Seeder Hierophant does not have summoning sickness.
@@ -7817,7 +7801,7 @@ Steps: Cast Changeling Berserker by paying {3}{R}.
 
 ## Combo 248-380-4284
 Cards: Miirym, Sentinel Wyrm + Clone + Changeling Berserker
-Color identity: GUR | Bracket: 3-4+ (Spicy) | Popularity: 27 | Commander: legal | Mana needed: {3}{R}
+Color identity: GUR | Bracket: 3-4+ (Spicy) | Popularity: 28 | Commander: legal | Mana needed: {3}{R}
 Produces: Infinite copies of creatures you control; Infinite creature tokens; Infinite creature ETB; Infinite creature LTB
 Start: Miirym, Sentinel Wyrm (battlefield); Clone (battlefield); Changeling Berserker (hand)
 Steps: Cast Changeling Berserker by paying {3}{R}.
@@ -9337,7 +9321,7 @@ Steps: Cast the prepared copy of Soul Tether by paying {R/G} through the reducti
 
 ## Combo 364-1170-8164
 Cards: Displacer Kitten + Arcane Melee + Heartwood Crafter // Soul Tether
-Color identity: GUR | Bracket: 3+ (Powerful) | Popularity: 16 | Commander: legal | Mana needed: {R/G}
+Color identity: GUR | Bracket: 3+ (Powerful) | Popularity: 17 | Commander: legal | Mana needed: {R/G}
 Produces: Infinite tapped artifact tokens; Infinite artifact ETB; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count; Infinite tapped Heartwood tokens
 Start: Displacer Kitten (battlefield); Arcane Melee (battlefield); Heartwood Crafter // Soul Tether (battlefield)
 Prerequisites: Heartwood Crafter is prepared.
@@ -9349,7 +9333,7 @@ Steps: Cast a copy of Soul Tether by paying {R/G}.
 
 ## Combo 364-1170-8210
 Cards: Displacer Kitten + Arcane Melee + Konstrari Improviser // Soul Tether
-Color identity: GUR | Bracket: 3+ (Powerful) | Popularity: 12 | Commander: legal | Mana needed: {R/G}
+Color identity: GUR | Bracket: 3+ (Powerful) | Popularity: 13 | Commander: legal | Mana needed: {R/G}
 Produces: Infinite tapped artifact tokens; Infinite artifact ETB; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count; Infinite tapped Heartwood tokens
 Start: Displacer Kitten (battlefield); Arcane Melee (battlefield); Konstrari Improviser // Soul Tether (battlefield)
 Prerequisites: Konstrari Improviser is prepared.
@@ -9361,7 +9345,7 @@ Steps: Cast a copy of Soul Tether by paying {R/G}.
 
 ## Combo 366-1000-2567
 Cards: Avenger of Zendikar + Mystic Reflection + Purphoros, God of the Forge
-Color identity: GUR | Bracket: 2-3+ (Oddball) | Popularity: 70 | Commander: legal | Mana needed: {5}{G}{G}{U}, plus an additional {1} if Mystic Reflection was not foretold
+Color identity: GUR | Bracket: 2-3+ (Oddball) | Popularity: 69 | Commander: legal | Mana needed: {5}{G}{G}{U}, plus an additional {1} if Mystic Reflection was not foretold
 Produces: Near-infinite creature tokens; Near-infinite damage; Near-infinite creature ETB
 Start: Avenger of Zendikar (hand); Mystic Reflection (hand, exile); Purphoros, God of the Forge (battlefield)
 Steps: Cast Avenger of Zendikar by paying {5}{G}{G}.
@@ -10155,7 +10139,7 @@ Steps: Activate Birgi, God of Storytelling // Harnfel, Horn of Bounty by discard
 
 ## Combo 392-5078-5465
 Cards: Birgi, God of Storytelling // Harnfel, Horn of Bounty + Sensei's Divining Top + Doc Aurlock, Grizzled Genius
-Color identity: GUR | Bracket: 2-3+ (Oddball) | Popularity: 490 | Commander: legal
+Color identity: GUR | Bracket: 2-3+ (Oddball) | Popularity: 480 | Commander: legal
 Produces: Near-infinite looting; Near-infinite storm count; Near-infinite self-discard triggers; Near-infinite draw triggers
 Start: Birgi, God of Storytelling // Harnfel, Horn of Bounty (battlefield); Sensei's Divining Top (battlefield); Doc Aurlock, Grizzled Genius (battlefield)
 Steps: Activate Sensei's Divining Top's second ability by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
@@ -12726,7 +12710,7 @@ Steps: Activate Selvala by paying {G} and tapping it, adding at least {1}{G}{G}{
 
 ## Combo 527-955-1409
 Cards: Selvala, Heart of the Wilds + Maelstrom Wanderer + Deadeye Navigator
-Color identity: GUR | Bracket: 3-4+ (Spicy) | Popularity: 820 | Commander: legal | Mana needed: {G}
+Color identity: GUR | Bracket: 3-4+ (Spicy) | Popularity: 830 | Commander: legal | Mana needed: {G}
 Produces: Infinite colored mana; Infinite creature LTB; Infinite creature ETB; Infinite blinking
 Start: Selvala, Heart of the Wilds (battlefield: is paired with Deadeye Navigator); Maelstrom Wanderer (battlefield); Deadeye Navigator (battlefield)
 Steps: Activate Selvala by paying {G} and tapping it, adding at least {3}{G}{U}.
@@ -13112,7 +13096,7 @@ Steps: Cast Voidwielder by paying {U}.
 
 ## Combo 538-1000-2567
 Cards: Avenger of Zendikar + Mystic Reflection + Impact Tremors
-Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 96 | Commander: legal | Mana needed: {5}{G}{G}{U}, plus an additional {1} if Mystic Reflection was not foretold
+Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 95 | Commander: legal | Mana needed: {5}{G}{G}{U}, plus an additional {1} if Mystic Reflection was not foretold
 Produces: Near-infinite creature tokens; Near-infinite damage; Near-infinite creature ETB
 Start: Avenger of Zendikar (hand); Mystic Reflection (hand, exile); Impact Tremors (battlefield)
 Steps: Cast Avenger of Zendikar by paying {5}{G}{G}.
@@ -13488,7 +13472,7 @@ Steps: Activate Patron of the Moon by paying {1}, putting Gruul Turf from your h
 
 ## Combo 573-774-3875
 Cards: Patron of the Moon + Tireless Provisioner + Gruul Turf
-Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 320 | Commander: legal | Mana needed: {1}
+Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 330 | Commander: legal | Mana needed: {1}
 Produces: Infinite landfall triggers
 Start: Patron of the Moon (battlefield); Tireless Provisioner (battlefield); Gruul Turf (hand)
 Steps: Activate Patron of the Moon by paying {1}, putting Gruul Turf from your hand onto the battlefield tapped.
@@ -13822,7 +13806,7 @@ Steps: Play Gruul Turf.
 
 ## Combo 573-1479-7892
 Cards: Kodama of the East Tree + Gruul Turf + Thranduil the Strategist
-Color identity: GUR | Bracket: 3-4+ (Spicy) | Popularity: 19 | Commander: legal
+Color identity: GUR | Bracket: 3-4+ (Spicy) | Popularity: 20 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Gruul Turf (hand); Thranduil the Strategist (battlefield)
 Steps: Play Gruul Turf.
@@ -14000,7 +13984,7 @@ Steps: Activate Sakura-Tribe Scout by tapping it, putting Gruul Turf from your h
 
 ## Combo 573-4572-5702-8345
 Cards: Springheart Nantuko + Gruul Turf + Dryad of the Ilysian Grove + Warp Speed
-Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 31 | Commander: legal
+Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 32 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Springheart Nantuko (battlefield: attached to Dryad of the Ilysian Grove); Gruul Turf (hand); Dryad of the Ilysian Grove (battlefield); Warp Speed (battlefield)
 Prerequisites: You are able to play a land this turn
@@ -14026,7 +14010,7 @@ Steps: Play Gruul Turf. When it enters untapped due to Warp Speed, Gruul Turf an
 
 ## Combo 573-5451-5702-8345
 Cards: Springheart Nantuko + Gruul Turf + Wayward Swordtooth + Warp Speed
-Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 8 | Commander: legal
+Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 7 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Springheart Nantuko (battlefield: attached to Wayward Swordtooth); Gruul Turf (hand); Wayward Swordtooth (battlefield); Warp Speed (battlefield)
 Prerequisites: You are able to play a land this turn
@@ -14067,7 +14051,7 @@ Steps: Play Gruul Turf. When it enters untapped due to Horizon Explorer, Gruul T
 
 ## Combo 573-5702-6850-8345
 Cards: Springheart Nantuko + Gruul Turf + Icetill Explorer + Warp Speed
-Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 32 | Commander: legal
+Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 34 | Commander: legal
 Produces: Infinite self-mill; Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Springheart Nantuko (battlefield: attached to Icetill Explorer); Gruul Turf (hand); Icetill Explorer (battlefield); Warp Speed (battlefield)
 Prerequisites: You are able to play a land this turn
@@ -14652,7 +14636,7 @@ Steps: Activate Lore Broker by tapping it, causing each player to loot.
 
 ## Combo 608-1636-5516
 Cards: Red Death, Shipwrecker + Xyris, the Writhing Storm + Intruder Alarm
-Color identity: GUR | Bracket: 3-4+ (Spicy) | Popularity: 52 | Commander: legal
+Color identity: GUR | Bracket: 3-4+ (Spicy) | Popularity: 51 | Commander: legal
 Produces: Infinite card draw for any number of opponents; Infinite creature tokens; Infinite mana creatures you control can produce; Infinite untap of creatures; Infinite creature ETB; Infinite draw triggers for any number of opponents
 Start: Red Death, Shipwrecker (battlefield: without summoning sickness); Xyris, the Writhing Storm (battlefield); Intruder Alarm (battlefield)
 Prerequisites: An opponent controls a creature.
@@ -14747,7 +14731,7 @@ Steps: Cast Time Walk by paying {1}{U}, causing you to take an extra turn.
 
 ## Combo 618-864-4377
 Cards: Kiki-Jiki, Mirror Breaker + Eternal Witness + Walk the Aeons
-Color identity: GUR | Bracket: 4+ (Ruthless) | Popularity: 60 | Commander: legal | Mana needed: {4}{U}{U} each turn
+Color identity: GUR | Bracket: 4+ (Ruthless) | Popularity: 59 | Commander: legal | Mana needed: {4}{U}{U} each turn
 Produces: Infinite turns; Lock
 Start: Kiki-Jiki, Mirror Breaker (battlefield); Eternal Witness (battlefield); Walk the Aeons (hand)
 Steps: Cast Walk the Aeons by paying {4}{U}{U}, causing you to take an extra turn.
@@ -14895,7 +14879,7 @@ Steps: Activate Kiki-Jiki by tapping it, creating a token copy of Quirion Sentin
 
 ## Combo 618-3596
 Cards: Kiki-Jiki, Mirror Breaker + Augmenter Pugilist // Echoing Equation
-Color identity: GUR | Bracket: 3-4+ (Spicy) | Popularity: 25 | Commander: legal | Mana needed: {3}{U}{U}
+Color identity: GUR | Bracket: 3-4+ (Spicy) | Popularity: 26 | Commander: legal | Mana needed: {3}{U}{U}
 Produces: Infinite tapped creature tokens; Infinite creature ETB
 Start: Kiki-Jiki, Mirror Breaker (battlefield); Augmenter Pugilist // Echoing Equation (hand)
 Prerequisites: You control at least one additional creature.
@@ -15784,7 +15768,7 @@ Steps: Cast Body of Research by paying {G}{G}{G}{U}{U}{U}, creating a 0/0 Fracta
 
 ## Combo 648-2390
 Cards: All Will Be One + Body of Research
-Color identity: GUR | Bracket: 3-4+ (Spicy) | Popularity: 99 | Commander: legal | Mana needed: {G}{G}{G}{U}{U}{U}
+Color identity: GUR | Bracket: 3-4+ (Spicy) | Popularity: 100 | Commander: legal | Mana needed: {G}{G}{G}{U}{U}{U}
 Produces: Near-infinite damage to one opponent; Target opponent loses the game
 Start: All Will Be One (battlefield); Body of Research (hand)
 Prerequisites: Your deck size is greater than or equal to an opponent's life total.
@@ -18876,7 +18860,7 @@ Steps: Cast Shrieking Drake by paying {U}.
 
 ## Combo 751-6006-8201
 Cards: Shrieking Drake + Samut, Hazoret's Champion + Enduring Vitality
-Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 38 | Commander: legal
+Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 39 | Commander: legal
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite storm count
 Start: Shrieking Drake (hand); Samut, Hazoret's Champion (battlefield); Enduring Vitality (battlefield)
 Steps: Cast Shrieking Drake by paying {U}.
@@ -19301,7 +19285,7 @@ Steps: Activate Conjurer's Bauble by tapping and sacrificing it, putting a land 
 
 ## Combo 790-4179-5919
 Cards: Windfall + Triumph of the Hordes + Razorkin Needlehead
-Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 630 | Commander: legal | Mana needed: {4}{G}{G}{U}
+Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 620 | Commander: legal | Mana needed: {4}{G}{G}{U}
 Produces: Each opponent loses the game
 Start: Windfall (battlefield); Triumph of the Hordes (hand); Razorkin Needlehead (battlefield)
 Prerequisites: A player has a number of cards in hand that is greater than or equal to 10 minus the lowest amount of poison counters an opponent has.
@@ -20401,7 +20385,7 @@ Steps: Activate Ant Queen by paying {1}{G}, creating two 1/1 Insect creature tok
 
 ## Combo 851-1245
 Cards: Tooth and Claw + Adrix and Nev, Twincasters
-Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 32 | Commander: legal
+Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 33 | Commander: legal
 Produces: Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Tooth and Claw (battlefield); Adrix and Nev, Twincasters (battlefield)
 Prerequisites: You control at least two additional creatures
@@ -20466,10 +20450,10 @@ Steps: Activate Patron of the Arts by paying {1}{U}, blinking it.
   Repeat.
 
 ## Combo 851-1409-2208
-Cards: Charming Scoundrel + Deadeye Navigator + Adrix and Nev, Twincasters
+Cards: Deadeye Navigator + Adrix and Nev, Twincasters + Charming Scoundrel
 Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 6 | Commander: legal | Mana needed: {1}{U}
 Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB
-Start: Charming Scoundrel (battlefield); Deadeye Navigator (battlefield); Adrix and Nev, Twincasters (battlefield)
+Start: Deadeye Navigator (battlefield); Adrix and Nev, Twincasters (battlefield); Charming Scoundrel (battlefield)
 Prerequisites: Deadeye Navigator is paired with Charming Scoundrel.
 Steps: Activate Charming Scoundrel by paying {1}{U}, blinking it.
   When Charming Scoundrel enters the battlefield, it and Deadeye Navigator's soulbond ability trigger.
@@ -21286,7 +21270,7 @@ Steps: Activate Aerid Konstrari by paying {6}, creating eight Heartwood tokens d
 
 ## Combo 851-2557-4772-8162
 Cards: Aerid Konstrari + Adrix and Nev, Twincasters + Parallel Lives + Doubling Season
-Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 57 | Commander: legal | Mana needed: {6}
+Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 58 | Commander: legal | Mana needed: {6}
 Produces: Infinite green mana; Infinite red mana; Infinite Heartwood tokens; Infinite artifact tokens; Infinite artifact ETB; Infinitely powerful creature until end of turn
 Start: Aerid Konstrari (battlefield); Adrix and Nev, Twincasters (battlefield); Parallel Lives (battlefield); Doubling Season (battlefield)
 Steps: Activate Aerid Konstrari by paying {6}, creating eight Heartwood tokens due to Adrix and Nev, Parallel Lives and Doubling Season and giving Aerid Konstrari +1/+0 until end of turn for each artifact you control
@@ -21381,10 +21365,10 @@ Steps: Cast Squee from your graveyard or from exile by paying {1}{R}{R}.
   Repeat.
 
 ## Combo 851-3705-5231-5997
-Cards: Iraxxa, Empress of Mars + Squee, the Immortal + Thermopod + Adrix and Nev, Twincasters
+Cards: Iraxxa, Empress of Mars + Squee, the Immortal + Adrix and Nev, Twincasters + Thermopod
 Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{R}{R}
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
-Start: Iraxxa, Empress of Mars (battlefield); Squee, the Immortal (exile, graveyard); Thermopod (battlefield); Adrix and Nev, Twincasters (battlefield)
+Start: Iraxxa, Empress of Mars (battlefield); Squee, the Immortal (exile, graveyard); Adrix and Nev, Twincasters (battlefield); Thermopod (battlefield)
 Steps: Cast Squee from your graveyard or from exile by paying {1}{R}{R}.
   Iraxxa triggers, creating two 2/2 Alien Warrior creature tokens.
   Activate Thermopod's second ability three times by sacrificing Squee and the Alien Warriors, adding {R}{R}{R}.
@@ -21968,7 +21952,7 @@ Steps: Cast Essence Flux by paying {U}, targeting  Eternal Witness
 
 ## Combo 864-5195-5895
 Cards: Storm-Kiln Artist + Eternal Witness + Splash Portal
-Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 92 | Commander: legal | Mana needed: {U}
+Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 90 | Commander: legal | Mana needed: {U}
 Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature LTB; Infinite creature ETB; Infinite storm count; Infinite magecraft triggers
 Start: Storm-Kiln Artist (battlefield); Eternal Witness (battlefield); Splash Portal (hand)
 Steps: Cast Splash Portal by paying {U}, targeting Eternal Witness
@@ -22184,7 +22168,7 @@ Steps: Activate Perilous Forays by paying {1} and sacrificing a creature you con
 
 ## Combo 880-3470-6517
 Cards: Perilous Forays + Lotus Cobra + Dragonback Assault
-Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 91 | Commander: legal | Mana needed: {1}
+Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 90 | Commander: legal | Mana needed: {1}
 Produces: Put all lands with a basic land type from your library onto the battlefield tapped
 Start: Perilous Forays (battlefield); Lotus Cobra (battlefield); Dragonback Assault (battlefield)
 Prerequisites: You control an additional creature.
@@ -22196,7 +22180,7 @@ Steps: Activate Perilous Forays by paying {1} and sacrificing a creature, causin
 
 ## Combo 880-3875-6517
 Cards: Perilous Forays + Tireless Provisioner + Dragonback Assault
-Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 85 | Commander: legal | Mana needed: {1}
+Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 84 | Commander: legal | Mana needed: {1}
 Produces: Put all lands with a basic land type from your library onto the battlefield tapped
 Start: Perilous Forays (battlefield); Tireless Provisioner (battlefield); Dragonback Assault (battlefield)
 Prerequisites: You control an additional creature.
@@ -23668,7 +23652,7 @@ Steps: Play a land. When the land enters, Springheart Nantuko triggers, causing 
 
 ## Combo 955-2366-3430-5702
 Cards: Springheart Nantuko + Dryad Arbor + Maelstrom Wanderer + Nyxbloom Ancient
-Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 23 | Commander: legal | Mana needed: {1}{G}
+Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 22 | Commander: legal | Mana needed: {1}{G}
 Produces: Infinite creature tokens with haste; Infinite tapped Forest tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Springheart Nantuko (battlefield: attached to Dryad Arbor); Dryad Arbor (battlefield); Maelstrom Wanderer (battlefield); Nyxbloom Ancient (battlefield)
 Prerequisites: You have a land card in hand.
@@ -24304,7 +24288,7 @@ Steps: Activate Altar of Dementia by sacrificing The Notary Hobbits
 
 ## Combo 955-5696-5702
 Cards: Jyoti, Moag Ancient + Springheart Nantuko + Maelstrom Wanderer
-Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 24 | Commander: legal | Mana needed: {1}{G}
+Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 25 | Commander: legal | Mana needed: {1}{G}
 Produces: Infinite green mana; Infinite creature tokens with haste; Infinite Forest tokens; Infinite creature LTB; Infinite creature ETB; Infinite death triggers; Infinite landfall triggers
 Start: Jyoti, Moag Ancient (battlefield); Springheart Nantuko (battlefield); Maelstrom Wanderer (battlefield)
 Prerequisites: Springheart Nantuko attached to Jyoti.
@@ -24667,7 +24651,7 @@ Steps: Cast Sparkcaster by discarding Verdant Eidolon.
 
 ## Combo 1000-2567-5147
 Cards: Avenger of Zendikar + Mystic Reflection + Goblin Bombardment
-Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 56 | Commander: legal | Mana needed: {5}{G}{G}{U}, plus an additional {1} if Mystic Reflection was not foretold
+Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 55 | Commander: legal | Mana needed: {5}{G}{G}{U}, plus an additional {1} if Mystic Reflection was not foretold
 Produces: Near-infinite creature tokens; Near-infinite damage; Near-infinite creature ETB
 Start: Avenger of Zendikar (hand); Mystic Reflection (hand, exile); Goblin Bombardment (battlefield)
 Steps: Cast Avenger of Zendikar by paying {5}{G}{G}.
@@ -24796,7 +24780,7 @@ Steps: Activate Morselhoarder by tapping it, dealing 1 damage to any target.
 
 ## Combo 1006-7124
 Cards: Bruce Banner // The Incredible Hulk + Wolfhunter's Quiver
-Color identity: GUR | Bracket: 3-4+ (Spicy) | Popularity: 32 | Commander: legal
+Color identity: GUR | Bracket: 3-4+ (Spicy) | Popularity: 33 | Commander: legal
 Produces: Infinite combat phases; Infinite +1/+1 counters on a creature
 Start: Bruce Banner // The Incredible Hulk (battlefield: without summoning sickness); Wolfhunter's Quiver (battlefield: attached to The Incredible Hulk)
 Prerequisites: An opponent cannot block and kill The Incredible Hulk.
@@ -24840,7 +24824,7 @@ Steps: Activate Morselhoarder by tapping it, dealing 1 damage to any target.
 
 ## Combo 1013-7124
 Cards: Bruce Banner // The Incredible Hulk + Hypervolt Grasp
-Color identity: GUR | Bracket: 3-4+ (Spicy) | Popularity: 71 | Commander: legal
+Color identity: GUR | Bracket: 3-4+ (Spicy) | Popularity: 72 | Commander: legal
 Produces: Infinite combat phases; Infinite +1/+1 counters on a creature
 Start: Bruce Banner // The Incredible Hulk (battlefield: without summoning sickness); Hypervolt Grasp (battlefield: attached to The Incredible Hulk)
 Prerequisites: An opponent cannot block and kill The Incredible Hulk.
@@ -24990,7 +24974,7 @@ Steps: Cast Kindred Charge for free due to Vision, choosing a creature type gran
 
 ## Combo 1018-4598-5195
 Cards: Storm-Kiln Artist + Skullwinder + Essence Flux
-Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 31 | Commander: legal | Mana needed: {U}
+Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 30 | Commander: legal | Mana needed: {U}
 Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count; Target opponent returns all cards in their graveyard to their hand
 Start: Storm-Kiln Artist (battlefield); Skullwinder (battlefield); Essence Flux (hand)
 Steps: Cast Essence Flux by paying {U}.
@@ -25002,7 +24986,7 @@ Steps: Cast Essence Flux by paying {U}.
 
 ## Combo 1018-5195-5895
 Cards: Storm-Kiln Artist + Skullwinder + Splash Portal
-Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 8 | Commander: legal | Mana needed: {U}
+Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 6 | Commander: legal | Mana needed: {U}
 Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature LTB; Infinite creature ETB; Infinite storm count; Infinite magecraft triggers; Target opponent returns all cards in their graveyard to their hand
 Start: Storm-Kiln Artist (battlefield); Skullwinder (battlefield); Splash Portal (hand)
 Steps: Cast Splash Portal by paying {U}, targeting Skullwinder
@@ -25230,7 +25214,7 @@ Steps: Activate Morselhoarder by tapping it, dealing 1 damage to any target.
 
 ## Combo 1032-7124
 Cards: Bruce Banner // The Incredible Hulk + Power of Fire
-Color identity: GUR | Bracket: 3-4+ (Spicy) | Popularity: 170 | Commander: legal
+Color identity: GUR | Bracket: 3-4+ (Spicy) | Popularity: 180 | Commander: legal
 Produces: Infinite combat phases; Infinite +1/+1 counters on a creature
 Start: Bruce Banner // The Incredible Hulk (battlefield: without summoning sickness); Power of Fire (battlefield: attached to The Incredible Hulk)
 Prerequisites: An opponent cannot block and kill The Incredible Hulk.
@@ -26960,7 +26944,7 @@ Steps: Cast the prepared copy of Soul Tether by paying {R/G} through the reducti
 
 ## Combo 1170-2510-8164
 Cards: Displacer Kitten + Semblance Anvil + Heartwood Crafter // Soul Tether
-Color identity: GUR | Bracket: 3+ (Powerful) | Popularity: 5 | Commander: legal | Mana needed: {R/G}
+Color identity: GUR | Bracket: 3+ (Powerful) | Popularity: 6 | Commander: legal | Mana needed: {R/G}
 Produces: Infinite tapped artifact tokens; Infinite artifact ETB; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count; Infinite tapped Heartwood tokens
 Start: Displacer Kitten (battlefield); Semblance Anvil (battlefield); Heartwood Crafter // Soul Tether (battlefield)
 Prerequisites: Heartwood Crafter is prepared.
@@ -26973,7 +26957,7 @@ Steps: Cast a copy of Soul Tether by paying {R/G}.
 
 ## Combo 1170-2510-8210
 Cards: Displacer Kitten + Semblance Anvil + Konstrari Improviser // Soul Tether
-Color identity: GUR | Bracket: 3+ (Powerful) | Popularity: 2 | Commander: legal | Mana needed: {R/G}
+Color identity: GUR | Bracket: 3+ (Powerful) | Popularity: 3 | Commander: legal | Mana needed: {R/G}
 Produces: Infinite tapped artifact tokens; Infinite artifact ETB; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count; Infinite tapped Heartwood tokens
 Start: Displacer Kitten (battlefield); Semblance Anvil (battlefield); Konstrari Improviser // Soul Tether (battlefield)
 Prerequisites: Konstrari Improviser is prepared.
@@ -27079,7 +27063,7 @@ Steps: Cast a copy of Soul Tether by paying {R/G}.
 
 ## Combo 1170-3120-8210
 Cards: Displacer Kitten + Mindsplice Apparatus + Konstrari Improviser // Soul Tether
-Color identity: GUR | Bracket: 3+ (Powerful) | Popularity: 57 | Commander: legal | Mana needed: {R/G}
+Color identity: GUR | Bracket: 3+ (Powerful) | Popularity: 58 | Commander: legal | Mana needed: {R/G}
 Produces: Infinite tapped artifact tokens; Infinite artifact ETB; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count; Infinite tapped Heartwood tokens
 Start: Displacer Kitten (battlefield); Mindsplice Apparatus (battlefield); Konstrari Improviser // Soul Tether (battlefield)
 Prerequisites: Mindsplice Apparatus has at least two oil counters on it.
@@ -28229,7 +28213,7 @@ Steps: At the beginning of your combat phase, Saheeli triggers, causing you to p
 
 ## Combo 1287-2557-4918-6320
 Cards: Saheeli, Radiant Creator + Lightning Runner + Aethertide Whale + Parallel Lives
-Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 360 | Commander: legal
+Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 370 | Commander: legal
 Produces: Infinite combat phases; Infinite creature tokens with haste; Infinite mana creatures you control can produce; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite untap of creatures you control; Infinite energy counters
 Start: Saheeli, Radiant Creator (battlefield); Lightning Runner (battlefield); Aethertide Whale (battlefield); Parallel Lives (battlefield)
 Prerequisites: You have at least {E}{E}{E}.
@@ -28912,7 +28896,7 @@ Steps: Activate Lithatog by sacrificing The One Ring, giving Lithatog +1/+1 unti
 
 ## Combo 1329-4636-6320
 Cards: Saheeli, Radiant Creator + Gonti's Aether Heart + Emry, Lurker of the Loch
-Color identity: GUR | Bracket: 4+ (Ruthless) | Popularity: 450 | Commander: legal | Mana needed: {6} each turn
+Color identity: GUR | Bracket: 4+ (Ruthless) | Popularity: 460 | Commander: legal | Mana needed: {6} each turn
 Produces: Infinite turns; Lock
 Start: Saheeli, Radiant Creator (battlefield); Gonti's Aether Heart (hand, graveyard); Emry, Lurker of the Loch (battlefield: without summoning sickness if Gonti's Aether Heart is in your graveyard)
 Prerequisites: You are able to generate an additional {E}{E}{E}{E} each turn.
@@ -29848,7 +29832,7 @@ Steps: Draw a card.
 
 ## Combo 1339-3311-7278
 Cards: The Locust God + Slash, Reptile Rampager + Snake Umbra
-Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 9 | Commander: legal
+Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 10 | Commander: legal
 Produces: Infinite card draw; Near-infinite creature tokens with haste; Near-infinite damage; Infinite draw triggers; Near-infinite creature ETB
 Start: The Locust God (battlefield); Slash, Reptile Rampager (battlefield); Snake Umbra (battlefield: attached to Slash)
 Prerequisites: You have a way to draw a card.
@@ -30361,7 +30345,7 @@ Steps: Activate Leafkin Avenger by tapping it, adding at least {G}{G}{G}.
 
 ## Combo 1384-4636-6320
 Cards: Saheeli, Radiant Creator + Gonti's Aether Heart + Academy Ruins
-Color identity: GUR | Bracket: 4+ (Ruthless) | Popularity: 5800 | Commander: legal | Mana needed: {7}{U} each turn
+Color identity: GUR | Bracket: 4+ (Ruthless) | Popularity: 5900 | Commander: legal | Mana needed: {7}{U} each turn
 Produces: Infinite turns; Skip your draw steps; Lock
 Start: Saheeli, Radiant Creator (battlefield); Gonti's Aether Heart (hand, graveyard, library: on top of your library); Academy Ruins (battlefield)
 Prerequisites: You are able to generate an additional {E}{E}{E}{E} each turn.
@@ -30765,10 +30749,10 @@ Steps: Activate Relic of Legends' second ability by tapping the legendary creatu
 Notes: You can use Agatha of the Vile Cauldron as the legendary creature if desired.
 
 ## Combo 1409-2097-2208
-Cards: Charming Scoundrel + Deadeye Navigator + Jolene, the Plunder Queen
+Cards: Deadeye Navigator + Jolene, the Plunder Queen + Charming Scoundrel
 Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal | Mana needed: {1}{U}
 Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB
-Start: Charming Scoundrel (battlefield); Deadeye Navigator (battlefield); Jolene, the Plunder Queen (battlefield)
+Start: Deadeye Navigator (battlefield); Jolene, the Plunder Queen (battlefield); Charming Scoundrel (battlefield)
 Prerequisites: Deadeye Navigator is paired with Charming Scoundrel.
 Steps: Activate Charming Scoundrel by paying {1}{U}, blinking it.
   When Charming Scoundrel enters the battlefield, it and Deadeye Navigator's soulbond ability trigger.
@@ -30912,10 +30896,10 @@ Steps: Activate Meticulous Artisan by paying {1}{U}, blinking it.
   Repeat.
 
 ## Combo 1409-2208-2557
-Cards: Charming Scoundrel + Deadeye Navigator + Parallel Lives
+Cards: Deadeye Navigator + Parallel Lives + Charming Scoundrel
 Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal | Mana needed: {1}{U}
 Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB
-Start: Charming Scoundrel (battlefield); Deadeye Navigator (battlefield); Parallel Lives (battlefield)
+Start: Deadeye Navigator (battlefield); Parallel Lives (battlefield); Charming Scoundrel (battlefield)
 Prerequisites: Deadeye Navigator is paired with Charming Scoundrel.
 Steps: Activate Charming Scoundrel by paying {1}{U}, blinking it.
   When Charming Scoundrel enters the battlefield, it and Deadeye Navigator's soulbond ability trigger.
@@ -30925,10 +30909,10 @@ Steps: Activate Charming Scoundrel by paying {1}{U}, blinking it.
   Repeat.
 
 ## Combo 1409-2208-3129
-Cards: Charming Scoundrel + Deadeye Navigator + Primal Vigor
+Cards: Deadeye Navigator + Primal Vigor + Charming Scoundrel
 Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{U}
 Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB
-Start: Charming Scoundrel (battlefield); Deadeye Navigator (battlefield); Primal Vigor (battlefield)
+Start: Deadeye Navigator (battlefield); Primal Vigor (battlefield); Charming Scoundrel (battlefield)
 Prerequisites: Deadeye Navigator is paired with Charming Scoundrel.
 Steps: Activate Charming Scoundrel by paying {1}{U}, blinking it.
   When Charming Scoundrel enters the battlefield, it and Deadeye Navigator's soulbond ability trigger.
@@ -30938,10 +30922,10 @@ Steps: Activate Charming Scoundrel by paying {1}{U}, blinking it.
   Repeat.
 
 ## Combo 1409-2208-4772
-Cards: Charming Scoundrel + Deadeye Navigator + Doubling Season
+Cards: Deadeye Navigator + Doubling Season + Charming Scoundrel
 Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal | Mana needed: {1}{U}
 Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB
-Start: Charming Scoundrel (battlefield); Deadeye Navigator (battlefield); Doubling Season (battlefield)
+Start: Deadeye Navigator (battlefield); Doubling Season (battlefield); Charming Scoundrel (battlefield)
 Prerequisites: Deadeye Navigator is paired with Charming Scoundrel.
 Steps: Activate Charming Scoundrel by paying {1}{U}, blinking it.
   When Charming Scoundrel enters the battlefield, it and Deadeye Navigator's soulbond ability trigger.
@@ -32153,4 +32137,27 @@ Steps: Activate Magda by tapping it.
   Resolve Magda's ability, creating a 1/1 Elf Warrior creature token.
   Activate the Treasure token by tapping and sacrificing it, adding {U}.
   Activate Freed from the Real's second ability by paying {U}, untapping Magda.
+  Repeat.
+
+## Combo 1424-1491-5007
+Cards: Morselhoarder + Sinking Feeling + Presence of Gond
+Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 11 | Commander: legal | Mana needed: {1}
+Produces: Infinite creature tokens; Infinite creature ETB
+Start: Morselhoarder (battlefield); Sinking Feeling (battlefield); Presence of Gond (battlefield)
+Prerequisites: Sinking Feeling and Presence of Gond attached to Morselhoarder.
+  Morselhoarder does not have summoning sickness.
+Steps: Activate Morselhoarder by tapping it to create 1/1 green Elf Warrior token.
+  Activate Sinking Feeling, by paying {1} and putting a -1/-1 counter on Morselhoarder to untap it.
+  Activate Morselhoarder by removing a -1/-1 counter from it to add a mana of any color.
+  Repeat.
+
+## Combo 1424-1491-5231-6667
+Cards: Loporrit Scout + Sinking Feeling + Presence of Gond + Thermopod
+Color identity: GUR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Loporrit Scout (battlefield: without summoning sickness); Sinking Feeling (battlefield: attached to Loporrit Scout); Presence of Gond (battlefield: attached to Loporrit Scout); Thermopod (battlefield)
+Steps: Activate Loporrit Scout by tapping it, creating a creature token.
+  When the creature token enters the battlefield, Loporrit Scout triggers, giving Loporrit Scout +1/+1 until end of turn.
+  Acitvate Loporrit Scout by paying {1} and putting a -1/-1 counter on it, untapping it.
+  Activate Thermopod by sacrificing the creature token, adding {R}.
   Repeat.
