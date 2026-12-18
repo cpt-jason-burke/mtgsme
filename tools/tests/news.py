@@ -181,6 +181,57 @@ class SecretLairList(unittest.TestCase):
         self.assertFalse(F.SL_RE.search("Star Trek Commander Decklists"))
 
 
+STORE_PAGE = """<html><head><title>Secret Lair | Magic: The Gathering | Official Online Store</title></head><body><script>
+$scope.upcoming_event_slides = [];
+$scope.upcoming_events_subscribed = [];
+function f() { $scope.upcoming_event_slides = [{"visible":true,"event_name":"Doomsdrop","title":"Doomsdrop","subtitle":"Coming Soon","anchor_link":"doomsdrop","description":"Say \\"hi\\" [now]","target":{"home":{"enabled":true}}},{"visible":false,"title":"Hidden","anchor_link":"hidden"},{"visible":true,"title":"Set Phasers to Superdrop","subtitle":"Coming Soon","anchor_link":"set_phasers",}]; }
+if ($scope.upcoming_event_slides.length > 0 && $scope.upcoming_events_subscribed && x[0]) {}
+</script></body></html>"""
+
+
+class StoreTeasers(unittest.TestCase):
+    def test_reads_the_visible_teasers_and_skips_the_empty_initialiser_and_code_that_mentions_the_name(self):
+        out = F.parse_store(STORE_PAGE, [], NOW)
+        self.assertEqual([(i["title"], i["status"], i["link"]) for i in out],
+                         [("Doomsdrop", "Coming Soon", "https://secretlair.wizards.com/us#doomsdrop"),
+                          ("Set Phasers to Superdrop", "Coming Soon", "https://secretlair.wizards.com/us#set_phasers")])   # trailing comma tolerated; quotes and brackets inside a string don't end the array
+        self.assertEqual(out[0]["seen"], iso(NOW))
+
+    def test_each_teaser_has_its_own_link_even_without_an_anchor(self):
+        page = '<title>Secret Lair</title><script>$scope.upcoming_event_slides = [{"title":"Alpha Drop"},{"title":"Beta Drop"}];</script>'
+        out = F.parse_store(page, [{"link": "https://secretlair.wizards.com/us#alpha-drop", "seen": "2026-12-01T00:00:00+00:00"}], NOW)
+        self.assertEqual([(i["link"], i["seen"]) for i in out], [("https://secretlair.wizards.com/us#alpha-drop", "2026-12-01T00:00:00+00:00"), ("https://secretlair.wizards.com/us#beta-drop", iso(NOW))])
+
+    def test_a_teaser_list_changed_after_it_is_set_is_not_trusted(self):
+        page = '<title>Secret Lair</title><script>$scope.upcoming_event_slides = [{"title":"Alpha Drop"}].filter(function (s) { return false; });</script>'
+        with self.assertRaises(ValueError):
+            F.parse_store(page, [], NOW)
+
+    def test_first_seen_survives_later_runs(self):
+        prev = [{"link": "https://secretlair.wizards.com/us#doomsdrop", "seen": "2026-12-11T00:00:00+00:00"}]
+        out = F.parse_store(STORE_PAGE, prev, NOW)
+        self.assertEqual((out[0]["seen"], out[1]["seen"]), ("2026-12-11T00:00:00+00:00", iso(NOW)))
+
+    def test_no_teasers_is_an_answer_but_a_broken_page_is_an_error(self):
+        empty = "<title>Secret Lair | x</title><script>$scope.upcoming_event_slides = [];</script>"
+        self.assertEqual(F.parse_store(empty, [], NOW), [])
+        for bad in ("<title>Queue-it</title>" + STORE_PAGE, "<title>Secret Lair</title> no data here",
+                    "<title>Secret Lair</title><script>$scope.upcoming_event_slides = [{\"title\": oops}];</script>",
+                    "<title>Secret Lair</title><script>$scope.upcoming_event_slides = [{\"title\": \"never closes\"</script>"):
+            with self.assertRaises(ValueError, msg=bad[:60]):
+                F.parse_store(bad, [], NOW)
+
+    def test_a_failed_store_read_keeps_the_last_teasers_for_a_while_and_an_empty_one_clears_them(self):
+        prev = {"items": [{"title": "Doomsdrop", "link": "l", "date": ""}], "at": iso(NOW - timedelta(days=1))}
+        boom = lambda: (_ for _ in ()).throw(ValueError("queue"))
+        r = F.run_source(boom, prev, NOW, empty_ok=True)
+        self.assertEqual((r["ok"], len(r["items"])), (False, 1))
+        r = F.run_source(lambda: [], prev, NOW, empty_ok=True)
+        self.assertEqual((r["ok"], r["items"], r["error"]), (True, [], ""))   # no teasers is a real answer
+        r = F.run_source(lambda: [], prev, NOW)
+        self.assertFalse(r["ok"])   # for the other sources an empty answer still counts as a failure
+
+
 class DropDates(unittest.TestCase):
     def test_a_drops_date_is_the_most_common_card_date_and_only_differences_are_kept(self):
         drops = [

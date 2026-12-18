@@ -851,7 +851,7 @@
   }
   // Drops grouped by release date, newest first. A "Foil Edition" twin is folded into its drop. Cards Scryfall has that no drop lists yet go in g.cards.
   // A Wizards announcement that gives an on-sale date (item.launch, read from the article by tools/fetch_news.py) goes in g.news: it names a date
-  // whose cards aren't listed yet, and an announced date still ahead gets a group of its own.
+  // whose cards aren't listed yet, and an announced date still ahead (or from the last 3 days, when the drop has just launched and its cards aren't listed yet) gets a group of its own.
   function sxGroups(precons, slx, news) {
     const by = new Map(), known = new Set();
     const grp = (d) => { if (!by.has(d)) by.set(d, { d, drops: [], cards: [], news: [] }); return by.get(d); };
@@ -861,10 +861,29 @@
       if (!SX_FOIL.test(p.n)) grp(p.d).drops.push(p);
     }
     for (const c of (slx && slx.recent) || []) if (!known.has(c[1]) && c[2] <= sxCut(-60)) grp(c[2]).cards.push(c);   // a card dated months ahead is probably a placeholder date: wait until it is close
-    for (const i of news || []) if (i.launch && (by.has(i.launch) || (i.launch > TODAY && (i.date || "").slice(0, 10) >= sxCut(120)))) grp(i.launch).news.push(i);   // an announced date still ahead only counts while the announcement is recent
+    for (const i of news || []) if (i.launch && (by.has(i.launch) || (i.launch >= sxCut(3) && (i.date || "").slice(0, 10) >= sxCut(120)))) grp(i.launch).news.push(i);   // an announced date still ahead only counts while the announcement is recent
     return [...by.values()].sort((a, b) => (a.d < b.d ? 1 : a.d > b.d ? -1 : 0));
   }
   const sxCut = (days) => new Date(Date.now() - days * 864e5).toISOString().slice(0, 10);
+  const sxStore = () => { const s = HOME.news && HOME.news.sources && HOME.news.sources.store; return (s && s.items) || []; };
+  const sxSlug = (t) => " " + String(t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim() + " ";
+  // Drops the Secret Lair store teases ("Coming Soon", no date) that nothing else covers yet. A teaser goes away once its drop is in our list, or once
+  // a Wizards article gives it an on-sale date (it then has a dated row of its own, or is already on sale). One that only has an article without a
+  // date keeps its row and links to that article.
+  function sxTeasers(precons, news, store) {
+    const names = precons.filter((p) => p.y === "sld").map((p) => sxSlug(p.n));
+    return (store || []).filter((t) => !t.seen || t.seen.slice(0, 10) >= sxCut(90)).map((t) => {   // a teaser our job has watched for months is probably a leftover
+      const k = sxSlug(t.title), ok = k.trim().length >= 4;   // a very short name could match anything
+      return { t, k, art: ok ? (news || []).find((i) => sxSlug(i.title).includes(k)) : null, ok };
+    }).filter(({ art, k, ok }) => {
+      if (ok && names.some((n) => n.includes(k))) return false;   // the drop is already in our list
+      return !(art && art.launch && (art.launch <= TODAY || (art.date || "").slice(0, 10) >= sxCut(120)));   // dated by Wizards: its own row, or already on sale
+    });
+  }
+  function sxTeaserRow({ t, art }) {
+    const sub = art ? "Announced by Wizards · no on-sale date yet" : "Teased on the store" + (t.status ? " · " + t.status : "");
+    return '<a class="panel row evrow sxrow" href="' + esc(art ? art.link : t.link) + '" target="_blank" rel="noopener"><div class="evdate"><b>?</b><span>TBA</span></div><div class="body"><h4>' + esc(t.title) + '</h4><div class="ty">' + esc(sub) + '</div><div class="why">Date not announced' + (t.seen ? " · spotted " + esc(ago(t.seen)) : "") + "</div></div></a>";
+  }
   const sxNews = () => { const s = HOME.news && HOME.news.sources && HOME.news.sources.secretlair; return ((s && s.items) || []).filter((i) => !i.leak || HOME.leaks); };
   function sxWhen(d) {
     const n = Math.round((Date.parse(d) - Date.parse(TODAY)) / 864e5);
@@ -884,8 +903,9 @@
     let h = '<section class="block sxhome"><h2>Secret Lair</h2>';
     if (!SX.pre) h += '<div class="d">' + (SX.failedAt ? "Couldn\u2019t load the Secret Lair drop list. It tries again shortly; the button below still works." : "Loading Secret Lair drops…") + "</div>";
     else {
-      const cut = sxCut(60), gs = sxGroups(SX.pre, SX.slx, sxNews()).filter((g) => g.d >= cut).slice(0, 3);
-      h += gs.length ? gs.map(sxRow).join("") : '<div class="d">No Secret Lair drops in the last two months.</div>';
+      const tz = sxTeasers(SX.pre, sxNews(), sxStore()).slice(0, 2), cut = sxCut(60);
+      const gs = sxGroups(SX.pre, SX.slx, sxNews()).filter((g) => g.d >= cut).slice(0, Math.max(1, 3 - tz.length));   // three rows in all, teasers first
+      h += tz.map(sxTeaserRow).join("") + (gs.length ? gs.map(sxRow).join("") : tz.length ? "" : '<div class="d">No Secret Lair drops in the last two months.</div>');
     }
     const news = sxNews().slice(0, 3);
     if (news.length) h += '<div class="sxsub">Latest news</div>' + news.map(newsRow).join("");
@@ -897,7 +917,8 @@
     const coming = gs.filter((g) => g.d > TODAY).reverse(), recent = gs.filter((g) => g.d <= TODAY && g.d >= cut);
     const day = (g) => '<div class="sxh"><b>' + esc(shortDate(g.d)) + "</b><span>" + esc(sxWhen(g.d)) + "</span></div>" + g.news.map(newsRow).join("") + g.drops.map(deckTile).join("") + sxNewCards(g);
     let h = '<div class="d">Dates are Scryfall’s first-sale dates. Drops it has no cards for yet (under Coming up) keep our card source’s date, which can be off. Drop names come from that source too, and it can lag a few days.</div>';
-    h += '<section class="block"><h2>Coming up</h2>' + (coming.length ? coming.map(day).join("") : '<div class="d">No upcoming drops in the data yet. New ones appear here once Scryfall lists their cards, usually on launch day. Announcements show under News.</div>') + "</section>";
+    const tz = sxTeasers(D.precons, sxNews(), sxStore());
+    h += '<section class="block"><h2>Coming up</h2>' + tz.map(sxTeaserRow).join("") + (coming.length ? coming.map(day).join("") : tz.length ? "" : '<div class="d">No upcoming drops in the data yet. New ones appear here once Scryfall lists their cards, usually on launch day. Announcements show under News.</div>') + "</section>";
     h += '<section class="block"><h2>Just released</h2>' + (recent.length ? recent.map(day).join("") : '<div class="d">Nothing in the last two months.</div>') + "</section>";
     const news = sxNews(), s = HOME.news && HOME.news.sources && HOME.news.sources.secretlair;
     h += '<section class="block"><h2>News</h2>' + (!HOME.news ? '<div class="d">Loading news…</div>' : news.length ? news.slice(0, v.newsAll ? 40 : 6).map(newsRow).join("") : '<div class="d">No Secret Lair news yet.</div>');

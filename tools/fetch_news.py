@@ -3,6 +3,7 @@
 Sources: Wizards' news hub, EDHREC articles, and r/magicTCG (posts flaired as leaks are marked).
 A fourth list, "secretlair", collects Secret Lair news: Wizards' archive search for "secret lair", plus anything the
 other sources posted about it. It is kept between runs (up to SL_KEEP_DAYS), so older announcements stay findable.
+A fifth, "store", is the Secret Lair store's own "Coming Soon" teasers (names only, no dates).
 Each source is fetched separately; a source that fails is recorded with its error and skipped. A failed source keeps its
 previous headlines for at most STALE_DAYS, then shows none (so the app can ask the reader's own device instead).
 Every source records "at", the last time it really worked.
@@ -21,6 +22,7 @@ SL_KEEP_DAYS = 180    # how long a Secret Lair item stays on the Secret Lair lis
 SL_KEEP = 40
 MAX_ARTICLE_FETCH = 25  # article pages read per run, for each of the news page and the archive search, to learn a Wizards article's date and picture (only new ones are read)
 WIZ = "https://magic.wizards.com"
+STORE = "https://secretlair.wizards.com/us"   # robots.txt allows /us; the "Coming Soon" teasers are in the page's upcoming_event_slides
 SL_RE = re.compile(r"secret[ -]?lair|superdrop", re.I)
 MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December"
 LAUNCH_RE = re.compile(r"(?:launch(?:es)?|(?:arrives?|goes? on sale)(?=[^.!?]{0,60}?(?:storefront|secret ?lair)))\b[^.!?]{0,80}?\b(" + MONTHS + r")\s+(\d{1,2})(?!\d)(?:st|nd|rd|th)?(?:,\s*(\d{4}))?", re.I)
@@ -212,6 +214,68 @@ def parse_reddit(data):
     return out[:25]
 
 
+def balanced_array(text, start):
+    """The JSON array that starts at text[start] == "[", or None if it never closes."""
+    depth, in_str, esc = 0, False, False
+    for n in range(start, len(text)):
+        ch = text[n]
+        if in_str:
+            if esc:
+                esc = False
+            elif ch == "\\":
+                esc = True
+            elif ch == '"':
+                in_str = False
+        elif ch == '"':
+            in_str = True
+        elif ch == "[":
+            depth += 1
+        elif ch == "]":
+            depth -= 1
+            if depth == 0:
+                return text[start:n + 1]
+    return None
+
+
+def parse_store(page, prev=(), now=None):
+    """The Secret Lair store's teasers ("Doomsdrop", "Coming Soon") from its home page, as news items. An empty list is a real answer
+    (no drop is teased); a page that isn't the store's, or whose teaser data can't be read, raises so the old list is kept instead.
+    The idea of reading upcoming_event_slides comes from rilthewiz/secret-lair-watch (MIT)."""
+    if "Secret Lair" not in (re.search(r"<title>(.*?)</title>", page, re.S | re.I) or [None, ""])[1]:
+        raise ValueError("not the Secret Lair store page (a queue or error page?)")
+    arrays = [m.end() for m in re.finditer(r"upcoming_event_slides\s*=\s*(?=\[)", page)]
+    if not arrays:
+        raise ValueError("no upcoming_event_slides on the store page (layout changed?)")
+    seen_at = {i.get("link"): i.get("seen") for i in prev}
+    items, keys = [], set()
+    for start in arrays:
+        raw = balanced_array(page, start)
+        if raw is None:
+            raise ValueError("the store's upcoming_event_slides never closes")
+        if raw != "[]" and re.match(r"\s*\.", page[start + len(raw):]):
+            raise ValueError("the store's upcoming_event_slides is filtered or changed after it is set (layout changed?)")
+        try:
+            slides = json.loads(raw)
+        except ValueError:
+            try:
+                slides = json.loads(re.sub(r",\s*([\]}])", r"\1", raw))   # hand-kept JSON with a trailing comma
+            except ValueError:
+                raise ValueError("the store's upcoming_event_slides can't be read")
+        for sl in slides if isinstance(slides, list) else []:
+            if not isinstance(sl, dict) or sl.get("visible") is False:
+                continue
+            title = clean(str(sl.get("title") or sl.get("event_name") or ""))
+            anchor = str(sl.get("anchor_link") or "").strip().lstrip("#/")
+            key = re.sub(r"[^a-z0-9]+", "-", (anchor or title).lower()).strip("-")
+            if not title or not key or key in keys:
+                continue
+            keys.add(key)
+            link = STORE + "#" + (anchor or key)   # one link per teaser, so each keeps its own "seen"
+            items.append({"title": title[:120], "link": link, "date": "", "source": "Secret Lair store", "status": clean(str(sl.get("subtitle") or ""))[:40],
+                          "seen": seen_at.get(link) or (now.isoformat() if now else "")})
+    return items
+
+
 def parse_time(text):
     try:
         return datetime.fromisoformat(text)
@@ -229,14 +293,15 @@ def last_good(prev):
     return max(dates) if dates else None
 
 
-def run_source(fn, prev, now):
-    """One source's record: {ok, items, error, at}. A failing source keeps its last headlines only while they are fresh."""
+def run_source(fn, prev, now, empty_ok=False):
+    """One source's record: {ok, items, error, at}. A failing source keeps its last headlines only while they are fresh.
+    empty_ok: an empty list is a real answer (the store teases nothing), not a failure."""
     try:
         items = fn()
-        error = "" if items else "no items found"
+        error = "" if items or empty_ok else "no items found"
     except Exception as e:
         items, error = None, f"{type(e).__name__}: {e}"[:200]
-    if items:
+    if items is not None and (items or empty_ok):
         return {"ok": True, "items": items, "error": "", "at": now.isoformat()}
     at = last_good(prev)
     keep = prev.get("items", []) if at and now - at <= timedelta(days=STALE_DAYS) else []
@@ -276,6 +341,8 @@ def main():
     for key, fn in plan:
         result["sources"][key] = run_source(fn, old.get(key, {}), now)
     archive = run_source(lambda: wizards_secret_lair(known, [MAX_ARTICLE_FETCH]), old.get("secretlair", {}), now)
+    old_store = old.get("store", {})
+    result["sources"]["store"] = run_source(lambda: parse_store(get(STORE).decode("utf-8", "replace"), old_store.get("items", []), now), old_store, now, empty_ok=True)
     others = [i for k in ("wizards", "edhrec", "reddit") for i in result["sources"][k]["items"] if is_sl(i)]
     sl = {"ok": archive["ok"], "items": secret_lair(archive, others, old.get("secretlair", {}), now), "error": archive["error"], "at": archive["at"]}
     result["sources"]["secretlair"] = sl
@@ -283,7 +350,7 @@ def main():
         print(key, "ok" if v["ok"] else "FAILED " + v["error"], len(v["items"]), file=sys.stderr)
     # Rewrite the file only when the headlines (or a source's health) changed, or once a day so each source's "at" stays current
     # (the daily price and combo refreshes commit then anyway). A run where nothing changed otherwise publishes nothing.
-    strip = lambda r: {k: (v["ok"], [(i.get("link"), i.get("date"), i.get("launch"), i.get("img")) for i in v["items"]]) for k, v in r["sources"].items()}
+    strip = lambda r: {k: (v["ok"] or k == "store", [(i.get("link"), i.get("date"), i.get("launch"), i.get("img"), i.get("status")) for i in v["items"]]) for k, v in r["sources"].items()}
     if old and old_built and now - old_built < timedelta(hours=24) and strip({"sources": old}) == strip(result):
         print("headlines unchanged", file=sys.stderr)
         return
