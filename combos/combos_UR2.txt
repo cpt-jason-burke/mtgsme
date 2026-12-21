@@ -1,3 +1,51 @@
+## Combo 1054-3765-4838
+Cards: Najal, the Storm Runner + Worldfire + Dragon's Approach
+Color identity: UR | Bracket: 4+ (Ruthless) | Popularity: 7 | Commander: legal | Mana needed: {8}{R}{R}{R}{R}
+Produces: Each opponent loses the game; Near-infinite lifeloss; Exile all permanents; Exile all cards in hands and graveyards; Mass Land Denial
+Start: Najal, the Storm Runner (battlefield); Worldfire (hand); Dragon's Approach (hand)
+Steps: Cast Dragon's Approach by paying {2}{R}.
+  Holding priority, cast Worldfire by paying {6}{R}{R}{R}, exiling all permanents, all cards in all hands and graveyards, and setting each player's life total to one.
+  Resolve Dragon's Approach, dealing 3 damage to each opponent.
+  Each opponent loses the game due to having less than zero life.
+
+## Combo 1061-1235-1953
+Cards: Brudiclad, Telchor Engineer + Timestream Navigator + Twinflame
+Color identity: UR | Bracket: 4+ (Ruthless) | Popularity: 110 | Commander: legal | Mana needed: {3}{U}{U}{R} on your first turn, with {2}{U}{U} available on each extra turn
+Produces: Infinite turns; Lock
+Start: Brudiclad, Telchor Engineer (battlefield); Timestream Navigator (battlefield); Twinflame (hand)
+Prerequisites: You have the city's blessing.
+  Timestream Navigator does not have summoning sickness.
+Steps: Cast Twinflame by paying {1}{R}, creating a token copy of Timestream Navigator.
+  At the beginning of your combat phase, Brudiclad triggers, creating a 2/1 Phyrexian Myr creature token, then choosing to have all tokens you control become copies of the Timestream Navigator token.
+  Activate Timestream Navigator by paying {2}{U}{U} and tapping it and putting it onto the bottom of your library, causing you to take an extra turn after this one.
+  Move to your next turn.
+  Repeat from step 2.
+
+## Combo 1061-1339-4189
+Cards: The Locust God + Jalira, Master Polymorphist + Timestream Navigator
+Color identity: UR | Bracket: 4+ (Ruthless) | Popularity: 5 | Commander: legal | Mana needed: {4}{U}{U}{U} each turn
+Produces: Infinite turns; Lock
+Start: The Locust God (battlefield); Jalira, Master Polymorphist (battlefield); Timestream Navigator (battlefield)
+Prerequisites: You have the city's blessing.
+  Timestream Navigator and Jalira do not have summoning sickness.
+  You have no other nonlegendary creatures in your library.
+Steps: During your draw step, The Locust God triggers, creating a 1/1 Insect creature token with flying and haste.
+  Activate Timestream Navigator by paying {2}{U}{U}, tapping it and putting it on the bottom of your library, causing you to take an extra turn after this one.
+  Activate Jalira by paying {2}{U}, tapping it and sacrificing the Insect, causing you to reveal Timestream Navigator and put it onto the battlefield.
+  Repeat each turn.
+
+## Combo 1061-1476-6787
+Cards: Moonlit Meditation + Timestream Navigator + Legion Warboss
+Color identity: UR | Bracket: 4+ (Ruthless) | Popularity: 3 | Commander: legal | Mana needed: {2}{U}{U} each turn
+Produces: Infinite turns; Lock
+Start: Moonlit Meditation (battlefield: attached to Timestream Navigator); Timestream Navigator (battlefield); Legion Warboss (battlefield)
+Prerequisites: You have the city's blessing and/or control nine or more permanents.
+  You have not created any tokens this turn.
+Steps: At the beginning of your combat phase, Legion Warboss triggers, creating a token copy of Timestream Navigator due to Moonlit Meditation and giving that token haste until end of turn.
+  If you do not have the city's blessing, the Timestream Navigator token will give you the city's blessing.
+  Activate the Timestream Navigator token by paying {2}{U}{U}, tapping it and putting it from the battlefield onto the bottom of your library, causing you to take an extra turn after this one.
+  Repeat each turn.
+
 ## Combo 1061-1564-1953
 Cards: Brudiclad, Telchor Engineer + Timestream Navigator + Tempt with Reflections
 Color identity: UR | Bracket: 4+ (Ruthless) | Popularity: 40 | Commander: legal | Mana needed: {5}{U}{U}{U} on your first turn, with {2}{U}{U} available on each extra turn
@@ -168,7 +216,7 @@ Steps: Cast Timestream Navigator by paying {1}{U}.
 
 ## Combo 1061-4183
 Cards: Saheeli, the Sun's Brilliance + Timestream Navigator
-Color identity: UR | Bracket: 4+ (Ruthless) | Popularity: 900 | Commander: legal | Mana needed: {2}{U}{U}{U}{R} each turn
+Color identity: UR | Bracket: 4+ (Ruthless) | Popularity: 890 | Commander: legal | Mana needed: {2}{U}{U}{U}{R} each turn
 Produces: Infinite turns; Lock
 Start: Saheeli, the Sun's Brilliance (battlefield); Timestream Navigator (battlefield)
 Prerequisites: You have the city's blessing.
@@ -189,7 +237,7 @@ Steps: Activate The Fire Crystal by paying {4}{R}{R} and tapping it, creating a 
 
 ## Combo 1066-1878-2634-5195
 Cards: Rootha, Mercurial Artist + Jeska's Will + Storm-Kiln Artist + Borne Upon a Wind
-Color identity: UR | Bracket: 3+ (Powerful) | Popularity: 53 | Commander: legal | Mana needed: {4}{U}{R}
+Color identity: UR | Bracket: 3+ (Powerful) | Popularity: 54 | Commander: legal | Mana needed: {4}{U}{R}
 Produces: Infinite red mana; Exile your library with the ability to play the exiled cards until end of turn; Infinite artifact ETB; Infinite artifact LTB; Infinite creature LTB; Infinite creature ETB; Infinite storm count; Infinite magecraft triggers
 Start: Rootha, Mercurial Artist (battlefield); Jeska's Will (hand); Storm-Kiln Artist (battlefield); Borne Upon a Wind (hand)
 Prerequisites: An opponent has four or more cards in hand.
@@ -249,7 +297,7 @@ Steps: Cast Borne Upon a Wind by paying {1}{U}, allowing you to cast spells as t
 
 ## Combo 1077-8195--222
 Cards: Venser, Fervent Forger + Wrong Turn
-Color identity: UR | Bracket: 2-3+ (Oddball) | Popularity: 69 | Commander: legal | Mana needed: {2}{U} plus the cost of copying Venser
+Color identity: UR | Bracket: 2-3+ (Oddball) | Popularity: 70 | Commander: legal | Mana needed: {2}{U} plus the cost of copying Venser
 Produces: Infinite copies of permanents opponents control; Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers
 Requires: Instant or Sorcery that Creates One or More Copies of an Opposing Creature (hand)
 Start: Venser, Fervent Forger (battlefield); Wrong Turn (hand)
@@ -262,7 +310,7 @@ Steps: Cast Wrong Turn by paying {2}{U}, causing target opponent to gain control
 
 ## Combo 1077-8195--223
 Cards: Venser, Fervent Forger + Wrong Turn
-Color identity: UR | Bracket: 2-3+ (Oddball) | Popularity: 69 | Commander: legal | Mana needed: {2}{U} plus the cost of copying Venser
+Color identity: UR | Bracket: 2-3+ (Oddball) | Popularity: 70 | Commander: legal | Mana needed: {2}{U} plus the cost of copying Venser
 Produces: Infinite copies of permanents opponents control; Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers
 Requires: Clone — Can Copy Opponent's Creatures (hand)
 Start: Venser, Fervent Forger (battlefield); Wrong Turn (hand)
@@ -2206,7 +2254,7 @@ Steps: Activate Emry by tapping it, targeting Welding Jar.
 
 ## Combo 1170-1329-1492-1849
 Cards: Emry, Lurker of the Loch + Displacer Kitten + Welding Jar + Mass Hysteria
-Color identity: UR | Bracket: 3+ (Powerful) | Popularity: 2 | Commander: legal
+Color identity: UR | Bracket: 3+ (Powerful) | Popularity: 3 | Commander: legal
 Produces: Infinite self-mill; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite storm count
 Start: Emry, Lurker of the Loch (battlefield); Displacer Kitten (battlefield); Welding Jar (battlefield); Mass Hysteria (battlefield)
 Prerequisites: There is at least one additional artifact on the battlefield.
@@ -2389,7 +2437,7 @@ Steps: Activate Emry by tapping it, allowing you to cast Welding Jar from your g
 
 ## Combo 1170-1329-1492-8201
 Cards: Emry, Lurker of the Loch + Displacer Kitten + Welding Jar + Samut, Hazoret's Champion
-Color identity: UR | Bracket: 3+ (Powerful) | Popularity: 2 | Commander: legal
+Color identity: UR | Bracket: 3+ (Powerful) | Popularity: 1 | Commander: legal
 Produces: Infinite self-mill; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite storm count
 Start: Emry, Lurker of the Loch (battlefield); Displacer Kitten (battlefield); Welding Jar (battlefield); Samut, Hazoret's Champion (battlefield)
 Prerequisites: There is at least one additional artifact on the battlefield.
@@ -3235,7 +3283,7 @@ Steps: Activate Emry by tapping it, allowing you to cast Tormod's Crypt from you
 
 ## Combo 1170-1329-4211-8201
 Cards: Emry, Lurker of the Loch + Displacer Kitten + Tormod's Crypt + Samut, Hazoret's Champion
-Color identity: UR | Bracket: 3+ (Powerful) | Popularity: 2 | Commander: legal
+Color identity: UR | Bracket: 3+ (Powerful) | Popularity: 3 | Commander: legal
 Produces: Infinite self-mill; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite storm count
 Start: Emry, Lurker of the Loch (battlefield); Displacer Kitten (battlefield); Tormod's Crypt (battlefield); Samut, Hazoret's Champion (battlefield)
 Steps: Activate Emry by tapping it, allowing you to cast Tormod's Crypt from your graveyard.
@@ -3437,7 +3485,7 @@ Steps: Cast Maestro's Gift using Caetus, Sea Tyrant of Segovia's convoke ability
 
 ## Combo 1170-1636-7417-7875
 Cards: Displacer Kitten + Intruder Alarm + Party Thrasher + Sanar, Unfinished Genius // Wild Idea
-Color identity: UR | Bracket: 3+ (Powerful) | Popularity: 4 | Commander: legal | Mana needed: {3}{U}{R}
+Color identity: UR | Bracket: 3+ (Powerful) | Popularity: 5 | Commander: legal | Mana needed: {3}{U}{R}
 Produces: Infinite casts of a specific spell; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count; Put all instant and sorcery cards from your library into your hand
 Start: Displacer Kitten (battlefield); Intruder Alarm (battlefield); Party Thrasher (battlefield); Sanar, Unfinished Genius // Wild Idea (battlefield)
 Prerequisites: You control enough creatures to cast Wild Idea using convoke without paying mana.
@@ -3470,7 +3518,7 @@ Steps: Cast Vibrant Idea using Party Thrasher's convoke ability by tapping creat
 
 ## Combo 1170-1636-7524-7875
 Cards: Displacer Kitten + Intruder Alarm + Party Thrasher + Maelstrom Artisan // Rocket Volley
-Color identity: UR | Bracket: 4+ (Ruthless) | Popularity: 2 | Commander: legal | Mana needed: {1}{R}
+Color identity: UR | Bracket: 4+ (Ruthless) | Popularity: 3 | Commander: legal | Mana needed: {1}{R}
 Produces: Destroy all nonbasic lands opponents control; Mass Land Denial; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite storm count; Near-infinite magecraft triggers
 Start: Displacer Kitten (battlefield); Intruder Alarm (battlefield); Party Thrasher (battlefield); Maelstrom Artisan // Rocket Volley (battlefield)
 Prerequisites: Rocket Volley must have valid targets.
@@ -4578,7 +4626,7 @@ Steps: Cast Twinflame by paying {1}{R}, creating a token copy of Port Razer.
 
 ## Combo 1235-1953-2105
 Cards: Brudiclad, Telchor Engineer + Combat Celebrant + Twinflame
-Color identity: UR | Bracket: 3-4+ (Spicy) | Popularity: 380 | Commander: legal | Mana needed: {1}{R}
+Color identity: UR | Bracket: 3-4+ (Spicy) | Popularity: 390 | Commander: legal | Mana needed: {1}{R}
 Produces: Infinite combat phases; Infinite damage
 Start: Brudiclad, Telchor Engineer (battlefield); Combat Celebrant (battlefield); Twinflame (hand)
 Steps: Cast Twinflame by paying {1}{R}, creating a token copy of Combat Celebrant.
@@ -4998,7 +5046,7 @@ Steps: Cast Venture Deeper from your graveyard for its escape cost by paying {1}
 
 ## Combo 1283-1409-2440
 Cards: Deadeye Navigator + Mana Echoes + Chromatic Orrery
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 14 | Commander: legal | Mana needed: {2}
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 13 | Commander: legal | Mana needed: {2}
 Produces: Infinite colored mana; Infinite colorless mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB
 Start: Deadeye Navigator (battlefield); Mana Echoes (battlefield); Chromatic Orrery (battlefield)
 Prerequisites: Deadeye Navigator is paired with another creature.
@@ -5467,7 +5515,7 @@ Steps: Cast Petals of Insight by discarding Aethertide Whale.
 
 ## Combo 1295-1368-1778-3698
 Cards: Memnite + Grinding Station + Underworld Breach + Thassa's Oracle
-Color identity: UR | Bracket: 3+ (Powerful) | Popularity: 990 | Commander: legal | Mana needed: {1}{U}{U}{R}
+Color identity: UR | Bracket: 3+ (Powerful) | Popularity: 1000 | Commander: legal | Mana needed: {1}{U}{U}{R}
 Produces: Infinite self-mill; Win the game; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers
 Start: Memnite (battlefield); Grinding Station (battlefield); Underworld Breach (hand); Thassa's Oracle (library)
 Prerequisites: You have four or more cards in your graveyard.
@@ -5575,7 +5623,7 @@ Steps: Cast Whim of Volrath with buyback by paying {2}{U}, targeting Ovika.
 
 ## Combo 1298-2034-3923-5195
 Cards: Ovika, Enigma Goliath + Ashnod's Altar + Storm-Kiln Artist + Mystic Speculation
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 14 | Commander: legal | Mana needed: {2}{U}
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 13 | Commander: legal | Mana needed: {2}{U}
 Produces: Infinite scry; Infinite artifact ETB; Infinite artifact LTB; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite creature sacrifice triggers; Infinite storm count
 Start: Ovika, Enigma Goliath (battlefield); Ashnod's Altar (battlefield); Storm-Kiln Artist (battlefield); Mystic Speculation (hand)
 Steps: Cast Mystic Speculation with buyback by paying {2}{U}.
@@ -5914,7 +5962,7 @@ Steps: Activate Meteorite by tapping it, adding {U}.
 ## Combo 1309-1987-2020
 Cards: Ghostly Flicker + Salvager of Secrets + Vadrik, Astral Archmage
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
 Start: Ghostly Flicker (hand); Salvager of Secrets (battlefield); Vadrik, Astral Archmage (battlefield)
 Prerequisites: You control an artifact, creature or land that taps to produce at least {U}
   Vadrik has at least 2 power.
@@ -5959,10 +6007,10 @@ Steps: Cast Ghostly Flicker by paying {U}, targeting Stadium Vendors and Salvage
   Repeat.
 
 ## Combo 1309-1987-3075
-Cards: Ghostly Flicker + Mizzix of the Izmagnus + Salvager of Secrets
+Cards: Ghostly Flicker + Salvager of Secrets + Mizzix of the Izmagnus
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 12 | Commander: legal | Mana needed: {U}
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite storm count; Infinite landfall triggers; Infinite magecraft triggers
-Start: Ghostly Flicker (hand); Mizzix of the Izmagnus (battlefield); Salvager of Secrets (battlefield)
+Start: Ghostly Flicker (hand); Salvager of Secrets (battlefield); Mizzix of the Izmagnus (battlefield)
 Prerequisites: You have at least two experience counters.You control an artifact or land that enters the battlefield untapped and can produce {U}.
 Steps: Cast Ghostly Flicker by paying {U}, targeting Salvager of Secrets and your untapped source, blinking them both.
   When Salvager of Secrets enters the battlefield, return Ghostly Flicker to your hand.
@@ -6773,7 +6821,7 @@ Steps: Activate Ravenous Intruder by sacrificing The One Ring, giving Ravenous I
 
 ## Combo 1329-3363-5330
 Cards: Emry, Lurker of the Loch + The One Ring + Atog
-Color identity: UR | Bracket: 3-4+ (Spicy) | Popularity: 10 | Commander: legal | Mana needed: {4} during each of your turns
+Color identity: UR | Bracket: 3-4+ (Spicy) | Popularity: 11 | Commander: legal | Mana needed: {4} during each of your turns
 Produces: Lock; Prevent all damage that would be dealt to you; You have protection from everything
 Start: Emry, Lurker of the Loch (battlefield); The One Ring (battlefield); Atog (battlefield)
 Prerequisites: Emry does not have summoning sickness.
@@ -6954,7 +7002,7 @@ Steps: Activate Towashi Guide-Bot by tapping it, causing you to draw a card.
 
 ## Combo 1339-1636-3347
 Cards: The Locust God + Lore Broker + Intruder Alarm
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 86 | Commander: legal
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 87 | Commander: legal
 Produces: Near-infinite creature tokens with haste; Infinite looting; Near-infinite untap of all creatures; Infinite draw triggers; Infinite draw triggers for each opponent; Infinite looting for opponents; Infinite self-discard triggers; Infinite self-discard triggers for opponents; Near-infinite creature ETB
 Start: The Locust God (battlefield); Lore Broker (battlefield); Intruder Alarm (battlefield)
 Prerequisites: Lore Broker does not have summoning sickness.
@@ -7595,7 +7643,7 @@ Steps: Draw a card.
 
 ## Combo 1339-2396-6466
 Cards: The Locust God + Shocking Sharpshooter + Ophidian Eye
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 92 | Commander: legal
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 93 | Commander: legal
 Produces: Near-infinite damage; Infinite card draw; Near-infinite creature tokens with haste; Near-infinite creature ETB; Infinite draw triggers
 Start: The Locust God (battlefield); Shocking Sharpshooter (battlefield); Ophidian Eye (battlefield: attached to Shocking Sharpshooter)
 Prerequisites: You have a way to draw a card.
@@ -7631,7 +7679,7 @@ Steps: Draw a card.
 
 ## Combo 1339-2440-2645
 Cards: The Locust God + Mana Echoes + Staff of Domination
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 11 | Commander: legal | Mana needed: {5}
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 12 | Commander: legal | Mana needed: {5}
 Produces: Infinite card draw; Near-infinite colorless mana; Near-infinite creature tokens with haste; Near-infinite lifegain; Near-infinite lifegain triggers; Infinite draw triggers; Near-infinite creature ETB
 Start: The Locust God (battlefield); Mana Echoes (battlefield); Staff of Domination (battlefield)
 Prerequisites: You control at least five Insects.
@@ -7964,7 +8012,7 @@ Steps: Draw a card.
 
 ## Combo 1339-6092-6847
 Cards: The Locust God + Niv-Mizzet, Visionary + Weftstalker Ardent
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 350 | Commander: legal
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 360 | Commander: legal
 Produces: Near-infinite damage; Infinite card draw; Near-infinite creature tokens with haste; Near-infinite creature ETB; Infinite draw triggers
 Start: The Locust God (battlefield); Niv-Mizzet, Visionary (battlefield); Weftstalker Ardent (battlefield)
 Prerequisites: You have a way to draw a card.
@@ -8972,7 +9020,7 @@ Steps: At tbe beginning of your combat phase, Mirage Phalanx and Wormfang Manta 
 
 ## Combo 1379-1486-1651
 Cards: Magda, Brazen Outlaw + Clock of Omens + Encroaching Mycosynth
-Color identity: UR | Bracket: 3-4+ (Spicy) | Popularity: 140 | Commander: legal
+Color identity: UR | Bracket: 3-4+ (Spicy) | Popularity: 130 | Commander: legal
 Produces: Infinite tapped Treasure tokens; Put all artifact cards and a subset of creature cards from your library onto the battlefield; Infinite artifact tokens; Infinite artifact ETB
 Start: Magda, Brazen Outlaw (battlefield); Clock of Omens (battlefield); Encroaching Mycosynth (battlefield)
 Steps: Activate Clock of Omens by tapping Magda and another artifact, targeting Magda.
@@ -9176,7 +9224,7 @@ Steps: If Rousing Refrain is in your hand, cast it by paying {3}{R}{R}.
 
 ## Combo 1409-1418-1449
 Cards: Deadeye Navigator + Virtue of Knowledge // Vantress Visions + Plundering Barbarian
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 15 | Commander: legal | Mana needed: {1}{U}
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 16 | Commander: legal | Mana needed: {1}{U}
 Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB
 Start: Deadeye Navigator (battlefield: is paired with Plundering Barbarian); Virtue of Knowledge // Vantress Visions (battlefield); Plundering Barbarian (battlefield)
 Steps: Activate Plundering Barbarian by paying {1}{U}, blinking it.
@@ -9218,7 +9266,7 @@ Steps: Activate Patron of the Arts by paying {1}{U}, blinking it.
 
 ## Combo 1409-1418-2208
 Cards: Deadeye Navigator + Virtue of Knowledge // Vantress Visions + Charming Scoundrel
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 68 | Commander: legal | Mana needed: {1}{U}
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 69 | Commander: legal | Mana needed: {1}{U}
 Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB
 Start: Deadeye Navigator (battlefield); Virtue of Knowledge // Vantress Visions (battlefield); Charming Scoundrel (battlefield)
 Prerequisites: Deadeye Navigator is paired with Charming Scoundrel.
@@ -9243,7 +9291,7 @@ Steps: Activate Wily Goblin by paying {1}{U}, blinking it.
 
 ## Combo 1409-1418-5418
 Cards: Deadeye Navigator + Virtue of Knowledge // Vantress Visions + Exhibition Magician
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal | Mana needed: {1}{U}
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal | Mana needed: {1}{U}
 Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB
 Start: Deadeye Navigator (battlefield: is paired with Exhibition Magician); Virtue of Knowledge // Vantress Visions (battlefield); Exhibition Magician (battlefield)
 Steps: Activate Exhibition Magician by paying {1}{U}, blinking it.
@@ -9340,7 +9388,7 @@ Steps: Activate Plundering Barbarian by paying {1}{U}, blinking it.
 
 ## Combo 1409-1449-6751
 Cards: Deadeye Navigator + Starfield Vocalist + Plundering Barbarian
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 25 | Commander: legal | Mana needed: {1}{U}
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 26 | Commander: legal | Mana needed: {1}{U}
 Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB
 Start: Deadeye Navigator (battlefield: is paired with Plundering Barbarian); Starfield Vocalist (battlefield); Plundering Barbarian (battlefield)
 Steps: Activate Plundering Barbarian by paying {1}{U}, blinking it.
@@ -9605,7 +9653,7 @@ Steps: Activate Charming Scoundrel by paying {1}{U}, blinking it.
 
 ## Combo 1409-2208-6751
 Cards: Deadeye Navigator + Starfield Vocalist + Charming Scoundrel
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 79 | Commander: legal | Mana needed: {1}{U}
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 80 | Commander: legal | Mana needed: {1}{U}
 Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB
 Start: Deadeye Navigator (battlefield: is paired with Charming Scoundrel); Starfield Vocalist (battlefield); Charming Scoundrel (battlefield)
 Steps: Activate Charming Scoundrel by paying {1}{U}, blinking it.
@@ -9617,7 +9665,7 @@ Steps: Activate Charming Scoundrel by paying {1}{U}, blinking it.
 
 ## Combo 1409-2307-5184
 Cards: Deadeye Navigator + Xorn + Corsair Captain
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 26 | Commander: legal | Mana needed: {1}{U}
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 25 | Commander: legal | Mana needed: {1}{U}
 Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB
 Start: Deadeye Navigator (battlefield: is paired with Corsair Captain); Xorn (battlefield); Corsair Captain (battlefield)
 Steps: Activate Corsair Captain by paying {1}{U}, blinking it.
@@ -9787,7 +9835,7 @@ Steps: Activate Sarkhan by paying {1}{U}, blinking it.
 
 ## Combo 1409-2972-6693
 Cards: Deadeye Navigator + Ganax, Astral Hunter + Sarkhan, Soul Aflame
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 690 | Commander: legal | Mana needed: {4}{R} plus commander tax if applicable
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 680 | Commander: legal | Mana needed: {4}{R} plus commander tax if applicable
 Produces: Infinite creature LTB; Infinite creature ETB
 Start: Deadeye Navigator (battlefield); Ganax, Astral Hunter (hand, command zone); Sarkhan, Soul Aflame (battlefield)
 Steps: Cast Ganax either from your hand or from the command zone by paying {3}{R} plus commander tax, if applicable.
@@ -10015,7 +10063,7 @@ Steps: Activate Exhibition Magician by paying {1}{U}, blinking it.
 
 ## Combo 1409-5418-6751
 Cards: Deadeye Navigator + Starfield Vocalist + Exhibition Magician
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal | Mana needed: {1}{U}
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal | Mana needed: {1}{U}
 Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB
 Start: Deadeye Navigator (battlefield: is paired with Exhibition Magician); Starfield Vocalist (battlefield); Exhibition Magician (battlefield)
 Steps: Activate Exhibition Magician by paying {1}{U}, blinking it.
@@ -10235,7 +10283,7 @@ Steps: Cast Time Warp by paying {3}{U}{U}.
 
 ## Combo 1418-4280-5959
 Cards: Alania, Divergent Storm + Virtue of Knowledge // Vantress Visions + Veyran, Voice of Duality
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 93 | Commander: legal | Mana needed: {1}{U}
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 94 | Commander: legal | Mana needed: {1}{U}
 Produces: Infinite card draw for any number of opponents; Infinitely large creature until end of turn; Infinite magecraft triggers; Infinite draw triggers for any number of opponents
 Start: Alania, Divergent Storm (battlefield); Virtue of Knowledge // Vantress Visions (hand); Veyran, Voice of Duality (battlefield)
 Prerequisites: You have a way to put an activated and/or a triggered ability onto the stack.
@@ -10277,7 +10325,7 @@ Steps: Activate Altar of Dementia by sacrificing Famished Foragers.
 
 ## Combo 1418-5334-5959
 Cards: Alania, Divergent Storm + Virtue of Knowledge // Vantress Visions + Roaming Throne
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 44 | Commander: legal | Mana needed: {1}{U}
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 45 | Commander: legal | Mana needed: {1}{U}
 Produces: Infinite card draw for any number of opponents; Infinite magecraft triggers; Infinite draw triggers for any number of opponents
 Start: Alania, Divergent Storm (battlefield); Virtue of Knowledge // Vantress Visions (hand); Roaming Throne (battlefield)
 Prerequisites: "Otter" or "Wizard" chosen with Roaming Throne.
@@ -10410,7 +10458,7 @@ Steps: Activate Grinding Station by tapping it and sacrificing Lesser Masticore.
 
 ## Combo 1429-3698-6792
 Cards: Grinding Station + Mm'menon, Uthros Exile + Lesser Masticore
-Color identity: UR | Bracket: 3-4+ (Spicy) | Popularity: 17 | Commander: legal
+Color identity: UR | Bracket: 3-4+ (Spicy) | Popularity: 18 | Commander: legal
 Produces: Infinite mill; Infinite self-mill; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Grinding Station (battlefield); Mm'menon, Uthros Exile (battlefield); Lesser Masticore (battlefield: without a -1/-1 counter on it)
 Steps: Activate Grinding Station by tapping it and sacrificing Lesser Masticore.
@@ -10504,7 +10552,7 @@ Steps: Activate Goblin Bombardment by sacrificing Lesser Masticore.
 
 ## Combo 1429-5147-6792
 Cards: Goblin Bombardment + Mm'menon, Uthros Exile + Lesser Masticore
-Color identity: UR | Bracket: 3-4+ (Spicy) | Popularity: 39 | Commander: legal
+Color identity: UR | Bracket: 3-4+ (Spicy) | Popularity: 40 | Commander: legal
 Produces: Infinite damage; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Goblin Bombardment (battlefield); Mm'menon, Uthros Exile (battlefield); Lesser Masticore (battlefield: without a -1/-1 counter on it)
 Steps: Activate Goblin Bombardment by sacrificing Lesser Masticore.
@@ -10660,7 +10708,7 @@ Steps: Activate Ioreth of the Healing House by tapping it, targeting Kelpie Guid
 
 ## Combo 1432-2872-7786
 Cards: Hawkeye's Bow + Ioreth of the Healing House + Clever Conjurer
-Color identity: UR | Bracket: 3-4+ (Spicy) | Popularity: 81 | Commander: legal
+Color identity: UR | Bracket: 3-4+ (Spicy) | Popularity: 82 | Commander: legal
 Produces: Infinite damage
 Start: Hawkeye's Bow (battlefield: attached to either Ioreth of the Healing House or Clever Conjurer); Ioreth of the Healing House (battlefield: without summoning sickness); Clever Conjurer (battlefield: without summoning sickness)
 Steps: Activate Ioreth of the Healing House by tapping it, targeting Clever Conjurer.
@@ -10929,7 +10977,7 @@ Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card 
 
 ## Combo 1458-3805--174
 Cards: Nettle Drone + Banishing Knack
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 84 | Commander: legal | Mana needed: {U}
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 85 | Commander: legal | Mana needed: {U}
 Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite storm count
 Requires: Colorless permanent castable for {0} that survives (battlefield)
 Start: Nettle Drone (battlefield); Banishing Knack (hand)
@@ -11096,7 +11144,7 @@ Steps: Cause Magda to become an artifact using Neurok Transmuter.
 
 ## Combo 1486-1744-2719-2972
 Cards: Magda, Brazen Outlaw + Ganax, Astral Hunter + Rite of Replication + Sakashima of a Thousand Faces
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 31 | Commander: legal | Mana needed: {7}{U}{U}
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 30 | Commander: legal | Mana needed: {7}{U}{U}
 Produces: Put a selection of creature cards from your library onto the battlefield
 Start: Magda, Brazen Outlaw (battlefield); Ganax, Astral Hunter (battlefield); Rite of Replication (hand); Sakashima of a Thousand Faces (battlefield)
 Steps: Cast Rite of Replication with kicker by paying {7}{U}{U}, creating five token copies of Ganax.
@@ -11364,6 +11412,18 @@ Steps: Give Olivia's Attendants indestructible, if needed.
   Repeat from step ? for each remaining trigger, skipping step ? on the last trigger.
   Repeat from step 2.
 
+## Combo 1506-4067-5242
+Cards: Lu Xun, Scholar General + Mind Over Matter + Burning Anger
+Color identity: UR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Produces: Near-infinite damage; Infinite looting; Infinite draw triggers; Infinite self-discard triggers
+Start: Lu Xun, Scholar General (battlefield); Mind Over Matter (battlefield); Burning Anger (battlefield)
+Prerequisites: Burning Anger is attached to Lu Xun.
+  Lu Xun doesn't have summoning sickness.
+Steps: Activate Lu Xun by tapping it, dealing 1 damage to an opponent.
+  Lu Xun triggers, causing you to draw a card.
+  Activate Mind over Matter by discarding a card, untapping Lu Xun.
+  Repeat.
+
 ## Combo 1506-4067-5806
 Cards: Thieving Otter + Mind Over Matter + Burning Anger
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
@@ -11483,10 +11543,10 @@ Steps: Cast Ghostly Flicker by paying {U}, targeting Stadium Vendors and Mnemoni
   Repeat.
 
 ## Combo 1518-1987-3277
-Cards: Will Kenrith + Ghostly Flicker + Izzet Chronarch
+Cards: Ghostly Flicker + Izzet Chronarch + Will Kenrith
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 5 | Commander: legal
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count; Infinite landfall triggers
-Start: Will Kenrith (battlefield); Ghostly Flicker (hand); Izzet Chronarch (battlefield)
+Start: Ghostly Flicker (hand); Izzet Chronarch (battlefield); Will Kenrith (battlefield)
 Prerequisites: Will Kenrith has at least two loyalty counters.
   You control an artifact and/or land that enters the battlefield untapped and can tap to produce at least {U}.
 Steps: Activate Will's second ability by removing two loyalty counters from it, causing target player to draw two cards and causing all instant, sorcery and planeswalker spells you cast to cost {2} less this turn.
@@ -12438,7 +12498,7 @@ Notes: You may start the combo controlling fewer that six creatures that share a
 
 ## Combo 1618-2103-6496--97
 Cards: The Tenth Doctor + Taigam, Master Opportunist + Capture of Jingzhou
-Color identity: UR | Bracket: 4+ (Ruthless) | Popularity: 89 | Commander: legal | Mana needed: {7} each extra turn
+Color identity: UR | Bracket: 4+ (Ruthless) | Popularity: 90 | Commander: legal | Mana needed: {7} each extra turn
 Produces: Infinite turns; Lock
 Requires: Self-Suspending Instant or Sorcery (hand, exile: with time counter(s) on it)
 Start: The Tenth Doctor (battlefield); Taigam, Master Opportunist (battlefield); Capture of Jingzhou (hand)
@@ -13212,7 +13272,7 @@ Steps: Activate Gwyndala's second ability by paying {2}, turning each artifact t
 
 ## Combo 1636-1649-5346
 Cards: Goblin Engineer + Crime Novelist + Intruder Alarm
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 57 | Commander: legal | Mana needed: {R}
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 56 | Commander: legal | Mana needed: {R}
 Produces: Infinite mana creatures you control can produce; Infinite +1/+1 counters on a creature; Infinite untap of creatures; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Goblin Engineer (battlefield: without summoning sickness); Crime Novelist (battlefield); Intruder Alarm (battlefield)
 Prerequisites: You control a nontoken artifact creature with mana value 3 or less.
@@ -13385,7 +13445,7 @@ Steps: Activate Jaxis by paying {R}, tapping it and discarding a card, creating 
 
 ## Combo 1636-2554-7542
 Cards: Intruder Alarm + Harmonized Trio // Brainstorm + Third Path Iconoclast
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 56 | Commander: legal
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 57 | Commander: legal
 Produces: Infinite card draw; Near-infinite creature tokens; Near-infinite untap of all creatures; Infinite draw triggers; Near-infinite creature ETB; Near-infinite magecraft triggers; Near-infinite storm count
 Start: Intruder Alarm (battlefield); Harmonized Trio // Brainstorm (battlefield: without summoning sickness); Third Path Iconoclast (battlefield)
 Prerequisites: You control a creature that can tap to produce at least {U}.
@@ -13888,7 +13948,7 @@ Steps: Activate Sensei's Divining Top's second ability by tapping it, causing yo
 
 ## Combo 1661-5078-5901
 Cards: Sensei's Divining Top + Artist's Talent + Magus of the Future
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 11 | Commander: legal
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 12 | Commander: legal
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite storm count
 Start: Sensei's Divining Top (battlefield); Artist's Talent (battlefield: is at least level 2); Magus of the Future (battlefield)
 Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
@@ -13937,7 +13997,7 @@ Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card 
 
 ## Combo 1661-5078-7913
 Cards: Sensei's Divining Top + Iron Lad, Young Avenger + Magus of the Future
-Color identity: UR | Bracket: 3-4+ (Spicy) | Popularity: 4 | Commander: legal
+Color identity: UR | Bracket: 3-4+ (Spicy) | Popularity: 5 | Commander: legal
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite storm count
 Start: Sensei's Divining Top (battlefield); Iron Lad, Young Avenger (battlefield); Magus of the Future (battlefield)
 Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
@@ -14305,7 +14365,7 @@ Steps: Activate Mana Vault by tapping it, adding {C}{C}{C}.
 
 ## Combo 1690-2364-2538-4908
 Cards: Jhoira, Weatherlight Captain + Words of Wind + Enthusiastic Mechanaut + Mana Vault
-Color identity: UR | Bracket: 4+ (Ruthless) | Popularity: 660 | Commander: legal
+Color identity: UR | Bracket: 4+ (Ruthless) | Popularity: 650 | Commander: legal
 Produces: Infinite colorless mana; Return all permanents opponents control to their owner's hand; Infinite storm count; Infinite creature LTB; Infinite creature ETB; Mass Land Denial
 Start: Jhoira, Weatherlight Captain (battlefield); Words of Wind (battlefield); Enthusiastic Mechanaut (battlefield); Mana Vault (battlefield)
 Prerequisites: You have an artifact permanent in hand that can be cast for at most {1} due to Enthusiastic Mechanaut.
@@ -14787,7 +14847,7 @@ Notes: In some game states, it is correct to copy the mana-producing permanent i
 
 ## Combo 1704-4493-5195-7063
 Cards: Krark, the Thumbless + Irenicus's Vile Duplication + Ember Island Production + Storm-Kiln Artist
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 45 | Commander: legal | Mana needed: {6}{U}{U}{U}
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 48 | Commander: legal | Mana needed: {6}{U}{U}{U}
 Produces: Infinite copies of creatures you control; Infinite copies of instant or sorcery spells you cast; Infinite artifact ETB; Infinite artifact LTB; Infinite magecraft triggers; Infinite storm count
 Start: Krark, the Thumbless (battlefield); Irenicus's Vile Duplication (hand); Ember Island Production (hand); Storm-Kiln Artist (battlefield)
 Prerequisites: This combo has a chance of failure based on the amount of starting mana you have and your first few coin flips. It may take significantly more or less mana than the amount shown. See the widget below for calculations.
@@ -14845,7 +14905,7 @@ Notes: In some game states, it is correct to copy the mana-producing permanent i
 
 ## Combo 1704-4493-7063--232
 Cards: Krark, the Thumbless + Irenicus's Vile Duplication + Ember Island Production
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 82 | Commander: legal | Mana needed: {6}{U}{U}{U}
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 85 | Commander: legal | Mana needed: {6}{U}{U}{U}
 Produces: Infinite copies of creatures you control; Infinite copies of instant or sorcery spells you cast; Infinite magecraft triggers; Infinite storm count
 Requires: Mana Ritual (hand)
 Start: Krark, the Thumbless (battlefield); Irenicus's Vile Duplication (hand); Ember Island Production (hand)
@@ -15057,7 +15117,7 @@ Notes: In some game states, it is correct to copy the mana-producing permanent i
 
 ## Combo 1704-5362-7063--232
 Cards: Krark, the Thumbless + Quantum Misalignment + Ember Island Production
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 65 | Commander: legal | Mana needed: {7}{U}{U}{U}
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 67 | Commander: legal | Mana needed: {7}{U}{U}{U}
 Produces: Infinite copies of creatures you control; Infinite copies of instant or sorcery spells you cast; Infinite magecraft triggers; Infinite storm count
 Requires: Mana Ritual (hand)
 Start: Krark, the Thumbless (battlefield); Quantum Misalignment (hand); Ember Island Production (hand)
@@ -15093,7 +15153,7 @@ Notes: In some game states, it is correct to copy the mana-producing permanent i
 
 ## Combo 1704-6913--231--232
 Cards: Krark, the Thumbless + Chameleon, Master of Disguise
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 640 | Commander: legal
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 650 | Commander: legal
 Produces: Infinite copies of creatures you control; Infinite copies of instant or sorcery spells you cast; Infinite magecraft triggers; Infinite storm count
 Requires: Mana Ritual (hand)
 Requires: Instant or Sorcery that Creates One or More Nonlegendary Copies of a Creature You Control (hand)
@@ -15194,7 +15254,7 @@ Steps: Activate Vizier of Tumbling Sands by tapping it, targeting Kelpie Guide.
 
 ## Combo 1719-2872-7786
 Cards: Hawkeye's Bow + Vizier of Tumbling Sands + Clever Conjurer
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 70 | Commander: legal
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 71 | Commander: legal
 Produces: Infinite damage
 Start: Hawkeye's Bow (battlefield: attached to either Vizier of Tumbling Sands or Clever Conjurer); Vizier of Tumbling Sands (battlefield: without summoning sickness); Clever Conjurer (battlefield: without summoning sickness)
 Steps: Activate Vizier of Tumbling Sands by tapping it, targeting Clever Conjurer.
@@ -15244,7 +15304,7 @@ Steps: Activate Kragma Butcher using Vizier of Tumbling Sands's ability by tappi
 
 ## Combo 1719-5475-7786
 Cards: Hawkeye's Bow + Vizier of Tumbling Sands + Forensic Researcher
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 160 | Commander: legal
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 170 | Commander: legal
 Produces: Infinite damage
 Start: Hawkeye's Bow (battlefield: attached to either Vizier of Tumbling Sands or Forensic Researcher); Vizier of Tumbling Sands (battlefield: without summoning sickness); Forensic Researcher (battlefield: without summoning sickness)
 Steps: Activate Vizier of Tumbling Sands by tapping it, targeting Forensic Researcher.
@@ -15962,7 +16022,7 @@ Steps: Cast Cackling Counterpart by paying {1}{U}{U}, targeting Hellkite Courser
 
 ## Combo 1810-7845--178--179
 Cards: Spinerock Tyrant + Cackling Counterpart
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 150 | Commander: legal | Mana needed: {4}{U}{U}{U}{U}
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 160 | Commander: legal | Mana needed: {4}{U}{U}{U}{U}
 Produces: Infinite Treasure tokens; Infinite colored mana; Infinite copies of creatures you control; Infinite artifact tokens; Infinite creature ETB; Infinite magecraft triggers; Infinite storm count; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers
 Requires: Instant or Sorcery that Targets a Creature and Creates Treasure (hand)
 Requires: Creature that Returns an Instant or Sorcery from Graveyard to Hand on Entering (battlefield)
@@ -16396,7 +16456,7 @@ Steps: Cast View from Above by paying {1}{U}, targeting Storm-Kiln Artist.
 
 ## Combo 1860-1878-2634-5195
 Cards: Rootha, Mercurial Artist + Jeska's Will + Storm-Kiln Artist + Emergence Zone
-Color identity: UR | Bracket: 3+ (Powerful) | Popularity: 44 | Commander: legal | Mana needed: {4}{R}
+Color identity: UR | Bracket: 3+ (Powerful) | Popularity: 45 | Commander: legal | Mana needed: {4}{R}
 Produces: Infinite red mana; Exile your library with the ability to play the exiled cards until end of turn; Infinite artifact ETB; Infinite artifact LTB; Infinite creature LTB; Infinite creature ETB; Infinite storm count; Infinite magecraft triggers
 Start: Rootha, Mercurial Artist (battlefield); Jeska's Will (hand); Storm-Kiln Artist (battlefield); Emergence Zone (battlefield)
 Prerequisites: An opponent has four or more cards in hand.
@@ -16430,7 +16490,7 @@ Steps: Activate Emergence Zone's second ability by paying {1}, tapping and sacri
 
 ## Combo 1860-2634-4276
 Cards: Rootha, Mercurial Artist + Turnabout + Emergence Zone
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 35 | Commander: legal | Mana needed: {U}
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 36 | Commander: legal | Mana needed: {U}
 Produces: Infinite mana lands you control can produce; Infinite untap of lands you control; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count
 Start: Rootha, Mercurial Artist (battlefield); Turnabout (hand); Emergence Zone (battlefield)
 Prerequisites: All other lands you control can tap to produce at least {4}{U}{R}.
@@ -16562,7 +16622,7 @@ Steps: Cast Jeska's Will by paying {2}{R}.
 
 ## Combo 1878-2634-5049-5195
 Cards: Rootha, Mercurial Artist + Jeska's Will + Storm-Kiln Artist + Leyline of Anticipation
-Color identity: UR | Bracket: 3+ (Powerful) | Popularity: 64 | Commander: legal | Mana needed: {3}{R}
+Color identity: UR | Bracket: 3+ (Powerful) | Popularity: 65 | Commander: legal | Mana needed: {3}{R}
 Produces: Exile your library with the ability to play the exiled cards until end of turn; Infinite red mana; Infinite artifact ETB; Infinite artifact LTB; Infinite creature LTB; Infinite creature ETB; Infinite storm count; Infinite magecraft triggers
 Start: Rootha, Mercurial Artist (battlefield); Jeska's Will (hand); Storm-Kiln Artist (battlefield); Leyline of Anticipation (battlefield)
 Prerequisites: An opponent has four or more cards in hand.
@@ -16689,7 +16749,7 @@ Steps: Declare Pestered Wellguard and the creature with Breath of Fury attached 
 
 ## Combo 1879-3259-7291
 Cards: Breath of Fury + Donatello, Gadget Master + Rising of the Day
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 6 | Commander: legal
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 7 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
 Start: Breath of Fury (battlefield: attached to a creature you control except Donatello ); Donatello, Gadget Master (battlefield); Rising of the Day (battlefield)
 Prerequisites: An opponent cannot block creatures you control.
@@ -17486,7 +17546,7 @@ Notes: The mana, Treasure, and land untapping results only apply if the combinat
 ## Combo 1987-2020-2239
 Cards: Ghostly Flicker + Ardent Elementalist + Vadrik, Astral Archmage
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 16 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
 Start: Ghostly Flicker (hand); Ardent Elementalist (battlefield); Vadrik, Astral Archmage (battlefield)
 Prerequisites: You control an artifact, creature or land that taps to produce at least {U}
   Vadrik has at least 2 power.
@@ -17499,7 +17559,7 @@ Notes: You must blink a land as your mana-producing permanent to get infinite la
 ## Combo 1987-2020-2493
 Cards: Ghostly Flicker + Archaeomancer + Vadrik, Astral Archmage
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 88 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
 Start: Ghostly Flicker (hand); Archaeomancer (battlefield); Vadrik, Astral Archmage (battlefield)
 Prerequisites: You control an artifact, creature or land that taps to produce at least {U}
   Vadrik has at least 2 power.
@@ -17512,7 +17572,7 @@ Notes: You must blink a land as your mana-producing permanent to get infinite la
 ## Combo 1987-2020-2556
 Cards: Ghostly Flicker + Mnemonic Wall + Vadrik, Astral Archmage
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
 Start: Ghostly Flicker (hand); Mnemonic Wall (battlefield); Vadrik, Astral Archmage (battlefield)
 Prerequisites: You control an artifact, creature or land that taps to produce at least {U}
   Vadrik has at least 2 power.
@@ -17525,7 +17585,7 @@ Notes: You must blink a land as your mana-producing permanent to get infinite la
 ## Combo 1987-2020-3227
 Cards: Ghostly Flicker + Scrivener + Vadrik, Astral Archmage
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
 Start: Ghostly Flicker (hand); Scrivener (battlefield); Vadrik, Astral Archmage (battlefield)
 Prerequisites: You control an artifact, creature or land that taps to produce at least {U}
   Vadrik has at least 2 power.
@@ -17538,7 +17598,7 @@ Notes: You must blink a land as your mana-producing permanent to get infinite la
 ## Combo 1987-2020-3277
 Cards: Ghostly Flicker + Izzet Chronarch + Vadrik, Astral Archmage
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 7 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
 Start: Ghostly Flicker (hand); Izzet Chronarch (battlefield); Vadrik, Astral Archmage (battlefield)
 Prerequisites: You control an artifact, creature or land that taps to produce at least {U}
   Vadrik has at least 2 power.
@@ -17551,7 +17611,7 @@ Notes: You must blink a land as your mana-producing permanent to get infinite la
 ## Combo 1987-2020-4125
 Cards: Ghostly Flicker + Shipwreck Dowser + Vadrik, Astral Archmage
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 15 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
 Start: Ghostly Flicker (hand); Shipwreck Dowser (battlefield); Vadrik, Astral Archmage (battlefield)
 Prerequisites: You control an artifact, creature or land that taps to produce at least {U}
   Vadrik has at least 2 power.
@@ -17564,7 +17624,7 @@ Notes: You must blink a land as your mana-producing permanent to get infinite la
 ## Combo 1987-2020-4863
 Cards: Ghostly Flicker + Revolutionist + Vadrik, Astral Archmage
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
 Start: Ghostly Flicker (hand); Revolutionist (battlefield); Vadrik, Astral Archmage (battlefield)
 Prerequisites: You control an artifact, creature or land that taps to produce at least {U}
   Vadrik has at least 2 power.
@@ -17577,7 +17637,7 @@ Notes: You must blink a land as your mana-producing permanent to get infinite la
 ## Combo 1987-2020-5913
 Cards: Ghostly Flicker + Pinnacle Monk // Mystic Peak + Vadrik, Astral Archmage
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 49 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
 Start: Ghostly Flicker (hand); Pinnacle Monk // Mystic Peak (battlefield); Vadrik, Astral Archmage (battlefield)
 Prerequisites: You control an artifact, creature or land that taps to produce at least {U}
   Vadrik has at least 2 power.
@@ -17590,7 +17650,7 @@ Notes: You must blink a land as your mana-producing permanent to get infinite la
 ## Combo 1987-2020-6991
 Cards: Ghostly Flicker + Donnie & April, Adorkable Duo + Vadrik, Astral Archmage
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
 Start: Ghostly Flicker (hand); Donnie & April, Adorkable Duo (battlefield); Vadrik, Astral Archmage (battlefield)
 Prerequisites: You control an artifact, creature or land that taps to produce at least {U}
   Vadrik has at least 2 power.
@@ -17603,7 +17663,7 @@ Notes: You must blink a land as your mana-producing permanent to get infinite la
 ## Combo 1987-2020-7487
 Cards: Ghostly Flicker + Zealous Lorecaster + Vadrik, Astral Archmage
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
 Start: Ghostly Flicker (hand); Zealous Lorecaster (battlefield); Vadrik, Astral Archmage (battlefield)
 Prerequisites: You control an artifact, creature or land that taps to produce at least {U}
   Vadrik has at least 2 power.
@@ -17766,7 +17826,7 @@ Steps: Activate Mystic Sanctuary by tapping it, adding {U}.
 ## Combo 1987-2239-2427
 Cards: Ghostly Flicker + Ardent Elementalist + Mana Matrix
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
 Start: Ghostly Flicker (hand); Ardent Elementalist (battlefield); Mana Matrix (battlefield)
 Prerequisites: You control an artifact, creature or land that taps to produce at least {U}
 Steps: Activate a mana-producing permanent by tapping it, adding at least {U}.
@@ -17791,7 +17851,7 @@ Notes: If lands you control can tap to produce at least {5}{U}{U}{U}, this combo
 ## Combo 1987-2239-2510
 Cards: Ghostly Flicker + Ardent Elementalist + Semblance Anvil
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 8 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
 Start: Ghostly Flicker (hand); Ardent Elementalist (battlefield); Semblance Anvil (battlefield)
 Prerequisites: You control an artifact, creature or land that taps to produce at least {U}
   There is an instant card exiled with Semblance Anvil.
@@ -17817,7 +17877,7 @@ Notes: If lands you control can tap to produce at least {5}{U}{U}{U}, this combo
 ## Combo 1987-2239-3075
 Cards: Ghostly Flicker + Ardent Elementalist + Mizzix of the Izmagnus
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 34 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
 Start: Ghostly Flicker (hand); Ardent Elementalist (battlefield); Mizzix of the Izmagnus (battlefield)
 Prerequisites: You control an artifact, creature or land that can enter and tap to produce at least {U}
   You have at least two experience counters
@@ -17830,7 +17890,7 @@ Notes: You must blink a land as your mana-producing permanent to get infinite la
 ## Combo 1987-2239-3120
 Cards: Ghostly Flicker + Ardent Elementalist + Mindsplice Apparatus
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 48 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
 Start: Ghostly Flicker (hand); Ardent Elementalist (battlefield); Mindsplice Apparatus (battlefield: with two or more oil counters on it)
 Prerequisites: You control an artifact, creature or land that can enter and tap to produce at least {U}
 Steps: Activate a mana-producing permanent by tapping it, adding at least {U}.
@@ -18009,7 +18069,7 @@ Steps: Deal combat damage to an opponent using a Rogue.
 ## Combo 1987-2239-6573
 Cards: Ghostly Flicker + Ardent Elementalist + Font of Magic
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 8 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
 Start: Ghostly Flicker (hand); Ardent Elementalist (battlefield); Font of Magic (battlefield)
 Prerequisites: You control an artifact, creature or land that can enter and tap to produce at least {U}
   You've cast a commander from the command zone two or more times this game.
@@ -18022,7 +18082,7 @@ Notes: You must blink a land as your mana-producing permanent to get infinite la
 ## Combo 1987-2239-7907
 Cards: Ghostly Flicker + Ardent Elementalist + Glamdring, Foe-hammer // Gleam of Death
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 11 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count; Infinite creature LTB
 Start: Ghostly Flicker (hand); Ardent Elementalist (battlefield); Glamdring, Foe-hammer // Gleam of Death (battlefield: attached to another creature that has power 2 or greater)
 Prerequisites: You control an artifact, creature or land that can enter and tap to produce at least {U}
 Steps: Activate a mana-producing permanent by tapping it, adding at least {U}.
@@ -18062,10 +18122,10 @@ Steps: Cast Ghostly Flicker by paying {U}, targeting Stadium Vendors and Scriven
   Repeat.
 
 ## Combo 1987-2427-3277
-Cards: Ghostly Flicker + Mana Matrix + Izzet Chronarch
+Cards: Ghostly Flicker + Izzet Chronarch + Mana Matrix
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {U}
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite storm count; Infinite landfall triggers; Infinite magecraft triggers
-Start: Ghostly Flicker (hand); Mana Matrix (battlefield); Izzet Chronarch (battlefield)
+Start: Ghostly Flicker (hand); Izzet Chronarch (battlefield); Mana Matrix (battlefield)
 Prerequisites: You control an artifact or land that enters the battlefield untapped and can produce {U}.
 Steps: Cast Ghostly Flicker by paying {U}, targeting Izzet Chronarch and your untapped source, blinking them both.
   When Izzet Chronarch enters the battlefield, return Ghostly Flicker to your hand.
@@ -18149,7 +18209,7 @@ Steps: Cast Ghostly Flicker by paying {U}, targeting Stadium Vendors and Shipwre
 ## Combo 1987-2427-4863
 Cards: Ghostly Flicker + Revolutionist + Mana Matrix
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
 Start: Ghostly Flicker (hand); Revolutionist (battlefield); Mana Matrix (battlefield)
 Prerequisites: You control an artifact, creature or land that taps to produce at least {U}
 Steps: Activate a mana-producing permanent by tapping it, adding at least {U}.
@@ -18161,7 +18221,7 @@ Notes: You must blink a land as your mana-producing permanent to get infinite la
 ## Combo 1987-2427-5913
 Cards: Ghostly Flicker + Pinnacle Monk // Mystic Peak + Mana Matrix
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
 Start: Ghostly Flicker (hand); Pinnacle Monk // Mystic Peak (battlefield); Mana Matrix (battlefield)
 Prerequisites: You control an artifact, creature or land that taps to produce at least {U}
 Steps: Activate a mana-producing permanent by tapping it, adding at least {U}.
@@ -18173,7 +18233,7 @@ Notes: You must blink a land as your mana-producing permanent to get infinite la
 ## Combo 1987-2427-7487
 Cards: Ghostly Flicker + Zealous Lorecaster + Mana Matrix
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
 Start: Ghostly Flicker (hand); Zealous Lorecaster (battlefield); Mana Matrix (battlefield)
 Prerequisites: You control an artifact, creature or land that taps to produce at least {U}
 Steps: Activate a mana-producing permanent by tapping it, adding at least {U}.
@@ -18218,10 +18278,10 @@ Steps: Cast Ghostly Flicker by paying {U}, targeting Stadium Vendors and Archaeo
   Repeat.
 
 ## Combo 1987-2493-3075
-Cards: Ghostly Flicker + Mizzix of the Izmagnus + Archaeomancer
+Cards: Ghostly Flicker + Archaeomancer + Mizzix of the Izmagnus
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 180 | Commander: legal | Mana needed: {U}
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite storm count; Infinite landfall triggers; Infinite magecraft triggers
-Start: Ghostly Flicker (hand); Mizzix of the Izmagnus (battlefield); Archaeomancer (battlefield)
+Start: Ghostly Flicker (hand); Archaeomancer (battlefield); Mizzix of the Izmagnus (battlefield)
 Prerequisites: You have at least two experience counters.You control an artifact or land that enters the battlefield untapped and can produce {U}.
 Steps: Cast Ghostly Flicker by paying {U}, targeting Archaeomancer and your untapped source, blinking them both.
   When Archaeomancer enters the battlefield, return Ghostly Flicker to your hand.
@@ -18349,10 +18409,10 @@ Steps: Cast Ghostly Flicker by paying {U}, targeting Stadium Vendors and Scriven
   Repeat.
 
 ## Combo 1987-2510-3277
-Cards: Ghostly Flicker + Semblance Anvil + Izzet Chronarch
+Cards: Ghostly Flicker + Izzet Chronarch + Semblance Anvil
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal | Mana needed: {U}
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite storm count; Infinite landfall triggers; Infinite magecraft triggers
-Start: Ghostly Flicker (hand); Semblance Anvil (battlefield); Izzet Chronarch (battlefield)
+Start: Ghostly Flicker (hand); Izzet Chronarch (battlefield); Semblance Anvil (battlefield)
 Prerequisites: Any instant exiled by Semblance Anvil.You control an artifact or land that enters the battlefield untapped and can produce {U}.
 Steps: Cast Ghostly Flicker by paying {U}, targeting Izzet Chronarch and your untapped source, blinking them both.
   When Izzet Chronarch enters the battlefield, return Ghostly Flicker to your hand.
@@ -18442,7 +18502,7 @@ Steps: Cast Ghostly Flicker by paying {U}, targeting Stadium Vendors and Shipwre
 ## Combo 1987-2510-4863
 Cards: Ghostly Flicker + Revolutionist + Semblance Anvil
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
 Start: Ghostly Flicker (hand); Revolutionist (battlefield); Semblance Anvil (battlefield)
 Prerequisites: You control an artifact, creature or land that taps to produce at least {U}
   There is an instant card exiled with Semblance Anvil.
@@ -18455,7 +18515,7 @@ Notes: You must blink a land as your mana-producing permanent to get infinite la
 ## Combo 1987-2510-5913
 Cards: Ghostly Flicker + Pinnacle Monk // Mystic Peak + Semblance Anvil
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 7 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
 Start: Ghostly Flicker (hand); Pinnacle Monk // Mystic Peak (battlefield); Semblance Anvil (battlefield)
 Prerequisites: You control an artifact, creature or land that taps to produce at least {U}
   There is an instant card exiled with Semblance Anvil.
@@ -18468,7 +18528,7 @@ Notes: You must blink a land as your mana-producing permanent to get infinite la
 ## Combo 1987-2510-7487
 Cards: Ghostly Flicker + Zealous Lorecaster + Semblance Anvil
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
 Start: Ghostly Flicker (hand); Zealous Lorecaster (battlefield); Semblance Anvil (battlefield)
 Prerequisites: You control an artifact, creature or land that taps to produce at least {U}
   There is an instant card exiled with Semblance Anvil.
@@ -18479,10 +18539,10 @@ Steps: Activate a mana-producing permanent by tapping it, adding at least {U}.
 Notes: You must blink a land as your mana-producing permanent to get infinite landfall triggers.
 
 ## Combo 1987-2556-3075
-Cards: Ghostly Flicker + Mizzix of the Izmagnus + Mnemonic Wall
+Cards: Ghostly Flicker + Mnemonic Wall + Mizzix of the Izmagnus
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 25 | Commander: legal | Mana needed: {U}
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite storm count; Infinite landfall triggers; Infinite magecraft triggers
-Start: Ghostly Flicker (hand); Mizzix of the Izmagnus (battlefield); Mnemonic Wall (battlefield)
+Start: Ghostly Flicker (hand); Mnemonic Wall (battlefield); Mizzix of the Izmagnus (battlefield)
 Prerequisites: You have at least two experience counters.You control an artifact or land that enters the battlefield untapped and can produce {U}.
 Steps: Cast Ghostly Flicker by paying {U}, targeting Mnemonic Wall and your untapped source, blinking them both.
   When Mnemonic Wall enters the battlefield, return Ghostly Flicker to your hand.
@@ -18643,10 +18703,10 @@ Steps: Cast Ghostly Flicker by paying {U}, targeting one creature from each temp
 Notes: The mana, Treasure, and land untapping results only apply if the combination of cards you select forms a mana-positive loop.
 
 ## Combo 1987-3075-3227
-Cards: Ghostly Flicker + Mizzix of the Izmagnus + Scrivener
+Cards: Ghostly Flicker + Scrivener + Mizzix of the Izmagnus
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 7 | Commander: legal | Mana needed: {U}
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite storm count; Infinite landfall triggers; Infinite magecraft triggers
-Start: Ghostly Flicker (hand); Mizzix of the Izmagnus (battlefield); Scrivener (battlefield)
+Start: Ghostly Flicker (hand); Scrivener (battlefield); Mizzix of the Izmagnus (battlefield)
 Prerequisites: You have at least two experience counters.You control an artifact or land that enters the battlefield untapped and can produce {U}.
 Steps: Cast Ghostly Flicker by paying {U}, targeting Scrivener and your untapped source, blinking them both.
   When Scrivener enters the battlefield, return Ghostly Flicker to your hand.
@@ -18723,10 +18783,10 @@ Steps: Activate Gilded Lotus by tapping it, adding {U}{U}{U}.
   Repeat.
 
 ## Combo 1987-3075-3277
-Cards: Ghostly Flicker + Mizzix of the Izmagnus + Izzet Chronarch
+Cards: Ghostly Flicker + Izzet Chronarch + Mizzix of the Izmagnus
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 20 | Commander: legal | Mana needed: {U}
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite storm count; Infinite landfall triggers; Infinite magecraft triggers
-Start: Ghostly Flicker (hand); Mizzix of the Izmagnus (battlefield); Izzet Chronarch (battlefield)
+Start: Ghostly Flicker (hand); Izzet Chronarch (battlefield); Mizzix of the Izmagnus (battlefield)
 Prerequisites: You have at least two experience counters.You control an artifact or land that enters the battlefield untapped and can produce {U}.
 Steps: Cast Ghostly Flicker by paying {U}, targeting Izzet Chronarch and your untapped source, blinking them both.
   When Izzet Chronarch enters the battlefield, return Ghostly Flicker to your hand.
@@ -18837,10 +18897,10 @@ Steps: Activate Coveted Jewel by tapping it, adding {U}{U}{U}.
   Repeat.
 
 ## Combo 1987-3075-4125
-Cards: Ghostly Flicker + Mizzix of the Izmagnus + Shipwreck Dowser
+Cards: Ghostly Flicker + Shipwreck Dowser + Mizzix of the Izmagnus
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 20 | Commander: legal | Mana needed: {U}
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite storm count; Infinite landfall triggers; Infinite magecraft triggers
-Start: Ghostly Flicker (hand); Mizzix of the Izmagnus (battlefield); Shipwreck Dowser (battlefield)
+Start: Ghostly Flicker (hand); Shipwreck Dowser (battlefield); Mizzix of the Izmagnus (battlefield)
 Prerequisites: You have at least two experience counters.You control an artifact or land that enters the battlefield untapped and can produce {U}.
 Steps: Cast Ghostly Flicker by paying {U}, targeting Shipwreck Dowser and your untapped source, blinking them both.
   When Shipwreck Dowser enters the battlefield, return Ghostly Flicker to your hand.
@@ -18885,7 +18945,7 @@ Steps: Activate Gilded Lotus by tapping it, adding {U}{U}{U}.
 ## Combo 1987-3075-4863
 Cards: Ghostly Flicker + Revolutionist + Mizzix of the Izmagnus
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
 Start: Ghostly Flicker (hand); Revolutionist (battlefield); Mizzix of the Izmagnus (battlefield)
 Prerequisites: You control an artifact, creature or land that can enter and tap to produce at least {U}
   You have at least two experience counters
@@ -18898,7 +18958,7 @@ Notes: You must blink a land as your mana-producing permanent to get infinite la
 ## Combo 1987-3075-5913
 Cards: Ghostly Flicker + Pinnacle Monk // Mystic Peak + Mizzix of the Izmagnus
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 78 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
 Start: Ghostly Flicker (hand); Pinnacle Monk // Mystic Peak (battlefield); Mizzix of the Izmagnus (battlefield)
 Prerequisites: You control an artifact, creature or land that can enter and tap to produce at least {U}
   You have at least two experience counters
@@ -18911,7 +18971,7 @@ Notes: You must blink a land as your mana-producing permanent to get infinite la
 ## Combo 1987-3075-6991
 Cards: Ghostly Flicker + Donnie & April, Adorkable Duo + Mizzix of the Izmagnus
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
 Start: Ghostly Flicker (hand); Donnie & April, Adorkable Duo (battlefield); Mizzix of the Izmagnus (battlefield)
 Prerequisites: You control an artifact, creature or land that can enter and tap to produce at least {U}
   You have at least two experience counters
@@ -18924,7 +18984,7 @@ Notes: You must blink a land as your mana-producing permanent to get infinite la
 ## Combo 1987-3075-7487
 Cards: Ghostly Flicker + Zealous Lorecaster + Mizzix of the Izmagnus
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
 Start: Ghostly Flicker (hand); Zealous Lorecaster (battlefield); Mizzix of the Izmagnus (battlefield)
 Prerequisites: You control an artifact, creature or land that can enter and tap to produce at least {U}
   You have at least two experience counters
@@ -18935,10 +18995,10 @@ Steps: Activate a mana-producing permanent by tapping it, adding at least {U}.
 Notes: You must blink a land as your mana-producing permanent to get infinite landfall triggers.
 
 ## Combo 1987-3120-3277
-Cards: Ghostly Flicker + Mindsplice Apparatus + Izzet Chronarch
+Cards: Ghostly Flicker + Izzet Chronarch + Mindsplice Apparatus
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 16 | Commander: legal
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count; Infinite landfall triggers
-Start: Ghostly Flicker (hand); Mindsplice Apparatus (battlefield); Izzet Chronarch (battlefield)
+Start: Ghostly Flicker (hand); Izzet Chronarch (battlefield); Mindsplice Apparatus (battlefield)
 Prerequisites: Mindsplice Apparatus has at least two oil counters on it.
   You control a permanent that enters the battlefield untapped and can tap to produce at least {U}.
 Steps: Activate a mana-producing permanent by tapping it, adding {U}.
@@ -18949,7 +19009,7 @@ Steps: Activate a mana-producing permanent by tapping it, adding {U}.
 ## Combo 1987-3120-4863
 Cards: Ghostly Flicker + Revolutionist + Mindsplice Apparatus
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
 Start: Ghostly Flicker (hand); Revolutionist (battlefield); Mindsplice Apparatus (battlefield: with two or more oil counters on it)
 Prerequisites: You control an artifact, creature or land that can enter and tap to produce at least {U}
 Steps: Activate a mana-producing permanent by tapping it, adding at least {U}.
@@ -18961,7 +19021,7 @@ Notes: You must blink a land as your mana-producing permanent to get infinite la
 ## Combo 1987-3120-5913
 Cards: Ghostly Flicker + Pinnacle Monk // Mystic Peak + Mindsplice Apparatus
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 110 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
 Start: Ghostly Flicker (hand); Pinnacle Monk // Mystic Peak (battlefield); Mindsplice Apparatus (battlefield: with two or more oil counters on it)
 Prerequisites: You control an artifact, creature or land that can enter and tap to produce at least {U}
 Steps: Activate a mana-producing permanent by tapping it, adding at least {U}.
@@ -18973,7 +19033,7 @@ Notes: You must blink a land as your mana-producing permanent to get infinite la
 ## Combo 1987-3120-7487
 Cards: Ghostly Flicker + Zealous Lorecaster + Mindsplice Apparatus
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
 Start: Ghostly Flicker (hand); Zealous Lorecaster (battlefield); Mindsplice Apparatus (battlefield: with two or more oil counters on it)
 Prerequisites: You control an artifact, creature or land that can enter and tap to produce at least {U}
 Steps: Activate a mana-producing permanent by tapping it, adding at least {U}.
@@ -19178,7 +19238,7 @@ Steps: Deal combat damage to an opponent using a Rogue.
 ## Combo 1987-3277-6573
 Cards: Ghostly Flicker + Izzet Chronarch + Font of Magic
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
 Start: Ghostly Flicker (hand); Izzet Chronarch (battlefield); Font of Magic (battlefield)
 Prerequisites: You control an artifact, creature or land that can enter and tap to produce at least {U}
   You've cast a commander from the command zone two or more times this game.
@@ -19191,7 +19251,7 @@ Notes: You must blink a land as your mana-producing permanent to get infinite la
 ## Combo 1987-3277-7907
 Cards: Ghostly Flicker + Izzet Chronarch + Glamdring, Foe-hammer // Gleam of Death
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count; Infinite creature LTB
 Start: Ghostly Flicker (hand); Izzet Chronarch (battlefield); Glamdring, Foe-hammer // Gleam of Death (battlefield: attached to another creature that has power 2 or greater)
 Prerequisites: You control an artifact, creature or land that can enter and tap to produce at least {U}
 Steps: Activate a mana-producing permanent by tapping it, adding at least {U}.
@@ -19682,7 +19742,7 @@ Steps: Deal combat damage to an opponent using a Rogue.
 ## Combo 1987-4863-6573
 Cards: Ghostly Flicker + Revolutionist + Font of Magic
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
 Start: Ghostly Flicker (hand); Revolutionist (battlefield); Font of Magic (battlefield)
 Prerequisites: You control an artifact, creature or land that can enter and tap to produce at least {U}
   You've cast a commander from the command zone two or more times this game.
@@ -19695,7 +19755,7 @@ Notes: You must blink a land as your mana-producing permanent to get infinite la
 ## Combo 1987-4863-7907
 Cards: Ghostly Flicker + Revolutionist + Glamdring, Foe-hammer // Gleam of Death
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count; Infinite creature LTB
 Start: Ghostly Flicker (hand); Revolutionist (battlefield); Glamdring, Foe-hammer // Gleam of Death (battlefield: attached to another creature that has power 2 or greater)
 Prerequisites: You control an artifact, creature or land that can enter and tap to produce at least {U}
 Steps: Activate a mana-producing permanent by tapping it, adding at least {U}.
@@ -19707,7 +19767,7 @@ Notes: You must blink a land as your mana-producing permanent to get infinite la
 ## Combo 1987-5913-6573
 Cards: Ghostly Flicker + Pinnacle Monk // Mystic Peak + Font of Magic
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 7 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
 Start: Ghostly Flicker (hand); Pinnacle Monk // Mystic Peak (battlefield); Font of Magic (battlefield)
 Prerequisites: You control an artifact, creature or land that can enter and tap to produce at least {U}
   You've cast a commander from the command zone two or more times this game.
@@ -19720,7 +19780,7 @@ Notes: You must blink a land as your mana-producing permanent to get infinite la
 ## Combo 1987-5913-7907
 Cards: Ghostly Flicker + Pinnacle Monk // Mystic Peak + Glamdring, Foe-hammer // Gleam of Death
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 50 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count; Infinite creature LTB
 Start: Ghostly Flicker (hand); Pinnacle Monk // Mystic Peak (battlefield); Glamdring, Foe-hammer // Gleam of Death (battlefield: attached to another creature that has power 2 or greater)
 Prerequisites: You control an artifact, creature or land that can enter and tap to produce at least {U}
 Steps: Activate a mana-producing permanent by tapping it, adding at least {U}.
@@ -19732,7 +19792,7 @@ Notes: You must blink a land as your mana-producing permanent to get infinite la
 ## Combo 1987-6573-7487
 Cards: Ghostly Flicker + Zealous Lorecaster + Font of Magic
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
 Start: Ghostly Flicker (hand); Zealous Lorecaster (battlefield); Font of Magic (battlefield)
 Prerequisites: You control an artifact, creature or land that can enter and tap to produce at least {U}
   You've cast a commander from the command zone two or more times this game.
@@ -19745,7 +19805,7 @@ Notes: You must blink a land as your mana-producing permanent to get infinite la
 ## Combo 1987-7487-7907
 Cards: Ghostly Flicker + Zealous Lorecaster + Glamdring, Foe-hammer // Gleam of Death
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count; Infinite creature LTB
 Start: Ghostly Flicker (hand); Zealous Lorecaster (battlefield); Glamdring, Foe-hammer // Gleam of Death (battlefield: attached to another creature that has power 2 or greater)
 Prerequisites: You control an artifact, creature or land that can enter and tap to produce at least {U}
 Steps: Activate a mana-producing permanent by tapping it, adding at least {U}.
@@ -19757,7 +19817,7 @@ Notes: You must blink a land as your mana-producing permanent to get infinite la
 ## Combo 1987-7874-7907
 Cards: Ghostly Flicker + The Immortal Weapons + Glamdring, Foe-hammer // Gleam of Death
 Color identity: UR | Bracket: 3-4+ (Spicy) | Popularity: 1 | Commander: legal
-Produces: Infinitely powerful creatures you control until end of turn; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Produces: Infinitely powerful creatures you control until end of turn; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count; Infinite creature LTB
 Start: Ghostly Flicker (hand); The Immortal Weapons (battlefield); Glamdring, Foe-hammer // Gleam of Death (battlefield: attached to another creature that has power 2 or greater)
 Prerequisites: You control an artifact, creature or land that can enter and tap to produce at least {U}
 Steps: Activate a mana-producing permanent by tapping it, adding at least {U}.
@@ -20548,7 +20608,7 @@ Steps: Activate Thopter Squadron's first ability by paying {1} and removing a +1
 
 ## Combo 2060-3490-6792
 Cards: Mm'menon, Uthros Exile + Animation Module + Crystalline Crawler
-Color identity: UR | Bracket: 3-4+ (Spicy) | Popularity: 260 | Commander: legal | Mana needed: {1}
+Color identity: UR | Bracket: 3-4+ (Spicy) | Popularity: 270 | Commander: legal | Mana needed: {1}
 Produces: Infinite creature tokens; Infinite artifact ETB; Infinite creature ETB
 Start: Mm'menon, Uthros Exile (battlefield); Animation Module (hand); Crystalline Crawler (battlefield)
 Steps: Cast Animation Module by paying {1}.
@@ -21042,7 +21102,7 @@ Steps: Cast Kindle the Inner Flame by paying its mana cost, creating a token cop
 
 ## Combo 2085-2872-7786
 Cards: Hawkeye's Bow + Kelpie Guide + Clever Conjurer
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 73 | Commander: legal
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 74 | Commander: legal
 Produces: Infinite damage
 Start: Hawkeye's Bow (battlefield: attached to either Kelpie Guide or Clever Conjurer); Kelpie Guide (battlefield: without summoning sickness); Clever Conjurer (battlefield: without summoning sickness)
 Steps: Activate Kelpie Guide by tapping it, targeting Clever Conjurer.
@@ -22338,7 +22398,7 @@ Steps: Declare Combat Celebrant as an attacker, choosing to exert it as it attac
 
 ## Combo 2105-4068-6911
 Cards: Impostor Syndrome + Combat Celebrant + Anger
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 47 | Commander: legal
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 46 | Commander: legal
 Produces: Infinite combat phases; Infinite mana creatures you control can produce; Infinite combat damage; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite untap of creatures you control; Infinite creature LTB
 Start: Impostor Syndrome (battlefield); Combat Celebrant (battlefield); Anger (graveyard)
 Prerequisites: You control at least one Mountain.
@@ -22519,7 +22579,7 @@ Steps: Activate Atog by sacrificing Wingrattle Scarecrow
 
 ## Combo 2120-2506
 Cards: Molten Echoes + Wanderwine Prophets
-Color identity: UR | Bracket: 4+ (Ruthless) | Popularity: 560 | Commander: legal | Mana needed: {4}{U}{U}
+Color identity: UR | Bracket: 4+ (Ruthless) | Popularity: 550 | Commander: legal | Mana needed: {4}{U}{U}
 Produces: Infinite turns; Infinite creature LTB; Infinite creature ETB; Lock
 Start: Molten Echoes (battlefield); Wanderwine Prophets (hand)
 Prerequisites: "Wizard" or "Merfolk" chosen with Molten Echoes.
@@ -23260,7 +23320,7 @@ Steps: Cast Baral's Expertise by paying {3}{U}{U}.
 
 ## Combo 2234-4217
 Cards: Baral's Expertise + Lutri, the Spellchaser
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 640 | Commander: legal | Mana needed: {4}{U}{U}{U/R}{U/R} plus commander tax if applicable
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 650 | Commander: legal | Mana needed: {4}{U}{U}{U/R}{U/R} plus commander tax if applicable
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count; Return any number of artifacts and/or creatures to their owners' hands
 Start: Baral's Expertise (hand); Lutri, the Spellchaser (hand, command zone)
 Steps: Cast Baral's Expertise by paying {3}{U}{U}.
@@ -23559,7 +23619,7 @@ Steps: Activate Imagecrafter by tapping it, giving Reckless Fireweaver the Pirat
 
 ## Combo 2257-4060-4508
 Cards: Malcolm, Keen-Eyed Navigator + Volatile Claws + Reckless Fireweaver
-Color identity: UR | Bracket: 3-4+ (Spicy) | Popularity: 820 | Commander: legal | Mana needed: {2}{R}
+Color identity: UR | Bracket: 3-4+ (Spicy) | Popularity: 830 | Commander: legal | Mana needed: {2}{R}
 Produces: Infinite Treasure tokens; Infinite colored mana; Infinite damage; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers
 Start: Malcolm, Keen-Eyed Navigator (battlefield); Volatile Claws (hand); Reckless Fireweaver (battlefield)
 Prerequisites: You have a way to cause an artifact to enter the battlefield under your control.
@@ -23613,7 +23673,7 @@ Steps: Cause an artifact to enter the battlefield under your control.
 
 ## Combo 2257-4508-7223
 Cards: Malcolm, Keen-Eyed Navigator + Stalactite Dagger + Reckless Fireweaver
-Color identity: UR | Bracket: 3-4+ (Spicy) | Popularity: 360 | Commander: legal
+Color identity: UR | Bracket: 3-4+ (Spicy) | Popularity: 370 | Commander: legal
 Produces: Infinite Treasure tokens; Infinite colored mana; Infinite damage; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers
 Start: Malcolm, Keen-Eyed Navigator (battlefield); Stalactite Dagger (battlefield: attached to Reckless Fireweaver); Reckless Fireweaver (battlefield)
 Prerequisites: You have a way to cause an artifact to enter the battlefield under your control.
@@ -23806,7 +23866,7 @@ Steps: Draw a card.
 
 ## Combo 2357-4992
 Cards: Curse of Marit Lage + Stormtide Leviathan
-Color identity: UR | Bracket: 4+ (Ruthless) | Popularity: 15 | Commander: legal
+Color identity: UR | Bracket: 4+ (Ruthless) | Popularity: 16 | Commander: legal
 Produces: Lands do not untap; Lock; Mass Land Denial
 Start: Curse of Marit Lage (battlefield); Stormtide Leviathan (battlefield)
 Steps: Stormtide Leviathan causes all lands to be Islands in addition to their other types.
@@ -24156,7 +24216,7 @@ Steps: Cast Petals of Insight by paying {U}.
 
 ## Combo 2430-3120-5195
 Cards: Petals of Insight + Storm-Kiln Artist + Mindsplice Apparatus
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 79 | Commander: legal | Mana needed: {U}
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 80 | Commander: legal | Mana needed: {U}
 Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite magecraft triggers; Infinite storm count
 Start: Petals of Insight (hand); Storm-Kiln Artist (battlefield); Mindsplice Apparatus (battlefield)
 Prerequisites: Mindsplice Apparatus has at least four oil counters.
@@ -25141,7 +25201,7 @@ Steps: Cast Kindred Charge for free due to Vision, choosing a creature type gran
 
 ## Combo 2493-7493-7494
 Cards: Choreographed Sparks + Blazing Firesinger // Seething Song + Archaeomancer
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 93 | Commander: legal | Mana needed: {4}{U}{U}{R}{R}{R}
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 94 | Commander: legal | Mana needed: {4}{U}{U}{R}{R}{R}
 Produces: Infinite creature tokens with haste; Infinite red mana; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite magecraft triggers; Infinite creature sacrifice triggers; Infinite storm count
 Start: Choreographed Sparks (hand); Blazing Firesinger // Seething Song (battlefield); Archaeomancer (hand)
 Prerequisites: Blazing Firesinger is prepared.
@@ -25237,7 +25297,7 @@ Steps: Cast Whirlwind Technique by paying its mana cost, targeting any applicabl
 
 ## Combo 2532-4050-4404
 Cards: Jaxis, the Troublemaker + Corridor Monitor + Phyrexian Altar
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal | Mana needed: {R}
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal | Mana needed: {R}
 Produces: Infinite looting; Infinite draw triggers; Infinite self-discard triggers; Near-infinite death triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers
 Start: Jaxis, the Troublemaker (battlefield); Corridor Monitor (battlefield); Phyrexian Altar (battlefield)
 Prerequisites: Jaxis does not have summoning sickness.
@@ -26157,7 +26217,7 @@ Steps: Cast an instant or sorcery spell, or wait for an opponent to cast one.
 
 ## Combo 2634-4821-5049
 Cards: Rootha, Mercurial Artist + Dramatic Reversal + Leyline of Anticipation
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 27 | Commander: legal
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 28 | Commander: legal
 Produces: Infinite mana nonland permanents you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count
 Start: Rootha, Mercurial Artist (battlefield); Dramatic Reversal (hand); Leyline of Anticipation (battlefield)
 Prerequisites: Nonland permanents you control can tap to produce at least {4}{U}{R}.
@@ -26637,7 +26697,7 @@ Steps: Cast Time Warp by paying its mana cost, causing you to take an extra turn
 
 ## Combo 2707-4872-5498
 Cards: River Song + Reito Lantern + Time Warp
-Color identity: UR | Bracket: 4+ (Ruthless) | Popularity: 220 | Commander: legal | Mana needed: {6}{U}{U} each turn
+Color identity: UR | Bracket: 4+ (Ruthless) | Popularity: 230 | Commander: legal | Mana needed: {6}{U}{U} each turn
 Produces: Infinite turns; Lock; Skip your draw steps
 Start: River Song (battlefield); Reito Lantern (battlefield); Time Warp (hand)
 Steps: Cast Time Warp by paying its mana cost, causing you to take an extra turn after this one.
@@ -26677,7 +26737,7 @@ Steps: Cast Time Warp by paying its mana cost, causing you to take an extra turn
 
 ## Combo 2707-4872-8267
 Cards: River Song + Cybernetic Specialist + Time Warp
-Color identity: UR | Bracket: 4+ (Ruthless) | Popularity: 41 | Commander: legal | Mana needed: {4}{U}{U} each turn
+Color identity: UR | Bracket: 4+ (Ruthless) | Popularity: 42 | Commander: legal | Mana needed: {4}{U}{U} each turn
 Produces: Infinite turns; Lock; Skip your draw steps
 Start: River Song (battlefield); Cybernetic Specialist (battlefield); Time Warp (hand)
 Prerequisites: Cybernetic Specialist doesn't have summoning sickness.
@@ -26954,7 +27014,7 @@ Notes: If you control seven lands that can tap to produce at least {3}{U}, this 
 
 ## Combo 2792-3647-5913
 Cards: Displace + Pinnacle Monk // Mystic Peak + Great Whale
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 38 | Commander: legal
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 39 | Commander: legal
 Produces: Infinite mana lands you control can produce; Infinite untap of lands you control; Infinite creature LTB; Infinite creature ETB; Infinite magecraft triggers; Infinite blinking; Infinite landfall triggers; Infinite storm count
 Start: Displace (hand); Pinnacle Monk // Mystic Peak (battlefield); Great Whale (hand)
 Prerequisites: You control up to seven lands that can tap to produce at least {2}{U}.
@@ -27269,7 +27329,7 @@ Steps: Cast Seething Anger with buyback by paying {R}.
 
 ## Combo 2871-4113-5851
 Cards: Stormsplitter + Invasion of Segovia // Caetus, Sea Tyrant of Segovia + Seething Anger
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 11 | Commander: legal | Mana needed: {7}
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 10 | Commander: legal | Mana needed: {7}
 Produces: Infinite creature tokens with haste; Infinitely powerful creatures you control until end of turn; Infinite creature LTB; Infinite creature ETB; Infinite storm count; Infinite magecraft triggers
 Start: Stormsplitter (battlefield); Invasion of Segovia // Caetus, Sea Tyrant of Segovia (battlefield); Seething Anger (hand)
 Steps: Cast Seething Anger with buyback by paying {2}, tapping Stormsplitter, and tapping Caetus.
@@ -27314,7 +27374,7 @@ Steps: Activate Kragma Butcher using Clever Conjurer's ability by tapping it, un
 
 ## Combo 2872-5475-7786
 Cards: Hawkeye's Bow + Clever Conjurer + Forensic Researcher
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 60 | Commander: legal
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 61 | Commander: legal
 Produces: Infinite damage
 Start: Hawkeye's Bow (battlefield: attached to either Clever Conjurer or Forensic Researcher); Clever Conjurer (battlefield: without summoning sickness); Forensic Researcher (battlefield: without summoning sickness)
 Steps: Activate Clever Conjurer by tapping it, targeting Forensic Researcher.
@@ -28022,7 +28082,7 @@ Steps: Cast Whispers of the Muse by paying {U} due to Mizzix of the Izmagnus.
 
 ## Combo 3090-8297
 Cards: Kobayashi Maru Scenario + Harmless Offering
-Color identity: UR | Bracket: 3-4+ (Spicy) | Popularity: 540 | Commander: legal | Mana needed: {2}{R}
+Color identity: UR | Bracket: 3-4+ (Spicy) | Popularity: 550 | Commander: legal | Mana needed: {2}{R}
 Produces: Target opponent loses the game at the beginning of their next upkeep
 Start: Kobayashi Maru Scenario (battlefield); Harmless Offering (hand)
 Prerequisites: All modes but "Abandon Ship" have been chosen for Kobayashi Maru Scenario.
@@ -28227,7 +28287,7 @@ Steps: Cast Brilliance Unleashed by paying {4}{U}{R}. Choose its second mode, ta
 
 ## Combo 3096-4059
 Cards: Dance with Calamity + Jace, Wielder of Mysteries
-Color identity: UR | Bracket: 3+ (Powerful) | Popularity: 460 | Commander: legal | Mana needed: {7}{R}
+Color identity: UR | Bracket: 3+ (Powerful) | Popularity: 470 | Commander: legal | Mana needed: {7}{R}
 Produces: Win the game; Exile your library
 Start: Dance with Calamity (hand); Jace, Wielder of Mysteries (battlefield)
 Steps: Cast Dance with Calamity by paying {7}{R}, exiling your library.
@@ -28463,6 +28523,18 @@ Steps: If Runaway Steam-Kin has three or more +1/+1 counters on it, activate it 
   Dissipation Field triggers, returning Spear Spewer from the battlefield to your hand.
   Repeat.
 Notes: It is recommended to perform this combo when you have more life than your opponents to end the game, but it is not required. If this combo will not end the game, stop once you have 1 life.
+
+## Combo 3113-4067-5242
+Cards: Lu Xun, Scholar General + Mind Over Matter + Fire Whip
+Color identity: UR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Produces: Near-infinite damage; Infinite looting; Infinite draw triggers; Infinite self-discard triggers
+Start: Lu Xun, Scholar General (battlefield); Mind Over Matter (battlefield); Fire Whip (battlefield)
+Prerequisites: Fire Whip is attached to Lu Xun.
+  Lu Xun doesn't have summoning sickness.
+Steps: Activate Lu Xun by tapping it, dealing 1 damage to an opponent.
+  Lu Xun triggers, causing you to draw a card.
+  Activate Mind over Matter by discarding a card, untapping Lu Xun.
+  Repeat.
 
 ## Combo 3113-4067-5806
 Cards: Thieving Otter + Mind Over Matter + Fire Whip
@@ -28760,7 +28832,7 @@ Steps: Declare Pestered Wellguard and the creature with Breath of Fury attached 
 
 ## Combo 3259-4068-7291
 Cards: Breath of Fury + Donatello, Gadget Master + Anger
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 10 | Commander: legal
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 11 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
 Start: Breath of Fury (battlefield: attached to a creature you control except Donatello ); Donatello, Gadget Master (battlefield); Anger (graveyard)
 Prerequisites: An opponent cannot block creatures you control.
@@ -28915,7 +28987,7 @@ Steps: Declare the creature with Breath of Fury attached and Threefold Thunderhu
 
 ## Combo 3259-5404--7
 Cards: Shaun, Father of Synths + Breath of Fury
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 220 | Commander: legal
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 210 | Commander: legal
 Produces: Infinite combat phases; Infinite mana creatures you control can produce; Infinite combat damage; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite untap of creatures you control
 Requires: Legendary Creature with Haste (battlefield)
 Start: Shaun, Father of Synths (battlefield); Breath of Fury (battlefield)
@@ -29278,7 +29350,7 @@ Steps: Declare Pestered Wellguard and the creature with Breath of Fury attached 
 
 ## Combo 3259-7291--146
 Cards: Breath of Fury + Donatello, Gadget Master
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 35 | Commander: legal
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 36 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
 Requires: Artifact Creature with Haste (battlefield)
 Start: Breath of Fury (battlefield: attached to a creature you control except Donatello ); Donatello, Gadget Master (battlefield: without summoning sickness)
@@ -30151,7 +30223,7 @@ Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card 
 
 ## Combo 3446-4331-4993-5116
 Cards: Drafna, Founder of Lat-Nam + Manifold Key + Herald of Kozilek + Gilded Lotus
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 6 | Commander: legal
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 5 | Commander: legal
 Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite storm count
 Start: Drafna, Founder of Lat-Nam (battlefield); Manifold Key (battlefield); Herald of Kozilek (battlefield); Gilded Lotus (battlefield)
 Steps: Activate Gilded Lotus by tapping it, adding {U}{U}{U}.
@@ -31135,83 +31207,3 @@ Steps: Activate up to five lands by tapping them, adding at least {2}{U}.
   Resolve the Peregrine Drake trigger, untapping up to five lands.
   Repeat.
 Notes: If you control five lands that can tap to produce at least {3}{U}, this combo nets infinite mana, and you may blink any other permanent besides Peregrine Drake.
-
-## Combo 3652-3661-6516-7735
-Cards: Glen Elendra Pranksters + Ornithopter + Shield Sphere + Quicksilver, Speedster
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite storm count
-Start: Glen Elendra Pranksters (battlefield); Ornithopter (hand, battlefield); Shield Sphere (hand, battlefield); Quicksilver, Speedster (battlefield: is tapped)
-Prerequisites: It is an opponent's turn.
-  One of the {0}-cost creatures must be in your hand, with the other being on the battlefield.
-Steps: During an opponent's turn, cast the {0}-cost creature in your hand by paying {0}.
-  Glen Elendra Pranksters triggers, returning the other {0}-cost creature from the battlefield to your hand.
-  Resolve the spell from step 1.
-  Repeat.
-
-## Combo 3652-4336-5049-6516
-Cards: Glen Elendra Pranksters + Ornithopter + Kobolds of Kher Keep + Leyline of Anticipation
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal
-Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite storm count
-Start: Glen Elendra Pranksters (battlefield); Ornithopter (hand, battlefield); Kobolds of Kher Keep (hand, battlefield); Leyline of Anticipation (battlefield)
-Prerequisites: It is an opponent's turn.
-  One of the {0}-cost creatures must be in your hand, with the other being on the battlefield.
-Steps: During an opponent's turn, cast the {0}-cost creature in your hand by paying {0}.
-  Glen Elendra Pranksters triggers, returning the other {0}-cost creature from the battlefield to your hand.
-  Resolve the spell from step 1.
-  Repeat.
-
-## Combo 3652-4336-6108-6516
-Cards: Glen Elendra Pranksters + Ornithopter + Kobolds of Kher Keep + High Fae Trickster
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal
-Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite storm count
-Start: Glen Elendra Pranksters (battlefield); Ornithopter (hand, battlefield); Kobolds of Kher Keep (hand, battlefield); High Fae Trickster (battlefield)
-Prerequisites: It is an opponent's turn.
-  One of the {0}-cost creatures must be in your hand, with the other being on the battlefield.
-Steps: During an opponent's turn, cast the {0}-cost creature in your hand by paying {0}.
-  Glen Elendra Pranksters triggers, returning the other {0}-cost creature from the battlefield to your hand.
-  Resolve the spell from step 1.
-  Repeat.
-
-## Combo 3652-4336-6516-7735
-Cards: Glen Elendra Pranksters + Ornithopter + Kobolds of Kher Keep + Quicksilver, Speedster
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite storm count
-Start: Glen Elendra Pranksters (battlefield); Ornithopter (hand, battlefield); Kobolds of Kher Keep (hand, battlefield); Quicksilver, Speedster (battlefield: is tapped)
-Prerequisites: It is an opponent's turn.
-  One of the {0}-cost creatures must be in your hand, with the other being on the battlefield.
-Steps: During an opponent's turn, cast the {0}-cost creature in your hand by paying {0}.
-  Glen Elendra Pranksters triggers, returning the other {0}-cost creature from the battlefield to your hand.
-  Resolve the spell from step 1.
-  Repeat.
-
-## Combo 3658-4468
-Cards: Mystic Decree + Form of the Dragon
-Color identity: UR | Bracket: 3-4+ (Spicy) | Popularity: 26 | Commander: legal
-Produces: You can't be attacked; Lock
-Start: Mystic Decree (battlefield); Form of the Dragon (battlefield)
-Steps: Mystic Decree causes all creatures to lose flying.
-  Form of the Dragon prevents non-flying creatures from attacking you, and since none of your opponent' creatures can have flying, no creatures can attack you.
-
-## Combo 3661-4336-5049-6516
-Cards: Glen Elendra Pranksters + Shield Sphere + Kobolds of Kher Keep + Leyline of Anticipation
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal
-Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite storm count
-Start: Glen Elendra Pranksters (battlefield); Shield Sphere (hand, battlefield); Kobolds of Kher Keep (hand, battlefield); Leyline of Anticipation (battlefield)
-Prerequisites: It is an opponent's turn.
-  One of the {0}-cost creatures must be in your hand, with the other being on the battlefield.
-Steps: During an opponent's turn, cast the {0}-cost creature in your hand by paying {0}.
-  Glen Elendra Pranksters triggers, returning the other {0}-cost creature from the battlefield to your hand.
-  Resolve the spell from step 1.
-  Repeat.
-
-## Combo 3661-4336-6108-6516
-Cards: Glen Elendra Pranksters + Shield Sphere + Kobolds of Kher Keep + High Fae Trickster
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal
-Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite storm count
-Start: Glen Elendra Pranksters (battlefield); Shield Sphere (hand, battlefield); Kobolds of Kher Keep (hand, battlefield); High Fae Trickster (battlefield)
-Prerequisites: It is an opponent's turn.
-  One of the {0}-cost creatures must be in your hand, with the other being on the battlefield.
-Steps: During an opponent's turn, cast the {0}-cost creature in your hand by paying {0}.
-  Glen Elendra Pranksters triggers, returning the other {0}-cost creature from the battlefield to your hand.
-  Resolve the spell from step 1.
-  Repeat.
