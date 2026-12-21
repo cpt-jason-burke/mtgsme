@@ -242,7 +242,7 @@
     if (v.type === "card") { loadPrintings(v); synPaintCard(v); }
     if (v.type === "deck") deckValue(v);
     if (v.type === "set" || v.type === "deck") renderTop25(v);
-    if (v.type === "set") renderSealed(v);
+    if (v.type === "set") { renderChase(v); renderSealed(v); }
     if (v.type === "precons") preOpen($("#prebox"), v);
     if (v.type === "timeline") tlOpen($("#tlbox"), v);
     if (v.type === "upgrade") ensureUpgrade(v);
@@ -578,7 +578,6 @@
     $("#themesel").addEventListener("change", (e) => { state.theme = e.target.value; state.shown = 50; renderResults(); });
     $("#results").addEventListener("click", (e) => {
       if (e.target.closest("[data-more]")) { state.shown += 50; return renderResults(); }
-      if (e.target.closest("[data-hl]")) { openTrek(); return; }
       if (e.target.closest("[data-sxhub]")) return openSXHub();
       const sx = e.target.closest("[data-sxdate]"); if (sx) return sx.dataset.sxlisted === "1" ? ensureSets().then(() => openSheet({ type: "sld", year: sx.dataset.sxdate })) : openSXHub();
       const hs = e.target.closest("[data-hset]"); if (hs) { ensureSets().then(() => openSheet({ type: "set", code: hs.dataset.hset })); return; }
@@ -691,7 +690,6 @@
     if (HOME.shown) renderHome();
     const top = stack[stack.length - 1]; if (top && top.type === "slhub") drawSheet();   // a restored Secret Lair page was waiting for the news
     loadSpoilers();
-    ensureHL().then(() => { if (HOME.shown && HL.data) renderHome(); });
   }
   // Newest previews from upcoming sets, live from Scryfall (which lists official previews, not leaks).
   async function loadSpoilers() {
@@ -703,6 +701,40 @@
       HOME.spoilers = j.data.slice(0, 30).map((c) => ({ n: c.name.split(" // ")[0], set: c.set_name, img: c.image_uris || (c.card_faces && c.card_faces[0].image_uris) || null }));
     } catch (e) { HOME.spoilers = []; }
     if (HOME.shown) renderHome();
+  }
+  // ---------- next-set spotlight: a fixed banner under the countdown for the next set to release ----------
+  // It always shows the soonest release date's main set (groups[0] in renderHome) and moves on by itself once that date passes. The fan is the set's
+  // rarest revealed cards, live from Scryfall like the preview strip; without it (pictures off, Scryfall down) the banner is text only.
+  const SPOT = { cards: {}, tried: {} };   // by set code
+  const SPOT_RANK = { mythic: 0, rare: 1, uncommon: 2, common: 3 };
+  async function loadSpot(code) {
+    if (!Scry.state.enabled) return;   // checked first, so turning pictures on later isn't held back by the five-minute pause
+    if (SPOT.tried[code] && Date.now() - SPOT.tried[code] < 300000) return;   // at most one try per set every five minutes
+    SPOT.tried[code] = Date.now();
+    const before = JSON.stringify(SPOT.cards[code] || []);
+    try {
+      const r = await fetch("https://api.scryfall.com/cards/search?order=spoiled&dir=desc&unique=cards&q=" + encodeURIComponent("set:" + code), { headers: { Accept: "application/json" } });
+      if (!r.ok) throw new Error("Scryfall answered " + r.status);
+      const j = await r.json();
+      SPOT.cards[code] = j.data.map((c, n) => ({ n, rar: SPOT_RANK[c.rarity] ?? 4, img: ((c.image_uris || (c.card_faces && c.card_faces[0].image_uris)) || {}).small || "" }))
+        .filter((c) => c.img).sort((a, b) => a.rar - b.rar || a.n - b.n).slice(0, 7);
+    } catch (e) { SPOT.cards[code] = SPOT.cards[code] || []; }
+    if (HOME.shown && JSON.stringify(SPOT.cards[code]) !== before) renderHome();   // redraw only when the fan changed, so a failed try doesn't reset the carousel
+  }
+  function spotBanner(g) {
+    if (!g) return "";
+    if (!g.sets.length) {   // announced by Wizards, no cards in the data yet: the description and a link to the announcement
+      const a = g.ann[0];
+      return '<a class="cdban hlban spot" href="' + esc(a.link) + '" target="_blank" rel="noopener"><div class="cdname"><small>Set spotlight \u00B7 ' + esc(shortDate(g.d)) + "</small><b>" + g.ann.map((x) => esc(x.name)).join(" + ") + "</b></div>" +
+        '<div class="spotabout">' + esc(g.ann.map((x) => x.about).join(" \u00B7 ")) + '</div><div class="cdfoot">No cards revealed yet \u00B7 tap for the announcement</div></a>';
+    }
+    const main = g.sets.find((x) => x.k === "main") || g.sets.find((x) => x.k !== "other") || g.sets[0], more = g.sets.filter((x) => x !== main && x.k !== "other");
+    loadSpot(main.c);
+    const cards = SPOT.cards[main.c] || [], mid = (cards.length - 1) / 2;
+    const fan = cards.length ? '<div class="hlfan" aria-hidden="true">' + cards.map((c, i) => '<i style="--r:' + (i - mid) * 5 + "deg;--y:" + Math.abs(i - mid) * 4 + "px;background-image:url(&quot;" + esc(c.img) + '&quot;)"></i>').join("") + "</div>" : "";
+    return '<div class="cdban hlban spot" data-hset="' + esc(main.c) + '"><div class="cdname"><small>Set spotlight \u00B7 ' + esc(shortDate(g.d)) + "</small><b>" + esc(main.n) + "</b></div>" +
+      (more.length ? '<div class="spotabout">With ' + more.map((x) => esc(x.n)).join(" + ") + "</div>" : "") + fan +
+      '<div class="cdfoot">' + g.sets.reduce((a, x) => a + x.t, 0) + " cards revealed so far \u00B7 tap to browse the set</div></div>";
   }
   function countdown(d) {
     const ms = new Date(d + "T00:00:00") - Date.now();
@@ -746,7 +778,7 @@
           '<div class="cdclock" data-cd="' + g.d + '">' + countdown(g.d) + '</div><div class="cdfoot">' + g.sets.reduce((a, s) => a + s.t, 0) + " cards revealed so far · tap to browse</div></div>";
       }).join("") + "</div>" + (groups.length > 1 ? '<div class="dots cddots">' + groups.map((_, i) => "<i" + (i ? "" : ' class="on"') + "></i>").join("") + "</div>" : "");
     }
-    h += hlBanner();
+    h += spotBanner(groups.find((g) => !g.sets.length || g.sets.some((x) => x.k !== "other")));   // the next real release, not a lone token or promo set
     h += sxHome();
     // newly revealed cards
     h += '<section class="block"><h2>Newly revealed</h2>';
@@ -2132,7 +2164,7 @@
     const decks = D.precBySet.get(s.k === "commander" ? s.c : s.cm) || [];
     let h = '<div class="panel set k-' + s.k + (s.cm ? " hascm" : "") + '" style="cursor:default">' + symbol(s.c) + '<div class="body"><h4>' + esc(s.n) + '</h4><div class="ty">' + esc(s.d) + " · " + esc(s.c.toUpperCase()) + " · " + esc(KINDS[s.k]) + (s.d > TODAY ? " · upcoming" : "") + '</div></div><div class="n"><b>' + s.t + "</b>cards</div></div>";
     if (decks.length) h += '<section class="block"><h2>Commander decks · ' + decks.length + "</h2>" + decks.map(deckTile).join("") + "</section>";
-    h += '<section class="block" id="sealed"></section><section class="block" id="top25"></section>';
+    h += '<section class="block" id="chase"></section><section class="block" id="sealed"></section><section class="block" id="top25"></section>';
     let rows = D.setcards[s.c].map(([i, num, r]) => ({ c: CARDS[i], i, set: s.c, num, r, q: 1 }));
     if (filterOn() && !v.all) rows = rows.filter((x) => matches(x.i, x.r));
     h += '<section class="block"><h2>Cards · ' + rows.length + "</h2>" + cardsBlock(v, rows) + "</section>";
@@ -2307,14 +2339,6 @@
     const m = hlMarket(c), low = c.tcg && c.tcg.low;
     return m ? '<span class="price">' + money(m) + "</span> recent sales" : low ? '<span class="price">' + money(low) + "</span> asking" : '<span class="price none">No price yet</span>';
   }
-  function hlBanner() {
-    const d = HL.data, s = d && (d.sets.find((x) => x.code === d.featured) || d.sets[0]);
-    if (!s) return "";
-    const cards = d.cards.filter((c) => c.set === s.code), mid = (cards.length - 1) / 2;
-    const fan = Scry.state.enabled ? '<div class="hlfan" aria-hidden="true">' + cards.map((c, i) => '<i style="--r:' + (i - mid) * 5 + "deg;--y:" + Math.abs(i - mid) * 4 + "px;background-image:url(&quot;" + esc(c.img ? c.img.s : "") + '&quot;)"></i>').join("") + "</div>" : "";
-    return '<div class="cdban hlban" data-hl><div class="cdname"><small>Headliners · chase cards</small><b>' + esc(s.title || s.name) + "</b></div>" + fan +
-      '<div class="cdfoot">' + cards.length + " cards" + (s.run ? " · " + esc(s.run.toLowerCase()) : "") + " · tap for prices and finds</div></div>";
-  }
   function hlTile(c) {
     const n = hlFinds(c.key).length, set = HL.data.sets.find((s) => s.code === c.set) || {};
     return '<div class="hltile" data-hlcard="' + esc(c.key) + '"><div class="im"><span>' + esc(c.name) + "</span>" + (c.img && Scry.state.enabled ? '<img src="' + esc(c.img.n) + '" alt="' + esc(c.name) + '" loading="lazy" decoding="async">' : "") + "</div>" +
@@ -2325,22 +2349,38 @@
     return '<details class="panel item hlwhere"' + (open ? " open" : "") + "><summary>Where to find one</summary><div class=\"hlsub\">Can be in</div><ul>" + s.in.map((x) => "<li>" + esc(x) + "</li>").join("") + "</ul>" +
       (s.not_in ? '<div class="hlsub">Never in</div><div>' + esc(s.not_in.join(", ")) + "</div>" : "") + "</details>";
   }
+  // One set's chase cards: its facts (summary, print run, odds, where to find one) when we have them, then the tiles. The Headliners list and the set pages share it.
+  const hlRich = (st) => !!(st && (st.summary || st.run || st.odds || st.language || st.in));
+  function hlSetBlock(st, cards) {
+    const finds = cards.reduce((a, c) => a + hlFinds(c.key).length, 0);
+    return (hlRich(st) ? '<div class="panel item hlfacts">' + (st.summary ? "<p>" + esc(st.summary) + "</p>" : "") +
+        (st.run ? hlRow("Print run", st.run) : "") + (st.odds ? hlRow("Odds", st.odds) : "") + (st.language ? hlRow("Language", st.language) : "") +
+        hlRow("Reported finds", finds ? finds + " so far (an estimate: one card can be reported twice)" : "None yet. Send links in a Claude chat to add them.") + "</div>" +
+        (st.in ? hlWhere(st) : "") : "") + '<div class="hlgrid">' + cards.map(hlTile).join("") + "</div>" + (st && st.notice ? '<div class="d hlsmall">' + esc(st.notice) + "</div>" : "");
+  }
   function hlView() {
     const d = HL.data;
     if (!d) return hlFail();
     const feat = d.sets.find((s) => s.code === d.featured);
-    let h = '<div class="d hlintro">The rarest chase cards in recent sets: the printings Scryfall tags as headliners. Tap a card for its prices, facts and reported finds.</div>';
-    if (feat) {
-      const cards = d.cards.filter((c) => c.set === feat.code), finds = cards.reduce((a, c) => a + hlFinds(c.key).length, 0);
-      h += '<section class="block"><h2>' + esc(feat.title || feat.name) + '</h2><div class="panel item hlfacts">' + (feat.summary ? "<p>" + esc(feat.summary) + "</p>" : "") +
-        (feat.run ? hlRow("Print run", feat.run) : "") + (feat.odds ? hlRow("Odds", feat.odds) : "") + (feat.language ? hlRow("Language", feat.language) : "") +
-        hlRow("Reported finds", finds ? finds + " so far (an estimate: one card can be reported twice)" : "None yet. Send links in a Claude chat to add them.") + "</div>" +
-        (feat.in ? hlWhere(feat) : "") + (trekOK() ? '<div class="chips"><button class="btn small" data-act="trek">Open the transporter room</button></div>' : "") + '<div class="hlgrid">' + cards.map(hlTile).join("") + "</div>" + (feat.notice ? '<div class="d hlsmall">' + esc(feat.notice) + "</div>" : "") + "</section>";
-    }
-    const rest = d.cards.filter((c) => !feat || c.set !== feat.code);
-    if (rest.length) h += '<section class="block"><h2>Other headliners</h2><div class="hlgrid">' + rest.map(hlTile).join("") + "</div></section>";
-    return h + '<div class="d hlsmall">Prices come from TCGplayer (through TCGCSV and Scryfall), in US dollars, without shipping or tax. “Asking” is the cheapest listing right now, not a sale. “Recent sales” is TCGplayer’s market price.' +
+    let h = '<div class="d hlintro">The rarest chase cards in recent sets: the printings Scryfall tags as headliners. Tap a card for its prices, facts and reported finds. Each set\u2019s own page lists its chase cards too.</div>';
+    const rich = d.sets.filter((st) => hlRich(st) && d.cards.some((c) => c.set === st.code));
+    if (feat && trekOK()) h += '<div class="chips"><button class="btn small" data-act="trek">Open the transporter room</button></div>';
+    for (const st of rich) h += '<section class="block"><h2>' + esc(st.title || st.name) + "</h2>" + hlSetBlock(st, d.cards.filter((c) => c.set === st.code)) + "</section>";
+    const rest = d.cards.filter((c) => !rich.some((st) => st.code === c.set));
+    if (rest.length) h += '<section class="block"><h2>' + (rich.length ? "Other headliners" : "Headliners") + '</h2><div class="hlgrid">' + rest.map(hlTile).join("") + "</div></section>";
+    return h + '<div class="d hlsmall">Prices come from TCGplayer (through TCGCSV and Scryfall), in US dollars, without shipping or tax. \u201cAsking\u201d is the cheapest listing right now, not a sale. \u201cRecent sales\u201d is TCGplayer\u2019s market price.' +
       (d.checked ? " Checked " + esc(shortDate(d.checked)) + "." : "") + "</div>";
+  }
+  // "Chase cards" on a set's page: this set's headliners, if it has any. Quietly absent when the headliner data can't load.
+  function renderChase(v) {
+    const s = SETS.data.byCode.get(v.code);
+    if (!s) return;
+    ensureHL().then(() => {
+      const d = HL.data, el = $("#chase");
+      if (!d || !el || stack[stack.length - 1] !== v) return;
+      const cards = d.cards.filter((c) => c.set.toLowerCase() === s.c);
+      if (cards.length) el.innerHTML = "<h2>Chase cards \u00B7 " + cards.length + "</h2>" + hlSetBlock(d.sets.find((x) => x.code.toLowerCase() === s.c), cards);
+    });
   }
   function hlCardView(v) {
     const c = hlCard(v.key);
