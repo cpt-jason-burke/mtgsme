@@ -15493,12 +15493,11 @@ Color identity: GUR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
 Produces: Draw the game; Infinite creature tokens; Infinite creature ETB
 Start: Maskwood Nexus (battlefield); Genghis Frog (battlefield); Draconic Visitor (battlefield)
 Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Mutant due to Maskwood Nexus.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Mutant due to Maskwood Nexus. (Genghis Frog or Draconic Visitor can be used to perform this step.)
   Genghis Frog triggers, creating a Mutagen token, replaced through Draconic Visitor with that many 5/5 red Dragon creature tokens with flying.
   When the Dragon enters as a Mutant due to Maskwood Nexus, Genghis Frog triggers, creating a Mutagen token, replaced through Draconic Visitor with that many 5/5 red Dragon creature tokens with flying.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 647-751-3286
 Cards: Shrieking Drake + Urabrask the Hidden + Inga and Esika
@@ -17377,23 +17376,24 @@ Produces: Draw the game; Infinite creature tokens; Infinite tapped Treasure toke
 Start: Xenograft (battlefield); Gemcutter Buccaneer (battlefield); Quina, Qu Gourmet (battlefield)
 Prerequisites: Xenograft has "Pirate" chosen.
   You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Pirate due to Xenograft.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Pirate due to Xenograft. (Gemcutter Buccaneer or Quina can be used to perform this step.)
   Gemcutter Buccaneer triggers, creating a tapped Treasure token plus a 1/1 green Frog creature token due to Quina.
   When the Frog enters as a Pirate due to Xenograft, Gemcutter Buccaneer triggers, creating a tapped Treasure token plus a 1/1 green Frog creature token due to Quina.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 719-5331-6737
 Cards: Barret, Avalanche Leader + Gemcutter Buccaneer + Xenograft
-Color identity: GUR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {3}{R}
+Color identity: GUR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
 Produces: Draw the game; Infinite creature tokens; Infinite tapped Treasure tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite creature ETB
-Start: Barret, Avalanche Leader (battlefield); Gemcutter Buccaneer (hand); Xenograft (battlefield: with "Pirate" chosen)
-Steps: Cast Gemcutter Buccaneer by paying {3}{R}. When it enters, Gemcutter Buccaneer triggers, creating a tapped Treasure token that enters as an Equipment.
+Start: Barret, Avalanche Leader (battlefield); Gemcutter Buccaneer (battlefield); Xenograft (battlefield: with "Pirate" chosen)
+Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Pirate due to Xenograft. (Barret or Gemcutter Buccaneer can be used to perform this step.)
+  Gemcutter Buccaneer triggers, creating a tapped Treasure token that enters as an Equipment.
   When the Treasure enters, Barret triggers, creating a 2/2 Rebel creature token which enters as a Pirate due to Xenograft.
   When the Rebel enters, Gemcutter Buccaneer triggers, creating a tapped Treasure token that enters as an Equipment.
-  Repeat from step 2.
-Notes: The combo creates a mandatory infinite loop in step 2. This must be stopped at some point or the game ends in a draw.
+  Repeat from step 3.
+Notes: The combo creates a mandatory infinite loop in step 3. This must be stopped at some point or the game ends in a draw.
 
 ## Combo 719-5331-8326
 Cards: Xenograft + Gemcutter Buccaneer + Holo-Engineer
@@ -17402,12 +17402,11 @@ Produces: Infinite tapped creature tokens; Draw the game; Infinite creature ETB
 Start: Xenograft (battlefield); Gemcutter Buccaneer (battlefield); Holo-Engineer (battlefield)
 Prerequisites: Xenograft has "Pirate" chosen.
   You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Pirate due to Xenograft.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Pirate due to Xenograft. (Gemcutter Buccaneer or Holo-Engineer can be used to perform this step.)
   Gemcutter Buccaneer triggers, creating a tapped Treasure token, replaced through Holo-Engineer with that many 3/3 colorless Illusion artifact creature tokens.
   When the Illusion enters as a Pirate due to Xenograft, Gemcutter Buccaneer triggers, creating a tapped Treasure token, replaced through Holo-Engineer with that many 3/3 colorless Illusion artifact creature tokens.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 719-6927-7507-8043
 Cards: Vision, Spectral Synthezoid + Damage Control Crew + Kindred Charge + Xenograft
@@ -17427,12 +17426,11 @@ Produces: Draw the game; Infinite creature tokens; Infinite creature ETB
 Start: Xenograft (battlefield); Genghis Frog (battlefield); Draconic Visitor (battlefield)
 Prerequisites: Xenograft has "Mutant" chosen.
   You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Mutant due to Xenograft.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Mutant due to Xenograft. (Genghis Frog or Draconic Visitor can be used to perform this step.)
   Genghis Frog triggers, creating a Mutagen token, replaced through Draconic Visitor with that many 5/5 red Dragon creature tokens with flying.
   When the Dragon enters as a Mutant due to Xenograft, Genghis Frog triggers, creating a Mutagen token, replaced through Draconic Visitor with that many 5/5 red Dragon creature tokens with flying.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 729-913-2440-4183
 Cards: Saheeli, the Sun's Brilliance + Mana Echoes + Great Oak Guardian + Signpost Scarecrow
@@ -19892,23 +19890,24 @@ Produces: Draw the game; Infinite creature tokens; Infinite tapped Treasure toke
 Start: Arcane Adaptation (battlefield); Gemcutter Buccaneer (battlefield); Quina, Qu Gourmet (battlefield)
 Prerequisites: Arcane Adaptation has "Pirate" chosen.
   You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Pirate due to Arcane Adaptation.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Pirate due to Arcane Adaptation. (Gemcutter Buccaneer or Quina can be used to perform this step.)
   Gemcutter Buccaneer triggers, creating a tapped Treasure token plus a 1/1 green Frog creature token due to Quina.
   When the Frog enters as a Pirate due to Arcane Adaptation, Gemcutter Buccaneer triggers, creating a tapped Treasure token plus a 1/1 green Frog creature token due to Quina.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 803-5331-6737
 Cards: Barret, Avalanche Leader + Gemcutter Buccaneer + Arcane Adaptation
-Color identity: GUR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {3}{R}
+Color identity: GUR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
 Produces: Draw the game; Infinite creature tokens; Infinite tapped Treasure tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite creature ETB
-Start: Barret, Avalanche Leader (battlefield); Gemcutter Buccaneer (hand); Arcane Adaptation (battlefield: with "Pirate" chosen)
-Steps: Cast Gemcutter Buccaneer by paying {3}{R}. When it enters, Gemcutter Buccaneer triggers, creating a tapped Treasure token that enters as an Equipment.
+Start: Barret, Avalanche Leader (battlefield); Gemcutter Buccaneer (battlefield); Arcane Adaptation (battlefield: with "Pirate" chosen)
+Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Pirate due to Arcane Adaptation. (Barret or Gemcutter Buccaneer can be used to perform this step.)
+  Gemcutter Buccaneer triggers, creating a tapped Treasure token that enters as an Equipment.
   When the Treasure enters, Barret triggers, creating a 2/2 Rebel creature token which enters as a Pirate due to Arcane Adaptation.
   When the Rebel enters, Gemcutter Buccaneer triggers, creating a tapped Treasure token that enters as an Equipment.
-  Repeat from step 2.
-Notes: The combo creates a mandatory infinite loop in step 2. This must be stopped at some point or the game ends in a draw.
+  Repeat from step 3.
+Notes: The combo creates a mandatory infinite loop in step 3. This must be stopped at some point or the game ends in a draw.
 
 ## Combo 803-5331-8326
 Cards: Arcane Adaptation + Gemcutter Buccaneer + Holo-Engineer
@@ -19917,12 +19916,11 @@ Produces: Infinite tapped creature tokens; Draw the game; Infinite creature ETB
 Start: Arcane Adaptation (battlefield); Gemcutter Buccaneer (battlefield); Holo-Engineer (battlefield)
 Prerequisites: Arcane Adaptation has "Pirate" chosen.
   You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Pirate due to Arcane Adaptation.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Pirate due to Arcane Adaptation. (Gemcutter Buccaneer or Holo-Engineer can be used to perform this step.)
   Gemcutter Buccaneer triggers, creating a tapped Treasure token, replaced through Holo-Engineer with that many 3/3 colorless Illusion artifact creature tokens.
   When the Illusion enters as a Pirate due to Arcane Adaptation, Gemcutter Buccaneer triggers, creating a tapped Treasure token, replaced through Holo-Engineer with that many 3/3 colorless Illusion artifact creature tokens.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 803-6927-7507-8043
 Cards: Vision, Spectral Synthezoid + Damage Control Crew + Kindred Charge + Arcane Adaptation
@@ -19942,12 +19940,11 @@ Produces: Draw the game; Infinite creature tokens; Infinite creature ETB
 Start: Arcane Adaptation (battlefield); Genghis Frog (battlefield); Draconic Visitor (battlefield)
 Prerequisites: Arcane Adaptation has "Mutant" chosen.
   You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Mutant due to Arcane Adaptation.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Mutant due to Arcane Adaptation. (Genghis Frog or Draconic Visitor can be used to perform this step.)
   Genghis Frog triggers, creating a Mutagen token, replaced through Draconic Visitor with that many 5/5 red Dragon creature tokens with flying.
   When the Dragon enters as a Mutant due to Arcane Adaptation, Genghis Frog triggers, creating a Mutagen token, replaced through Draconic Visitor with that many 5/5 red Dragon creature tokens with flying.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 804-1479-3756
 Cards: Kodama of the East Tree + Sakashima the Impostor + Izzet Boilerworks

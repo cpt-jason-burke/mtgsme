@@ -1370,6 +1370,17 @@ Steps: Activate Arc-Slogger by paying {R} and exiling the top 10 cards of your l
   Activate Jarad by paying {1}{B}{G} and sacrificing Cosmogoyf, causing each opponent to lose life equal to Cosmogoyf's power.
 Notes: The amount of {R} needed is recommended to be equal to your deck size divided by 10 (rounded up) or equal to (the largest life total among your opponents - the number of cards you own in exile)/10, rounded up - whichever is less. This will ensure you cause maximum lifeloss and/or end the game. You can also reduce an opponent's life total using Arc-Slogger's ability, which may reduce the amount of {R} needed.
 
+## Combo 186-586-5128-8250
+Cards: Scampire + Priest of Gix + Scarland Thrinax + Heartstone
+Color identity: BRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Scampire (battlefield); Priest of Gix (battlefield); Scarland Thrinax (battlefield); Heartstone (battlefield)
+Prerequisites: Priest of Gix has a sticker on it.
+Steps: Activate Scarland Thrinax by sacrificing Priest of Gix, putting a +1/+1 counter on Scarland Thrinax
+  Activate Scampire by paying {3}{B} reduced by Heartstone, returning Priest of Gix from your graveyard to the battlefield.
+  When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
+  Repeat.
+
 ## Combo 186-779-833-2546
 Cards: Soul of Windgrace + Surly Badgersaur + Dakmor Salvage + Heartstone
 Color identity: BRG | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal | Mana needed: {R}
@@ -14808,6 +14819,20 @@ Steps: Activate Blasting Station by tapping it and sacrificing Priest of Gix.
   When Priest of Gix enters the battlefield, it and Blasting Station trigger, adding {B}{B}{B} and untapping Blasting Station.
   Repeat.
 
+## Combo 413-586-2092-5128
+Cards: Scampire + Priest of Gix + Blasting Station + Agatha of the Vile Cauldron
+Color identity: BRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite black mana; Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Scampire (battlefield); Priest of Gix (battlefield); Blasting Station (battlefield); Agatha of the Vile Cauldron (battlefield)
+Prerequisites: Agatha of the Vile Cauldron has at least 2 power.
+  Priest of Gix has a sticker on it.
+Steps: Activate Blasting Station by tapping it and sacrificing Priest of Gix, dealing 1 damage to any target
+  Activate Scampire by paying {3}{B} reduced by Agatha of the Vile Cauldron, returning Priest of Gix from your graveyard to the battlefield.
+  When Priest of Gix enters the battlefield, it and Blasting Station trigger
+  Resolve the Priest of Gix, adding {B}{B}{B}.
+  Resolve the Blasting Station trigger, untapping it.
+  Repeat.
+
 ## Combo 413-586-3497-5258-5618
 Cards: Rakdos, the Muscle + Priest of Gix + Haunted Crossroads + Blasting Station + Ezzaroot Channeler
 Color identity: BRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{B} at most
@@ -16886,6 +16911,18 @@ Steps: Play a land. When the land enters, Springheart Nantuko triggers, causing 
   Resolve the Springheart Nantuko trigger, causing you to pay {1}{G} to create a token copy of Dryad Arbor.
   Repeat from step 2.
 
+## Combo 586-595-2092-5128
+Cards: Scampire + Priest of Gix + Nantuko Husk + Agatha of the Vile Cauldron
+Color identity: BRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite black mana; Infinitely large creature until end of turn; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Scampire (battlefield); Priest of Gix (battlefield); Nantuko Husk (battlefield); Agatha of the Vile Cauldron (battlefield)
+Prerequisites: Agatha of the Vile Cauldron has at least 2 power.
+  Priest of Gix has a sticker on it.
+Steps: Activate Nantuko Husk by sacrificing Priest of Gix, giving it +2/+2 until end of turn
+  Activate Scampire by paying {3}{B} reduced by Agatha of the Vile Cauldron, returning Priest of Gix from your graveyard to the battlefield.
+  When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
+  Repeat.
+
 ## Combo 586-864-997-3125-7422
 Cards: Eternal Witness + Priest of Gix + Victimize + Garrison Excavator + Woe Strider
 Color identity: BRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{B}
@@ -17316,6 +17353,18 @@ Steps: Activate Woe Strider by sacrificing Priest of Gix.
   When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
   Repeat.
 
+## Combo 586-997-2092-5128
+Cards: Scampire + Priest of Gix + Woe Strider + Agatha of the Vile Cauldron
+Color identity: BRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite black mana; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite scry 1
+Start: Scampire (battlefield); Priest of Gix (battlefield); Woe Strider (battlefield); Agatha of the Vile Cauldron (battlefield)
+Prerequisites: Agatha of the Vile Cauldron has at least 2 power.
+  Priest of Gix has a sticker on it.
+Steps: Activate Woe Strider by sacrificing Priest of Gix, causing you to scry 1
+  Activate Scampire by paying {3}{B} reduced by Agatha of the Vile Cauldron, returning Priest of Gix from your graveyard to the battlefield.
+  When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
+  Repeat.
+
 ## Combo 586-997-3497-5258-5618
 Cards: Rakdos, the Muscle + Priest of Gix + Haunted Crossroads + Woe Strider + Ezzaroot Channeler
 Color identity: BRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{B} at most
@@ -17544,6 +17593,200 @@ Steps: Activate Hammerhead by sacrificing Priest of Gix.
   Resolve the Rakdos trigger, causing you to exile the top three cards of your library with the ability to play them until your next end step.
   Resolve the Hammerhead ability from step 1.
   Cast Priest of Gix from exile by paying {1}
+  When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
+  Repeat.
+
+## Combo 586-2092-2292-5128
+Cards: Scampire + Priest of Gix + Viscera Seer + Agatha of the Vile Cauldron
+Color identity: BRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite black mana; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite scry 1
+Start: Scampire (battlefield); Priest of Gix (battlefield); Viscera Seer (battlefield); Agatha of the Vile Cauldron (battlefield)
+Prerequisites: Agatha of the Vile Cauldron has at least 2 power.
+  Priest of Gix has a sticker on it.
+Steps: Activate Viscera Seer by sacrificing Priest of Gix, causing you to scry 1
+  Activate Scampire by paying {3}{B} reduced by Agatha of the Vile Cauldron, returning Priest of Gix from your graveyard to the battlefield.
+  When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
+  Repeat.
+
+## Combo 586-2092-2438-5128
+Cards: Scampire + Priest of Gix + Carrion Feeder + Agatha of the Vile Cauldron
+Color identity: BRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite black mana; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Scampire (battlefield); Priest of Gix (battlefield); Carrion Feeder (battlefield); Agatha of the Vile Cauldron (battlefield)
+Prerequisites: Agatha of the Vile Cauldron has at least 2 power.
+  Priest of Gix has a sticker on it.
+Steps: Activate Carrion Feeder by sacrificing Priest of Gix, putting a +1/+1 counter on Carrion Feeder
+  Activate Scampire by paying {3}{B} reduced by Agatha of the Vile Cauldron, returning Priest of Gix from your graveyard to the battlefield.
+  When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
+  Repeat.
+
+## Combo 586-2092-2511-5128
+Cards: Scampire + Priest of Gix + Bloodflow Connoisseur + Agatha of the Vile Cauldron
+Color identity: BRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite black mana; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Scampire (battlefield); Priest of Gix (battlefield); Bloodflow Connoisseur (battlefield); Agatha of the Vile Cauldron (battlefield)
+Prerequisites: Agatha of the Vile Cauldron has at least 2 power.
+  Priest of Gix has a sticker on it.
+Steps: Activate Bloodflow Connoisseur by sacrificing Priest of Gix, putting a +1/+1 counter on Bloodflow Connoisseur
+  Activate Scampire by paying {3}{B} reduced by Agatha of the Vile Cauldron, returning Priest of Gix from your graveyard to the battlefield.
+  When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
+  Repeat.
+
+## Combo 586-2092-3899-5128
+Cards: Scampire + Priest of Gix + Spawning Pit + Agatha of the Vile Cauldron
+Color identity: BRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite black mana; Infinite creature tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite charge counters on a permanent; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Scampire (battlefield); Priest of Gix (battlefield); Spawning Pit (battlefield); Agatha of the Vile Cauldron (battlefield)
+Prerequisites: Agatha of the Vile Cauldron has at least 2 power.
+  Priest of Gix has a sticker on it.
+Steps: Activate Spawning Pit by sacrificing Priest of Gix, putting a charge counter on Spawning Pit
+  Activate Scampire by paying {3}{B} reduced by Agatha of the Vile Cauldron, returning Priest of Gix from your graveyard to the battlefield.
+  When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
+  Repeat.
+
+## Combo 586-2092-3967-5128
+Cards: Scampire + Priest of Gix + Yahenni, Undying Partisan + Agatha of the Vile Cauldron
+Color identity: BRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite black mana; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Scampire (battlefield); Priest of Gix (battlefield); Yahenni, Undying Partisan (battlefield); Agatha of the Vile Cauldron (battlefield)
+Prerequisites: Agatha of the Vile Cauldron has at least 2 power.
+  Priest of Gix has a sticker on it.
+Steps: Activate Yahenni by sacrificing Priest of Gix, giving Yahenni indestructible until end of turn
+  Activate Scampire by paying {3}{B} reduced by Agatha of the Vile Cauldron, returning Priest of Gix from your graveyard to the battlefield.
+  When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
+  Repeat.
+
+## Combo 586-2092-4247-5128
+Cards: Scampire + Priest of Gix + Bloodthrone Vampire + Agatha of the Vile Cauldron
+Color identity: BRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite black mana; Infinitely large creature until end of turn; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Scampire (battlefield); Priest of Gix (battlefield); Bloodthrone Vampire (battlefield); Agatha of the Vile Cauldron (battlefield)
+Prerequisites: Agatha of the Vile Cauldron has at least 2 power.
+  Priest of Gix has a sticker on it.
+Steps: Activate Bloodthrone Vampire by sacrificing Priest of Gix, giving Bloodthrone Vampire +2/+2 until end of turn
+  Activate Scampire by paying {3}{B} reduced by Agatha of the Vile Cauldron, returning Priest of Gix from your graveyard to the battlefield.
+  When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
+  Repeat.
+
+## Combo 586-2092-5128-5147
+Cards: Scampire + Priest of Gix + Goblin Bombardment + Agatha of the Vile Cauldron
+Color identity: BRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite black mana; Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Scampire (battlefield); Priest of Gix (battlefield); Goblin Bombardment (battlefield); Agatha of the Vile Cauldron (battlefield)
+Prerequisites: Agatha of the Vile Cauldron has at least 2 power.
+  Priest of Gix has a sticker on it.
+Steps: Activate Goblin Bombardment by sacrificing Priest of Gix, dealing 1 damage to any target
+  Activate Scampire by paying {3}{B} reduced by Agatha of the Vile Cauldron, returning Priest of Gix from your graveyard to the battlefield.
+  When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
+  Repeat.
+
+## Combo 586-2092-5128-5256
+Cards: Scampire + Priest of Gix + Altar of Dementia + Agatha of the Vile Cauldron
+Color identity: BRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite black mana; Infinite mill; Infinite self-mill; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Scampire (battlefield); Priest of Gix (battlefield); Altar of Dementia (battlefield); Agatha of the Vile Cauldron (battlefield)
+Prerequisites: Agatha of the Vile Cauldron has at least 2 power.
+  Priest of Gix has a sticker on it.
+Steps: Activate Altar of Dementia by sacrificing Priest of Gix, causing a player to mill a number of cards equal to the sacrificed creature's power
+  Activate Scampire by paying {3}{B} reduced by Agatha of the Vile Cauldron, returning Priest of Gix from your graveyard to the battlefield.
+  When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
+  Repeat.
+
+## Combo 586-2092-5128-6495
+Cards: Scampire + Priest of Gix + Evereth, Viceroy of Plunder + Agatha of the Vile Cauldron
+Color identity: BRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite black mana; Infinite damage; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Scampire (battlefield); Priest of Gix (battlefield); Evereth, Viceroy of Plunder (battlefield); Agatha of the Vile Cauldron (battlefield)
+Prerequisites: Agatha of the Vile Cauldron has at least 2 power.
+  Priest of Gix has a sticker on it.
+Steps: Activate Evereth by sacrificing Priest of Gix, putting a +1/+1 counter on Evereth
+  Activate Scampire by paying {3}{B} reduced by Agatha of the Vile Cauldron, returning Priest of Gix from your graveyard to the battlefield.
+  When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
+  Repeat.
+Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so after putting a significant amount of +1/+1 counters on it to deal damage to each opponent using its second ability.
+
+## Combo 586-2092-5128-6797
+Cards: Scampire + Priest of Gix + Phantom Train + Agatha of the Vile Cauldron
+Color identity: BRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite black mana; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Scampire (battlefield); Priest of Gix (battlefield); Phantom Train (battlefield); Agatha of the Vile Cauldron (battlefield)
+Prerequisites: Agatha of the Vile Cauldron has at least 2 power.
+  Priest of Gix has a sticker on it.
+Steps: Activate Phantom Train by sacrificing Priest of Gix, putting a +1/+1 counter on Phantom Train and causing it to become a creature until end of turn
+  Activate Scampire by paying {3}{B} reduced by Agatha of the Vile Cauldron, returning Priest of Gix from your graveyard to the battlefield.
+  When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
+  Repeat.
+
+## Combo 586-2092-5128-6798
+Cards: Scampire + Priest of Gix + Umbral Collar Zealot + Agatha of the Vile Cauldron
+Color identity: BRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite black mana; Infinite surveil; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Scampire (battlefield); Priest of Gix (battlefield); Umbral Collar Zealot (battlefield); Agatha of the Vile Cauldron (battlefield)
+Prerequisites: Agatha of the Vile Cauldron has at least 2 power.
+  Priest of Gix has a sticker on it.
+Steps: Activate Umbral Collar Zealot by sacrificing Priest of Gix, causing you to surveil 1
+  Activate Scampire by paying {3}{B} reduced by Agatha of the Vile Cauldron, returning Priest of Gix from your graveyard to the battlefield.
+  When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
+  Repeat.
+
+## Combo 586-2092-5128-8095
+Cards: Scampire + Priest of Gix + Hammerhead, Maggia Boss + Agatha of the Vile Cauldron
+Color identity: BRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite black mana; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Scampire (battlefield); Priest of Gix (battlefield); Hammerhead, Maggia Boss (battlefield); Agatha of the Vile Cauldron (battlefield)
+Prerequisites: Agatha of the Vile Cauldron has at least 2 power.
+  Priest of Gix has a sticker on it.
+Steps: Activate Hammerhead by sacrificing Priest of Gix, putting a +1/+1 counter on Hammerhead
+  Activate Scampire by paying {3}{B} reduced by Agatha of the Vile Cauldron, returning Priest of Gix from your graveyard to the battlefield.
+  When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
+  Repeat.
+
+## Combo 586-2092-5128-8227
+Cards: Scampire + Priest of Gix + Loot, the Anomaly + Agatha of the Vile Cauldron
+Color identity: BRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite black mana; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinitely powerful creature until end of turn
+Start: Scampire (battlefield); Priest of Gix (battlefield); Loot, the Anomaly (battlefield); Agatha of the Vile Cauldron (battlefield)
+Prerequisites: Agatha of the Vile Cauldron has at least 2 power.
+  You have at least seven cards in your graveyard.
+  Priest of Gix has a sticker on it.
+Steps: Activate Loot by sacrificing Priest of Gix, giving Loot -2/-0 until end of turn
+  Activate Scampire by paying {3}{B} reduced by Agatha of the Vile Cauldron, returning Priest of Gix from your graveyard to the battlefield.
+  When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
+  Repeat.
+
+## Combo 586-2092-5128-8249
+Cards: Scampire + Priest of Gix + Defiant Salvager + Agatha of the Vile Cauldron
+Color identity: BRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite black mana; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Scampire (battlefield); Priest of Gix (battlefield); Defiant Salvager (battlefield); Agatha of the Vile Cauldron (battlefield)
+Prerequisites: Agatha of the Vile Cauldron has at least 2 power.
+  Priest of Gix has a sticker on it.
+Steps: Activate Defiant Salvager by sacrificing Priest of Gix, putting a +1/+1 counter on Defiant Salvager
+  Activate Scampire by paying {3}{B} reduced by Agatha of the Vile Cauldron, returning Priest of Gix from your graveyard to the battlefield.
+  When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
+  Repeat.
+
+## Combo 586-2092-5128-8250
+Cards: Scampire + Priest of Gix + Scarland Thrinax + Agatha of the Vile Cauldron
+Color identity: BRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite black mana; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Scampire (battlefield); Priest of Gix (battlefield); Scarland Thrinax (battlefield); Agatha of the Vile Cauldron (battlefield)
+Prerequisites: Agatha of the Vile Cauldron has at least 2 power.
+  Priest of Gix has a sticker on it.
+Steps: Activate Scarland Thrinax by sacrificing Priest of Gix, putting a +1/+1 counter on Scarland Thrinax
+  Activate Scampire by paying {3}{B} reduced by Agatha of the Vile Cauldron, returning Priest of Gix from your graveyard to the battlefield.
+  When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
+  Repeat.
+
+## Combo 586-2092-5128-8531
+Cards: Scampire + Priest of Gix + Bogardan Dragonheart + Agatha of the Vile Cauldron
+Color identity: BRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite black mana; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Scampire (battlefield); Priest of Gix (battlefield); Bogardan Dragonheart (battlefield); Agatha of the Vile Cauldron (battlefield)
+Prerequisites: Agatha of the Vile Cauldron has at least 2 power.
+  Priest of Gix has a sticker on it.
+Steps: Activate Bogardan Dragonheart by sacrificing Priest of Gix, turning Bogardan Dragonheart into a Dragon with base power and toughness 4/4, flying, and haste
+  Activate Scampire by paying {3}{B} reduced by Agatha of the Vile Cauldron, returning Priest of Gix from your graveyard to the battlefield.
   When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
   Repeat.
 
@@ -19824,12 +20067,11 @@ Color identity: BRG | Bracket: 3-4+ (Spicy) | Popularity: 3 | Commander: legal
 Produces: Draw the game; Infinite creature tokens; Infinite tapped Treasure tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite creature ETB
 Start: Maskwood Nexus (battlefield); Gemcutter Buccaneer (battlefield); Chatterfang, Squirrel General (battlefield)
 Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Pirate due to Maskwood Nexus.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Pirate due to Maskwood Nexus. (Gemcutter Buccaneer or Chatterfang can be used to perform this step.)
   Gemcutter Buccaneer triggers, creating a tapped Treasure token plus that many 1/1 green Squirrel creature tokens due to Chatterfang.
   When the Squirrel enters as a Pirate due to Maskwood Nexus, Gemcutter Buccaneer triggers, creating a tapped Treasure token plus that many 1/1 green Squirrel creature tokens due to Chatterfang.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 643-3015-5256-5659
 Cards: Disa the Restless + Altar of Dementia + God-Eternal Rhonas + Maskwood Nexus
@@ -29901,222 +30143,3 @@ Steps: Activate Warren Soultrader by sacrificing Nether Traitor and paying 1 lif
   Resolve the Nether Traitor trigger, causing you to pay {B} to return Nether Traitor from your graveyard to the battlefield.
   Resolve the Warren Soultrader ability, creating a Treasure token.
   Repeat.
-
-## Combo 1116-3240-4716-5670
-Cards: Sek'Kuar, Deathkeeper + Warren Soultrader + Nether Traitor + Prosperous Innkeeper
-Color identity: BRG | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal
-Produces: Infinite colored mana; Infinite Treasure tokens; Infinite artifact tokens; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Sek'Kuar, Deathkeeper (battlefield); Warren Soultrader (battlefield); Nether Traitor (battlefield); Prosperous Innkeeper (battlefield)
-Prerequisites: Your life total is at least 2.
-Steps: Activate Warren Soultrader by sacrificing Nether Traitor and paying 1 life.
-  When Nether Traitor dies, Sek'Kuar triggers, creating a 3/1 Graveborn creature token.
-  When the Graveborn enters the battlefield, Prosperous Innkeeper triggers, causing you to gain 1 life.
-  Resolve the Warren Soultrader ability, creating a Treasure token.
-  Activate the Treasure by tapping and sacrificing it, adding {B}.
-  Activate Warren Soultrader by paying 1 life and sacrificing the Graveborn.
-  When the Graveborn dies, Nether Traitor triggers, causing you to pay {B} to return Nether Traitor from your graveyard to the battlefield.
-  When Nether Traitor enters the battlefield, Prosperous Innkeeper triggers, causing you to gain 1 life.
-  Resolve the Warren Soultrader ability, creating a Treasure token.
-  Repeat.
-
-## Combo 1116-3240-5147-6006
-Cards: Nether Traitor + Enduring Vitality + Sek'Kuar, Deathkeeper + Goblin Bombardment
-Color identity: BRG | Bracket: 1+ (Exhibition) | Popularity: 34 | Commander: legal
-Produces: Infinite colored mana; Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Nether Traitor (battlefield); Enduring Vitality (battlefield); Sek'Kuar, Deathkeeper (battlefield); Goblin Bombardment (battlefield)
-Steps: Activate Goblin Bombardment by sacrificing Nether Traitor
-  Sek'Kuar triggers, creating a 3/1 Graveborn creature token creature with haste.
-  Resolve the Goblin Bombardment ability, dealing 1 damage to its target.
-  Activate the Graveborn token using the ability granted by Enduring Vitality by tapping it, adding {B}.
-  Activate Goblin Bombardment by sacrificing the Graveborn token
-  Nether Traitor triggers, causing you to pay {B} to return it from your graveyard to the battlefield.
-  Resolve the Goblin Bombardment ability, dealing 1 damage to its target.
-  Activate Nether Traitor using the ability granted by Enduring Vitality by tapping it, adding {B}.
-  Repeat.
-
-## Combo 1116-3240-5147-6723
-Cards: Nether Traitor + A Realm Reborn + Sek'Kuar, Deathkeeper + Goblin Bombardment
-Color identity: BRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite colored mana; Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Nether Traitor (battlefield); A Realm Reborn (battlefield); Sek'Kuar, Deathkeeper (battlefield); Goblin Bombardment (battlefield)
-Steps: Activate Goblin Bombardment by sacrificing Nether Traitor
-  Sek'Kuar triggers, creating a 3/1 Graveborn creature token creature with haste.
-  Resolve the Goblin Bombardment ability, dealing 1 damage to its target.
-  Activate the Graveborn token using the ability granted by A Realm Reborn by tapping it, adding {B}.
-  Activate Goblin Bombardment by sacrificing the Graveborn token
-  Nether Traitor triggers, causing you to pay {B} to return it from your graveyard to the battlefield.
-  Resolve the Goblin Bombardment ability, dealing 1 damage to its target.
-  Activate Nether Traitor using the ability granted by A Realm Reborn by tapping it, adding {B}.
-  Repeat.
-
-## Combo 1116-3240-5231-6006
-Cards: Nether Traitor + Enduring Vitality + Sek'Kuar, Deathkeeper + Thermopod
-Color identity: BRG | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal
-Produces: Infinite colored mana; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Nether Traitor (battlefield); Enduring Vitality (battlefield); Sek'Kuar, Deathkeeper (battlefield); Thermopod (battlefield)
-Steps: Activate Thermopod by sacrificing Nether Traitor, adding {R}
-  Sek'Kuar triggers, creating a 3/1 Graveborn creature token creature with haste.
-  Activate the Graveborn token using the ability granted by Enduring Vitality by tapping it, adding {B}.
-  Activate Thermopod by sacrificing the Graveborn token, adding {R}
-  Nether Traitor triggers, causing you to pay {B} to return it from your graveyard to the battlefield.
-  Activate Nether Traitor using the ability granted by Enduring Vitality by tapping it, adding {B}.
-  Repeat.
-
-## Combo 1116-3240-5231-6723
-Cards: Nether Traitor + A Realm Reborn + Sek'Kuar, Deathkeeper + Thermopod
-Color identity: BRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite colored mana; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Nether Traitor (battlefield); A Realm Reborn (battlefield); Sek'Kuar, Deathkeeper (battlefield); Thermopod (battlefield)
-Steps: Activate Thermopod by sacrificing Nether Traitor, adding {R}
-  Sek'Kuar triggers, creating a 3/1 Graveborn creature token creature with haste.
-  Activate the Graveborn token using the ability granted by A Realm Reborn by tapping it, adding {B}.
-  Activate Thermopod by sacrificing the Graveborn token, adding {R}
-  Nether Traitor triggers, causing you to pay {B} to return it from your graveyard to the battlefield.
-  Activate Nether Traitor using the ability granted by A Realm Reborn by tapping it, adding {B}.
-  Repeat.
-
-## Combo 1116-3240-5256-6006
-Cards: Nether Traitor + Enduring Vitality + Sek'Kuar, Deathkeeper + Altar of Dementia
-Color identity: BRG | Bracket: 1+ (Exhibition) | Popularity: 5 | Commander: legal
-Produces: Infinite colored mana; Infinite mill; Infinite self-mill; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Nether Traitor (battlefield); Enduring Vitality (battlefield); Sek'Kuar, Deathkeeper (battlefield); Altar of Dementia (battlefield)
-Steps: Activate Altar of Dementia by sacrificing Nether Traitor
-  Sek'Kuar triggers, creating a 3/1 Graveborn creature token creature with haste.
-  Resolve the Altar of Dementia ability, milling the targeted player a number of cards equal to the sacrificed creature's power.
-  Activate the Graveborn token using the ability granted by Enduring Vitality by tapping it, adding {B}.
-  Activate Altar of Dementia by sacrificing the Graveborn token
-  Nether Traitor triggers, causing you to pay {B} to return it from your graveyard to the battlefield.
-  Resolve the Altar of Dementia ability, milling the targeted player a number of cards equal to the sacrificed creature's power.
-  Activate Nether Traitor using the ability granted by Enduring Vitality by tapping it, adding {B}.
-  Repeat.
-
-## Combo 1116-3240-5256-6723
-Cards: Nether Traitor + A Realm Reborn + Sek'Kuar, Deathkeeper + Altar of Dementia
-Color identity: BRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite colored mana; Infinite mill; Infinite self-mill; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Nether Traitor (battlefield); A Realm Reborn (battlefield); Sek'Kuar, Deathkeeper (battlefield); Altar of Dementia (battlefield)
-Steps: Activate Altar of Dementia by sacrificing Nether Traitor
-  Sek'Kuar triggers, creating a 3/1 Graveborn creature token creature with haste.
-  Resolve the Altar of Dementia ability, milling the targeted player a number of cards equal to the sacrificed creature's power.
-  Activate the Graveborn token using the ability granted by A Realm Reborn by tapping it, adding {B}.
-  Activate Altar of Dementia by sacrificing the Graveborn token
-  Nether Traitor triggers, causing you to pay {B} to return it from your graveyard to the battlefield.
-  Resolve the Altar of Dementia ability, milling the targeted player a number of cards equal to the sacrificed creature's power.
-  Activate Nether Traitor using the ability granted by A Realm Reborn by tapping it, adding {B}.
-  Repeat.
-
-## Combo 1116-3240-5670-5708
-Cards: Sek'Kuar, Deathkeeper + Warren Soultrader + Nether Traitor + Vein Ripper
-Color identity: BRG | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal
-Produces: Infinite colored mana; Infinite lifegain; Infinite lifeloss; Infinite Treasure tokens; Infinite artifact tokens; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Sek'Kuar, Deathkeeper (battlefield); Warren Soultrader (battlefield); Nether Traitor (battlefield); Vein Ripper (battlefield)
-Prerequisites: Your life total is at least 2.
-Steps: Activate Warren Soultrader by sacrificing Nether Traitor and paying 1 life.
-  When Nether Traitor dies, Vein Ripper and Sek'Kuar trigger.
-  Resolve the Vein Ripper trigger, causing you to gain 2 life and an opponent to lose 2 life.
-  Resolve the Sek'Kuar trigger, creating a 3/1 Graveborn creature token.
-  Resolve the Warren Soultrader ability, creating a Treasure token.
-  Activate the Treasure by tapping and sacrificing it, adding {B}.
-  Activate Warren Soultrader by paying 1 life and sacrificing the Graveborn.
-  When the Graveborn dies, Vein Ripper and Nether Traitor trigger.
-  Resolve the Vein Ripper trigger, causing you to gain 2 life and an opponent to lose 2 life.
-  Resolve the Nether Traitor trigger, causing you to pay {B} to return Nether Traitor from your graveyard to the battlefield.
-  Resolve the Warren Soultrader ability, creating a Treasure token.
-  Repeat.
-
-## Combo 1116-3240-5670-5931
-Cards: Sek'Kuar, Deathkeeper + Warren Soultrader + Nether Traitor + Funeral Room // Awakening Hall
-Color identity: BRG | Bracket: 1+ (Exhibition) | Popularity: 16 | Commander: legal
-Produces: Infinite colored mana; Infinite lifeloss; Infinite Treasure tokens; Infinite artifact tokens; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Sek'Kuar, Deathkeeper (battlefield); Warren Soultrader (battlefield); Nether Traitor (battlefield); Funeral Room // Awakening Hall (battlefield)
-Prerequisites: Funeral Room is unlocked.
-  Your life total is at least 2.
-Steps: Activate Warren Soultrader by sacrificing Nether Traitor and paying 1 life.
-  When Nether Traitor dies, Funeral Room // Awakening Hall and Sek'Kuar trigger.
-  Resolve the Funeral Room // Awakening Hall trigger, causing you to gain 1 life and each opponent to lose 1 life.
-  Resolve the Sek'Kuar trigger, creating a 3/1 Graveborn creature token.
-  Resolve the Warren Soultrader ability, creating a Treasure token.
-  Activate the Treasure by tapping and sacrificing it, adding {B}.
-  Activate Warren Soultrader by paying 1 life and sacrificing the Graveborn.
-  When the Graveborn dies, Funeral Room // Awakening Hall and Nether Traitor trigger.
-  Resolve the Funeral Room // Awakening Hall trigger, causing you to gain 1 life and each opponent to lose 1 life.
-  Resolve the Nether Traitor trigger, causing you to pay {B} to return Nether Traitor from your graveyard to the battlefield.
-  Resolve the Warren Soultrader ability, creating a Treasure token.
-  Repeat.
-
-## Combo 1116-3240-5670-5933
-Cards: Sek'Kuar, Deathkeeper + Warren Soultrader + Nether Traitor + Popular Egotist
-Color identity: BRG | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
-Produces: Infinite colored mana; Infinite lifeloss; Infinite Treasure tokens; Infinite artifact tokens; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Sek'Kuar, Deathkeeper (battlefield); Warren Soultrader (battlefield); Nether Traitor (battlefield); Popular Egotist (battlefield)
-Prerequisites: Your life total is at least 2.
-Steps: Activate Warren Soultrader by sacrificing Nether Traitor and paying 1 life.
-  When Nether Traitor dies, Popular Egotist and Sek'Kuar trigger.
-  Resolve the Popular Egotist trigger, causing you to gain 1 life and an opponent to lose 1 life.
-  Resolve the Sek'Kuar trigger, creating a 3/1 Graveborn creature token.
-  Resolve the Warren Soultrader ability, creating a Treasure token.
-  Activate the Treasure by tapping and sacrificing it, adding {B}.
-  Activate Warren Soultrader by paying 1 life and sacrificing the Graveborn.
-  When the Graveborn dies, Popular Egotist and Nether Traitor trigger.
-  Resolve the Popular Egotist trigger, causing you to gain 1 life and an opponent to lose 1 life.
-  Resolve the Nether Traitor trigger, causing you to pay {B} to return Nether Traitor from your graveyard to the battlefield.
-  Resolve the Warren Soultrader ability, creating a Treasure token.
-  Repeat.
-
-## Combo 1116-3240-5670-6094
-Cards: Sek'Kuar, Deathkeeper + Warren Soultrader + Nether Traitor + Vengeful Bloodwitch
-Color identity: BRG | Bracket: 1+ (Exhibition) | Popularity: 16 | Commander: legal
-Produces: Infinite colored mana; Infinite lifeloss; Infinite Treasure tokens; Infinite artifact tokens; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Sek'Kuar, Deathkeeper (battlefield); Warren Soultrader (battlefield); Nether Traitor (battlefield); Vengeful Bloodwitch (battlefield)
-Prerequisites: Your life total is at least 2.
-Steps: Activate Warren Soultrader by sacrificing Nether Traitor and paying 1 life.
-  When Nether Traitor dies, Vengeful Bloodwitch and Sek'Kuar trigger.
-  Resolve the Vengeful Bloodwitch trigger, causing you to gain 1 life and an opponent to lose 1 life.
-  Resolve the Sek'Kuar trigger, creating a 3/1 Graveborn creature token.
-  Resolve the Warren Soultrader ability, creating a Treasure token.
-  Activate the Treasure by tapping and sacrificing it, adding {B}.
-  Activate Warren Soultrader by paying 1 life and sacrificing the Graveborn.
-  When the Graveborn dies, Vengeful Bloodwitch and Nether Traitor trigger.
-  Resolve the Vengeful Bloodwitch trigger, causing you to gain 1 life and an opponent to lose 1 life.
-  Resolve the Nether Traitor trigger, causing you to pay {B} to return Nether Traitor from your graveyard to the battlefield.
-  Resolve the Warren Soultrader ability, creating a Treasure token.
-  Repeat.
-
-## Combo 1116-3240-5670-6559
-Cards: Sek'Kuar, Deathkeeper + Warren Soultrader + Nether Traitor + Venerated Stormsinger
-Color identity: BRG | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal
-Produces: Infinite colored mana; Infinite lifeloss; Infinite Treasure tokens; Infinite artifact tokens; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Sek'Kuar, Deathkeeper (battlefield); Warren Soultrader (battlefield); Nether Traitor (battlefield); Venerated Stormsinger (battlefield)
-Prerequisites: Your life total is at least 2.
-Steps: Activate Warren Soultrader by sacrificing Nether Traitor and paying 1 life.
-  When Nether Traitor dies, Venerated Stormsinger and Sek'Kuar trigger.
-  Resolve the Venerated Stormsinger trigger, causing you to gain 1 life and an opponent to lose 1 life.
-  Resolve the Sek'Kuar trigger, creating a 3/1 Graveborn creature token.
-  Resolve the Warren Soultrader ability, creating a Treasure token.
-  Activate the Treasure by tapping and sacrificing it, adding {B}.
-  Activate Warren Soultrader by paying 1 life and sacrificing the Graveborn.
-  When the Graveborn dies, Venerated Stormsinger and Nether Traitor trigger.
-  Resolve the Venerated Stormsinger trigger, causing you to gain 1 life and each opponent to lose 1 life.
-  Resolve the Nether Traitor trigger, causing you to pay {B} to return Nether Traitor from your graveyard to the battlefield.
-  Resolve the Warren Soultrader ability, creating a Treasure token.
-  Repeat.
-
-## Combo 1116-3240-5670-6578
-Cards: Sek'Kuar, Deathkeeper + Warren Soultrader + Nether Traitor + Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel
-Color identity: BRG | Bracket: 1+ (Exhibition) | Popularity: 33 | Commander: legal
-Produces: Infinite colored mana; Infinite Treasure tokens; Infinite lifeloss; Infinite artifact tokens; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Sek'Kuar, Deathkeeper (battlefield); Warren Soultrader (battlefield); Nether Traitor (battlefield); Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel (battlefield)
-Prerequisites: Your life total is at least 2.
-Steps: Activate Warren Soultrader by sacrificing Nether Traitor and paying 1 life.
-  When Nether Traitor dies, Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel and Sek'Kuar trigger.
-  Resolve the Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel trigger, causing you to gain 1 life and an opponent to lose 1 life.
-  Resolve the Sek'Kuar trigger, creating a 3/1 Graveborn creature token.
-  Resolve the Warren Soultrader ability, creating a Treasure token.
-  Activate the Treasure by tapping and sacrificing it, adding {B}.
-  Activate Warren Soultrader by paying 1 life and sacrificing the Graveborn.
-  When the Graveborn dies, Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel and Nether Traitor trigger.
-  Resolve the Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel trigger, causing you to gain 1 life and an opponent to lose 1 life.
-  Resolve the Nether Traitor trigger, causing you to pay {B} to return Nether Traitor from your graveyard to the battlefield.
-  Resolve the Warren Soultrader ability, creating a Treasure token.
-  Repeat.
-Notes: Whether Sephiroth, Fabled SOLDIER or Sephiroth, One-Winged Angel is on the battlefield, the combo will function, either by using Sephiroth, Fabled SOLDIER's ability or the ability from Sephiroth, One-Winged Angel's emblem.

@@ -24192,12 +24192,11 @@ Produces: Draw the game; Infinite Treasure tokens; Infinite colored mana; Infini
 Start: Xenograft (battlefield); Thorin, King of Durin's Folk (battlefield); Chatterfang, Squirrel General (battlefield)
 Prerequisites: Xenograft has "Dwarf" chosen.
   You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Xenograft.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Xenograft. (Thorin or Chatterfang can be used to perform this step.)
   Thorin triggers, creating a Treasure token plus that many 1/1 green Squirrel creature tokens due to Chatterfang.
   When the Squirrel enters as a Dwarf due to Xenograft, Thorin triggers, creating a Treasure token plus that many 1/1 green Squirrel creature tokens due to Chatterfang.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 719-3466-5038
 Cards: Reaper King + Overseer of the Damned + Xenograft
@@ -26714,12 +26713,11 @@ Produces: Infinite colored mana; Infinite creature tokens; Draw the game; Infini
 Start: Arcane Adaptation (battlefield); Thorin, King of Durin's Folk (battlefield); Chatterfang, Squirrel General (battlefield)
 Prerequisites: Arcane Adaptation has "Dwarf" chosen.
   You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Arcane Adaptation.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Arcane Adaptation. (Thorin or Chatterfang can be used to perform this step.)
   Thorin triggers, creating a Treasure token plus that many 1/1 green Squirrel creature tokens due to Chatterfang.
   When the Squirrel enters as a Dwarf due to Arcane Adaptation, Thorin triggers, creating a Treasure token plus that many 1/1 green Squirrel creature tokens due to Chatterfang.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 803-3073-3951-5703
 Cards: Altaïr Ibn-La'Ahad + Éomer, Marshal of Rohan + Wulfgar of Icewind Dale + Arcane Adaptation
@@ -28555,3 +28553,14 @@ Steps: Activate Kenrith by paying {G}, putting two +1/+1 counters on Crystalline
   Repeat.
 Notes: You may place additional counters on Crystalline Crawler to get infinite mana, and then use that mana to activate Kenrith's abilities.
   Once you have infinite mana, you may spend it on Kenrith's other abilities.
+
+## Combo 855-2060-2854-2908
+Cards: Showdown of the Skalds + Crystalline Crawler + Dream Stalker + Corpsejack Menace
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{U}
+Produces: Infinite creature ETB; Infinite creature LTB; Infinite storm count
+Start: Showdown of the Skalds (battlefield); Crystalline Crawler (battlefield); Dream Stalker (battlefield); Corpsejack Menace (battlefield)
+Prerequisites: Showdown of the Skalds has 2 or 3 lore counters on it.
+Steps: Cast Dream Stalker, putting 2 +1/+1 counter on Crystalline Crawler with Showdown of the Skalds.
+  Remove 2 +1/+1 counter from Crystalline Crawler to add {1}{U}.
+  Dream Stalker triggers, returning itself to your hand.
+  Repeat.

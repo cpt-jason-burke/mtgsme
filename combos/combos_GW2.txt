@@ -25161,11 +25161,12 @@ Steps: Gain life.
 
 ## Combo 3197-4304-5612
 Cards: Ayula, Queen Among Bears + Herd Baloth + Kudo, King Among Bears
-Color identity: GW | Bracket: 3-4+ (Spicy) | Popularity: 450 | Commander: legal | Mana needed: {3}{G}{G}
+Color identity: GW | Bracket: 3-4+ (Spicy) | Popularity: 450 | Commander: legal
 Produces: Infinite creature tokens; Infinite +1/+1 counters on a creature; Infinite creature ETB
-Start: Ayula, Queen Among Bears (battlefield); Herd Baloth (hand); Kudo, King Among Bears (battlefield)
-Steps: Cast Herd Baloth by paying {3}{G}{G}.
-  When Herd Baloth enters the battlefield as a Bear due to Kudo, Ayula triggers, putting two +1/+1 counters on Herd Baloth.
+Start: Ayula, Queen Among Bears (battlefield); Herd Baloth (battlefield); Kudo, King Among Bears (battlefield)
+Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Bear due to Kudo. (Herd Baloth can be used to perform this step.)
+  Ayula triggers, putting two +1/+1 counters on Herd Baloth.
   Herd Baloth triggers, creating a 4/4 Beast creature token.
   When the Beast enters the battlefield as a Bear due to Kudo, Ayula triggers, putting two +1/+1 counters on Herd Baloth.
   Repeat from step 3.
@@ -30121,11 +30122,12 @@ Steps: Gain life.
 
 ## Combo 4186-4304-5612
 Cards: Ayula, Queen Among Bears + Scurry Oak + Kudo, King Among Bears
-Color identity: GW | Bracket: 3-4+ (Spicy) | Popularity: 960 | Commander: legal | Mana needed: {2}{G}
+Color identity: GW | Bracket: 3-4+ (Spicy) | Popularity: 960 | Commander: legal
 Produces: Infinite creature tokens; Infinite +1/+1 counters on a creature; Infinite creature ETB
-Start: Ayula, Queen Among Bears (battlefield); Scurry Oak (hand); Kudo, King Among Bears (battlefield)
-Steps: Cast Scurry Oak by paying {2}{G}.
-  When Scurry Oak enters the battlefield as a Bear due to Kudo, Ayula triggers, putting two +1/+1 counters on Scurry Oak.
+Start: Ayula, Queen Among Bears (battlefield); Scurry Oak (battlefield); Kudo, King Among Bears (battlefield)
+Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Bear due to Kudo. (Scurry Oak can be used to perform this step.)
+  Ayula triggers, putting two +1/+1 counters on Scurry Oak.
   Scurry Oak triggers, creating a 1/1 Squirrel creature token.
   When the Squirrel enters the battlefield as a Bear due to Kudo, Ayula triggers, putting two +1/+1 counters on Scurry Oak.
   Repeat from step 3.
@@ -30965,11 +30967,12 @@ Steps: Cast Whitemane Lion by paying its mana cost.
 
 ## Combo 4304-5612-5641
 Cards: Ayula, Queen Among Bears + Basking Broodscale + Kudo, King Among Bears
-Color identity: GW | Bracket: 3-4+ (Spicy) | Popularity: 2700 | Commander: legal | Mana needed: {1}{G}
+Color identity: GW | Bracket: 3-4+ (Spicy) | Popularity: 2700 | Commander: legal
 Produces: Infinite colorless mana; Infinite creature tokens; Infinite +1/+1 counters on a creature; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Ayula, Queen Among Bears (battlefield); Basking Broodscale (hand); Kudo, King Among Bears (battlefield)
-Steps: Cast Basking Broodscale by paying {1}{G}.
-  When Basking Broodscale enters the battlefield as a Bear due to Kudo, Ayula triggers, putting two +1/+1 counters on Basking Broodscale.
+Start: Ayula, Queen Among Bears (battlefield); Basking Broodscale (battlefield); Kudo, King Among Bears (battlefield)
+Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Bear due to Kudo. (Basking Broodscale can be used to perform this step.)
+  Ayula triggers, putting two +1/+1 counters on Basking Broodscale.
   Basking Broodscale triggers, creating a 0/1 Eldrazi Spawn creature token.
   When the Eldrazi Spawn enters the battlefield as a Bear due to Kudo, Ayula triggers, putting two +1/+1 counters on Basking Broodscale.
   Repeat from step 3.
@@ -32203,19 +32206,3 @@ Steps: Activate Emiel the Blessed by paying {3}, blinking Kwia.
   Kwia triggers, creating a Lotus token.
   Activate the Lotus by tapping and sacrificing it, adding {3}.
   Repeat.
-
-## Combo 4506-4518-8160-8170
-Cards: Flickering Hound + Kwia Vigorbloom + Kor Skyfisher + Auriok Champion
-Color identity: GW | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal | Mana needed: {1}{W}
-Produces: Infinite colored mana; Infinite lifegain; Infinite Lotus tokens; Infinite artifact tokens; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite storm count
-Start: Flickering Hound (battlefield); Kwia Vigorbloom (battlefield); Kor Skyfisher (hand); Auriok Champion (battlefield)
-Steps: Cast Kor Skyfisher by paying its mana cost.
-  Flickering Hound triggers, blinking Kwia.
-  When Kwia enters, Auriok Champion triggers, causing you to gain 1 life.
-  Kwia triggers, creating a Lotus artifact token.
-  Resolve Kor Skyfisher. When it enters, it and Auriok Champion trigger.
-  Resolve the Auriok Champion trigger, causing you to gain 1 life.
-  Resolve the Kor Skyfisher trigger, returning itself from the battlefield to your hand.
-  Activate the Lotus by tapping and sacrificing it, adding {W}{W}{W}.
-  Repeat
-Notes: Once you have infinite mana, you can forego sacrificing the Lotus tokens and/or target other creatures with Flickering Hound's ability.

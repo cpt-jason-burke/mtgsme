@@ -18815,23 +18815,24 @@ Produces: Draw the game; Infinite creature tokens; Infinite tapped Treasure toke
 Start: Leyline of Transformation (battlefield); Gemcutter Buccaneer (battlefield); Quina, Qu Gourmet (battlefield)
 Prerequisites: Leyline of Transformation has "Pirate" chosen.
   You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Pirate due to Leyline of Transformation.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Pirate due to Leyline of Transformation. (Gemcutter Buccaneer or Quina can be used to perform this step.)
   Gemcutter Buccaneer triggers, creating a tapped Treasure token plus a 1/1 green Frog creature token due to Quina.
   When the Frog enters as a Pirate due to Leyline of Transformation, Gemcutter Buccaneer triggers, creating a tapped Treasure token plus a 1/1 green Frog creature token due to Quina.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 5331-5929-6737
 Cards: Barret, Avalanche Leader + Gemcutter Buccaneer + Leyline of Transformation
-Color identity: GUR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {3}{R}
+Color identity: GUR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
 Produces: Draw the game; Infinite creature tokens; Infinite tapped Treasure tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite creature ETB
-Start: Barret, Avalanche Leader (battlefield); Gemcutter Buccaneer (hand); Leyline of Transformation (battlefield: with "Pirate" chosen)
-Steps: Cast Gemcutter Buccaneer by paying {3}{R}. When it enters, Gemcutter Buccaneer triggers, creating a tapped Treasure token that enters as an Equipment.
+Start: Barret, Avalanche Leader (battlefield); Gemcutter Buccaneer (battlefield); Leyline of Transformation (battlefield: with "Pirate" chosen)
+Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Pirate due to Leyline of Transformation. (Barret or Gemcutter Buccaneer can be used to perform this step.)
+  Gemcutter Buccaneer triggers, creating a tapped Treasure token that enters as an Equipment.
   When the Treasure enters, Barret triggers, creating a 2/2 Rebel creature token which enters as a Pirate due to Leyline of Transformation.
   When the Rebel enters, Gemcutter Buccaneer triggers, creating a tapped Treasure token that enters as an Equipment.
-  Repeat from step 2.
-Notes: The combo creates a mandatory infinite loop in step 2. This must be stopped at some point or the game ends in a draw.
+  Repeat from step 3.
+Notes: The combo creates a mandatory infinite loop in step 3. This must be stopped at some point or the game ends in a draw.
 
 ## Combo 5331-5929-8326
 Cards: Leyline of Transformation + Gemcutter Buccaneer + Holo-Engineer
@@ -18840,12 +18841,11 @@ Produces: Infinite tapped creature tokens; Draw the game; Infinite creature ETB
 Start: Leyline of Transformation (battlefield); Gemcutter Buccaneer (battlefield); Holo-Engineer (battlefield)
 Prerequisites: Leyline of Transformation has "Pirate" chosen.
   You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Pirate due to Leyline of Transformation.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Pirate due to Leyline of Transformation. (Gemcutter Buccaneer or Holo-Engineer can be used to perform this step.)
   Gemcutter Buccaneer triggers, creating a tapped Treasure token, replaced through Holo-Engineer with that many 3/3 colorless Illusion artifact creature tokens.
   When the Illusion enters as a Pirate due to Leyline of Transformation, Gemcutter Buccaneer triggers, creating a tapped Treasure token, replaced through Holo-Engineer with that many 3/3 colorless Illusion artifact creature tokens.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 5352-5913
 Cards: Doppelgang + Pinnacle Monk // Mystic Peak
@@ -19091,12 +19091,11 @@ Produces: Draw the game; Infinite creature tokens; Infinite creature ETB
 Start: Leyline of Transformation (battlefield); Genghis Frog (battlefield); Draconic Visitor (battlefield)
 Prerequisites: Leyline of Transformation has "Mutant" chosen.
   You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Mutant due to Leyline of Transformation.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Mutant due to Leyline of Transformation. (Genghis Frog or Draconic Visitor can be used to perform this step.)
   Genghis Frog triggers, creating a Mutagen token, replaced through Draconic Visitor with that many 5/5 red Dragon creature tokens with flying.
   When the Dragon enters as a Mutant due to Leyline of Transformation, Genghis Frog triggers, creating a Mutagen token, replaced through Draconic Visitor with that many 5/5 red Dragon creature tokens with flying.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 6006-6965-7686
 Cards: The Unbeatable Squirrel Girl + Enduring Vitality + Frostcliff Siege

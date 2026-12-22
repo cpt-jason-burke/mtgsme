@@ -1,15 +1,3 @@
-## Combo 2023-4770-6723-6965
-Cards: Aragorn, the Uniter + Frostcliff Siege + A Realm Reborn + Whitemane Lion
-Color identity: RGWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{W}
-Produces: Infinite tapped creature tokens; Infinite creature ETB; Infinite creature LTB; Infinite storm count
-Start: Aragorn, the Uniter (battlefield); Frostcliff Siege (battlefield: with "Temur" chosen); A Realm Reborn (battlefield); Whitemane Lion (hand)
-Steps: Cast Whitemane Lion by paying its mana cost.
-  Aragorn triggers, creating a 1/1 Human Soldier creature token.
-  When Whitemane Lion enters, it triggers.
-  Holding priority, activate Whitemane Lion and the Human Soldier token by tapping them, adding {1}{W}.
-  Resolve the Whitemane Lion ability, returning it from the battlefield to your hand.
-  Repeat.
-
 ## Combo 2023-4770-6723-6968
 Cards: Aragorn, the Uniter + Kratos, God of War + A Realm Reborn + Whitemane Lion
 Color identity: RGWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{W}
@@ -1245,9 +1233,8 @@ Steps: Deal combat damage using the creature that has Breath of Fury attached an
 Cards: Excava, the Risen Past + Solemnity + Breath of Fury + Temur Ascendancy
 Color identity: RGWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
-Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield); Temur Ascendancy (battlefield)
-Prerequisites: Breath of Fury attached to another creature you control with mana value 3 or less.
-  You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
+Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield: attached to a creature you control with mana value 3 or less other than Excava); Temur Ascendancy (battlefield)
+Prerequisites: You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
   An opponent cannot block creatures you control.
 Steps: Declare Excava and the creature with Breath of Fury attached as attackers.
   Excava triggers, returning up to one creature with mana value 3 or less from your graveyard to the battlefield. It won't enter with a finality counter on it due to Solemnity.
@@ -6525,11 +6512,10 @@ Produces: Infinite tapped creature tokens; Infinite creature ETB
 Start: Leyline of Transformation (battlefield); Gemcutter Buccaneer (battlefield); Jinnie Fay, Jetmir's Second (battlefield)
 Prerequisites: Leyline of Transformation has "Pirate" chosen.
   You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Pirate due to Leyline of Transformation.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Pirate due to Leyline of Transformation. (Gemcutter Buccaneer or Jinnie Fay can be used to perform this step.)
   Gemcutter Buccaneer triggers, creating a tapped Treasure token, which you may replace through Jinnie Fay with that many 2/2 green Cat creature tokens with haste.
   When the Cat enters as a Pirate due to Leyline of Transformation, Gemcutter Buccaneer triggers, creating a tapped Treasure token, which you may replace through Jinnie Fay with that many 2/2 green Cat creature tokens with haste.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
 
 ## Combo 2837-5929-7304
 Cards: Leyline of Transformation + Genghis Frog + Jinnie Fay, Jetmir's Second
@@ -6538,11 +6524,10 @@ Produces: Infinite creature tokens with haste; Infinite creature ETB
 Start: Leyline of Transformation (battlefield); Genghis Frog (battlefield); Jinnie Fay, Jetmir's Second (battlefield)
 Prerequisites: Leyline of Transformation has "Mutant" chosen.
   You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Mutant due to Leyline of Transformation.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Mutant due to Leyline of Transformation. (Genghis Frog or Jinnie Fay can be used to perform this step.)
   Genghis Frog triggers, creating a Mutagen token, which you may replace through Jinnie Fay with that many 2/2 green Cat creature tokens with haste.
   When the Cat enters as a Mutant due to Leyline of Transformation, Genghis Frog triggers, creating a Mutagen token, which you may replace through Jinnie Fay with that many 2/2 green Cat creature tokens with haste.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
 
 ## Combo 2837-5929-7827
 Cards: Leyline of Transformation + Thorin, King of Durin's Folk + Jinnie Fay, Jetmir's Second
@@ -6551,11 +6536,10 @@ Produces: Infinite creature tokens with haste; Infinite creature ETB
 Start: Leyline of Transformation (battlefield); Thorin, King of Durin's Folk (battlefield); Jinnie Fay, Jetmir's Second (battlefield)
 Prerequisites: Leyline of Transformation has "Dwarf" chosen.
   You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Leyline of Transformation.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Leyline of Transformation. (Thorin or Jinnie Fay can be used to perform this step.)
   Thorin triggers, creating a Treasure token, which you may replace through Jinnie Fay with that many 2/2 green Cat creature tokens with haste.
   When the Cat enters as a Dwarf due to Leyline of Transformation, Thorin triggers, creating a Treasure token, which you may replace through Jinnie Fay with that many 2/2 green Cat creature tokens with haste.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
 
 ## Combo 2837-5929-8484
 Cards: Leyline of Transformation + April O'Neil, Live on the Scene + Jinnie Fay, Jetmir's Second
@@ -6564,11 +6548,10 @@ Produces: Infinite creature tokens with haste; Infinite creature ETB
 Start: Leyline of Transformation (battlefield); April O'Neil, Live on the Scene (battlefield); Jinnie Fay, Jetmir's Second (battlefield)
 Prerequisites: Leyline of Transformation has "Mutant" chosen.
   You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Mutant due to Leyline of Transformation.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Mutant due to Leyline of Transformation. (April O'Neil or Jinnie Fay can be used to perform this step.)
   April O'Neil triggers, creating a Clue token, which you may replace through Jinnie Fay with that many 2/2 green Cat creature tokens with haste.
   When the Cat enters as a Mutant due to Leyline of Transformation, April O'Neil triggers, creating a Clue token, which you may replace through Jinnie Fay with that many 2/2 green Cat creature tokens with haste.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
 
 ## Combo 2866-3788-4986-5226
 Cards: Teshar, Ancestor's Apostle + Scrap Trawler + Lithatog + Mox Sapphire
@@ -17962,12 +17945,11 @@ Produces: Draw the game; Infinite Treasure tokens; Infinite colored mana; Infini
 Start: Leyline of Transformation (battlefield); Thorin, King of Durin's Folk (battlefield); Quina, Qu Gourmet (battlefield)
 Prerequisites: Leyline of Transformation has "Dwarf" chosen.
   You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Leyline of Transformation.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Leyline of Transformation. (Thorin or Quina can be used to perform this step.)
   Thorin triggers, creating a Treasure token plus a 1/1 green Frog creature token due to Quina.
   When the Frog enters as a Dwarf due to Leyline of Transformation, Thorin triggers, creating a Treasure token plus a 1/1 green Frog creature token due to Quina.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 5929-7827-8326
 Cards: Leyline of Transformation + Thorin, King of Durin's Folk + Holo-Engineer
@@ -17976,12 +17958,11 @@ Produces: Draw the game; Infinite creature tokens; Infinite creature ETB
 Start: Leyline of Transformation (battlefield); Thorin, King of Durin's Folk (battlefield); Holo-Engineer (battlefield)
 Prerequisites: Leyline of Transformation has "Dwarf" chosen.
   You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Leyline of Transformation.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Leyline of Transformation. (Thorin or Holo-Engineer can be used to perform this step.)
   Thorin triggers, creating a Treasure token, replaced through Holo-Engineer with that many 3/3 colorless Illusion artifact creature tokens.
   When the Illusion enters as a Dwarf due to Leyline of Transformation, Thorin triggers, creating a Treasure token, replaced through Holo-Engineer with that many 3/3 colorless Illusion artifact creature tokens.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 6086-6087-7046-8412
 Cards: Sentinel + Lure + Iroh, Tea Master + Ruric Thar, Biomagus

@@ -1,3 +1,29 @@
+## Combo 2232-7827-7834-7835
+Cards: Thorin, King of Durin's Folk + Cloudstone Curio + Liberated Dwarf + Spark Mage
+Color identity: RW | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal | Mana needed: {R}
+Produces: Infinite creature ETB; Infinite creature LTB; Infinite storm count; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers
+Start: Thorin, King of Durin's Folk (battlefield); Cloudstone Curio (battlefield); Liberated Dwarf (hand, battlefield); Spark Mage (hand, battlefield)
+Prerequisites: One of the Dwarves with mana value 1 must be on your hand, with the other on the battlefield.
+Steps: Cast the Dwarf with mana value 1 that's in your hand by paying its mana cost.
+  When the Dwarf enters, Cloudstone Curio and Thorin trigger.
+  Resolve the Cloudstone Curio trigger, returning the other Dwarf with mana value 1 from the battlefield to your hand.
+  Resolve the Thorin trigger, creating a Treasure token.
+  Activate the Treasure by tapping and sacrificing it, adding {R}.
+  Repeat.
+
+## Combo 2232-7827-7834-7836
+Cards: Thorin, King of Durin's Folk + Cloudstone Curio + Liberated Dwarf + Staunch Shieldmate
+Color identity: RW | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal | Mana needed: {R/W}
+Produces: Infinite creature ETB; Infinite creature LTB; Infinite storm count; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers
+Start: Thorin, King of Durin's Folk (battlefield); Cloudstone Curio (battlefield); Liberated Dwarf (hand, battlefield); Staunch Shieldmate (hand, battlefield)
+Prerequisites: One of the Dwarves with mana value 1 must be on your hand, with the other on the battlefield.
+Steps: Cast the Dwarf with mana value 1 that's in your hand by paying its mana cost.
+  When the Dwarf enters, Cloudstone Curio and Thorin trigger.
+  Resolve the Cloudstone Curio trigger, returning the other Dwarf with mana value 1 from the battlefield to your hand.
+  Resolve the Thorin trigger, creating a Treasure token.
+  Activate the Treasure by tapping and sacrificing it, adding {R/W}.
+  Repeat.
+
 ## Combo 2232-7827-7834-7837
 Cards: Thorin, King of Durin's Folk + Cloudstone Curio + Liberated Dwarf + Toolcraft Exemplar
 Color identity: RW | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal | Mana needed: {R/W}
@@ -6311,9 +6337,8 @@ Steps: Deal combat damage using the creature that has Breath of Fury attached.
 Cards: Excava, the Risen Past + Solemnity + Breath of Fury + Purphoros, Bronze-Blooded
 Color identity: RW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
-Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield); Purphoros, Bronze-Blooded (battlefield)
-Prerequisites: Breath of Fury attached to another creature you control with mana value 3 or less.
-  You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
+Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield: attached to a creature you control with mana value 3 or less other than Excava); Purphoros, Bronze-Blooded (battlefield)
+Prerequisites: You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
   An opponent cannot block creatures you control.
 Steps: Declare Excava and the creature with Breath of Fury attached as attackers.
   Excava triggers, returning up to one creature with mana value 3 or less from your graveyard to the battlefield. It won't enter with a finality counter on it due to Solemnity.
@@ -6514,9 +6539,8 @@ Steps: Declare the creature with Breath of Fury attached and Battle Cry Goblin a
 Cards: Excava, the Risen Past + Solemnity + Breath of Fury + Anger
 Color identity: RW | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
-Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield); Anger (graveyard)
-Prerequisites: Breath of Fury attached to another creature you control with mana value 3 or less.
-  You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
+Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield: attached to a creature you control with mana value 3 or less other than Excava); Anger (graveyard)
+Prerequisites: You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
   An opponent cannot block creatures you control.
   You control at least one Mountain.
 Steps: Declare Excava and the creature with Breath of Fury attached as attackers.
@@ -6530,9 +6554,8 @@ Notes: If both creatures used have haste, you can ignore the haste enabler.
 Cards: Excava, the Risen Past + Solemnity + Breath of Fury + Cyclops of Eternal Fury
 Color identity: RW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
-Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield); Cyclops of Eternal Fury (battlefield)
-Prerequisites: Breath of Fury attached to another creature you control with mana value 3 or less.
-  You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
+Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield: attached to a creature you control with mana value 3 or less other than Excava); Cyclops of Eternal Fury (battlefield)
+Prerequisites: You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
   An opponent cannot block creatures you control.
 Steps: Declare Excava and the creature with Breath of Fury attached as attackers.
   Excava triggers, returning up to one creature with mana value 3 or less from your graveyard to the battlefield. It won't enter with a finality counter on it due to Solemnity.
@@ -6545,9 +6568,8 @@ Notes: If both creatures used have haste, you can ignore the haste enabler.
 Cards: Excava, the Risen Past + Solemnity + Breath of Fury + Nahiri's Resolve
 Color identity: RW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
-Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield); Nahiri's Resolve (battlefield)
-Prerequisites: Breath of Fury attached to another creature you control with mana value 3 or less.
-  You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
+Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield: attached to a creature you control with mana value 3 or less other than Excava); Nahiri's Resolve (battlefield)
+Prerequisites: You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
   An opponent cannot block creatures you control.
 Steps: Declare Excava and the creature with Breath of Fury attached as attackers.
   Excava triggers, returning up to one creature with mana value 3 or less from your graveyard to the battlefield. It won't enter with a finality counter on it due to Solemnity.
@@ -6560,9 +6582,8 @@ Notes: If both creatures used have haste, you can ignore the haste enabler.
 Cards: Excava, the Risen Past + Solemnity + Breath of Fury + Tuktuk Rubblefort
 Color identity: RW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
-Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield); Tuktuk Rubblefort (battlefield)
-Prerequisites: Breath of Fury attached to another creature you control with mana value 3 or less.
-  You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
+Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield: attached to a creature you control with mana value 3 or less other than Excava); Tuktuk Rubblefort (battlefield)
+Prerequisites: You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
   An opponent cannot block creatures you control.
 Steps: Declare Excava and the creature with Breath of Fury attached as attackers.
   Excava triggers, returning up to one creature with mana value 3 or less from your graveyard to the battlefield. It won't enter with a finality counter on it due to Solemnity.
@@ -6575,9 +6596,8 @@ Notes: If both creatures used have haste, you can ignore the haste enabler.
 Cards: Excava, the Risen Past + Solemnity + Breath of Fury + The Fire Crystal
 Color identity: RW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
-Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield); The Fire Crystal (battlefield)
-Prerequisites: Breath of Fury attached to another creature you control with mana value 3 or less.
-  You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
+Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield: attached to a creature you control with mana value 3 or less other than Excava); The Fire Crystal (battlefield)
+Prerequisites: You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
   An opponent cannot block creatures you control.
 Steps: Declare Excava and the creature with Breath of Fury attached as attackers.
   Excava triggers, returning up to one creature with mana value 3 or less from your graveyard to the battlefield. It won't enter with a finality counter on it due to Solemnity.
@@ -6590,9 +6610,8 @@ Notes: If both creatures used have haste, you can ignore the haste enabler.
 Cards: Excava, the Risen Past + Solemnity + Breath of Fury + Tannuk, Steadfast Second
 Color identity: RW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
-Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield); Tannuk, Steadfast Second (battlefield)
-Prerequisites: Breath of Fury attached to another creature you control with mana value 3 or less.
-  You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
+Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield: attached to a creature you control with mana value 3 or less other than Excava); Tannuk, Steadfast Second (battlefield)
+Prerequisites: You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
   An opponent cannot block creatures you control.
 Steps: Declare Excava and the creature with Breath of Fury attached as attackers.
   Excava triggers, returning up to one creature with mana value 3 or less from your graveyard to the battlefield. It won't enter with a finality counter on it due to Solemnity.
@@ -6605,9 +6624,8 @@ Notes: If both creatures used have haste, you can ignore the haste enabler.
 Cards: Excava, the Risen Past + Solemnity + Breath of Fury + Kratos, God of War
 Color identity: RW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
-Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield); Kratos, God of War (battlefield)
-Prerequisites: Breath of Fury attached to another creature you control with mana value 3 or less.
-  You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
+Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield: attached to a creature you control with mana value 3 or less other than Excava); Kratos, God of War (battlefield)
+Prerequisites: You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
   An opponent cannot block creatures you control.
 Steps: Declare Excava and the creature with Breath of Fury attached as attackers.
   Excava triggers, returning up to one creature with mana value 3 or less from your graveyard to the battlefield. It won't enter with a finality counter on it due to Solemnity.
@@ -6620,9 +6638,8 @@ Notes: If both creatures used have haste, you can ignore the haste enabler.
 Cards: Excava, the Risen Past + Solemnity + Breath of Fury + Smellerbee, Rebel Fighter
 Color identity: RW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
-Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield); Smellerbee, Rebel Fighter (battlefield)
-Prerequisites: Breath of Fury attached to another creature you control with mana value 3 or less.
-  You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
+Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield: attached to a creature you control with mana value 3 or less other than Excava); Smellerbee, Rebel Fighter (battlefield)
+Prerequisites: You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
   An opponent cannot block creatures you control.
 Steps: Declare Excava and the creature with Breath of Fury attached as attackers.
   Excava triggers, returning up to one creature with mana value 3 or less from your graveyard to the battlefield. It won't enter with a finality counter on it due to Solemnity.
@@ -6635,9 +6652,8 @@ Notes: If both creatures used have haste, you can ignore the haste enabler.
 Cards: Excava, the Risen Past + Solemnity + Breath of Fury + Lavaleaper
 Color identity: RW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
-Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield); Lavaleaper (battlefield)
-Prerequisites: Breath of Fury attached to another creature you control with mana value 3 or less.
-  You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
+Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield: attached to a creature you control with mana value 3 or less other than Excava); Lavaleaper (battlefield)
+Prerequisites: You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
   An opponent cannot block creatures you control.
 Steps: Declare Excava and the creature with Breath of Fury attached as attackers.
   Excava triggers, returning up to one creature with mana value 3 or less from your graveyard to the battlefield. It won't enter with a finality counter on it due to Solemnity.
@@ -6650,9 +6666,8 @@ Notes: If both creatures used have haste, you can ignore the haste enabler.
 Cards: Excava, the Risen Past + Solemnity + Breath of Fury + Gimli's Reckless Might
 Color identity: RW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
-Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield); Gimli's Reckless Might (battlefield)
-Prerequisites: Breath of Fury attached to another creature you control with mana value 3 or less.
-  You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
+Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield: attached to a creature you control with mana value 3 or less other than Excava); Gimli's Reckless Might (battlefield)
+Prerequisites: You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
   An opponent cannot block creatures you control.
 Steps: Declare Excava and the creature with Breath of Fury attached as attackers.
   Excava triggers, returning up to one creature with mana value 3 or less from your graveyard to the battlefield. It won't enter with a finality counter on it due to Solemnity.
@@ -6665,9 +6680,8 @@ Notes: If both creatures used have haste, you can ignore the haste enabler.
 Cards: Excava, the Risen Past + Solemnity + Breath of Fury + Barbarian Class
 Color identity: RW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
-Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield); Barbarian Class (battlefield: is level 3)
-Prerequisites: Breath of Fury attached to another creature you control with mana value 3 or less.
-  You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
+Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield: attached to a creature you control with mana value 3 or less other than Excava); Barbarian Class (battlefield: is level 3)
+Prerequisites: You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
   An opponent cannot block creatures you control.
 Steps: Declare Excava and the creature with Breath of Fury attached as attackers.
   Excava triggers, returning up to one creature with mana value 3 or less from your graveyard to the battlefield. It won't enter with a finality counter on it due to Solemnity.
@@ -6681,9 +6695,8 @@ Cards: Excava, the Risen Past + Solemnity + Breath of Fury
 Color identity: RW | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal
 Produces: Infinite mana creatures you control can produce; Infinite combat damage; Infinite combat phases; Infinite creature sacrifice triggers; Infinite untap of creatures you control; Infinite creature ETB; Infinite creature LTB; Infinite death triggers
 Requires: 2x Creature with Haste and MV <= 3 (battlefield, graveyard)
-Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield)
-Prerequisites: Breath of Fury attached to another creature you control.
-  An opponent cannot block creatures you control.
+Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield: attached to a creature you control other than Excava)
+Prerequisites: An opponent cannot block creatures you control.
 Steps: Declare Excava and the creature with Breath of Fury attached as attackers.
   Excava triggers, returning up to one creature with haste and mana value 3 or less from your graveyard to the battlefield. It won't enter with a finality counter on it due to Solemnity.
   Deal combat damage using the creature that has Breath of Fury attached. 
@@ -11254,6 +11267,20 @@ Steps: Activate Spawning Pit by sacrificing the creature with persist.
   Resolve the Spawning Pit ability from step 1.
   Repeat.
 
+## Combo 3899-8503-8504
+Cards: Rinoa, Angel Wing + Kira Nerys, Firebrand + Spawning Pit
+Color identity: RW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite charge counters on a permanent; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Rinoa, Angel Wing (battlefield); Kira Nerys, Firebrand (battlefield); Spawning Pit (battlefield)
+Prerequisites: Rinoa doesn't have summoning sickness.
+  You control a creature other than Rinoa that doesn't have summoning sickness.
+Steps: Declare Rinoa and another creature as attackers.
+  Holding priority, activate Spawning Pit by sacrificing Rinoa
+  When Rinoa dies, it's second ability triggers, returning it from your graveyard to the battlefield tapped and with a flying counter on it. It instead enters tapped and attacking due to Kira Nerys.
+  When Rinoa enters, Kira Nerys triggers, giving Rinoa +1/+1 until end of turn.
+  Resolve the Spawning Pit ability, putting a charge counter on it.
+  Repeat from step 2
+
 ## Combo 3901-4083-4090
 Cards: Repercussion + Wrathful Red Dragon + Pariah
 Color identity: RW | Bracket: 1+ (Exhibition) | Popularity: 260 | Commander: legal
@@ -11840,6 +11867,19 @@ Steps: Cast Raffine's Guidance from your graveyard by paying {W} due to Advanced
   Resolve Raffine's Guidance, attaching it to another creature you control.
   Activate Phyrexian Altar by sacrificing the creature that has Raffine's Guidance attached, adding {W}.
   Repeat.
+
+## Combo 4050-8503-8504
+Cards: Rinoa, Angel Wing + Kira Nerys, Firebrand + Phyrexian Altar
+Color identity: RW | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Produces: Infinite colored mana; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Rinoa, Angel Wing (battlefield); Kira Nerys, Firebrand (battlefield); Phyrexian Altar (battlefield)
+Prerequisites: Rinoa doesn't have summoning sickness.
+  You control a creature other than Rinoa that doesn't have summoning sickness.
+Steps: Declare Rinoa and another creature as attackers.
+  Holding priority, activate Phyrexian Altar by sacrificing Rinoa, adding one mana of any color
+  When Rinoa dies, it's second ability triggers, returning it from your graveyard to the battlefield tapped and with a flying counter on it. It instead enters tapped and attacking due to Kira Nerys.
+  When Rinoa enters, Kira Nerys triggers, giving Rinoa +1/+1 until end of turn.
+  Repeat from step 2
 
 ## Combo 4053-4068-5499--5
 Cards: Lotus Ring + Solemnity + Anger
@@ -13891,6 +13931,20 @@ Steps: Activate Goblin Bombardment by sacrificing the persist creature
   Resolve the Goblin Bombardment ability, dealing 1 damage to its target.
   Repeat
 
+## Combo 5147-8503-8504
+Cards: Rinoa, Angel Wing + Kira Nerys, Firebrand + Goblin Bombardment
+Color identity: RW | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Rinoa, Angel Wing (battlefield); Kira Nerys, Firebrand (battlefield); Goblin Bombardment (battlefield)
+Prerequisites: Rinoa doesn't have summoning sickness.
+  You control a creature other than Rinoa that doesn't have summoning sickness.
+Steps: Declare Rinoa and another creature as attackers.
+  Holding priority, activate Goblin Bombardment by sacrificing Rinoa
+  When Rinoa dies, it's second ability triggers, returning it from your graveyard to the battlefield tapped and with a flying counter on it. It instead enters tapped and attacking due to Kira Nerys.
+  When Rinoa enters, Kira Nerys triggers, giving Rinoa +1/+1 until end of turn.
+  Resolve the Goblin Bombardment ability, dealing 1 damage to its target.
+  Repeat from step 2
+
 ## Combo 5153-7012-7150
 Cards: Kirol, Attentive First-Year + Airbender Ascension + Sunstrike Legionnaire
 Color identity: RW | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal
@@ -14079,6 +14133,19 @@ Steps: Activate Thermopod by sacrificing the persist creature, adding {R}
   Remove a -1/-1 counter and a +1/+1 counter from that creature as a state-based action.
   Repeat
 
+## Combo 5231-8503-8504
+Cards: Rinoa, Angel Wing + Kira Nerys, Firebrand + Thermopod
+Color identity: RW | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Produces: Infinite red mana; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Rinoa, Angel Wing (battlefield); Kira Nerys, Firebrand (battlefield); Thermopod (battlefield)
+Prerequisites: Rinoa doesn't have summoning sickness.
+  You control a creature other than Rinoa that doesn't have summoning sickness.
+Steps: Declare Rinoa and another creature as attackers.
+  Holding priority, activate Thermopod by sacrificing Rinoa, adding {R}
+  When Rinoa dies, it's second ability triggers, returning it from your graveyard to the battlefield tapped and with a flying counter on it. It instead enters tapped and attacking due to Kira Nerys.
+  When Rinoa enters, Kira Nerys triggers, giving Rinoa +1/+1 until end of turn.
+  Repeat from step 2
+
 ## Combo 5256-5968-5972
 Cards: Cass, Hand of Vengeance + Altar of Dementia + Ghostly Dancers
 Color identity: RW | Bracket: 1+ (Exhibition) | Popularity: 56 | Commander: legal
@@ -14118,6 +14185,20 @@ Steps: Activate Altar of Dementia by sacrificing the creature with persist.
   Remove a +1/+1 counter and a -1/-1 counter from that creature as a state-based action.
   Resolve the Altar of Dementia ability from step 1.
   Repeat.
+
+## Combo 5256-8503-8504
+Cards: Rinoa, Angel Wing + Kira Nerys, Firebrand + Altar of Dementia
+Color identity: RW | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Produces: Infinite mill; Infinite self-mill; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Rinoa, Angel Wing (battlefield); Kira Nerys, Firebrand (battlefield); Altar of Dementia (battlefield)
+Prerequisites: Rinoa doesn't have summoning sickness.
+  You control a creature other than Rinoa that doesn't have summoning sickness.
+Steps: Declare Rinoa and another creature as attackers.
+  Holding priority, activate Altar of Dementia by sacrificing Rinoa
+  When Rinoa dies, it's second ability triggers, returning it from your graveyard to the battlefield tapped and with a flying counter on it. It instead enters tapped and attacking due to Kira Nerys.
+  When Rinoa enters, Kira Nerys triggers, giving Rinoa +1/+1 until end of turn.
+  Resolve the Altar of Dementia ability, milling the targeted player a number of cards equal to the sacrificed creature's power.
+  Repeat from step 2
 
 ## Combo 5540-7000-7512
 Cards: Zidane, Tantalus Thief + Confusion in the Ranks + Clarion Conqueror
@@ -14457,6 +14538,21 @@ Steps: At the beginning of combat on your turn, Iroh triggers, causing (among ot
   Resolve a Venser trigger, creating two copies of a permanent an opponent controls (this must be Venser if you only put one trigger on the stack in Step 3).
   Repeat Step 4 until you have created two copies of Venser.
   Repeat from Step 3. Depending on the permanents targeted in Step 4, the features produced will change.
+
+## Combo 7272-8503-8504
+Cards: Rinoa, Angel Wing + Kira Nerys, Firebrand + Reaper of Flight Moonsilver
+Color identity: RW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinitely large creature until end of turn; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Rinoa, Angel Wing (battlefield); Kira Nerys, Firebrand (battlefield); Reaper of Flight Moonsilver (battlefield)
+Prerequisites: Rinoa doesn't have summoning sickness.
+  You control a creature other than Rinoa that doesn't have summoning sickness.
+  You have at least four card types in your graveyard.
+Steps: Declare Rinoa and another creature as attackers.
+  Holding priority, activate Reaper of Flight Moonsilver by sacrificing Rinoa
+  When Rinoa dies, it's second ability triggers, returning it from your graveyard to the battlefield tapped and with a flying counter on it. It instead enters tapped and attacking due to Kira Nerys.
+  When Rinoa enters, Kira Nerys triggers, giving Rinoa +1/+1 until end of turn.
+  Resolve Reaper of Flight Moonsilver's ability, giving it +2/+1 until end of turn.
+  Repeat from step 2
 
 ## Combo 7334-7504
 Cards: The Neutrinos + Raphael, Tag Team Tough

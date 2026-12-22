@@ -10444,6 +10444,40 @@ Steps: Declare Combat Celebrant as an attacker, choosing to exert it as it attac
   Move to your next combat phase, not exiling the Combat Celebrant tokens due to The Master.
   Repeat using a Combat Celebrant token that hasn't attacked this turn.
 
+## Combo 186-586-5128-5147
+Cards: Scampire + Priest of Gix + Goblin Bombardment + Heartstone
+Color identity: BR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Scampire (battlefield); Priest of Gix (battlefield); Goblin Bombardment (battlefield); Heartstone (battlefield)
+Prerequisites: Priest of Gix has a sticker on it.
+Steps: Activate Goblin Bombardment by sacrificing Priest of Gix, dealing 1 damage to any target
+  Activate Scampire by paying {3}{B} reduced by Heartstone, returning Priest of Gix from your graveyard to the battlefield.
+  When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
+  Repeat.
+
+## Combo 186-586-5128-6495
+Cards: Scampire + Priest of Gix + Evereth, Viceroy of Plunder + Heartstone
+Color identity: BR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite damage; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Scampire (battlefield); Priest of Gix (battlefield); Evereth, Viceroy of Plunder (battlefield); Heartstone (battlefield)
+Prerequisites: Priest of Gix has a sticker on it.
+Steps: Activate Evereth by sacrificing Priest of Gix, putting a +1/+1 counter on Evereth
+  Activate Scampire by paying {3}{B} reduced by Heartstone, returning Priest of Gix from your graveyard to the battlefield.
+  When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
+  Repeat.
+Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so after putting a significant amount of +1/+1 counters on it to deal damage to each opponent using its second ability.
+
+## Combo 186-586-5128-8531
+Cards: Scampire + Priest of Gix + Bogardan Dragonheart + Heartstone
+Color identity: BR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Scampire (battlefield); Priest of Gix (battlefield); Bogardan Dragonheart (battlefield); Heartstone (battlefield)
+Prerequisites: Priest of Gix has a sticker on it.
+Steps: Activate Bogardan Dragonheart by sacrificing Priest of Gix, turning Bogardan Dragonheart into a Dragon with base power and toughness 4/4, flying, and haste
+  Activate Scampire by paying {3}{B} reduced by Heartstone, returning Priest of Gix from your graveyard to the battlefield.
+  When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
+  Repeat.
+
 ## Combo 186-2429-3193
 Cards: Olivia Voldaren + Revel in Riches + Heartstone
 Color identity: BR | Bracket: 3-4+ (Spicy) | Popularity: 61 | Commander: legal | Mana needed: {R}
@@ -31280,37 +31314,3 @@ Steps: Activate Prototype Portal by tapping it, creating a token copy of Phyrexi
   Resolve the Evereth ability, putting a +1/+1 counter on them.
   Repeat
 Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so after putting a significant amount of +1/+1 counters on it to deal damage to each opponent using its second ability.
-
-## Combo 1003-2099-2173-5220
-Cards: Mortuary + Phyrexian Walker + Bolas's Citadel + Sarcatog
-Color identity: BR | Bracket: 3+ (Powerful) | Popularity: 0 | Commander: legal
-Produces: Infinitely large creature until end of turn; Infinite artifact ETB; Infinite artifact LTB; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
-Start: Mortuary (battlefield); Phyrexian Walker (battlefield); Bolas's Citadel (battlefield); Sarcatog (battlefield)
-Steps: Activate Sarcatog by sacrificing Phyrexian Walker
-  When Phyrexian Walker dies, Mortuary triggers, putting Phyrexian Walker from your graveyard onto the top of your library.
-  Resolve the Sarcatog ability.
-  Cast Phyrexian Walker from the top of your library by paying 0 life.
-  Repeat.
-
-## Combo 1003-2099-5220-6900
-Cards: Mortuary + Phyrexian Walker + Gwenom, Remorseless + Sarcatog
-Color identity: BR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinitely large creature until end of turn; Infinite artifact ETB; Infinite artifact LTB; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
-Start: Mortuary (battlefield); Phyrexian Walker (battlefield); Gwenom, Remorseless (battlefield); Sarcatog (battlefield)
-Prerequisites: Gwenom has attacked this turn.
-Steps: Activate Sarcatog by sacrificing Phyrexian Walker
-  When Phyrexian Walker dies, Mortuary triggers, putting Phyrexian Walker from your graveyard onto the top of your library.
-  Resolve the Sarcatog ability.
-  Cast Phyrexian Walker from the top of your library by paying 0 life.
-  Repeat.
-
-## Combo 1003-2173-2981-5220
-Cards: Mortuary + Phyrexian Walker + Bolas's Citadel + Megatog
-Color identity: BR | Bracket: 3+ (Powerful) | Popularity: 0 | Commander: legal
-Produces: Infinitely large creature until end of turn; Infinite artifact ETB; Infinite artifact LTB; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
-Start: Mortuary (battlefield); Phyrexian Walker (battlefield); Bolas's Citadel (battlefield); Megatog (battlefield)
-Steps: Activate Megatog by sacrificing Phyrexian Walker
-  When Phyrexian Walker dies, Mortuary triggers, putting Phyrexian Walker from your graveyard onto the top of your library.
-  Resolve the Megatog ability.
-  Cast Phyrexian Walker from the top of your library by paying 0 life.
-  Repeat.

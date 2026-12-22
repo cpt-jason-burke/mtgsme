@@ -8692,6 +8692,22 @@ Steps: Activate Blasting Station by tapping it and sacrificing the creature with
   Resolve the Blasting Station ability from step 1.
   Repeat.
 
+## Combo 413-8503-8504
+Cards: Rinoa, Angel Wing + Kira Nerys, Firebrand + Blasting Station
+Color identity: RW | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Rinoa, Angel Wing (battlefield); Kira Nerys, Firebrand (battlefield); Blasting Station (battlefield)
+Prerequisites: Rinoa doesn't have summoning sickness.
+  You control a creature other than Rinoa that doesn't have summoning sickness.
+Steps: Declare Rinoa and another creature as attackers.
+  Holding priority, activate Blasting Station by tapping it and sacrificing Rinoa
+  When Rinoa dies, it's second ability triggers, returning it from your graveyard to the battlefield tapped and with a flying counter on it. It instead enters tapped and attacking due to Kira Nerys.
+  When Rinoa enters, Kira Nerys and Blasting Station trigger
+  Resolve the Kira Nerys trigger, giving Rinoa +1/+1 until end of turn.
+  Resolve the Blasting Station trigger, untapping Blasting Station.
+  Resolve the Blasting Station ability from step 2, dealing 1 damage to its target.
+  Repeat from step 2
+
 ## Combo 417-992
 Cards: Gravity Sphere + Moat
 Color identity: RW | Bracket: 3-4+ (Spicy) | Popularity: 52 | Commander: legal
@@ -11264,12 +11280,11 @@ Color identity: RW | Bracket: 3-4+ (Spicy) | Popularity: 13 | Commander: legal
 Produces: Draw the game; Infinite Treasure tokens; Infinite colored mana; Infinite creature tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB
 Start: Maskwood Nexus (battlefield); Thorin, King of Durin's Folk (battlefield); Stridehangar Automaton (battlefield)
 Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Maskwood Nexus.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Maskwood Nexus. (Thorin or Stridehangar Automaton can be used to perform this step.)
   Thorin triggers, creating a Treasure token plus a 1/1 colorless Thopter artifact creature token with flying due to Stridehangar Automaton.
   When the Thopter enters as a Dwarf due to Maskwood Nexus, Thorin triggers, creating a Treasure token plus a 1/1 colorless Thopter artifact creature token with flying due to Stridehangar Automaton.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 643-7827-8168
 Cards: Maskwood Nexus + Thorin, King of Durin's Folk + Draconic Visitor
@@ -11277,12 +11292,11 @@ Color identity: RW | Bracket: 3-4+ (Spicy) | Popularity: 23 | Commander: legal
 Produces: Draw the game; Infinite creature tokens; Infinite creature ETB
 Start: Maskwood Nexus (battlefield); Thorin, King of Durin's Folk (battlefield); Draconic Visitor (battlefield)
 Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Maskwood Nexus.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Maskwood Nexus. (Thorin or Draconic Visitor can be used to perform this step.)
   Thorin triggers, creating a Treasure token, replaced through Draconic Visitor with that many 5/5 red Dragon creature tokens with flying.
   When the Dragon enters as a Dwarf due to Maskwood Nexus, Thorin triggers, creating a Treasure token, replaced through Draconic Visitor with that many 5/5 red Dragon creature tokens with flying.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 647-814-3259
 Cards: Breath of Fury + Urabrask the Hidden + Myrel, Shield of Argive
@@ -11549,9 +11563,8 @@ Steps: Declare the creature with Breath of Fury attached as an attacker.
 Cards: Excava, the Risen Past + Solemnity + Breath of Fury + Urabrask the Hidden
 Color identity: RW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
-Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield); Urabrask the Hidden (battlefield)
-Prerequisites: Breath of Fury attached to another creature you control with mana value 3 or less.
-  You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
+Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield: attached to a creature you control with mana value 3 or less other than Excava); Urabrask the Hidden (battlefield)
+Prerequisites: You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
   An opponent cannot block creatures you control.
 Steps: Declare Excava and the creature with Breath of Fury attached as attackers.
   Excava triggers, returning up to one creature with mana value 3 or less from your graveyard to the battlefield. It won't enter with a finality counter on it due to Solemnity.
@@ -15486,9 +15499,8 @@ Steps: Declare the creature with Breath of Fury attached as an attacker.
 Cards: Excava, the Risen Past + Solemnity + Breath of Fury + Fervor
 Color identity: RW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
-Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield); Fervor (battlefield)
-Prerequisites: Breath of Fury attached to another creature you control with mana value 3 or less.
-  You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
+Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield: attached to a creature you control with mana value 3 or less other than Excava); Fervor (battlefield)
+Prerequisites: You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
   An opponent cannot block creatures you control.
 Steps: Declare Excava and the creature with Breath of Fury attached as attackers.
   Excava triggers, returning up to one creature with mana value 3 or less from your graveyard to the battlefield. It won't enter with a finality counter on it due to Solemnity.
@@ -18099,9 +18111,8 @@ Steps: Deal combat damage using the creature that has Breath of Fury attached.
 Cards: Excava, the Risen Past + Solemnity + Breath of Fury + Hammer of Purphoros
 Color identity: RW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
-Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield); Hammer of Purphoros (battlefield)
-Prerequisites: Breath of Fury attached to another creature you control with mana value 3 or less.
-  You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
+Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield: attached to a creature you control with mana value 3 or less other than Excava); Hammer of Purphoros (battlefield)
+Prerequisites: You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
   An opponent cannot block creatures you control.
 Steps: Declare Excava and the creature with Breath of Fury attached as attackers.
   Excava triggers, returning up to one creature with mana value 3 or less from your graveyard to the battlefield. It won't enter with a finality counter on it due to Solemnity.
@@ -25012,9 +25023,8 @@ Steps: Declare the creature with Breath of Fury attached as an attacker.
 Cards: Excava, the Risen Past + Solemnity + Breath of Fury + Mass Hysteria
 Color identity: RW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
-Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield); Mass Hysteria (battlefield)
-Prerequisites: Breath of Fury attached to another creature you control with mana value 3 or less.
-  You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
+Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield: attached to a creature you control with mana value 3 or less other than Excava); Mass Hysteria (battlefield)
+Prerequisites: You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
   An opponent cannot block creatures you control.
 Steps: Declare Excava and the creature with Breath of Fury attached as attackers.
   Excava triggers, returning up to one creature with mana value 3 or less from your graveyard to the battlefield. It won't enter with a finality counter on it due to Solemnity.
@@ -25927,9 +25937,8 @@ Steps: Deal combat damage using the creature that has Breath of Fury attached.
 Cards: Excava, the Risen Past + Solemnity + Breath of Fury + Rising of the Day
 Color identity: RW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
-Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield); Rising of the Day (battlefield)
-Prerequisites: Breath of Fury attached to another creature you control with mana value 3 or less.
-  You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
+Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield: attached to a creature you control with mana value 3 or less other than Excava); Rising of the Day (battlefield)
+Prerequisites: You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
   An opponent cannot block creatures you control.
 Steps: Declare Excava and the creature with Breath of Fury attached as attackers.
   Excava triggers, returning up to one creature with mana value 3 or less from your graveyard to the battlefield. It won't enter with a finality counter on it due to Solemnity.
@@ -29124,6 +29133,19 @@ Steps: Activate Ashnod's Altar by sacrificing the creature with persist.
   Remove a +1/+1 counter and a -1/-1 counter from that creature as a state-based action.
   Repeat.
 
+## Combo 2034-8503-8504
+Cards: Rinoa, Angel Wing + Kira Nerys, Firebrand + Ashnod's Altar
+Color identity: RW | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Produces: Infinite colorless mana; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Rinoa, Angel Wing (battlefield); Kira Nerys, Firebrand (battlefield); Ashnod's Altar (battlefield)
+Prerequisites: Rinoa doesn't have summoning sickness.
+  You control a creature other than Rinoa that doesn't have summoning sickness.
+Steps: Declare Rinoa and another creature as attackers.
+  Holding priority, activate Ashnod's Altar by sacrificing Rinoa, adding {C}{C}
+  When Rinoa dies, it's second ability triggers, returning it from your graveyard to the battlefield tapped and with a flying counter on it. It instead enters tapped and attacking due to Kira Nerys.
+  When Rinoa enters, Kira Nerys triggers, giving Rinoa +1/+1 until end of turn.
+  Repeat from step 2
+
 ## Combo 2049-3259-4742
 Cards: Breath of Fury + Nahiri's Resolve + Ogre Chitterlord
 Color identity: RW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
@@ -31101,32 +31123,6 @@ Cards: Thorin, King of Durin's Folk + Cloudstone Curio + Enslaved Dwarf + Toolcr
 Color identity: RW | Bracket: 1+ (Exhibition) | Popularity: 5 | Commander: legal | Mana needed: {R/W}
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite storm count; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers
 Start: Thorin, King of Durin's Folk (battlefield); Cloudstone Curio (battlefield); Enslaved Dwarf (hand, battlefield); Toolcraft Exemplar (hand, battlefield)
-Prerequisites: One of the Dwarves with mana value 1 must be on your hand, with the other on the battlefield.
-Steps: Cast the Dwarf with mana value 1 that's in your hand by paying its mana cost.
-  When the Dwarf enters, Cloudstone Curio and Thorin trigger.
-  Resolve the Cloudstone Curio trigger, returning the other Dwarf with mana value 1 from the battlefield to your hand.
-  Resolve the Thorin trigger, creating a Treasure token.
-  Activate the Treasure by tapping and sacrificing it, adding {R/W}.
-  Repeat.
-
-## Combo 2232-7827-7834-7835
-Cards: Thorin, King of Durin's Folk + Cloudstone Curio + Liberated Dwarf + Spark Mage
-Color identity: RW | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal | Mana needed: {R}
-Produces: Infinite creature ETB; Infinite creature LTB; Infinite storm count; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers
-Start: Thorin, King of Durin's Folk (battlefield); Cloudstone Curio (battlefield); Liberated Dwarf (hand, battlefield); Spark Mage (hand, battlefield)
-Prerequisites: One of the Dwarves with mana value 1 must be on your hand, with the other on the battlefield.
-Steps: Cast the Dwarf with mana value 1 that's in your hand by paying its mana cost.
-  When the Dwarf enters, Cloudstone Curio and Thorin trigger.
-  Resolve the Cloudstone Curio trigger, returning the other Dwarf with mana value 1 from the battlefield to your hand.
-  Resolve the Thorin trigger, creating a Treasure token.
-  Activate the Treasure by tapping and sacrificing it, adding {R}.
-  Repeat.
-
-## Combo 2232-7827-7834-7836
-Cards: Thorin, King of Durin's Folk + Cloudstone Curio + Liberated Dwarf + Staunch Shieldmate
-Color identity: RW | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal | Mana needed: {R/W}
-Produces: Infinite creature ETB; Infinite creature LTB; Infinite storm count; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers
-Start: Thorin, King of Durin's Folk (battlefield); Cloudstone Curio (battlefield); Liberated Dwarf (hand, battlefield); Staunch Shieldmate (hand, battlefield)
 Prerequisites: One of the Dwarves with mana value 1 must be on your hand, with the other on the battlefield.
 Steps: Cast the Dwarf with mana value 1 that's in your hand by paying its mana cost.
   When the Dwarf enters, Cloudstone Curio and Thorin trigger.

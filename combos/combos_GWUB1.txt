@@ -8316,6 +8316,18 @@ Steps: Activate Faeburrow Elder by tapping it, adding at least {4}.
   Activate Voltaic Construct by paying {2}, untapping Faeburrow Elder.
   Repeat
 
+## Combo 574-586-1912-5128
+Cards: Scampire + Priest of Gix + Vish Kal, Blood Arbiter + Biomancer's Familiar
+Color identity: GWUB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite black mana; Infinite +1/+1 counters on a creature; Destroy all creatures opponents control; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Scampire (battlefield); Priest of Gix (battlefield); Vish Kal, Blood Arbiter (battlefield); Biomancer's Familiar (battlefield)
+Prerequisites: Priest of Gix has a sticker on it.
+Steps: Activate Vish Kal by sacrificing Priest of Gix, putting a number of +1/+1 counters on Vish Kal equal to the sacrificed creature's power
+  Activate Scampire by paying {3}{B} reduced by Biomancer's Familiar, returning Priest of Gix from your graveyard to the battlefield.
+  When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
+  Repeat.
+Notes: Once Vish Kal has infinite +1/+1 counters, you may activate its last ability any number of times to reduce the toughnesses of any number of creatures to 0.
+
 ## Combo 574-719-2366-6879
 Cards: Haru, Hidden Talent + Dryad Arbor + Xenograft + Vish Kal, Blood Arbiter
 Color identity: GWUB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
@@ -8968,6 +8980,40 @@ Steps: Cast Chthonian Nightmare by paying {1}{B}.
   Activate Chthonian Nightmare by paying {E}{E}{E}, sacrificing Keimi and returning Chthonian Nightmare from the battlefield to your hand, returning Priest of Gix from your graveyard to the battlefield.
   When Priest of Gix enters, it triggers, adding {B}{B}{B}.
   Activate Shilgengar by sacrificing Priest of Gix.
+  Repeat.
+
+## Combo 586-1912-2921-5128
+Cards: Scampire + Priest of Gix + Bartolomé del Presidio + Biomancer's Familiar
+Color identity: GWUB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite black mana; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Scampire (battlefield); Priest of Gix (battlefield); Bartolomé del Presidio (battlefield); Biomancer's Familiar (battlefield)
+Prerequisites: Priest of Gix has a sticker on it.
+Steps: Activate Bartolomé del Presidio by sacrificing Priest of Gix, putting a +1/+1 counter on Bartolomé del Presidio
+  Activate Scampire by paying {3}{B} reduced by Biomancer's Familiar, returning Priest of Gix from your graveyard to the battlefield.
+  When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
+  Repeat.
+
+## Combo 586-1912-5128-5686
+Cards: Scampire + Priest of Gix + Shilgengar, Sire of Famine + Biomancer's Familiar
+Color identity: GWUB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite black mana; Infinite artifact tokens; Infinite rummaging; Infinite Blood tokens; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite draw triggers; Infinite self-discard triggers
+Start: Scampire (battlefield); Priest of Gix (battlefield); Shilgengar, Sire of Famine (battlefield); Biomancer's Familiar (battlefield)
+Prerequisites: Priest of Gix has a sticker on it.
+Steps: Activate Shilgengar by sacrificing Priest of Gix, creating a Blood token
+  Activate Scampire by paying {3}{B} reduced by Biomancer's Familiar, returning Priest of Gix from your graveyard to the battlefield.
+  When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
+  Repeat.
+
+## Combo 586-1912-5128-7272
+Cards: Scampire + Priest of Gix + Reaper of Flight Moonsilver + Biomancer's Familiar
+Color identity: GWUB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite black mana; Infinitely large creature until end of turn; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Scampire (battlefield); Priest of Gix (battlefield); Reaper of Flight Moonsilver (battlefield); Biomancer's Familiar (battlefield)
+Prerequisites: You have at least four card types in your graveyard.
+  Priest of Gix has a sticker on it.
+Steps: Activate Reaper of Flight Moonsilver by sacrificing Priest of Gix, giving Reaper of Flight Moonsilver +2/+1 until end of turn
+  Activate Scampire by paying {3}{B} reduced by Biomancer's Familiar, returning Priest of Gix from your graveyard to the battlefield.
+  When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
   Repeat.
 
 ## Combo 589-1274-1786
@@ -28077,44 +28123,3 @@ Steps: Activate Altar of Dementia by sacrificing Wilhelt.
   When the Zombie dies, the Wilhelt token triggers, creating a 2/2 Zombie creature token with decayed, which becomes a 1/1 Zombie without decayed due to Dress Down.
   Resolve the Altar of Dementia ability, causing target player to mill cards equal to the Zombie's power.
   Repeat from step 6.
-
-## Combo 1762-2144-3615-4050
-Cards: Wilhelt, the Rotcleaver + Myrkul, Lord of Bones + Humility + Phyrexian Altar
-Color identity: GWUB | Bracket: 3+ (Powerful) | Popularity: 0 | Commander: legal | Mana needed: {2}{W}
-Produces: Infinite colored mana; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
-Start: Wilhelt, the Rotcleaver (battlefield); Myrkul, Lord of Bones (battlefield); Humility (hand); Phyrexian Altar (battlefield)
-Prerequisites: You control at least one additional Zombie.
-Steps: Activate Phyrexian Altar by sacrificing Wilhelt, adding {W}.
-  When Wilhelt dies, Myrkul triggers, exiling Wilhelt from your graveyard and creating a token copy of Wilhelt that is an enchantment.
-  Cast Humility by paying {2}{W}{W}.
-  Activate Phyrexian Altar by sacrificing a Zombie, adding one mana of any color.
-  When the Zombie dies, the Wilhelt token triggers, creating a 2/2 Zombie creature token with decayed, which becomes a 1/1 Zombie without decayed due to Humility.
-  Repeat from step 4.
-
-## Combo 1762-2144-3615-5256
-Cards: Wilhelt, the Rotcleaver + Myrkul, Lord of Bones + Humility + Altar of Dementia
-Color identity: GWUB | Bracket: 3+ (Powerful) | Popularity: 0 | Commander: legal | Mana needed: {2}{W}{W}
-Produces: Infinite mill; Infinite self-mill; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
-Start: Wilhelt, the Rotcleaver (battlefield); Myrkul, Lord of Bones (battlefield); Humility (hand); Altar of Dementia (battlefield)
-Prerequisites: You control at least one additional Zombie.
-Steps: Activate Altar of Dementia by sacrificing Wilhelt.
-  When Wilhelt dies, Myrkul triggers, exiling Wilhelt from your graveyard and creating a token copy of Wilhelt that is an enchantment.
-  Resolve the Altar of Dementia ability, causing target player to mill cards equal to Wilhelt's power.
-  Cast Humility by paying {2}{W}{W}.
-  Activate Altar of Dementia by sacrificing a Zombie.
-  When the Zombie dies, the Wilhelt token triggers, creating a 2/2 Zombie creature token with decayed, which becomes a 1/1 Zombie without decayed due to Humility.
-  Resolve the Altar of Dementia ability, causing target player to mill cards equal to the Zombie's power.
-  Repeat from step 5.
-
-## Combo 1786-3591-4444-6282
-Cards: Ketramose, the New Dawn + Necropotence + Queza, Augur of Agonies + Noose Constrictor
-Color identity: GWUB | Bracket: 3+ (Powerful) | Popularity: 0 | Commander: legal
-Produces: Near-infinite lifeloss; Near-infinite lifegain triggers; Infinite rummaging; Near-infinitely large creature until end of turn; Infinite self-discard triggers; Infinite draw triggers; Exile your library
-Start: Ketramose, the New Dawn (battlefield); Necropotence (battlefield); Queza, Augur of Agonies (battlefield); Noose Constrictor (battlefield)
-Prerequisites: Your life total is at least 2.
-Steps: Activate Noose Constrictor by discarding a card.
-  Necropotence triggers, exiling the discarded card from your graveyard.
-  Ketramose triggers, causing you to draw a card and lose 1 life.
-  Queza triggers, causing you to gain 1 life and target opponent to lose 1 life.
-  Resolve the Noose Constrictor ability.
-  Repeat.

@@ -1874,9 +1874,8 @@ Steps: Deal combat damage using the creature that has Breath of Fury attached an
 Cards: Excava, the Risen Past + Solemnity + Breath of Fury + Samut, Tyrant Smasher
 Color identity: RGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
-Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield); Samut, Tyrant Smasher (battlefield)
-Prerequisites: Breath of Fury attached to another creature you control with mana value 3 or less.
-  You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
+Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield: attached to a creature you control with mana value 3 or less other than Excava); Samut, Tyrant Smasher (battlefield)
+Prerequisites: You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
   An opponent cannot block creatures you control.
 Steps: Declare Excava and the creature with Breath of Fury attached as attackers.
   Excava triggers, returning up to one creature with mana value 3 or less from your graveyard to the battlefield. It won't enter with a finality counter on it due to Solemnity.
@@ -12363,11 +12362,10 @@ Color identity: RGW | Bracket: 3-4+ (Spicy) | Popularity: 6 | Commander: legal
 Produces: Infinite tapped creature tokens; Infinite creature ETB
 Start: Maskwood Nexus (battlefield); Gemcutter Buccaneer (battlefield); Jinnie Fay, Jetmir's Second (battlefield)
 Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Pirate due to Maskwood Nexus.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Pirate due to Maskwood Nexus. (Gemcutter Buccaneer or Jinnie Fay can be used to perform this step.)
   Gemcutter Buccaneer triggers, creating a tapped Treasure token, which you may replace through Jinnie Fay with that many 2/2 green Cat creature tokens with haste.
   When the Cat enters as a Pirate due to Maskwood Nexus, Gemcutter Buccaneer triggers, creating a tapped Treasure token, which you may replace through Jinnie Fay with that many 2/2 green Cat creature tokens with haste.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
 
 ## Combo 643-2837-7827
 Cards: Maskwood Nexus + Thorin, King of Durin's Folk + Jinnie Fay, Jetmir's Second
@@ -12375,11 +12373,10 @@ Color identity: RGW | Bracket: 3-4+ (Spicy) | Popularity: 2 | Commander: legal
 Produces: Infinite creature tokens with haste; Infinite creature ETB
 Start: Maskwood Nexus (battlefield); Thorin, King of Durin's Folk (battlefield); Jinnie Fay, Jetmir's Second (battlefield)
 Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Maskwood Nexus.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Maskwood Nexus. (Thorin or Jinnie Fay can be used to perform this step.)
   Thorin triggers, creating a Treasure token, which you may replace through Jinnie Fay with that many 2/2 green Cat creature tokens with haste.
   When the Cat enters as a Dwarf due to Maskwood Nexus, Thorin triggers, creating a Treasure token, which you may replace through Jinnie Fay with that many 2/2 green Cat creature tokens with haste.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
 
 ## Combo 643-2981-6871-6879
 Cards: Toph, the First Metalbender + Haru, Hidden Talent + Maskwood Nexus + Megatog
@@ -12641,12 +12638,11 @@ Color identity: RGW | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
 Produces: Draw the game; Infinite Treasure tokens; Infinite colored mana; Infinite creature tokens; Infinite +1/+1 counters on a creature; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Maskwood Nexus (battlefield); Thorin, King of Durin's Folk (battlefield); Quina, Qu Gourmet (battlefield)
 Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Maskwood Nexus.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Maskwood Nexus. (Thorin or Quina can be used to perform this step.)
   Thorin triggers, creating a Treasure token plus a 1/1 green Frog creature token due to Quina.
   When the Frog enters as a Dwarf due to Maskwood Nexus, Thorin triggers, creating a Treasure token plus a 1/1 green Frog creature token due to Quina.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 643-7827-8326
 Cards: Maskwood Nexus + Thorin, King of Durin's Folk + Holo-Engineer
@@ -12654,12 +12650,11 @@ Color identity: RGW | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
 Produces: Draw the game; Infinite creature tokens; Infinite creature ETB
 Start: Maskwood Nexus (battlefield); Thorin, King of Durin's Folk (battlefield); Holo-Engineer (battlefield)
 Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Maskwood Nexus.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Maskwood Nexus. (Thorin or Holo-Engineer can be used to perform this step.)
   Thorin triggers, creating a Treasure token, replaced through Holo-Engineer with that many 3/3 colorless Illusion artifact creature tokens.
   When the Illusion enters as a Dwarf due to Maskwood Nexus, Thorin triggers, creating a Treasure token, replaced through Holo-Engineer with that many 3/3 colorless Illusion artifact creature tokens.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 647-1069-1232-5499
 Cards: Lotus Ring + Puresteel Paladin + Nemata, Grove Guardian + Urabrask the Hidden
@@ -21322,9 +21317,8 @@ Steps: Deal combat damage using Rith and the creature with Breath of Fury attach
 Cards: Excava, the Risen Past + Solemnity + Breath of Fury + Concordant Crossroads
 Color identity: RGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
-Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield); Concordant Crossroads (battlefield)
-Prerequisites: Breath of Fury attached to another creature you control with mana value 3 or less.
-  You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
+Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield: attached to a creature you control with mana value 3 or less other than Excava); Concordant Crossroads (battlefield)
+Prerequisites: You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
   An opponent cannot block creatures you control.
 Steps: Declare Excava and the creature with Breath of Fury attached as attackers.
   Excava triggers, returning up to one creature with mana value 3 or less from your graveyard to the battlefield. It won't enter with a finality counter on it due to Solemnity.
@@ -29370,9 +29364,8 @@ Steps: Declare the creature with Breath of Fury attached and Battle Cry Goblin a
 Cards: Excava, the Risen Past + Solemnity + Breath of Fury + Samut, Voice of Dissent
 Color identity: RGW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
-Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield); Samut, Voice of Dissent (battlefield)
-Prerequisites: Breath of Fury attached to another creature you control with mana value 3 or less.
-  You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
+Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield: attached to a creature you control with mana value 3 or less other than Excava); Samut, Voice of Dissent (battlefield)
+Prerequisites: You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
   An opponent cannot block creatures you control.
 Steps: Declare Excava and the creature with Breath of Fury attached as attackers.
   Excava triggers, returning up to one creature with mana value 3 or less from your graveyard to the battlefield. It won't enter with a finality counter on it due to Solemnity.

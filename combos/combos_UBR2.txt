@@ -1,3 +1,31 @@
+## Combo 2034-4890-6981
+Cards: Perigee Beckoner + Ashnod's Altar + Dack's Duplicate
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {1}{B}
+Produces: Infinite colorless mana; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Perigee Beckoner (hand); Ashnod's Altar (battlefield); Dack's Duplicate (battlefield)
+Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
+  When Perigee Beckoner enters, it triggers, targeting Dack's Duplicate.
+  Activate Ashnod's Altar by sacrificing Dack's Duplicate, adding {C}{C}.
+  When Dack's Duplicate dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
+  When Dack's Duplicate enters, it triggers, targeting Perigee Beckoner.
+  Activate Ashnod's Altar by sacrificing Perigee Beckoner, adding {C}{C}
+  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
+  When Perigee Beckoner enters, it triggers, targeting Dack's Duplicate.
+  Repeat from step 3.
+
+## Combo 2034-5003-6773-6965
+Cards: Nim Deathmantle + Ashnod's Altar + Xu-Ifit, Osteoharmonist + Frostcliff Siege
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Nim Deathmantle (battlefield); Ashnod's Altar (battlefield); Xu-Ifit, Osteoharmonist (battlefield); Frostcliff Siege (battlefield: with "Temur" chosen)
+Prerequisites: You control another nontoken creature.
+Steps: Activate Ashnod's Altar by sacrificing another nontoken creature, adding {C}{C}.
+  When the creature dies, Nim Deathmantle triggers. Choose not to pay.
+  Activate Xu-Ifit by tapping it, returning a creature from your graveyard to the battlefield.
+  Activate Ashnod's Altar by sacrificing Xu-Ifit, adding {C}{C}.
+  When Xu-Ifit dies, Nim Deathmantle triggers, causing you to pay {4} to return it from your graveyard to the battlefield and attach Nim Deathmantle to it.
+  Repeat.
+
 ## Combo 2034-5853-5929
 Cards: Wick, the Whorled Mind + Leyline of Transformation + Ashnod's Altar
 Color identity: UBR | Bracket: 3-4+ (Spicy) | Popularity: 420 | Commander: legal | Mana needed: {3}{B} plus enough mana to pay for commander tax, if applicable
@@ -8600,12 +8628,11 @@ Produces: Draw the game; Infinite creature ETB; Infinite creature LTB; Infinite 
 Start: Conspiracy (battlefield); Gemcutter Buccaneer (battlefield); March of the Machines (battlefield)
 Prerequisites: Conspiracy has "Pirate" chosen.
   You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Pirate due to Conspiracy.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Pirate due to Conspiracy. (Gemcutter Buccaneer can be used to perform this step.)
   Gemcutter Buccaneer triggers, creating a tapped Treasure token.
   When the Treasure enters as a Pirate due to Conspiracy and as a 0/0 artifact creature due to March of the Machines, Gemcutter Buccaneer triggers, creating a tapped Treasure token, and the Treasure dies as a state-based action due to having zero or less toughness.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 4694-5147-5805-7306
 Cards: The Ooze + Goblin Bombardment + March of the Machines + Gev, Scaled Scorch
@@ -9273,12 +9300,11 @@ Produces: Draw the game; Infinite creature tokens; Infinite creature ETB
 Start: Conspiracy (battlefield); April O'Neil, Live on the Scene (battlefield); Draconic Visitor (battlefield)
 Prerequisites: Conspiracy has "Mutant" chosen.
   You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Mutant due to Conspiracy.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Mutant due to Conspiracy. (April O'Neil or Draconic Visitor can be used to perform this step.)
   April O'Neil triggers, creating a Clue token, replaced through Draconic Visitor with that many 5/5 red Dragon creature tokens with flying.
   When the Dragon enters as a Mutant due to Conspiracy, April O'Neil triggers, creating a Clue token, replaced through Draconic Visitor with that many 5/5 red Dragon creature tokens with flying.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 4881-5134-6909
 Cards: Carnage, Crimson Chaos + Activated Sleeper + Fated Infatuation

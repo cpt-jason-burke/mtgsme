@@ -14560,23 +14560,24 @@ Color identity: RG | Bracket: 3-4+ (Spicy) | Popularity: 3 | Commander: legal
 Produces: Draw the game; Infinite creature tokens; Infinite tapped Treasure tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite creature ETB
 Start: Maskwood Nexus (battlefield); Gemcutter Buccaneer (battlefield); Quina, Qu Gourmet (battlefield)
 Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Pirate due to Maskwood Nexus.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Pirate due to Maskwood Nexus. (Gemcutter Buccaneer or Quina can be used to perform this step.)
   Gemcutter Buccaneer triggers, creating a tapped Treasure token plus a 1/1 green Frog creature token due to Quina.
   When the Frog enters as a Pirate due to Maskwood Nexus, Gemcutter Buccaneer triggers, creating a tapped Treasure token plus a 1/1 green Frog creature token due to Quina.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 643-5331-6737
 Cards: Barret, Avalanche Leader + Gemcutter Buccaneer + Maskwood Nexus
-Color identity: RG | Bracket: 3-4+ (Spicy) | Popularity: 20 | Commander: legal | Mana needed: {3}{R}
+Color identity: RG | Bracket: 3-4+ (Spicy) | Popularity: 20 | Commander: legal
 Produces: Draw the game; Infinite creature tokens; Infinite tapped Treasure tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite creature ETB
-Start: Barret, Avalanche Leader (battlefield); Gemcutter Buccaneer (hand); Maskwood Nexus (battlefield)
-Steps: Cast Gemcutter Buccaneer by paying {3}{R}. When it enters, Gemcutter Buccaneer triggers, creating a tapped Treasure token that enters as an Equipment.
+Start: Barret, Avalanche Leader (battlefield); Gemcutter Buccaneer (battlefield); Maskwood Nexus (battlefield)
+Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Pirate due to Maskwood Nexus. (Barret or Gemcutter Buccaneer can be used to perform this step.)
+  Gemcutter Buccaneer triggers, creating a tapped Treasure token that enters as an Equipment.
   When the Treasure enters, Barret triggers, creating a 2/2 Rebel creature token which enters as a Pirate due to Maskwood Nexus.
   When the Rebel enters, Gemcutter Buccaneer triggers, creating a tapped Treasure token that enters as an Equipment.
-  Repeat from step 2.
-Notes: The combo creates a mandatory infinite loop in step 2. This must be stopped at some point or the game ends in a draw.
+  Repeat from step 3.
+Notes: The combo creates a mandatory infinite loop in step 3. This must be stopped at some point or the game ends in a draw.
 
 ## Combo 643-5331-8326
 Cards: Maskwood Nexus + Gemcutter Buccaneer + Holo-Engineer
@@ -14584,12 +14585,11 @@ Color identity: RG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite tapped creature tokens; Draw the game; Infinite creature ETB
 Start: Maskwood Nexus (battlefield); Gemcutter Buccaneer (battlefield); Holo-Engineer (battlefield)
 Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Pirate due to Maskwood Nexus.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Pirate due to Maskwood Nexus. (Gemcutter Buccaneer or Holo-Engineer can be used to perform this step.)
   Gemcutter Buccaneer triggers, creating a tapped Treasure token, replaced through Holo-Engineer with that many 3/3 colorless Illusion artifact creature tokens.
   When the Illusion enters as a Pirate due to Maskwood Nexus, Gemcutter Buccaneer triggers, creating a tapped Treasure token, replaced through Holo-Engineer with that many 3/3 colorless Illusion artifact creature tokens.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 647-659-4381-4613
 Cards: Agatha's Soul Cauldron + Grumgully, the Generous + Krenko, Mob Boss + Urabrask the Hidden

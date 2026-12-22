@@ -2426,6 +2426,52 @@ Steps: Activate Reaping Willow by paying {W/B} due to Heartstone and removing tw
   Activate Phyrexian Altar by sacrificing Plague Belcher, adding {W/B}.
   Repeat.
 
+## Combo 186-574-586-5128
+Cards: Scampire + Priest of Gix + Vish Kal, Blood Arbiter + Heartstone
+Color identity: WB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite +1/+1 counters on a creature; Destroy all creatures opponents control; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Scampire (battlefield); Priest of Gix (battlefield); Vish Kal, Blood Arbiter (battlefield); Heartstone (battlefield)
+Prerequisites: Priest of Gix has a sticker on it.
+Steps: Activate Vish Kal by sacrificing Priest of Gix, putting a number of +1/+1 counters on Vish Kal equal to the sacrificed creature's power
+  Activate Scampire by paying {3}{B} reduced by Heartstone, returning Priest of Gix from your graveyard to the battlefield.
+  When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
+  Repeat.
+Notes: Once Vish Kal has infinite +1/+1 counters, you may activate its last ability any number of times to reduce the toughnesses of any number of creatures to 0.
+
+## Combo 186-586-2921-5128
+Cards: Scampire + Priest of Gix + Bartolomé del Presidio + Heartstone
+Color identity: WB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Scampire (battlefield); Priest of Gix (battlefield); Bartolomé del Presidio (battlefield); Heartstone (battlefield)
+Prerequisites: Priest of Gix has a sticker on it.
+Steps: Activate Bartolomé del Presidio by sacrificing Priest of Gix, putting a +1/+1 counter on Bartolomé del Presidio
+  Activate Scampire by paying {3}{B} reduced by Heartstone, returning Priest of Gix from your graveyard to the battlefield.
+  When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
+  Repeat.
+
+## Combo 186-586-5128-5686
+Cards: Scampire + Priest of Gix + Shilgengar, Sire of Famine + Heartstone
+Color identity: WB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite artifact tokens; Infinite Blood tokens; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Scampire (battlefield); Priest of Gix (battlefield); Shilgengar, Sire of Famine (battlefield); Heartstone (battlefield)
+Prerequisites: Priest of Gix has a sticker on it.
+Steps: Activate Shilgengar by sacrificing Priest of Gix, creating a Blood token
+  Activate Scampire by paying {3}{B} reduced by Heartstone, returning Priest of Gix from your graveyard to the battlefield.
+  When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
+  Repeat.
+
+## Combo 186-586-5128-7272
+Cards: Scampire + Priest of Gix + Reaper of Flight Moonsilver + Heartstone
+Color identity: WB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinitely large creature until end of turn; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Scampire (battlefield); Priest of Gix (battlefield); Reaper of Flight Moonsilver (battlefield); Heartstone (battlefield)
+Prerequisites: You have at least four card types in your graveyard.
+  Priest of Gix has a sticker on it.
+Steps: Activate Reaper of Flight Moonsilver by sacrificing Priest of Gix, giving Reaper of Flight Moonsilver +2/+1 until end of turn
+  Activate Scampire by paying {3}{B} reduced by Heartstone, returning Priest of Gix from your graveyard to the battlefield.
+  When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
+  Repeat.
+
 ## Combo 186-2034-3862-4013
 Cards: Eldrazi Displacer + Ashnod's Altar + Orcish Bowmasters + Heartstone
 Color identity: WB | Bracket: 3+ (Powerful) | Popularity: 0 | Commander: legal | Mana needed: {1}{C}
@@ -32070,51 +32116,4 @@ Steps: Activate Viscera Seer by sacrificing the creature with a coin counter on 
   Resolve the Resourceful Defense trigger, putting a coin counter on another nontoken creature you control.
   Resolve the Athreos trigger, returning the creature that died in step 1 from your graveyard to the battlefield.
   Resolve the Viscera Seer ability.
-  Repeat.
-
-## Combo 1349-2292-5239
-Cards: Athreos, Shroud-Veiled + Enduring Bondwarden + Viscera Seer
-Color identity: WB | Bracket: 1+ (Exhibition) | Popularity: 66 | Commander: legal
-Produces: Infinite +1/+1 counters on a creature; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite scry 1
-Start: Athreos, Shroud-Veiled (battlefield); Enduring Bondwarden (battlefield); Viscera Seer (battlefield)
-Prerequisites: You control at least one other nontoken creature.
-  Enduring Bondwarden has at least one coin counter on it.
-Steps: Activate Viscera Seer by sacrificing Enduring Bondwarden.
-  When Enduring Bondwarden dies, it and Athreos' third ability trigger.
-  Resolve the Enduring Bondwarden trigger, putting all counters from it onto another nontoken creature you control.
-  Resolve the Athreos trigger, returning Enduring Bondwarden from your graveyard to the battlefield.
-  When Enduring Bondwarden enters the battlefield, its backup ability triggers, putting a +1/+1 counter on the creature who had a coin counter placed on it, and giving it the printed ability until end of turn.
-  Resolve the Viscera Seer ability from step 1, causing you to scry 1.
-  Activate Viscera Seer by sacrificing the nontoken creature with a coin counter on it.
-  When the creature dies, it and Athreos' third ability trigger.
-  Resolve the creature's trigger, putting all counters from it onto Enduring Bondwarden .
-  Resolve the Athreos trigger, returning the creature from your graveyard to the battlefield.
-  Resolve the Viscera Seer ability from step 7, causing you to scry 1.
-  Repeat.
-
-## Combo 1349-2292-6012
-Cards: Athreos, Shroud-Veiled + Viscera Seer + Reluctant Role Model
-Color identity: WB | Bracket: 1+ (Exhibition) | Popularity: 430 | Commander: legal
-Produces: Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite scry 1
-Start: Athreos, Shroud-Veiled (battlefield); Viscera Seer (battlefield); Reluctant Role Model (battlefield)
-Prerequisites: There is a coin counter on any creature you control except Athreos.
-  You control at least one additional nontoken creature if Reluctant Role Model is the only creature you control with a coin counter on it.
-Steps: Activate Viscera Seer by sacrificing the creature with a coin counter on it.
-  When the creature dies, Athreos's second ability and Reluctant Role Model's second ability trigger.
-  Resolve the Athreos trigger, returning the creature from your graveyard to the battlefield.
-  Resolve the Reluctant Role Model trigger, putting a coin counter on it if it wasn't the creature that was sacrificed, or another nontoken creature you control otherwise.
-  Resolve the Viscera Seer ability, causing you to scry 1.
-  Repeat.
-
-## Combo 1349-2438-4153
-Cards: Athreos, Shroud-Veiled + Carrion Feeder + Resourceful Defense
-Color identity: WB | Bracket: 2-3+ (Oddball) | Popularity: 160 | Commander: legal
-Produces: Infinite +1/+1 counters on a creature; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Athreos, Shroud-Veiled (battlefield); Carrion Feeder (battlefield); Resourceful Defense (battlefield)
-Prerequisites: You control at least two additional nontoken creatures, one of which has a coin counter on it.
-Steps: Activate Carrion Feeder by sacrificing the creature with a coin counter on it.
-  When the creature dies, Resourceful Defense and Athreos trigger.
-  Resolve the Resourceful Defense trigger, putting a coin counter on another nontoken creature you control.
-  Resolve the Athreos trigger, returning the creature that died in step 1 from your graveyard to the battlefield.
-  Resolve the Carrion Feeder ability.
   Repeat.

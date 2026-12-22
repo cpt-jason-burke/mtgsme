@@ -11073,9 +11073,8 @@ Steps: Deal combat damage using the creature that has Breath of Fury attached an
 Cards: Excava, the Risen Past + Solemnity + Breath of Fury + Frostcliff Siege
 Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
-Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield); Frostcliff Siege (battlefield: with "Temur" chosen)
-Prerequisites: Breath of Fury attached to another creature you control with mana value 3 or less.
-  You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
+Start: Excava, the Risen Past (battlefield); Solemnity (battlefield); Breath of Fury (battlefield: attached to a creature you control with mana value 3 or less other than Excava); Frostcliff Siege (battlefield: with "Temur" chosen)
+Prerequisites: You either control another nontoken creature with mana value 3 or less, or have a creature card with mana value 3 or less in your graveyard.
   An opponent cannot block creatures you control.
 Steps: Declare Excava and the creature with Breath of Fury attached as attackers.
   Excava triggers, returning up to one creature with mana value 3 or less from your graveyard to the battlefield. It won't enter with a finality counter on it due to Solemnity.
@@ -16273,12 +16272,11 @@ Produces: Draw the game; Infinite creature ETB; Infinite creature LTB; Infinite 
 Start: Leyline of Transformation (battlefield); Thorin, King of Durin's Folk (battlefield); March of the Machines (battlefield)
 Prerequisites: Leyline of Transformation has "Dwarf" chosen.
   You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Leyline of Transformation.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Leyline of Transformation. (Thorin can be used to perform this step.)
   Thorin triggers, creating a Treasure token.
   When the Treasure enters as a Dwarf due to Leyline of Transformation and as a 0/0 artifact creature due to March of the Machines, Thorin triggers, creating a Treasure token, and the Treasure dies as a state-based action due to having zero or less toughness.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 4702-4896-6217-7803
 Cards: Azor's Elocutors + Brad Boimler, Eager Ensign + Splinter Twin + High Alert
@@ -18117,14 +18115,16 @@ Steps: Cast the Vehicle by paying its mana cost.
 
 ## Combo 5331-5929-7082
 Cards: Sokka and Suki + Gemcutter Buccaneer + Leyline of Transformation
-Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 2 | Commander: legal | Mana needed: {3}{R}
+Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 2 | Commander: legal
 Produces: Draw the game; Infinite creature tokens; Infinite tapped Treasure tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite creature ETB
-Start: Sokka and Suki (battlefield); Gemcutter Buccaneer (hand); Leyline of Transformation (battlefield: with "Pirate" chosen)
-Steps: Cast Gemcutter Buccaneer by paying {3}{R}. When it enters, Gemcutter Buccaneer triggers, creating a tapped Treasure token that enters as an Equipment.
+Start: Sokka and Suki (battlefield); Gemcutter Buccaneer (battlefield); Leyline of Transformation (battlefield: with "Pirate" chosen)
+Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Pirate due to Leyline of Transformation. (Sokka and Suki or Gemcutter Buccaneer can be used to perform this step.)
+  Gemcutter Buccaneer triggers, creating a tapped Treasure token that enters as an Equipment.
   When the Treasure enters, Sokka and Suki triggers, creating a 1/1 Ally creature token which enters as a Pirate due to Leyline of Transformation.
   When the Ally enters, Gemcutter Buccaneer triggers, creating a tapped Treasure token that enters as an Equipment.
-  Repeat from step 2.
-Notes: The combo creates a mandatory infinite loop in step 2. This must be stopped at some point or the game ends in a draw.
+  Repeat from step 3.
+Notes: The combo creates a mandatory infinite loop in step 3. This must be stopped at some point or the game ends in a draw.
 
 ## Combo 5344-5849-6349
 Cards: Charismatic Conqueror + The Twelfth Doctor + Fortune Teller's Talent
@@ -18511,12 +18511,11 @@ Produces: Draw the game; Infinite Treasure tokens; Infinite colored mana; Infini
 Start: Leyline of Transformation (battlefield); Thorin, King of Durin's Folk (battlefield); Stridehangar Automaton (battlefield)
 Prerequisites: Leyline of Transformation has "Dwarf" chosen.
   You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Leyline of Transformation.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Leyline of Transformation. (Thorin or Stridehangar Automaton can be used to perform this step.)
   Thorin triggers, creating a Treasure token plus a 1/1 colorless Thopter artifact creature token with flying due to Stridehangar Automaton.
   When the Thopter enters as a Dwarf due to Leyline of Transformation, Thorin triggers, creating a Treasure token plus a 1/1 colorless Thopter artifact creature token with flying due to Stridehangar Automaton.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 5929-7827-8168
 Cards: Leyline of Transformation + Thorin, King of Durin's Folk + Draconic Visitor
@@ -18525,12 +18524,11 @@ Produces: Draw the game; Infinite creature tokens; Infinite creature ETB
 Start: Leyline of Transformation (battlefield); Thorin, King of Durin's Folk (battlefield); Draconic Visitor (battlefield)
 Prerequisites: Leyline of Transformation has "Dwarf" chosen.
   You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Leyline of Transformation.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Leyline of Transformation. (Thorin or Draconic Visitor can be used to perform this step.)
   Thorin triggers, creating a Treasure token, replaced through Draconic Visitor with that many 5/5 red Dragon creature tokens with flying.
   When the Dragon enters as a Dwarf due to Leyline of Transformation, Thorin triggers, creating a Treasure token, replaced through Draconic Visitor with that many 5/5 red Dragon creature tokens with flying.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 6213-7916-7924
 Cards: Flitwing, Lyev Detective + Ekthi, Contaminator Priest + Dan Lewis

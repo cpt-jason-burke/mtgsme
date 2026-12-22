@@ -1,3 +1,37 @@
+## Combo 1003-2099-2173-5220
+Cards: Mortuary + Phyrexian Walker + Bolas's Citadel + Sarcatog
+Color identity: BR | Bracket: 3+ (Powerful) | Popularity: 0 | Commander: legal
+Produces: Infinitely large creature until end of turn; Infinite artifact ETB; Infinite artifact LTB; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
+Start: Mortuary (battlefield); Phyrexian Walker (battlefield); Bolas's Citadel (battlefield); Sarcatog (battlefield)
+Steps: Activate Sarcatog by sacrificing Phyrexian Walker
+  When Phyrexian Walker dies, Mortuary triggers, putting Phyrexian Walker from your graveyard onto the top of your library.
+  Resolve the Sarcatog ability.
+  Cast Phyrexian Walker from the top of your library by paying 0 life.
+  Repeat.
+
+## Combo 1003-2099-5220-6900
+Cards: Mortuary + Phyrexian Walker + Gwenom, Remorseless + Sarcatog
+Color identity: BR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinitely large creature until end of turn; Infinite artifact ETB; Infinite artifact LTB; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
+Start: Mortuary (battlefield); Phyrexian Walker (battlefield); Gwenom, Remorseless (battlefield); Sarcatog (battlefield)
+Prerequisites: Gwenom has attacked this turn.
+Steps: Activate Sarcatog by sacrificing Phyrexian Walker
+  When Phyrexian Walker dies, Mortuary triggers, putting Phyrexian Walker from your graveyard onto the top of your library.
+  Resolve the Sarcatog ability.
+  Cast Phyrexian Walker from the top of your library by paying 0 life.
+  Repeat.
+
+## Combo 1003-2173-2981-5220
+Cards: Mortuary + Phyrexian Walker + Bolas's Citadel + Megatog
+Color identity: BR | Bracket: 3+ (Powerful) | Popularity: 0 | Commander: legal
+Produces: Infinitely large creature until end of turn; Infinite artifact ETB; Infinite artifact LTB; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
+Start: Mortuary (battlefield); Phyrexian Walker (battlefield); Bolas's Citadel (battlefield); Megatog (battlefield)
+Steps: Activate Megatog by sacrificing Phyrexian Walker
+  When Phyrexian Walker dies, Mortuary triggers, putting Phyrexian Walker from your graveyard onto the top of your library.
+  Resolve the Megatog ability.
+  Cast Phyrexian Walker from the top of your library by paying 0 life.
+  Repeat.
+
 ## Combo 1003-2173-4779-5220
 Cards: Mortuary + Phyrexian Walker + Bolas's Citadel + Krark-Clan Grunt
 Color identity: BR | Bracket: 3+ (Powerful) | Popularity: 0 | Commander: legal
@@ -25475,12 +25509,11 @@ Produces: Draw the game; Infinite creature tokens; Infinite tapped Treasure toke
 Start: Conspiracy (battlefield); Gemcutter Buccaneer (battlefield); Stridehangar Automaton (battlefield)
 Prerequisites: Conspiracy has "Pirate" chosen.
   You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Pirate due to Conspiracy.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Pirate due to Conspiracy. (Gemcutter Buccaneer or Stridehangar Automaton can be used to perform this step.)
   Gemcutter Buccaneer triggers, creating a tapped Treasure token plus a 1/1 colorless Thopter artifact creature token with flying due to Stridehangar Automaton.
   When the Thopter enters as a Pirate due to Conspiracy, Gemcutter Buccaneer triggers, creating a tapped Treasure token plus a 1/1 colorless Thopter artifact creature token with flying due to Stridehangar Automaton.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 4875-5331-8168
 Cards: Conspiracy + Gemcutter Buccaneer + Draconic Visitor
@@ -25489,12 +25522,11 @@ Produces: Draw the game; Infinite tapped creature tokens; Infinite creature ETB
 Start: Conspiracy (battlefield); Gemcutter Buccaneer (battlefield); Draconic Visitor (battlefield)
 Prerequisites: Conspiracy has "Pirate" chosen.
   You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Pirate due to Conspiracy.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Pirate due to Conspiracy. (Gemcutter Buccaneer or Draconic Visitor can be used to perform this step.)
   Gemcutter Buccaneer triggers, creating a tapped Treasure token, replaced through Draconic Visitor with that many 5/5 red Dragon creature tokens with flying.
   When the Dragon enters as a Pirate due to Conspiracy, Gemcutter Buccaneer triggers, creating a tapped Treasure token, replaced through Draconic Visitor with that many 5/5 red Dragon creature tokens with flying.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 4881-5011-5147
 Cards: Cavalier of Night + Activated Sleeper + Goblin Bombardment

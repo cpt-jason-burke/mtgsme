@@ -11378,6 +11378,40 @@ Steps: Activate Bloodthrone Vampire by sacrificing Priest of Gix.
   When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
   Repeat.
 
+## Combo 586-4893-5128-5147
+Cards: Scampire + Priest of Gix + Goblin Bombardment + Training Grounds
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite black mana; Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Scampire (battlefield); Priest of Gix (battlefield); Goblin Bombardment (battlefield); Training Grounds (battlefield)
+Prerequisites: Priest of Gix has a sticker on it.
+Steps: Activate Goblin Bombardment by sacrificing Priest of Gix, dealing 1 damage to any target
+  Activate Scampire by paying {3}{B} reduced by Training Grounds, returning Priest of Gix from your graveyard to the battlefield.
+  When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
+  Repeat.
+
+## Combo 586-4893-5128-6495
+Cards: Scampire + Priest of Gix + Evereth, Viceroy of Plunder + Training Grounds
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite black mana; Infinite damage; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Scampire (battlefield); Priest of Gix (battlefield); Evereth, Viceroy of Plunder (battlefield); Training Grounds (battlefield)
+Prerequisites: Priest of Gix has a sticker on it.
+Steps: Activate Evereth by sacrificing Priest of Gix, putting a +1/+1 counter on Evereth
+  Activate Scampire by paying {3}{B} reduced by Training Grounds, returning Priest of Gix from your graveyard to the battlefield.
+  When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
+  Repeat.
+Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so after putting a significant amount of +1/+1 counters on it to deal damage to each opponent using its second ability.
+
+## Combo 586-4893-5128-8531
+Cards: Scampire + Priest of Gix + Bogardan Dragonheart + Training Grounds
+Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite black mana; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Scampire (battlefield); Priest of Gix (battlefield); Bogardan Dragonheart (battlefield); Training Grounds (battlefield)
+Prerequisites: Priest of Gix has a sticker on it.
+Steps: Activate Bogardan Dragonheart by sacrificing Priest of Gix, turning Bogardan Dragonheart into a Dragon with base power and toughness 4/4, flying, and haste
+  Activate Scampire by paying {3}{B} reduced by Training Grounds, returning Priest of Gix from your graveyard to the battlefield.
+  When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
+  Repeat.
+
 ## Combo 586-5147-5258-5618-7056
 Cards: Rakdos, the Muscle + Priest of Gix + Haunted Crossroads + Goblin Bombardment + Stormscape Familiar
 Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{B}
@@ -30414,32 +30448,4 @@ Steps: Activate Ashnod's Altar by sacrificing Wretched Throng, adding {C}{C}.
   Activate the Treasure by tapping and sacrificing it, adding {U}.
   Cast Wretched Throng by paying {1}{U}.
   The Vision and Scarlet Witch triggers, putting a +1/+1 counter on it and adding {R}.
-  Repeat.
-
-## Combo 2034-4890-6981
-Cards: Perigee Beckoner + Ashnod's Altar + Dack's Duplicate
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {1}{B}
-Produces: Infinite colorless mana; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Perigee Beckoner (hand); Ashnod's Altar (battlefield); Dack's Duplicate (battlefield)
-Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
-  When Perigee Beckoner enters, it triggers, targeting Dack's Duplicate.
-  Activate Ashnod's Altar by sacrificing Dack's Duplicate, adding {C}{C}.
-  When Dack's Duplicate dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
-  When Dack's Duplicate enters, it triggers, targeting Perigee Beckoner.
-  Activate Ashnod's Altar by sacrificing Perigee Beckoner, adding {C}{C}
-  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
-  When Perigee Beckoner enters, it triggers, targeting Dack's Duplicate.
-  Repeat from step 3.
-
-## Combo 2034-5003-6773-6965
-Cards: Nim Deathmantle + Ashnod's Altar + Xu-Ifit, Osteoharmonist + Frostcliff Siege
-Color identity: UBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Nim Deathmantle (battlefield); Ashnod's Altar (battlefield); Xu-Ifit, Osteoharmonist (battlefield); Frostcliff Siege (battlefield: with "Temur" chosen)
-Prerequisites: You control another nontoken creature.
-Steps: Activate Ashnod's Altar by sacrificing another nontoken creature, adding {C}{C}.
-  When the creature dies, Nim Deathmantle triggers. Choose not to pay.
-  Activate Xu-Ifit by tapping it, returning a creature from your graveyard to the battlefield.
-  Activate Ashnod's Altar by sacrificing Xu-Ifit, adding {C}{C}.
-  When Xu-Ifit dies, Nim Deathmantle triggers, causing you to pay {4} to return it from your graveyard to the battlefield and attach Nim Deathmantle to it.
   Repeat.

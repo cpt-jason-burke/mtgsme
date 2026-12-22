@@ -11693,6 +11693,18 @@ Steps: Cast Ugin's Nexus by paying {5}, plus an additional {2}{U} for its replic
   Bounce Ugin's Nexus back to your hand using Capsize.
   Move to your next turn and repeat from step 1.
 
+## Combo 574-586-4893-5128
+Cards: Scampire + Priest of Gix + Vish Kal, Blood Arbiter + Training Grounds
+Color identity: WUB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite black mana; Infinite +1/+1 counters on a creature; Destroy all creatures opponents control; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Scampire (battlefield); Priest of Gix (battlefield); Vish Kal, Blood Arbiter (battlefield); Training Grounds (battlefield)
+Prerequisites: Priest of Gix has a sticker on it.
+Steps: Activate Vish Kal by sacrificing Priest of Gix, putting a number of +1/+1 counters on Vish Kal equal to the sacrificed creature's power
+  Activate Scampire by paying {3}{B} reduced by Training Grounds, returning Priest of Gix from your graveyard to the battlefield.
+  When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
+  Repeat.
+Notes: Once Vish Kal has infinite +1/+1 counters, you may activate its last ability any number of times to reduce the toughnesses of any number of creatures to 0.
+
 ## Combo 574-624-6981
 Cards: Perigee Beckoner + Vish Kal, Blood Arbiter + Phantasmal Image
 Color identity: WUB | Bracket: 2-3+ (Oddball) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
@@ -12421,6 +12433,17 @@ Steps: Cast Priest of Gix by paying its mana cost.
   The ability from step 3 fizzles due to having no valid target.
   Repeat.
 
+## Combo 586-2921-4893-5128
+Cards: Scampire + Priest of Gix + Bartolomé del Presidio + Training Grounds
+Color identity: WUB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite black mana; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Scampire (battlefield); Priest of Gix (battlefield); Bartolomé del Presidio (battlefield); Training Grounds (battlefield)
+Prerequisites: Priest of Gix has a sticker on it.
+Steps: Activate Bartolomé del Presidio by sacrificing Priest of Gix, putting a +1/+1 counter on Bartolomé del Presidio
+  Activate Scampire by paying {3}{B} reduced by Training Grounds, returning Priest of Gix from your graveyard to the battlefield.
+  When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
+  Repeat.
+
 ## Combo 586-4790-7824
 Cards: Priest of Gix + Dino DNA + Bard, King of Dale
 Color identity: WUB | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
@@ -12428,6 +12451,29 @@ Produces: Infinite creature tokens; Infinite creature ETB
 Start: Priest of Gix (exile: exiled by Dino DNA); Dino DNA (battlefield); Bard, King of Dale (battlefield)
 Steps: Activate Dino DNA by paying {6}, creating two token copies of Priest of Gix that are 6/6 Dinosaurs.
   When the Priest of Gix tokens enter the battlefield, they trigger, adding six {B}.
+  Repeat.
+
+## Combo 586-4893-5128-5686
+Cards: Scampire + Priest of Gix + Shilgengar, Sire of Famine + Training Grounds
+Color identity: WUB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite black mana; Infinite artifact tokens; Infinite rummaging; Infinite Blood tokens; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite draw triggers; Infinite self-discard triggers
+Start: Scampire (battlefield); Priest of Gix (battlefield); Shilgengar, Sire of Famine (battlefield); Training Grounds (battlefield)
+Prerequisites: Priest of Gix has a sticker on it.
+Steps: Activate Shilgengar by sacrificing Priest of Gix, creating a Blood token
+  Activate Scampire by paying {3}{B} reduced by Training Grounds, returning Priest of Gix from your graveyard to the battlefield.
+  When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
+  Repeat.
+
+## Combo 586-4893-5128-7272
+Cards: Scampire + Priest of Gix + Reaper of Flight Moonsilver + Training Grounds
+Color identity: WUB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite black mana; Infinitely large creature until end of turn; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Scampire (battlefield); Priest of Gix (battlefield); Reaper of Flight Moonsilver (battlefield); Training Grounds (battlefield)
+Prerequisites: You have at least four card types in your graveyard.
+  Priest of Gix has a sticker on it.
+Steps: Activate Reaper of Flight Moonsilver by sacrificing Priest of Gix, giving Reaper of Flight Moonsilver +2/+1 until end of turn
+  Activate Scampire by paying {3}{B} reduced by Training Grounds, returning Priest of Gix from your graveyard to the battlefield.
+  When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
   Repeat.
 
 ## Combo 598-1303-2452-2523
@@ -28434,48 +28480,4 @@ Steps: Activate Bloodflow Connoisseur by sacrificing Boonweaver Giant
   When Boonweaver Giant dies, False Demise triggers, returning Boonweaver Giant from your graveyard to the battlefield
   When Boonweaver Giant enters, it triggers, returning False Demise from your graveyard to the battlefield attached to Boonweaver Giant.
   Resolve the Bloodflow Connoisseur ability from step 1.
-  Repeat.
-
-## Combo 891-2921-2961
-Cards: Boonweaver Giant + Bartolomé del Presidio + False Demise
-Color identity: WUB | Bracket: 2-3+ (Oddball) | Popularity: 1 | Commander: legal
-Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Boonweaver Giant (battlefield); Bartolomé del Presidio (battlefield); False Demise (battlefield: attached to Boonweaver Giant)
-Steps: Activate Bartolomé del Presidio by sacrificing Boonweaver Giant
-  When Boonweaver Giant dies, False Demise triggers, returning Boonweaver Giant from your graveyard to the battlefield
-  When Boonweaver Giant enters, it triggers, returning False Demise from your graveyard to the battlefield attached to Boonweaver Giant.
-  Resolve the Bartolomé del Presidio ability from step 1.
-  Repeat.
-
-## Combo 891-2961-3967
-Cards: Boonweaver Giant + Yahenni, Undying Partisan + False Demise
-Color identity: WUB | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal
-Produces: Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Boonweaver Giant (battlefield); Yahenni, Undying Partisan (battlefield); False Demise (battlefield: attached to Boonweaver Giant)
-Steps: Activate Yahenni by sacrificing Boonweaver Giant
-  When Boonweaver Giant dies, False Demise triggers, returning Boonweaver Giant from your graveyard to the battlefield
-  When Boonweaver Giant enters, it triggers, returning False Demise from your graveyard to the battlefield attached to Boonweaver Giant.
-  Resolve the Yahenni ability from step 1.
-  Repeat.
-
-## Combo 891-2961-5686
-Cards: Boonweaver Giant + Shilgengar, Sire of Famine + False Demise
-Color identity: WUB | Bracket: 2-3+ (Oddball) | Popularity: 1 | Commander: legal
-Produces: Infinite artifact tokens; Infinite Blood tokens; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Boonweaver Giant (battlefield); Shilgengar, Sire of Famine (battlefield); False Demise (battlefield: attached to Boonweaver Giant)
-Steps: Activate Shilgengar by sacrificing Boonweaver Giant
-  When Boonweaver Giant dies, False Demise triggers, returning Boonweaver Giant from your graveyard to the battlefield
-  When Boonweaver Giant enters, it triggers, returning False Demise from your graveyard to the battlefield attached to Boonweaver Giant.
-  Resolve the Shilgengar ability from step 1.
-  Repeat.
-
-## Combo 891-2961-6797
-Cards: Boonweaver Giant + Phantom Train + False Demise
-Color identity: WUB | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
-Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Boonweaver Giant (battlefield); Phantom Train (battlefield); False Demise (battlefield: attached to Boonweaver Giant)
-Steps: Activate Phantom Train by sacrificing Boonweaver Giant
-  When Boonweaver Giant dies, False Demise triggers, returning Boonweaver Giant from your graveyard to the battlefield
-  When Boonweaver Giant enters, it triggers, returning False Demise from your graveyard to the battlefield attached to Boonweaver Giant.
-  Resolve the Phantom Train ability from step 1.
   Repeat.

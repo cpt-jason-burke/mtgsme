@@ -12833,23 +12833,24 @@ Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
 Produces: Draw the game; Infinite creature ETB; Infinite creature LTB; Infinite death triggers
 Start: Maskwood Nexus (battlefield); Thorin, King of Durin's Folk (battlefield); March of the Machines (battlefield)
 Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Maskwood Nexus.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Maskwood Nexus. (Thorin can be used to perform this step.)
   Thorin triggers, creating a Treasure token.
   When the Treasure enters as a Dwarf due to Maskwood Nexus and as a 0/0 artifact creature due to March of the Machines, Thorin triggers, creating a Treasure token, and the Treasure dies as a state-based action due to having zero or less toughness.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 643-5331-7082
 Cards: Sokka and Suki + Gemcutter Buccaneer + Maskwood Nexus
-Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 5 | Commander: legal | Mana needed: {3}{R}
+Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 5 | Commander: legal
 Produces: Draw the game; Infinite creature tokens; Infinite tapped Treasure tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite creature ETB
-Start: Sokka and Suki (battlefield); Gemcutter Buccaneer (hand); Maskwood Nexus (battlefield)
-Steps: Cast Gemcutter Buccaneer by paying {3}{R}. When it enters, Gemcutter Buccaneer triggers, creating a tapped Treasure token that enters as an Equipment.
+Start: Sokka and Suki (battlefield); Gemcutter Buccaneer (battlefield); Maskwood Nexus (battlefield)
+Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Pirate due to Maskwood Nexus. (Sokka and Suki or Gemcutter Buccaneer can be used to perform this step.)
+  Gemcutter Buccaneer triggers, creating a tapped Treasure token that enters as an Equipment.
   When the Treasure enters, Sokka and Suki triggers, creating a 1/1 Ally creature token which enters as a Pirate due to Maskwood Nexus.
   When the Ally enters, Gemcutter Buccaneer triggers, creating a tapped Treasure token that enters as an Equipment.
-  Repeat from step 2.
-Notes: The combo creates a mandatory infinite loop in step 2. This must be stopped at some point or the game ends in a draw.
+  Repeat from step 3.
+Notes: The combo creates a mandatory infinite loop in step 3. This must be stopped at some point or the game ends in a draw.
 
 ## Combo 647-661-1379-3259-4248
 Cards: Breath of Fury + Harnessed Snubhorn + Encroaching Mycosynth + Sculpting Steel + Urabrask the Hidden
@@ -14199,23 +14200,24 @@ Produces: Draw the game; Infinite creature ETB; Infinite creature LTB; Infinite 
 Start: Xenograft (battlefield); Thorin, King of Durin's Folk (battlefield); March of the Machines (battlefield)
 Prerequisites: Xenograft has "Dwarf" chosen.
   You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Xenograft.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Xenograft. (Thorin can be used to perform this step.)
   Thorin triggers, creating a Treasure token.
   When the Treasure enters as a Dwarf due to Xenograft and as a 0/0 artifact creature due to March of the Machines, Thorin triggers, creating a Treasure token, and the Treasure dies as a state-based action due to having zero or less toughness.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 719-5331-7082
 Cards: Sokka and Suki + Gemcutter Buccaneer + Xenograft
-Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {3}{R}
+Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
 Produces: Draw the game; Infinite creature tokens; Infinite tapped Treasure tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite creature ETB
-Start: Sokka and Suki (battlefield); Gemcutter Buccaneer (hand); Xenograft (battlefield: with "Pirate" chosen)
-Steps: Cast Gemcutter Buccaneer by paying {3}{R}. When it enters, Gemcutter Buccaneer triggers, creating a tapped Treasure token that enters as an Equipment.
+Start: Sokka and Suki (battlefield); Gemcutter Buccaneer (battlefield); Xenograft (battlefield: with "Pirate" chosen)
+Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Pirate due to Xenograft. (Sokka and Suki or Gemcutter Buccaneer can be used to perform this step.)
+  Gemcutter Buccaneer triggers, creating a tapped Treasure token that enters as an Equipment.
   When the Treasure enters, Sokka and Suki triggers, creating a 1/1 Ally creature token which enters as a Pirate due to Xenograft.
   When the Ally enters, Gemcutter Buccaneer triggers, creating a tapped Treasure token that enters as an Equipment.
-  Repeat from step 2.
-Notes: The combo creates a mandatory infinite loop in step 2. This must be stopped at some point or the game ends in a draw.
+  Repeat from step 3.
+Notes: The combo creates a mandatory infinite loop in step 3. This must be stopped at some point or the game ends in a draw.
 
 ## Combo 719-6291-7827
 Cards: Xenograft + Thorin, King of Durin's Folk + Stridehangar Automaton
@@ -14224,12 +14226,11 @@ Produces: Draw the game; Infinite Treasure tokens; Infinite colored mana; Infini
 Start: Xenograft (battlefield); Thorin, King of Durin's Folk (battlefield); Stridehangar Automaton (battlefield)
 Prerequisites: Xenograft has "Dwarf" chosen.
   You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Xenograft.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Xenograft. (Thorin or Stridehangar Automaton can be used to perform this step.)
   Thorin triggers, creating a Treasure token plus a 1/1 colorless Thopter artifact creature token with flying due to Stridehangar Automaton.
   When the Thopter enters as a Dwarf due to Xenograft, Thorin triggers, creating a Treasure token plus a 1/1 colorless Thopter artifact creature token with flying due to Stridehangar Automaton.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 719-7827-8168
 Cards: Xenograft + Thorin, King of Durin's Folk + Draconic Visitor
@@ -14238,12 +14239,11 @@ Produces: Draw the game; Infinite creature tokens; Infinite creature ETB
 Start: Xenograft (battlefield); Thorin, King of Durin's Folk (battlefield); Draconic Visitor (battlefield)
 Prerequisites: Xenograft has "Dwarf" chosen.
   You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Xenograft.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Xenograft. (Thorin or Draconic Visitor can be used to perform this step.)
   Thorin triggers, creating a Treasure token, replaced through Draconic Visitor with that many 5/5 red Dragon creature tokens with flying.
   When the Dragon enters as a Dwarf due to Xenograft, Thorin triggers, creating a Treasure token, replaced through Draconic Visitor with that many 5/5 red Dragon creature tokens with flying.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 722-1618
 Cards: The Tenth Doctor + Chronomantic Escape
@@ -16100,23 +16100,24 @@ Produces: Draw the game; Infinite creature ETB; Infinite creature LTB; Infinite 
 Start: Arcane Adaptation (battlefield); Thorin, King of Durin's Folk (battlefield); March of the Machines (battlefield)
 Prerequisites: Arcane Adaptation has "Dwarf" chosen.
   You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Arcane Adaptation.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Arcane Adaptation. (Thorin can be used to perform this step.)
   Thorin triggers, creating a Treasure token.
   When the Treasure enters as a Dwarf due to Arcane Adaptation and as a 0/0 artifact creature due to March of the Machines, Thorin triggers, creating a Treasure token, and the Treasure dies as a state-based action due to having zero or less toughness.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 803-5331-7082
 Cards: Sokka and Suki + Gemcutter Buccaneer + Arcane Adaptation
-Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 2 | Commander: legal | Mana needed: {3}{R}
+Color identity: URW | Bracket: 3-4+ (Spicy) | Popularity: 2 | Commander: legal
 Produces: Draw the game; Infinite creature tokens; Infinite tapped Treasure tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite creature ETB
-Start: Sokka and Suki (battlefield); Gemcutter Buccaneer (hand); Arcane Adaptation (battlefield: with "Pirate" chosen)
-Steps: Cast Gemcutter Buccaneer by paying {3}{R}. When it enters, Gemcutter Buccaneer triggers, creating a tapped Treasure token that enters as an Equipment.
+Start: Sokka and Suki (battlefield); Gemcutter Buccaneer (battlefield); Arcane Adaptation (battlefield: with "Pirate" chosen)
+Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Pirate due to Arcane Adaptation. (Sokka and Suki or Gemcutter Buccaneer can be used to perform this step.)
+  Gemcutter Buccaneer triggers, creating a tapped Treasure token that enters as an Equipment.
   When the Treasure enters, Sokka and Suki triggers, creating a 1/1 Ally creature token which enters as a Pirate due to Arcane Adaptation.
   When the Ally enters, Gemcutter Buccaneer triggers, creating a tapped Treasure token that enters as an Equipment.
-  Repeat from step 2.
-Notes: The combo creates a mandatory infinite loop in step 2. This must be stopped at some point or the game ends in a draw.
+  Repeat from step 3.
+Notes: The combo creates a mandatory infinite loop in step 3. This must be stopped at some point or the game ends in a draw.
 
 ## Combo 803-6291-7827
 Cards: Arcane Adaptation + Thorin, King of Durin's Folk + Stridehangar Automaton
@@ -16125,12 +16126,11 @@ Produces: Draw the game; Infinite Treasure tokens; Infinite colored mana; Infini
 Start: Arcane Adaptation (battlefield); Thorin, King of Durin's Folk (battlefield); Stridehangar Automaton (battlefield)
 Prerequisites: Arcane Adaptation has "Dwarf" chosen.
   You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Arcane Adaptation.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Arcane Adaptation. (Thorin or Stridehangar Automaton can be used to perform this step.)
   Thorin triggers, creating a Treasure token plus a 1/1 colorless Thopter artifact creature token with flying due to Stridehangar Automaton.
   When the Thopter enters as a Dwarf due to Arcane Adaptation, Thorin triggers, creating a Treasure token plus a 1/1 colorless Thopter artifact creature token with flying due to Stridehangar Automaton.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 803-7827-8168
 Cards: Arcane Adaptation + Thorin, King of Durin's Folk + Draconic Visitor
@@ -16139,12 +16139,11 @@ Produces: Draw the game; Infinite creature tokens; Infinite creature ETB
 Start: Arcane Adaptation (battlefield); Thorin, King of Durin's Folk (battlefield); Draconic Visitor (battlefield)
 Prerequisites: Arcane Adaptation has "Dwarf" chosen.
   You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Arcane Adaptation.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Arcane Adaptation. (Thorin or Draconic Visitor can be used to perform this step.)
   Thorin triggers, creating a Treasure token, replaced through Draconic Visitor with that many 5/5 red Dragon creature tokens with flying.
   When the Dragon enters as a Dwarf due to Arcane Adaptation, Thorin triggers, creating a Treasure token, replaced through Draconic Visitor with that many 5/5 red Dragon creature tokens with flying.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 804-2533-4681-5147
 Cards: Loyal Retainers + Karmic Guide + Sakashima the Impostor + Goblin Bombardment

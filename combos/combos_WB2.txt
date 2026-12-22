@@ -1,3 +1,50 @@
+## Combo 1349-2292-5239
+Cards: Athreos, Shroud-Veiled + Enduring Bondwarden + Viscera Seer
+Color identity: WB | Bracket: 1+ (Exhibition) | Popularity: 66 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite scry 1
+Start: Athreos, Shroud-Veiled (battlefield); Enduring Bondwarden (battlefield); Viscera Seer (battlefield)
+Prerequisites: You control at least one other nontoken creature.
+  Enduring Bondwarden has at least one coin counter on it.
+Steps: Activate Viscera Seer by sacrificing Enduring Bondwarden.
+  When Enduring Bondwarden dies, it and Athreos' third ability trigger.
+  Resolve the Enduring Bondwarden trigger, putting all counters from it onto another nontoken creature you control.
+  Resolve the Athreos trigger, returning Enduring Bondwarden from your graveyard to the battlefield.
+  When Enduring Bondwarden enters the battlefield, its backup ability triggers, putting a +1/+1 counter on the creature who had a coin counter placed on it, and giving it the printed ability until end of turn.
+  Resolve the Viscera Seer ability from step 1, causing you to scry 1.
+  Activate Viscera Seer by sacrificing the nontoken creature with a coin counter on it.
+  When the creature dies, it and Athreos' third ability trigger.
+  Resolve the creature's trigger, putting all counters from it onto Enduring Bondwarden .
+  Resolve the Athreos trigger, returning the creature from your graveyard to the battlefield.
+  Resolve the Viscera Seer ability from step 7, causing you to scry 1.
+  Repeat.
+
+## Combo 1349-2292-6012
+Cards: Athreos, Shroud-Veiled + Viscera Seer + Reluctant Role Model
+Color identity: WB | Bracket: 1+ (Exhibition) | Popularity: 430 | Commander: legal
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite scry 1
+Start: Athreos, Shroud-Veiled (battlefield); Viscera Seer (battlefield); Reluctant Role Model (battlefield)
+Prerequisites: There is a coin counter on any creature you control except Athreos.
+  You control at least one additional nontoken creature if Reluctant Role Model is the only creature you control with a coin counter on it.
+Steps: Activate Viscera Seer by sacrificing the creature with a coin counter on it.
+  When the creature dies, Athreos's second ability and Reluctant Role Model's second ability trigger.
+  Resolve the Athreos trigger, returning the creature from your graveyard to the battlefield.
+  Resolve the Reluctant Role Model trigger, putting a coin counter on it if it wasn't the creature that was sacrificed, or another nontoken creature you control otherwise.
+  Resolve the Viscera Seer ability, causing you to scry 1.
+  Repeat.
+
+## Combo 1349-2438-4153
+Cards: Athreos, Shroud-Veiled + Carrion Feeder + Resourceful Defense
+Color identity: WB | Bracket: 2-3+ (Oddball) | Popularity: 160 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Athreos, Shroud-Veiled (battlefield); Carrion Feeder (battlefield); Resourceful Defense (battlefield)
+Prerequisites: You control at least two additional nontoken creatures, one of which has a coin counter on it.
+Steps: Activate Carrion Feeder by sacrificing the creature with a coin counter on it.
+  When the creature dies, Resourceful Defense and Athreos trigger.
+  Resolve the Resourceful Defense trigger, putting a coin counter on another nontoken creature you control.
+  Resolve the Athreos trigger, returning the creature that died in step 1 from your graveyard to the battlefield.
+  Resolve the Carrion Feeder ability.
+  Repeat.
+
 ## Combo 1349-2438-5239
 Cards: Athreos, Shroud-Veiled + Enduring Bondwarden + Carrion Feeder
 Color identity: WB | Bracket: 1+ (Exhibition) | Popularity: 31 | Commander: legal
@@ -31933,49 +31980,4 @@ Steps: Activate Umbral Collar Zealot by sacrificing Sun Titan.
   When Sun Titan dies, Unholy Indenture triggers, returning Sun Titan from your graveyard to the battlefield.
   When Sun Titan enters, it triggers, returning Unholy Indenture from your graveyard to the battlefield attached to Sun Titan.
   Resolve the Umbral Collar Zealot ability.
-  Repeat.
-
-## Combo 2843-3175-8095
-Cards: Sun Titan + Hammerhead, Maggia Boss + Unholy Indenture
-Color identity: WB | Bracket: 2-3+ (Oddball) | Popularity: 3 | Commander: legal
-Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Sun Titan (battlefield); Hammerhead, Maggia Boss (battlefield); Unholy Indenture (battlefield: attached to Sun Titan)
-Steps: Activate Hammerhead by sacrificing Sun Titan.
-  When Sun Titan dies, Unholy Indenture triggers, returning Sun Titan from your graveyard to the battlefield.
-  When Sun Titan enters, it triggers, returning Unholy Indenture from your graveyard to the battlefield attached to Sun Titan.
-  Resolve the Hammerhead ability.
-  Repeat.
-
-## Combo 2843-3899-6553
-Cards: Brotherhood Outcast + Unholy Indenture + Spawning Pit
-Color identity: WB | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal
-Produces: Infinite charge counters on a permanent; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Brotherhood Outcast (battlefield); Unholy Indenture (battlefield: attached to Brotherhood Outcast); Spawning Pit (battlefield)
-Steps: Activate Spawning Pit by sacrificing Brotherhood Outcast.
-  When Brotherhood Outcast dies, Unholy Indenture triggers, returning Brotherhood Outcast from your graveyard to the battlefield.
-  When Brotherhood Outcast enters the battlefield, it triggers, returning Unholy Indenture from your graveyard to the battlefield attached to Brotherhood Outcast.
-  Resolve the Spawning Pit ability.
-  Repeat.
-
-## Combo 2843-3967-6553
-Cards: Brotherhood Outcast + Unholy Indenture + Yahenni, Undying Partisan
-Color identity: WB | Bracket: 1+ (Exhibition) | Popularity: 12 | Commander: legal
-Produces: Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Brotherhood Outcast (battlefield); Unholy Indenture (battlefield); Yahenni, Undying Partisan (battlefield)
-Prerequisites: Unholy Indenture attached to Brotherhood Outcast.
-Steps: Activate Yahenni by sacrificing Brotherhood Outcast.
-  When Brotherhood Outcast dies, Unholy Indenture triggers, returning Brotherhood Outcast from your graveyard to the battlefield.
-  When Brotherhood Outcast enters the battlefield, it triggers, returning Unholy Indenture from your graveyard to the battlefield attached to Brotherhood Outcast.
-  Resolve the Yahenni ability.
-  Repeat.
-
-## Combo 2843-4050-6553
-Cards: Brotherhood Outcast + Unholy Indenture + Phyrexian Altar
-Color identity: WB | Bracket: 1+ (Exhibition) | Popularity: 9 | Commander: legal
-Produces: Infinite colored mana; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Brotherhood Outcast (battlefield); Unholy Indenture (battlefield); Phyrexian Altar (battlefield)
-Prerequisites: Unholy Indenture attached to Brotherhood Outcast.
-Steps: Activate Phyrexian Altar by sacrificing Brotherhood Outcast.
-  When Brotherhood Outcast dies, Unholy Indenture triggers, returning Brotherhood Outcast from your graveyard to the battlefield.
-  When Brotherhood Outcast enters the battlefield, it triggers, returning Unholy Indenture from your graveyard to the battlefield attached to Brotherhood Outcast.
   Repeat.

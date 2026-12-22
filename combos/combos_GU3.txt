@@ -7154,12 +7154,13 @@ Steps: Draw a card.
 
 ## Combo 3197-4304-5929
 Cards: Ayula, Queen Among Bears + Herd Baloth + Leyline of Transformation
-Color identity: GU | Bracket: 3-4+ (Spicy) | Popularity: 1 | Commander: legal | Mana needed: {3}{G}{G}
+Color identity: GU | Bracket: 3-4+ (Spicy) | Popularity: 1 | Commander: legal
 Produces: Infinite creature tokens; Infinite +1/+1 counters on a creature; Infinite creature ETB
-Start: Ayula, Queen Among Bears (battlefield); Herd Baloth (hand); Leyline of Transformation (battlefield)
+Start: Ayula, Queen Among Bears (battlefield); Herd Baloth (battlefield); Leyline of Transformation (battlefield)
 Prerequisites: "Bear" chosen with Leyline of Transformation.
-Steps: Cast Herd Baloth by paying {3}{G}{G}.
-  When Herd Baloth enters the battlefield as a Bear due to Leyline of Transformation, Ayula triggers, putting two +1/+1 counters on Herd Baloth.
+  You have a way to cause a creature to enter the battlefield under your control.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Bear due to Leyline of Transformation. (Herd Baloth can be used to perform this step.)
+  Ayula triggers, putting two +1/+1 counters on Herd Baloth.
   Herd Baloth triggers, creating a 4/4 Beast creature token.
   When the Beast enters the battlefield as a Bear due to Leyline of Transformation, Ayula triggers, putting two +1/+1 counters on Herd Baloth.
   Repeat from step 3.
@@ -13419,12 +13420,13 @@ Notes: Once you have infinite mana, you may attach Sword of the Paruns to any ot
 
 ## Combo 4186-4304-5929
 Cards: Ayula, Queen Among Bears + Scurry Oak + Leyline of Transformation
-Color identity: GU | Bracket: 3-4+ (Spicy) | Popularity: 3 | Commander: legal | Mana needed: {2}{G}
+Color identity: GU | Bracket: 3-4+ (Spicy) | Popularity: 3 | Commander: legal
 Produces: Infinite creature tokens; Infinite +1/+1 counters on a creature; Infinite creature ETB
-Start: Ayula, Queen Among Bears (battlefield); Scurry Oak (hand); Leyline of Transformation (battlefield)
+Start: Ayula, Queen Among Bears (battlefield); Scurry Oak (battlefield); Leyline of Transformation (battlefield)
 Prerequisites: "Bear" chosen with Leyline of Transformation.
-Steps: Cast Scurry Oak by paying {2}{G}.
-  When Scurry Oak enters the battlefield as a Bear due to Leyline of Transformation, Ayula triggers, putting two +1/+1 counters on Scurry Oak.
+  You have a way to cause a creature to enter the battlefield under your control.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Bear due to Leyline of Transformation. (Scurry Oak can be used to perform this step.)
+  Ayula triggers, putting two +1/+1 counters on Scurry Oak.
   Scurry Oak triggers, creating a 1/1 Squirrel creature token.
   When the Squirrel enters the battlefield as a Bear due to Leyline of Transformation, Ayula triggers, putting two +1/+1 counters on Scurry Oak.
   Repeat from step 3.
@@ -14608,12 +14610,13 @@ Steps: Activate at least four Birds, Frogs, Otters and/or Rats by tapping them, 
 
 ## Combo 4304-5641-5929
 Cards: Ayula, Queen Among Bears + Basking Broodscale + Leyline of Transformation
-Color identity: GU | Bracket: 3-4+ (Spicy) | Popularity: 5 | Commander: legal | Mana needed: {1}{G}
+Color identity: GU | Bracket: 3-4+ (Spicy) | Popularity: 5 | Commander: legal
 Produces: Infinite colorless mana; Infinite creature tokens; Infinite +1/+1 counters on a creature; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Ayula, Queen Among Bears (battlefield); Basking Broodscale (hand); Leyline of Transformation (battlefield)
+Start: Ayula, Queen Among Bears (battlefield); Basking Broodscale (battlefield); Leyline of Transformation (battlefield)
 Prerequisites: "Bear" chosen with Leyline of Transformation.
-Steps: Cast Basking Broodscale by paying {1}{G}.
-  When Basking Broodscale enters the battlefield as a Bear due to Leyline of Transformation, Ayula triggers, putting two +1/+1 counters on Basking Broodscale.
+  You have a way to cause a creature to enter the battlefield under your control.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Bear due to Leyline of Transformation. (Basking Broodscale can be used to perform this step.)
+  Ayula triggers, putting two +1/+1 counters on Basking Broodscale.
   Basking Broodscale triggers, creating a 0/1 Eldrazi Spawn creature token.
   When the Eldrazi Spawn enters the battlefield as a Bear due to Leyline of Transformation, Ayula triggers, putting two +1/+1 counters on Basking Broodscale.
   Repeat from step 3.
@@ -16148,12 +16151,11 @@ Produces: Draw the game; Infinite creature ETB; Infinite creature LTB; Infinite 
 Start: Leyline of Transformation (battlefield); Genghis Frog (battlefield); March of the Machines (battlefield)
 Prerequisites: Leyline of Transformation has "Mutant" chosen.
   You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Mutant due to Leyline of Transformation.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Mutant due to Leyline of Transformation. (Genghis Frog can be used to perform this step.)
   Genghis Frog triggers, creating a Mutagen token.
   When the Mutagen enters as a Mutant due to Leyline of Transformation and as a 0/0 artifact creature due to March of the Machines, Genghis Frog triggers, creating a Mutagen token, and the Mutagen dies as a state-based action due to having zero or less toughness.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 4708-4772-6232
 Cards: Doubling Season + Tamiyo, the Moon Sage + Dark Sphere
@@ -17873,12 +17875,11 @@ Produces: Infinite creature tokens; Draw the game; Infinite artifact tokens; Inf
 Start: Leyline of Transformation (battlefield); Genghis Frog (battlefield); Stridehangar Automaton (battlefield)
 Prerequisites: Leyline of Transformation has "Mutant" chosen.
   You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Mutant due to Leyline of Transformation.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Mutant due to Leyline of Transformation. (Genghis Frog or Stridehangar Automaton can be used to perform this step.)
   Genghis Frog triggers, creating a Mutagen token plus a 1/1 colorless Thopter artifact creature token with flying due to Stridehangar Automaton.
   When the Thopter enters as a Mutant due to Leyline of Transformation, Genghis Frog triggers, creating a Mutagen token plus a 1/1 colorless Thopter artifact creature token with flying due to Stridehangar Automaton.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 5929-6705-7304
 Cards: Leyline of Transformation + Genghis Frog + Quina, Qu Gourmet
@@ -17887,12 +17888,11 @@ Produces: Infinite creature tokens; Draw the game; Infinite artifact tokens; Inf
 Start: Leyline of Transformation (battlefield); Genghis Frog (battlefield); Quina, Qu Gourmet (battlefield)
 Prerequisites: Leyline of Transformation has "Mutant" chosen.
   You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Mutant due to Leyline of Transformation.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Mutant due to Leyline of Transformation. (Genghis Frog or Quina can be used to perform this step.)
   Genghis Frog triggers, creating a Mutagen token plus a 1/1 green Frog creature token due to Quina.
   When the Frog enters as a Mutant due to Leyline of Transformation, Genghis Frog triggers, creating a Mutagen token plus a 1/1 green Frog creature token due to Quina.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 5929-6705-8484
 Cards: Leyline of Transformation + April O'Neil, Live on the Scene + Quina, Qu Gourmet
@@ -17901,12 +17901,11 @@ Produces: Draw the game; Infinite creature tokens; Infinite artifact tokens; Inf
 Start: Leyline of Transformation (battlefield); April O'Neil, Live on the Scene (battlefield); Quina, Qu Gourmet (battlefield)
 Prerequisites: Leyline of Transformation has "Mutant" chosen.
   You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Mutant due to Leyline of Transformation.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Mutant due to Leyline of Transformation. (April O'Neil or Quina can be used to perform this step.)
   April O'Neil triggers, creating a Clue token plus a 1/1 green Frog creature token due to Quina.
   When the Frog enters as a Mutant due to Leyline of Transformation, April O'Neil triggers, creating a Clue token plus a 1/1 green Frog creature token due to Quina.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 5929-7304-8326
 Cards: Leyline of Transformation + Genghis Frog + Holo-Engineer
@@ -17915,12 +17914,11 @@ Produces: Draw the game; Infinite creature tokens; Infinite creature ETB
 Start: Leyline of Transformation (battlefield); Genghis Frog (battlefield); Holo-Engineer (battlefield)
 Prerequisites: Leyline of Transformation has "Mutant" chosen.
   You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Mutant due to Leyline of Transformation.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Mutant due to Leyline of Transformation. (Genghis Frog or Holo-Engineer can be used to perform this step.)
   Genghis Frog triggers, creating a Mutagen token, replaced through Holo-Engineer with that many 3/3 colorless Illusion artifact creature tokens.
   When the Illusion enters as a Mutant due to Leyline of Transformation, Genghis Frog triggers, creating a Mutagen token, replaced through Holo-Engineer with that many 3/3 colorless Illusion artifact creature tokens.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 5929-7686-7764
 Cards: The Unbeatable Squirrel Girl + Seton, Krosan Protector + Leyline of Transformation
@@ -17940,12 +17938,11 @@ Produces: Draw the game; Infinite creature tokens; Infinite creature ETB
 Start: Leyline of Transformation (battlefield); April O'Neil, Live on the Scene (battlefield); Holo-Engineer (battlefield)
 Prerequisites: Leyline of Transformation has "Mutant" chosen.
   You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Mutant due to Leyline of Transformation.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Mutant due to Leyline of Transformation. (April O'Neil or Holo-Engineer can be used to perform this step.)
   April O'Neil triggers, creating a Clue token, replaced through Holo-Engineer with that many 3/3 colorless Illusion artifact creature tokens.
   When the Illusion enters as a Mutant due to Leyline of Transformation, April O'Neil triggers, creating a Clue token, replaced through Holo-Engineer with that many 3/3 colorless Illusion artifact creature tokens.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 6085-6086-6087-6922
 Cards: Sentinel + Lure + Coveted Falcon + Altanak, the Thrice-Called

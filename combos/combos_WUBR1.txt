@@ -5778,6 +5778,17 @@ Steps: Activate Unnatural Selection by paying {1}, causing Carnage to become a M
   When Activated Sleeper enters, it triggers, returning itself from your graveyard to the battlefield as a copy of Carnage.
   Repeat from step 6.
 
+## Combo 586-728-2713-5128
+Cards: Scampire + Priest of Gix + Grimgrin, Corpse-Born + Zirda, the Dawnwaker
+Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
+Produces: Infinite black mana; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Scampire (battlefield); Priest of Gix (battlefield); Grimgrin, Corpse-Born (battlefield); Zirda, the Dawnwaker (battlefield)
+Prerequisites: Priest of Gix has a sticker on it.
+Steps: Activate Grimgrin by sacrificing Priest of Gix, putting a +1/+1 counter on Grimgrin and untapping it
+  Activate Scampire by paying {3}{B} reduced by Zirda, returning Priest of Gix from your graveyard to the battlefield.
+  When Priest of Gix enters the battlefield, it triggers, adding {B}{B}{B}.
+  Repeat.
+
 ## Combo 586-728-4668-5258-5618
 Cards: Rakdos, the Muscle + Priest of Gix + Haunted Crossroads + Grimgrin, Corpse-Born + Heliod, the Radiant Dawn // Heliod, the Warped Eclipse
 Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{B}
@@ -11701,6 +11712,20 @@ Steps: Activate Grimgrin by sacrificing the creature with persist.
   Remove a +1/+1 counter and a -1/-1 counter from that creature as a state-based action.
   Resolve the Grimgrin ability from step 1.
   Repeat.
+
+## Combo 728-8503-8504
+Cards: Rinoa, Angel Wing + Kira Nerys, Firebrand + Grimgrin, Corpse-Born
+Color identity: WUBR | Bracket: 2-3+ (Oddball) | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Rinoa, Angel Wing (battlefield); Kira Nerys, Firebrand (battlefield); Grimgrin, Corpse-Born (battlefield)
+Prerequisites: Rinoa doesn't have summoning sickness.
+  You control a creature other than Rinoa that doesn't have summoning sickness.
+Steps: Declare Rinoa and another creature as attackers.
+  Holding priority, activate Grimgrin by sacrificing Rinoa
+  When Rinoa dies, it's second ability triggers, returning it from your graveyard to the battlefield tapped and with a flying counter on it. It instead enters tapped and attacking due to Kira Nerys.
+  When Rinoa enters, Kira Nerys triggers, giving Rinoa +1/+1 until end of turn.
+  Resolve the Grimgrin ability, untapping it and putting a +1/+1 counter on it.
+  Repeat from step 2
 
 ## Combo 731-2390-3372
 Cards: All Will Be One + Zur, Eternal Schemer + Corrupted Conscience
@@ -28319,12 +28344,11 @@ Produces: Draw the game; Infinite creature ETB; Infinite creature LTB; Infinite 
 Start: Conspiracy (battlefield); Thorin, King of Durin's Folk (battlefield); March of the Machines (battlefield)
 Prerequisites: Conspiracy has "Dwarf" chosen.
   You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Conspiracy.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Conspiracy. (Thorin can be used to perform this step.)
   Thorin triggers, creating a Treasure token.
   When the Treasure enters as a Dwarf due to Conspiracy and as a 0/0 artifact creature due to March of the Machines, Thorin triggers, creating a Treasure token, and the Treasure dies as a state-based action due to having zero or less toughness.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 4694-5686-5805-7306
 Cards: The Ooze + Shilgengar, Sire of Famine + March of the Machines + Gev, Scaled Scorch
@@ -28436,14 +28460,16 @@ Steps: Cast Sygg's Command by paying its mana cost, creating a token copy of Car
 
 ## Combo 4875-5331-7082
 Cards: Sokka and Suki + Gemcutter Buccaneer + Conspiracy
-Color identity: WUBR | Bracket: 3-4+ (Spicy) | Popularity: 1 | Commander: legal | Mana needed: {3}{R}
+Color identity: WUBR | Bracket: 3-4+ (Spicy) | Popularity: 1 | Commander: legal
 Produces: Draw the game; Infinite creature tokens; Infinite tapped Treasure tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite creature ETB
-Start: Sokka and Suki (battlefield); Gemcutter Buccaneer (hand); Conspiracy (battlefield: with "Pirate" chosen)
-Steps: Cast Gemcutter Buccaneer by paying {3}{R}. When it enters, Gemcutter Buccaneer triggers, creating a tapped Treasure token that enters as an Equipment.
+Start: Sokka and Suki (battlefield); Gemcutter Buccaneer (battlefield); Conspiracy (battlefield: with "Pirate" chosen)
+Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Pirate due to Conspiracy. (Sokka and Suki or Gemcutter Buccaneer can be used to perform this step.)
+  Gemcutter Buccaneer triggers, creating a tapped Treasure token that enters as an Equipment.
   When the Treasure enters, Sokka and Suki triggers, creating a 1/1 Ally creature token which enters as a Pirate due to Conspiracy.
   When the Ally enters, Gemcutter Buccaneer triggers, creating a tapped Treasure token that enters as an Equipment.
-  Repeat from step 2.
-Notes: The combo creates a mandatory infinite loop in step 2. This must be stopped at some point or the game ends in a draw.
+  Repeat from step 3.
+Notes: The combo creates a mandatory infinite loop in step 3. This must be stopped at some point or the game ends in a draw.
 
 ## Combo 4881-5396-6909-7884
 Cards: Carnage, Crimson Chaos + Activated Sleeper + Trickery Charm + Sygg's Command
@@ -29456,29 +29482,4 @@ Steps: Cast the Vehicle by paying its mana cost.
   When the Vehicle enters the battlefield, Simulacrum Synthesizer triggers, creating a 0/0 Construct artifact creature token that gets +1/+1 for each artifact you control.
   Resolve the Evereth ability.
   Repeat from step 3.
-Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so after putting a significant amount of +1/+1 counters on it to deal damage to each opponent using its second ability.
-
-## Combo 5879-6495-6972
-Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Walking Archive + Evereth, Viceroy of Plunder
-Color identity: WUBR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
-Produces: Infinite damage; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Walking Archive (battlefield: without a -1/-1 counter on it); Evereth, Viceroy of Plunder (battlefield)
-Steps: Activate Evereth by sacrificing Walking Archive.
-  When Walking Archive dies, its persist ability triggers, returning it from your graveyard to the battlefield without a -1/-1 counter on it due to its replacement effect.
-  Resolve the Evereth ability.
-  Repeat.
-Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so after putting a significant amount of +1/+1 counters on it to deal damage to each opponent using its second ability.
-
-## Combo 5972-6054-6495
-Cards: Cass, Hand of Vengeance + Evereth, Viceroy of Plunder + Gremlin Tamer
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite damage; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Cass, Hand of Vengeance (battlefield); Evereth, Viceroy of Plunder (battlefield); Gremlin Tamer (battlefield)
-Prerequisites: You control an Aura that is attached to another creature you control.
-  You control at least one additional creature beyond the creature that has the Aura attached.
-Steps: Activate Evereth by sacrificing another creature that has an Aura attached to it.
-  When the creature dies, Cass triggers, returning an Aura that was attached to the creature from your graveyard to the battlefield attached to another creature you control.
-  When the Aura enters the battlefield, Gremlin Tamer triggers, creating a creature token.
-  Resolve the Evereth ability.
-  Repeat.
 Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so after putting a significant amount of +1/+1 counters on it to deal damage to each opponent using its second ability.

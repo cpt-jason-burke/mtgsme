@@ -1,3 +1,66 @@
+## Combo 4264-5231-6981
+Cards: Perigee Beckoner + Thermopod + Altered Ego
+Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
+Produces: Infinite red mana; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Perigee Beckoner (hand); Thermopod (battlefield); Altered Ego (battlefield)
+Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
+  When Perigee Beckoner enters, it triggers, targeting Altered Ego.
+  Activate Thermopod by sacrificing Altered Ego, adding {R}.
+  When Altered Ego dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
+  When Altered Ego enters, it triggers, targeting Perigee Beckoner.
+  Activate Thermopod by sacrificing Perigee Beckoner, adding {R}
+  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
+  When Perigee Beckoner enters, it triggers, targeting Altered Ego.
+  Repeat from step 3.
+
+## Combo 4264-5466-5793
+Cards: Rakdos Joins Up + Altered Ego + Bello, Bard of the Brambles
+Color identity: UBRG | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite death triggers
+Start: Rakdos Joins Up (battlefield); Altered Ego (battlefield); Bello, Bard of the Brambles (battlefield)
+Prerequisites: You have enough mana to cast Altered Ego.
+Steps: Cast Altered Ego by paying its mana cost. Choose to have it enter the battlefield as a copy of Rakdos Joins Up, which is a creature due to Bello.
+  Put Altered Ego into your graveyard due to the legend rule.
+  Since Altered Ego was a creature due to Bello, its first ability and second ability trigger, along with Rakdos Joins Up's second ability.
+  Resolve Altered Ego's second trigger and Rakdos Joins Up's trigger, dealing damage to target opponent equal to twice Altered Ego's power before it died.
+  Resolve Altered Ego's first trigger, returning it from your graveyard to the battlefield with two +1/+1 counters on it as a copy of Rakdos Joins Up.
+  Repeat from step 2.
+
+## Combo 4264-6495-6981
+Cards: Perigee Beckoner + Evereth, Viceroy of Plunder + Altered Ego
+Color identity: UBRG | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
+Produces: Infinite damage; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Perigee Beckoner (hand); Evereth, Viceroy of Plunder (battlefield); Altered Ego (battlefield)
+Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
+  When Perigee Beckoner enters, it triggers, targeting Altered Ego.
+  Activate Evereth by sacrificing Altered Ego.
+  When Altered Ego dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
+  When Altered Ego enters, it triggers, targeting Perigee Beckoner.
+  Resolve the Evereth ability, putting a +1/+1 counter on them.
+  Activate Evereth by sacrificing Perigee Beckoner
+  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
+  When Perigee Beckoner enters, it triggers, targeting Altered Ego.
+  Resolve the Evereth ability, putting a +1/+1 counter on them.
+  Repeat from step 3.
+Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so after putting a significant amount of +1/+1 counters on it to deal damage to each opponent using its second ability.
+
+## Combo 4264-6981-8250
+Cards: Perigee Beckoner + Scarland Thrinax + Altered Ego
+Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
+Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Perigee Beckoner (hand); Scarland Thrinax (battlefield); Altered Ego (battlefield)
+Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
+  When Perigee Beckoner enters, it triggers, targeting Altered Ego.
+  Activate Scarland Thrinax by sacrificing Altered Ego.
+  When Altered Ego dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
+  When Altered Ego enters, it triggers, targeting Perigee Beckoner.
+  Resolve Scarland Thrinax's ability, putting a +1/+1 counter on it.
+  Activate Scarland Thrinax by sacrificing Perigee Beckoner
+  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
+  When Perigee Beckoner enters, it triggers, targeting Altered Ego.
+  Resolve Scarland Thrinax's ability, putting a +1/+1 counter on it.
+  Repeat from step 3.
+
 ## Combo 4275-5003-6495-7892
 Cards: Thranduil the Strategist + Faces of the Past + Nim Deathmantle + Evereth, Viceroy of Plunder
 Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
@@ -1259,12 +1322,11 @@ Produces: Draw the game; Infinite creature tokens; Infinite creature ETB
 Start: Conspiracy (battlefield); Genghis Frog (battlefield); Draconic Visitor (battlefield)
 Prerequisites: Conspiracy has "Mutant" chosen.
   You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Mutant due to Conspiracy.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Mutant due to Conspiracy. (Genghis Frog or Draconic Visitor can be used to perform this step.)
   Genghis Frog triggers, creating a Mutagen token, replaced through Draconic Visitor with that many 5/5 red Dragon creature tokens with flying.
   When the Dragon enters as a Mutant due to Conspiracy, Genghis Frog triggers, creating a Mutagen token, replaced through Draconic Visitor with that many 5/5 red Dragon creature tokens with flying.
   Repeat from step 3.
-Notes: Any creature can be the one entering in step 1, including one of this combo's creatures if it's the last of them to enter.
-  This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
 
 ## Combo 4881-5352-6909
 Cards: Carnage, Crimson Chaos + Activated Sleeper + Doppelgang
