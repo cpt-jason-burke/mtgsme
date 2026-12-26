@@ -1,3 +1,253 @@
+## Combo 3991-5887-6473
+Cards: Faceless Butcher + Werefox Bodyguard + Mardu Siegebreaker
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
+Produces: Infinite creature ETB; Infinite creature LTB
+Start: Faceless Butcher (hand, battlefield, exile: Exiled by the creature on the battlefield); Werefox Bodyguard (hand, battlefield, exile: Exiled by the creature on the battlefield); Mardu Siegebreaker (hand, battlefield, exile: Exiled by the creature on the battlefield)
+Prerequisites: Mardu Siegebreaker must be exiled by Werefox Bodyguard, and Faceless Butcher must begin in hand. (This starting order is not fixed, and their initial positions may be interchanged as necessary.)
+Steps: Cast Faceless Butcher for its mana cost.
+  When Faceless Butcher enters, it exiles Werefox Bodyguard until Faceless Butcher leaves the battlefield. Resolve any additional effects of Faceless Butcher's ETB.
+  When Werefox Bodyguard leaves the battlefield, Mardu Siegebreaker is returned from exile to the battlefield.
+  When Mardu Siegebreaker enters, it exiles Faceless Butcher until Mardu Siegebreaker leaves the battlefield. Resolve any additional effects of Mardu Siegebreaker's ETB.
+  When Faceless Butcher leaves the battlefield, Werefox Bodyguard is returned from exile to the battlefield.
+  When Werefox Bodyguard enters, it exiles Mardu Siegebreaker until Werefox Bodyguard leaves the battlefield. Resolve any additional effects of Werefox Bodyguard's ETB.
+  When Mardu Siegebreaker leaves the battlefield, Faceless Butcher is returned from exile to the battlefield.
+  Repeat from step 2.
+Notes: Due to differences in card templating between the various banisher effects (linked triggered abilities vs "until" clause), steps 3, 5, and 7 may return the creature to the battlefield during the resolution of the preceding step rather than creating a separate event. This should not affect the overall execution of the combo, only how many objects pass through the stack (and thus rounds of priority available per loop).
+
+## Combo 3991-5987-6495
+Cards: Evereth, Viceroy of Plunder + Angel of Indemnity + Faceless Butcher
+Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 2 | Commander: legal | Mana needed: {2}{B}{B}
+Produces: Infinite damage; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Evereth, Viceroy of Plunder (battlefield); Angel of Indemnity (battlefield); Faceless Butcher (hand)
+Steps: Cast Faceless Butcher by paying its mana cost.
+  When Faceless Butcher enters, its first ability triggers, exiling Angel of Indemnity.
+  Activate Evereth by sacrificing Faceless Butcher.
+  When Faceless Butcher dies, its second ability triggers, returning Angel of Indemnity from exile to the battlefield.
+  When Angel of Indemnity enters, it triggers, returning Faceless Butcher from your graveyard to the battlefield.
+  When Faceless Butcher enters, its first ability triggers, exiling Angel of Indemnity.
+  Resolve the Evereth ability.
+  Repeat from step 3.
+Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so after putting a significant amount of +1/+1 counters on it to deal damage to each opponent using its second ability.
+
+## Combo 3991-6473-6966
+Cards: Faceless Butcher + Mardu Siegebreaker + All-Fates Stalker
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 5 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
+Produces: Infinite creature ETB; Infinite creature LTB
+Start: Faceless Butcher (hand, battlefield, exile: Exiled by the creature on the battlefield); Mardu Siegebreaker (hand, battlefield, exile: Exiled by the creature on the battlefield); All-Fates Stalker (hand, battlefield, exile: Exiled by the creature on the battlefield)
+Prerequisites: All-Fates Stalker must be exiled by Mardu Siegebreaker, and Faceless Butcher must begin in hand. (This starting order is not fixed, and their initial positions may be interchanged as necessary.)
+Steps: Cast Faceless Butcher for its mana cost.
+  When Faceless Butcher enters, it exiles Mardu Siegebreaker until Faceless Butcher leaves the battlefield. Resolve any additional effects of Faceless Butcher's ETB.
+  When Mardu Siegebreaker leaves the battlefield, All-Fates Stalker is returned from exile to the battlefield.
+  When All-Fates Stalker enters, it exiles Faceless Butcher until All-Fates Stalker leaves the battlefield. Resolve any additional effects of All-Fates Stalker's ETB.
+  When Faceless Butcher leaves the battlefield, Mardu Siegebreaker is returned from exile to the battlefield.
+  When Mardu Siegebreaker enters, it exiles All-Fates Stalker until Mardu Siegebreaker leaves the battlefield. Resolve any additional effects of Mardu Siegebreaker's ETB.
+  When All-Fates Stalker leaves the battlefield, Faceless Butcher is returned from exile to the battlefield.
+  Repeat from step 2.
+Notes: Due to differences in card templating between the various banisher effects (linked triggered abilities vs "until" clause), steps 3, 5, and 7 may return the creature to the battlefield during the resolution of the preceding step rather than creating a separate event. This should not affect the overall execution of the combo, only how many objects pass through the stack (and thus rounds of priority available per loop).
+
+## Combo 4017-4094-5086-5183-5231
+Cards: Triskelavus + True Conviction + Sunbond + Kaya, Geist Hunter + Thermopod
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}
+Produces: Infinite damage; Infinite lifegain; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Triskelavus (battlefield); True Conviction (battlefield); Sunbond (battlefield: attached to Triskelavus); Kaya, Geist Hunter (battlefield); Thermopod (battlefield)
+Prerequisites: Kaya has two or more loyalty counters on it.
+  Triskelavus has two or more +1/+1 counters on it.
+Steps: Activate Kaya's second loyalty ability by removing two loyalty counters from it, causing you to double any tokens you create this turn.
+  Activate Triskelavus by paying {1} and removing a +1/+1 counter from it, creating two creature tokens.
+  Activate a Triskelavite token by sacrificing it, dealing 1 damage to any target and causing you to gain life.
+  Triskelavus triggers, putting a +1/+1 counter on it
+  Activate Thermopod by sacrificing another creature token, adding {R}
+  Repeat from step 2.
+
+## Combo 4017-4968
+Cards: Sunbond + Deathbringer Thoctar
+Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 9 | Commander: legal
+Produces: Infinite damage; Infinite lifegain; Infinite lifegain triggers
+Start: Sunbond (battlefield); Deathbringer Thoctar (battlefield)
+Prerequisites: You have a way to give Deathbringer Thoctar lifelink.
+  Deathbringer Thoctar has at least one +1/+1 counter on it.
+  Sunbond attached to Deathbringer Thoctar.
+Steps: Give Deathbringer Thoctar lifelink, if needed.
+  Activate Deathbringer Thoctar by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life.
+  Deathbringer Thoctar triggers, putting a +1/+1 counter on itself.
+  Repeat from step 2.
+
+## Combo 4017-6458-7690--165
+Cards: Sunbond + Thunder of Unity + Invisible Woman, Sue Storm
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite creature tokens; Infinite lifegain; Infinite lifeloss; Infinite +1/+1 counters on a creature; Infinite lifegain triggers; Infinite creature ETB
+Requires: Hero Creature (battlefield)
+Start: Sunbond (battlefield: attached to the other Hero); Thunder of Unity (battlefield); Invisible Woman, Sue Storm (battlefield)
+Prerequisites: You have a way to gain life.
+  Thunder of Unity's second or third chapter ability has triggered this turn.
+Steps: Gain life.
+  The other Hero triggers, putting a +1/+1 counter on it
+  Invisible Woman triggers, creating a creature token.
+  When the creature token enters the battlefield, Thunder of Unity triggers, causing you to gain 1 life and each opponent to lose 1 life
+  Repeat from step 2.
+
+## Combo 4017-7855
+Cards: The Great Goblin + Sunbond
+Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 6 | Commander: legal
+Produces: Infinite damage; Infinite lifegain; Infinite +1/+1 counters on certain creatures; Infinite lifegain triggers
+Start: The Great Goblin (battlefield); Sunbond (battlefield: attached to another Goblin, Orc or Army you control)
+Prerequisites: You have a way to give The Great Goblin lifelink.
+  You have a way to gain life.
+Steps: Gain life.
+  The creature with Sunbond attached triggers, putting a +1/+1 counter on it
+  The Great Goblin's first ability triggers, dealing 2 damage to an opponent and causing you to gain 2 life due to its lifelink.
+  Repeat from step 2.
+
+## Combo 4050-4149-4283-4364
+Cards: Aurelia, the Warleader + Whisper, Blood Liturgist + Ghoulcaller Gisa + Phyrexian Altar
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {B}
+Produces: Infinite combat phases; Infinite mana creatures you control can produce; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite untap of creatures you control
+Start: Aurelia, the Warleader (battlefield); Whisper, Blood Liturgist (battlefield); Ghoulcaller Gisa (battlefield); Phyrexian Altar (battlefield)
+Prerequisites: Gisa and Whisper do not have summoning sickness.
+Steps: Declare Aurelia as an attacker.
+  Aurelia triggers, untapping all creatures you control and causing you to get an additional combat phase after this one.
+  Activate Ghoulcaller Gisa by paying {B}, tapping it and sacrificing Aurelia, creating at least three 2/2 Zombie creature tokens.
+  Activate Whisper by tapping it and sacrificing two Zombies, returning Aurelia from your graveyard to the battlefield.
+  Move to your next combat phase.
+  Activate Phyrexian Altar by sacrificing a Zombie, adding {B}.
+  Repeat.
+
+## Combo 4050-4336-5006-8170
+Cards: Lurrus of the Dream-Den + Flickering Hound + Kobolds of Kher Keep + Phyrexian Altar
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite colored mana; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
+Start: Lurrus of the Dream-Den (battlefield); Flickering Hound (battlefield); Kobolds of Kher Keep (hand, graveyard); Phyrexian Altar (battlefield)
+Prerequisites: You haven't cast a spell using Lurrus this turn if Kobolds of Kher Keep is starting in your graveyard.
+Steps: Cast Kobolds of Kher Keep by paying {0}.
+  Flickering Hound triggers, blinking Lurrus.
+  Resolve the Kobolds of Kher Keep spell. Then, activate Phyrexian Altar by sacrificing Kobolds of Kher Keep, adding one mana of any color
+  Repeat.
+
+## Combo 4050-4364-4681-6332
+Cards: Terra, Herald of Hope + Aurelia, the Warleader + Phyrexian Altar + Karmic Guide
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 760 | Commander: legal
+Produces: Infinite combat damage; Infinite combat phases; Infinite self-mill; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
+Start: Terra, Herald of Hope (battlefield); Aurelia, the Warleader (battlefield); Phyrexian Altar (battlefield); Karmic Guide (battlefield)
+Prerequisites: An opponent cannot block creatures you control.
+Steps: At the beginning of your combat phase, Terra's first ability triggers, causing you to mill two cards.
+  Declare Terra and Aurelia as attackers.
+  Aurelia triggers, causing you to untap all other creatures you control and to get an additional combat phase after this one.
+  Deal combat damage to an opponent using Terra, triggering its second ability.
+  Holding priority, activate Phyrexian Altar twice by sacrificing Aurelia and Karmic Guide, adding {2}.
+  Resolve the Terra ability, choosing to pay {2} to trigger its reflexive ability, returning Karmic Guide from your graveyard to the battlefield tapped.
+  When Karmic Guide enters the battlefield, it triggers, returning Aurelia from your graveyard to the battlefield. 
+  Repeat each combat phase.
+
+## Combo 4050-4417-6972-7048--112
+Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Jet, Freedom Fighter + Hex Parasite + Phyrexian Altar
+Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Produces: Infinite colored mana; Infinite +1/+1 counters on creatures you control; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Destroy all creatures opponents control; Destroy each creature that enters the battlefield under an opponent's control; Lock
+Requires: Effects that Alter a Creature's Power/Toughness (Anthem Effects) (battlefield)
+Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Jet, Freedom Fighter (battlefield: without a -1/-1 counter on it); Hex Parasite (battlefield); Phyrexian Altar (battlefield)
+Steps: Activate Phyrexian Altar by sacrificing Jet.
+  When Jet dies, its persist ability and second ability trigger.
+  Resolve the second trigger, putting a +1/+1 counter on Hex Parasite and another creature you control.
+  Resolve the persist trigger, returning Jet from your graveyard to the battlefield with a -1/-1 counter on it.
+  When Jet enters, its first and second ability triggers, dealing damage to a creature an opponent controls.
+  Activate Phyrexian Altar by sacrificing Hex Parasite, adding {1}.
+  When Hex Parasite dies, its persist ability triggers, returning it from your graveyard to the battlefield with a -1/-1 counter on it.
+  Activate Hex Parasite by paying {1}{B}, removing the -1/-1 counter from Jet.
+  Repeat.
+Notes: The anthem must boost Jet's toughness by 1 or more each iteration so it doesn't die due to having 0 toughness when it enters with a -1/-1 counter on it. You can also sacrifice another nontoken creature and use the second +1/+1 counter to counteract the -1/-1 counter on that creature. This loop can also be performed whenever an opponent controls a creature to destroy that creature.
+
+## Combo 4050-4647-4891-5220
+Cards: Atsushi, the Blazing Sky + Mortuary + Teysa Karlov + Phyrexian Altar
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
+Produces: Exile your library; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite storm count
+Start: Atsushi, the Blazing Sky (battlefield); Mortuary (battlefield); Teysa Karlov (battlefield); Phyrexian Altar (battlefield)
+Steps: Activate Phyrexian Altar by sacrificing Atsushi, adding {R}.
+  When Atsushi dies, it and Mortuary trigger twice.
+  Resolve both Mortuary triggers, putting Atsushi on top of your library from your graveyard.
+  Resolve the first Atsushi trigger, causing you to exile the top two cards of your library with the ability to play them until the end of your next turn.
+  Resolve the second Atsushi trigger, creating three Treasure tokens.
+  Activate the Treasures by tapping and sacrificing them, adding {2}{R}.
+  Cast Atsushi from exile by paying {2}{R}{R}.
+  Repeat.
+
+## Combo 4050-4681-5170-7918
+Cards: Junji, the Midnight Sky + Phyrexian Altar + Sifa Grent + Karmic Guide
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite colored mana; Infinite lifeloss; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
+Start: Junji, the Midnight Sky (battlefield); Phyrexian Altar (battlefield); Sifa Grent (battlefield); Karmic Guide (battlefield)
+Steps: Activate Phyrexian Altar by sacrificing Karmic Guide.
+  When Karmic Guide dies, Sifa Grent triggers, causing an opponent to lose 1 life and you to gain 1 life.
+  Activate Phyrexian Altar by sacrificing Junji.
+  When Junji dies, it and Sifa Grent trigger.
+  Resolve the Sifa Grent trigger, causing an opponent to lose 1 life and you to gain 1 life.
+  Resolve the Junji trigger, returning Karmic Guide from your graveyard to the battlefield and causing you to lose 2 life.
+  When Karmic Guide enters, it triggers, returning Junji from your graveyard to the battlefield.
+  Repeat.
+
+## Combo 4050-5058-7396
+Cards: Screams from Within + Phyrexian Altar + Quintorius, History Chaser
+Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 1 | Commander: legal
+Produces: Infinite colored mana; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
+Start: Screams from Within (battlefield: attached to another creature you control); Phyrexian Altar (battlefield); Quintorius, History Chaser (battlefield)
+Prerequisites: You control an additional creature.
+Steps: Activate Phyrexian Altar by sacrificing the creature that has Screams from Within attached.
+  When the creature dies, Screams from Within triggers, returning it from your graveyard to the battlefield attached to another creature you control.
+  Quintorius, History Chaser triggers, creating a creature token.
+  Repeat.
+
+## Combo 4050-5276-5332-6524
+Cards: Carmen, Cruel Skymarcher + Leonin Relic-Warder + All-Out Assault + Phyrexian Altar
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {2}{R}{W}{B}
+Produces: Infinite colored mana; Infinite lifegain; Infinite combat phases; Infinite mana creatures you control can produce; Infinite lifegain triggers; Infinite +1/+1 counters on a creature; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite untap of creatures you control
+Start: Carmen, Cruel Skymarcher (battlefield: without summoning sickness and cannot be blocked and killed by an opponent); Leonin Relic-Warder (graveyard); All-Out Assault (hand); Phyrexian Altar (battlefield)
+Steps: Cast All-Out Assault by paying {2}{R}{W}{B}.
+  When All-Out Assault enters the battlefield, it triggers, causing you to get an additional combat and main phase after this one.
+  Move to your extra combat phase. All-Out Assault triggers, untapping each creature you control.
+  Declare Carmen as an attacker, triggering its second ability, returning Leonin Relic-Warder form your graveyard to the battlefield.
+  When Leonin Relic-Warder enters the battlefield, its first ability triggers, exiling All-Out Assault.
+  Move to your postcombat main phase, and activate Phyrexian Altar by sacrificing Leonin Relic-Warder, adding one mana of any color.
+  When Leonin Relic-Warder dies, its second ability and Carmen's first ability trigger.
+  Resolve the Carmen trigger, putting a +1/+1 counter on it and causing you to gain 1 life.
+  Resolve the Leonin Relic-Warder trigger, returning All-Out Assault from exile to the battlefield.
+  When All-Out Assault enters the battlefield, it triggers, causing you to get an additional combat and main phase after this one.
+  Repeat from step 3.
+
+## Combo 4050-5571-7046--6
+Cards: Blightbeetle + Iroh, Tea Master + Phyrexian Altar
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite colored mana; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
+Requires: Undying Creature (battlefield: without a +1/+1 counter on it)
+Start: Blightbeetle (battlefield); Iroh, Tea Master (battlefield); Phyrexian Altar (battlefield)
+Steps: Donate Blightbeetle to an opponent
+  Activate Phyrexian Altar by sacrificing the undying creature.
+  When the undying creature dies, its undying ability triggers, returning itself from your graveyard to the battlefield without a +1/+1 counter on it due to Blightbeetle.
+  Repeat from step 2.
+
+## Combo 4050-6188-6591--85
+Cards: Squall, SeeD Mercenary + Fear of Missing Out + Phyrexian Altar
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 260 | Commander: legal
+Produces: Near-infinite colored mana; Near-infinite combat damage; Near-infinite combat phases; Infinite rummaging; Infinite self-discard triggers; Near-infinite creature ETB; Infinite draw triggers; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
+Requires: Haste Enabler (battlefield)
+Start: Squall, SeeD Mercenary (battlefield); Fear of Missing Out (battlefield); Phyrexian Altar (battlefield)
+Prerequisites: An opponent cannot block creatures you control.
+  There are four or more card types among cards in your graveyard.
+Steps: Declare Squall and Fear of Missing Out as attackers.
+  Fear of Missing Out's second ability triggers, untapping Squall and causing you to get an additional combat phase after this one.
+  Holding priority, activate Phyrexian Altar by sacrificing Fear of Missing Out.
+  Deal combat damage to an opponent using Squall, triggering Squall's second ability, returning Fear of Missing Out from your graveyard to the battlefield.
+  When Fear of Missing Out enters the battlefield, its first ability triggers, causing you to rummage.
+  Repeat each combat phase.
+
+## Combo 4050-6431--5
+Cards: Celes, Rune Knight + Phyrexian Altar
+Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 5600 | Commander: legal
+Produces: Infinite colored mana; Infinite +1/+1 counters on creatures you control; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
+Requires: Persist Creature (battlefield: without a -1/-1 counter on it)
+Start: Celes, Rune Knight (battlefield); Phyrexian Altar (battlefield)
+Steps: Activate Phyrexian Altar by sacrificing the persist creature, adding one mana of any color.
+  When the persist creature dies, its persist ability triggers, returning it from your graveyard to the battlefield with a -1/-1 counter on it.
+  When the persist creature enters the battlefield, Celes's second ability triggers, putting a +1/+1 counter on each creature you control.
+  Repeat.
+
 ## Combo 4050-6972-7158
 Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Arcbound Slasher + Phyrexian Altar
 Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 1 | Commander: legal
@@ -444,7 +694,7 @@ Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so a
 
 ## Combo 4169-5109
 Cards: Volcano Hellion + Vault of the Archangel
-Color identity: RWB | Bracket: 3+ (Powerful) | Popularity: 94 | Commander: legal | Mana needed: {4}{R}{R}{W}{B}
+Color identity: RWB | Bracket: 2+ (Core) | Popularity: 96 | Commander: legal | Mana needed: {4}{R}{R}{W}{B}
 Produces: Infinite lifegain
 Start: Volcano Hellion (hand); Vault of the Archangel (battlefield)
 Steps: Cast Volcano Hellion by paying {2}{R}{R}.
@@ -466,7 +716,7 @@ Steps: Grant Celestial Unicorn lifelink using any method.
 
 ## Combo 4200-5147-6132
 Cards: Icewind Stalwart + Goblin Bombardment + Metamorphosis Fanatic
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 5 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 6 | Commander: legal
 Produces: Infinite damage; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Icewind Stalwart (hand); Goblin Bombardment (battlefield); Metamorphosis Fanatic (battlefield)
 Prerequisites: You have enough mana to cast Icewind Stalwart.
@@ -631,7 +881,7 @@ Steps: Activate Bloodthrone Vampire by sacrificing the creature with Griffin Gui
 
 ## Combo 4247-6431--5
 Cards: Celes, Rune Knight + Bloodthrone Vampire
-Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 380 | Commander: legal
+Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 390 | Commander: legal
 Produces: Infinite +1/+1 counters on creatures you control; Infinitely large creature until end of turn; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Requires: Persist Creature (battlefield: without a -1/-1 counter on it)
 Start: Celes, Rune Knight (battlefield); Bloodthrone Vampire (battlefield)
@@ -2969,7 +3219,7 @@ Steps: Activate Hardened Academic by discarding Ovalchase Daredevil.
 
 ## Combo 4812-5145-5147
 Cards: Archon of Falling Stars + Animate Dead + Goblin Bombardment
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 8 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 7 | Commander: legal
 Produces: Infinite damage; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Archon of Falling Stars (battlefield); Animate Dead (graveyard); Goblin Bombardment (battlefield)
 Steps: Activate Goblin Bombardment by sacrificing Archon of Falling Stars.
@@ -3280,7 +3530,7 @@ Steps: Give Deathbringer Thoctar lifelink.
 
 ## Combo 4968-6996
 Cards: The Destined White Mage + Deathbringer Thoctar
-Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 2 | Commander: legal
+Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 1 | Commander: legal
 Produces: Infinite damage; Infinite lifegain; Infinite lifegain triggers
 Start: The Destined White Mage (battlefield); Deathbringer Thoctar (battlefield: with a +1/+1 counter on it)
 Prerequisites: You have a way to give Deathbringer Thoctar lifelink.
@@ -3715,7 +3965,7 @@ Steps: Declare Squall and Fear of Missing Out as attackers.
 
 ## Combo 5147-6199-6972
 Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Marionette Apprentice + Goblin Bombardment
-Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 110 | Commander: legal
+Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 100 | Commander: legal
 Produces: Infinite damage; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Marionette Apprentice (battlefield: without a -1/-1 counter on it); Goblin Bombardment (battlefield)
 Steps: Activate Goblin Bombardment by sacrificing Marionette Apprentice.
@@ -5466,7 +5716,7 @@ Steps: Activate Warren Soultrader by paying 1 life and sacrificing another creat
 
 ## Combo 5686-5805--5
 Cards: Shilgengar, Sire of Famine + Gev, Scaled Scorch
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 14 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 15 | Commander: legal
 Produces: Infinite artifact tokens; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite Blood tokens
 Requires: Persist Creature (battlefield)
 Start: Shilgengar, Sire of Famine (battlefield); Gev, Scaled Scorch (battlefield)
@@ -5517,7 +5767,7 @@ Steps: Activate Shilgengar by sacrificing the creature with Griffin Guide attach
 
 ## Combo 5686-6188-6591--85
 Cards: Squall, SeeD Mercenary + Fear of Missing Out + Shilgengar, Sire of Famine
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 5 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 6 | Commander: legal
 Produces: Near-infinite combat damage; Near-infinite combat phases; Near-infinite artifact tokens; Infinite rummaging; Infinite self-discard triggers; Near-infinite creature ETB; Infinite draw triggers; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers; Near-infinite Blood tokens
 Requires: Haste Enabler (battlefield)
 Start: Squall, SeeD Mercenary (battlefield); Fear of Missing Out (battlefield); Shilgengar, Sire of Famine (battlefield)
@@ -5726,7 +5976,7 @@ Steps: Activate Shilgengar by sacrificing the creature with persist.
 
 ## Combo 5686-8168
 Cards: Draconic Visitor + Shilgengar, Sire of Famine
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 23 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 25 | Commander: legal
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Draconic Visitor (battlefield); Shilgengar, Sire of Famine (battlefield)
 Prerequisites: You control another creature.
@@ -5762,7 +6012,7 @@ Steps: Activate Zack by paying {1} and sacrificing it.
 
 ## Combo 5887-6473-6966
 Cards: Werefox Bodyguard + Mardu Siegebreaker + All-Fates Stalker
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 15 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 16 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
 Produces: Infinite creature ETB; Infinite creature LTB
 Start: Werefox Bodyguard (hand, battlefield, exile: Exiled by the creature on the battlefield); Mardu Siegebreaker (hand, battlefield, exile: Exiled by the creature on the battlefield); All-Fates Stalker (hand, battlefield, exile: Exiled by the creature on the battlefield)
 Prerequisites: All-Fates Stalker must be exiled by Mardu Siegebreaker, and Werefox Bodyguard must begin in hand. (This starting order is not fixed, and their initial positions may be interchanged as necessary.)
@@ -5818,7 +6068,7 @@ Steps: Activate Hammerhead by sacrificing another creature that has an Aura atta
 
 ## Combo 5968-6495-6888
 Cards: Traveling Plague + Ghostly Dancers + Evereth, Viceroy of Plunder
-Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {3}{B}{B}
+Color identity: RWB | Bracket: 2-3+ (Oddball) | Popularity: 0 | Commander: legal | Mana needed: {3}{B}{B}
 Produces: Infinite damage; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Traveling Plague (hand); Ghostly Dancers (battlefield); Evereth, Viceroy of Plunder (battlefield)
 Prerequisites: You control another creature
@@ -5908,7 +6158,7 @@ Steps: Declare Squall and Fear of Missing Out as attackers.
 
 ## Combo 6199-6495-6972
 Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Marionette Apprentice + Evereth, Viceroy of Plunder
-Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 7 | Commander: legal
+Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 6 | Commander: legal
 Produces: Infinite damage; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Marionette Apprentice (battlefield: without a -1/-1 counter on it); Evereth, Viceroy of Plunder (battlefield)
 Steps: Activate Evereth by sacrificing Marionette Apprentice.
@@ -5945,7 +6195,7 @@ Steps: Activate Phantom Train by sacrificing the persist creature.
 
 ## Combo 6431-6798--5
 Cards: Celes, Rune Knight + Umbral Collar Zealot
-Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 5000 | Commander: legal
+Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 5100 | Commander: legal
 Produces: Infinite surveil; Infinite +1/+1 counters on creatures you control; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Requires: Persist Creature (battlefield: without a -1/-1 counter on it)
 Start: Celes, Rune Knight (battlefield); Umbral Collar Zealot (battlefield)
@@ -6332,7 +6582,7 @@ Steps: Declare Appa as an attacker, triggering its ability, airbending All-Out A
 
 ## Combo 6676-7046
 Cards: Demonic Pact + Iroh, Tea Master
-Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 660 | Commander: legal
+Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 670 | Commander: legal
 Produces: Target opponent loses the game at the beginning of their next upkeep
 Start: Demonic Pact (battlefield); Iroh, Tea Master (battlefield)
 Prerequisites: The first three modes of Demonic Pact have been selected.
@@ -6481,7 +6731,7 @@ Steps: Activate Phantom Train by sacrificing Mabel.
 
 ## Combo 6797-7435--5
 Cards: Phantom Train + Hardened Academic
-Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 12 | Commander: legal
+Color identity: RWB | Bracket: 1+ (Exhibition) | Popularity: 14 | Commander: legal
 Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Requires: Persist Creature (battlefield)
 Start: Phantom Train (battlefield); Hardened Academic (battlefield)
@@ -6649,7 +6899,7 @@ Steps: Activate Umbral Collar Zealot by sacrificing the creature with persist.
 
 ## Combo 6798-8503-8504
 Cards: Rinoa, Angel Wing + Kira Nerys, Firebrand + Umbral Collar Zealot
-Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Color identity: RWB | Bracket: 3-4+ (Spicy) | Popularity: 2 | Commander: legal
 Produces: Infinite surveil; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Rinoa, Angel Wing (battlefield); Kira Nerys, Firebrand (battlefield); Umbral Collar Zealot (battlefield)
 Prerequisites: Rinoa doesn't have summoning sickness.
