@@ -366,6 +366,7 @@ async function until(fn, what, ms) {
     await p2.click("#ideasend");
     await until(() => p2.$eval("#ideamsg", (e) => e.textContent.includes("Sent")), "phone says it sent");
     eq(await p2.$eval("#ideatext", (e) => e.value), "", "box cleared");
+    await until(async () => { const j = await (await fetch("http://127.0.0.1:9000/suggestions.json?ns=demo-mtg-default-rtdb")).json(); return j && Object.values(j).some((v) => v.text === "Add a <b>dark</b> mode" && !v.uid && !v.code && v.t > 0); }, "a public copy with no room code or device id");
     await until(() => table.$eval('[data-g="menu"] .gbadge', (e) => e.textContent === "1"), "table shows 1 new suggestion");
     await table.$eval('[data-g="menu"]', (e) => e.click());
     await table.$eval("[data-ideas]", (e) => e.click());
