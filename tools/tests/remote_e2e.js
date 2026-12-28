@@ -1,0 +1,211 @@
+// End-to-end check of phone remotes: the Play table and two phones in separate browsers, synced through the
+// local Firebase emulator. Run with: bash tools/tests/remote.sh   (it starts the emulator, then this script)
+"use strict";
+const path = require("path"), http = require("http"), fs = require("fs");
+const { chromium } = require("playwright");
+const ROOT = process.argv[2] || path.join(__dirname, "..", "..");
+const DOCS = path.join(ROOT, "docs");
+const TYPES = { ".html": "text/html", ".js": "text/javascript", ".json": "application/json", ".png": "image/png", ".txt": "text/plain", ".svg": "image/svg+xml" };
+
+const server = http.createServer((req, res) => {
+  const u = decodeURIComponent(req.url.split("?")[0].split("#")[0]);
+  const f = path.join(DOCS, u === "/" ? "index.html" : u);
+  if (!f.startsWith(DOCS) || !fs.existsSync(f) || fs.statSync(f).isDirectory()) { res.writeHead(404); return res.end(); }
+  res.writeHead(200, { "content-type": TYPES[path.extname(f)] || "application/octet-stream" });
+  fs.createReadStream(f).pipe(res);
+});
+const CONFIG = `window.MTGSME_FIREBASE = { apiKey: "demo-key", authDomain: "demo-mtg.firebaseapp.com", projectId: "demo-mtg", databaseURL: "https://demo-mtg-default-rtdb.firebaseio.com", appId: "1:1:web:1" };
+window.MTGSME_FIREBASE_EMU = { auth: "127.0.0.1:9099", dbHost: "127.0.0.1", dbPort: 9000 };`;
+
+let pass = 0, fail = 0;
+async function t(name, fn) { try { await fn(); pass++; } catch (e) { fail++; console.log("FAIL " + name + ": " + String(e.message).split("\n")[0]); } }
+const eq = (a, b, what) => { if (a !== b) throw new Error((what || "value") + ": expected " + JSON.stringify(b) + ", got " + JSON.stringify(a)); };
+async function until(fn, what, ms) {
+  const end = Date.now() + (ms || 8000); let last;
+  while (Date.now() < end) { try { last = await fn(); if (last) return last; } catch (e) { last = e.message; } await new Promise((r) => setTimeout(r, 100)); }
+  throw new Error("timed out waiting for " + what + (last ? " (last: " + last + ")" : ""));
+}
+
+(async () => {
+  await new Promise((r) => server.listen(8123, "127.0.0.1", r));
+  const base = "http://127.0.0.1:8123/";
+  // CHROMIUM_PATH: a Chromium to use when Playwright's own browsers aren't installed (remote.sh sets it)
+  const browser = await chromium.launch(process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH, args: ["--no-sandbox", "--disable-setuid-sandbox", "--no-zygote", "--use-gl=angle", "--use-angle=swiftshader", "--in-process-gpu"] } : {});
+  const errors = [];
+  async function device(w, h, mobile) {
+    const ctx = await browser.newContext({ viewport: { width: w, height: h }, isMobile: !!mobile, hasTouch: !!mobile });
+    await ctx.addInitScript(CONFIG);
+    await ctx.route(/api\.scryfall\.com|scryfall\.io/, (r) => r.abort());
+    const page = await ctx.newPage();
+    page.on("pageerror", (e) => errors.push(e.message));
+    page.on("dialog", (d) => d.accept(page._answer || undefined));
+    return page;
+  }
+  const table = await device(1024, 768);
+  await table.goto(base + "index.html");
+  await table.waitForFunction(() => window.MTGSME && window.MTGPlay, null, { timeout: 30000 });
+  await table.click('nav.tabbar [data-tab="play"]');
+  await table.click('[data-p="count"][data-v="3"]');
+  await table.click('[data-p="start"]');
+  await table.waitForSelector("#game .pinner");
+  const tlife = (pid) => table.$eval('[data-life="' + pid + '"]', (e) => +e.textContent);
+
+  let code;
+  if (process.env.SHOTS) await table.screenshot({ path: path.join(process.env.SHOTS, "table-plain.png") });
+  await t("table opens the phone window and makes a code", async () => {
+    await table.click('[data-g="phones"]');
+    await table.click("[data-rstart]");
+    code = await until(() => table.$eval(".gm-code", (e) => e.textContent).catch(() => ""), "the code");
+    if (!/^[A-Z2-9]{6}$/.test(code)) throw new Error("bad code " + code);
+    await until(() => table.$(".gm-qr svg"), "the QR code");
+  });
+
+  const p1 = await device(390, 844, true), p2 = await device(390, 844, true), p3 = await device(390, 844, true);
+  await t("phone 1 joins from the link and sees the players", async () => {
+    await p1.goto(base + "remote.html#" + code);
+    await until(() => p1.$$eval(".seat", (s) => s.length === 3), "3 seats");
+  });
+  await t("phone 1 takes player 1", async () => {
+    await p1.click('.seat[data-seat="0"]');
+    await until(() => p1.$("#life"), "the controls");
+    eq(await p1.$eval("#life", (e) => e.textContent), "40", "phone life");
+  });
+  await t("table marks player 1 as on a phone", async () => {
+    await until(() => table.$eval('[data-badges="0"]', (e) => e.textContent.includes("📱")), "phone badge");
+    await until(() => table.$eval(".gm[data-phones]", (e) => e.textContent.includes("1 phone has joined")), "phone count");
+  });
+  await t("life taps on the phone reach the table", async () => {
+    for (let i = 0; i < 3; i++) await p1.click('.lb[data-d="-1"]');
+    await p1.click('.steps [data-d="5"]');
+    await until(async () => (await tlife(0)) === 42, "table life 42");
+    await until(async () => (await p1.$eval("#life", (e) => e.textContent)) === "42", "phone life 42");
+  });
+  await t("fast taps are all counted", async () => {
+    for (let i = 0; i < 10; i++) await p1.click('.lb[data-d="1"]', { delay: 0 });
+    await until(async () => (await tlife(0)) === 52, "table life 52");
+  });
+  await t("phone 2 joins by typing the code and can't take player 1", async () => {
+    await p2.goto(base + "remote.html");
+    await p2.fill("#code", code.toLowerCase());
+    await p2.click('[data-a="join"]');
+    await until(() => p2.$$eval(".seat", (s) => s.length === 3), "seats on phone 2");
+    eq(await p2.$eval('.seat[data-seat="0"]', (e) => e.disabled), true, "player 1 disabled");
+    await p2.click('.seat[data-seat="1"]');
+    await until(() => p2.$("#life"), "phone 2 controls");
+  });
+  await t("commander damage from the phone also costs life", async () => {
+    await p2.click('[data-cmd="0:0:1"]'); await p2.click('[data-cmd="0:0:1"]');
+    await until(async () => (await tlife(1)) === 38, "player 2 at 38");
+    await until(() => table.$eval('[data-cv="1:0:0"]', (e) => e.textContent === "2"), "commander tile 2");
+    await until(() => p2.$eval('[data-cv="0:0"]', (e) => e.textContent === "2"), "phone tile 2");
+  });
+  await t("counters from the phone", async () => {
+    await p2.click('[data-ct="poison:1"]');
+    await p2.click('[data-ct="monarch:1"]');
+    await until(() => table.$eval('[data-badges="1"]', (e) => e.textContent.includes("Φ1") && e.textContent.includes("♛")), "badges");
+    await p1.click('[data-ct="monarch:1"]');
+    await until(() => table.$eval('[data-badges="0"]', (e) => e.textContent.includes("♛")), "monarch moves");
+    await until(() => table.$eval('[data-badges="1"]', (e) => !e.textContent.includes("♛")), "monarch leaves player 2");
+  });
+  if (process.env.SHOTS) {   // SHOTS=folder saves pictures of both screens to look at
+    await p2.screenshot({ path: path.join(process.env.SHOTS, "phone.png"), fullPage: true });
+    await p1.screenshot({ path: path.join(process.env.SHOTS, "phone-top.png") });
+    await table.screenshot({ path: path.join(process.env.SHOTS, "table.png") });
+  }
+  await t("phone 1 starts the clock and passes the turn", async () => {
+    await until(() => p1.$('[data-a="clock"]'), "clock button");
+    await p1.click('[data-a="clock"]');
+    await until(() => table.$eval("#gplay", (e) => e.textContent === "❚❚"), "clock running");
+    await until(() => p1.$eval('[data-a="clock"]', (e) => e.textContent === "End my turn"), "end turn button");
+    await p1.click('[data-a="clock"]');
+    await until(() => table.$eval('.pinner[data-pid="1"]', (e) => e.classList.contains("active")), "player 2's turn");
+    await until(() => p2.$eval(".clock", (e) => e.textContent.includes("Your turn")), "phone 2 sees its turn");
+  });
+  await t("renaming on the phone", async () => {
+    p1._answer = "Jason";
+    await p1.click('[data-a="rename"]');
+    await until(() => table.$eval('.pinner[data-pid="0"] .pname', (e) => e.textContent === "Jason"), "name on table");
+  });
+  await t("table frees a seat and the phone is asked to pick again", async () => {
+    await table.click('[data-rfree="1"]');
+    await until(() => p2.$(".seat"), "seat list on phone 2");
+    await until(() => p2.$eval(".err", (e) => e.textContent.includes("freed")), "freed message");
+    await p2.click('.seat[data-seat="2"]');
+    await until(() => p2.$("#life"), "phone 2 on player 3");
+  });
+  await t("locked room keeps new phones out", async () => {
+    await table.click("[data-ropen]");
+    await until(() => table.$eval("[data-ropen]", (e) => e.textContent.includes("locked")), "locked");
+    await p3.goto(base + "remote.html#" + code);
+    await until(() => p3.$eval(".err", (e) => e.textContent.includes("No open game")), "refused");
+  });
+  await t("table reload keeps the same room and phones keep working", async () => {
+    await table.reload();
+    await table.waitForFunction(() => window.MTGSME && window.MTGPlay, null, { timeout: 30000 });
+    await table.click('nav.tabbar [data-tab="play"]');
+    await table.click('[data-p="resume"]');
+    await table.waitForSelector("#game .pinner");
+    await until(() => table.$eval('[data-badges="0"]', (e) => e.textContent.includes("📱")), "badge after reload");
+    const before = await tlife(0);
+    await p1.click('.lb[data-d="-1"]');
+    await until(async () => (await tlife(0)) === before - 1, "change after reload");
+    await table.click('[data-g="phones"]');
+    eq(await until(() => table.$eval(".gm-code", (e) => e.textContent).catch(() => "")), code, "same code");
+  });
+  await t("restart keeps phones on their players", async () => {
+    await table.click(".gm [data-x]");
+    await table.click('[data-g="menu"]');
+    table._answer = undefined;
+    await table.click("[data-restart]");
+    await until(async () => (await tlife(0)) === 40, "restarted");
+    await until(async () => (await p1.$eval("#life", (e) => e.textContent).catch(() => "")) === "40", "phone 1 reset");
+    eq(await p1.$eval(".name", (e) => e.textContent.trim()), "Jason ✎", "phone 1 still Jason");
+  });
+  await t("phone taps its own player again without an error", async () => {
+    await p1.click('[data-a="seats"]');
+    await until(() => p1.$('.seat.mine'), "seat list on phone 1");
+    await p1.click('.seat[data-seat="0"]');
+    await until(() => p1.$("#life"), "back to controls");
+    eq(await p1.$(".err"), null, "no error");
+  });
+  await t("after a reload, a smaller new game frees the dropped player's phone", async () => {
+    await table.reload();
+    await table.waitForFunction(() => window.MTGSME && window.MTGPlay, null, { timeout: 30000 });
+    await table.click('nav.tabbar [data-tab="play"]');
+    await table.click('[data-p="count"][data-v="2"]');
+    await table.click('[data-p="start"]');
+    await table.waitForSelector("#game .pinner");
+    await until(() => p2.$eval(".err", (e) => e.textContent.includes("freed")), "phone 2 freed");
+    eq(await p1.$eval(".name", (e) => e.textContent.trim()), "Jason ✎", "phone 1 still Jason");
+    const before = await tlife(0);
+    await p1.click('.lb[data-d="1"]');
+    await until(async () => (await tlife(0)) === before + 1, "phone 1 still works");
+  });
+  await t("stopping disconnects the phones", async () => {
+    await table.click('[data-g="phones"]');
+    await until(() => table.$("[data-rstop]"), "stop button");
+    await table.click("[data-rstop]");
+    await until(() => p1.$eval(".err", (e) => e.textContent.includes("ended")), "phone 1 told");
+    await until(() => p2.$eval(".err", (e) => e.textContent.includes("ended")), "phone 2 told");
+    await until(() => table.$("[data-rstart]"), "start button again");
+  });
+  await t("after a reload, ending the game disconnects the phones", async () => {
+    await table.click("[data-rstart]");
+    const c2 = await until(() => table.$eval(".gm-code", (e) => e.textContent).catch(() => ""), "new code");
+    await p1.fill("#code", c2);   // phone 1 is back on the join screen
+    await p1.click('[data-a="join"]');
+    await until(() => p1.$(".seat"), "seats");
+    await p1.click('.seat[data-seat="0"]');
+    await until(() => p1.$("#life"), "phone 1 controls");
+    await table.reload();
+    await table.waitForFunction(() => window.MTGSME && window.MTGPlay, null, { timeout: 30000 });
+    await table.click('nav.tabbar [data-tab="play"]');
+    await table.click('[data-p="discard"]');
+    await until(() => p1.$eval(".err", (e) => e.textContent.includes("ended")), "phone 1 told");
+  });
+  await t("no page errors", async () => { if (errors.length) throw new Error(errors.join(" | ")); });
+
+  await browser.close(); server.close();
+  console.log("e2e: " + pass + " passed, " + fail + " failed");
+  process.exit(fail ? 1 : 0);
+})().catch((e) => { console.log("e2e crashed: " + e.stack); process.exit(1); });
