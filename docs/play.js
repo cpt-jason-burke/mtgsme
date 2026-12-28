@@ -314,7 +314,7 @@
   function toolbar() {
     const c = game.clock;
     return '<button data-g="menu" aria-label="Game menu">☰</button>' +
-      (c.on ? '<button data-g="clock" aria-label="Start or pause the clock" id="gplay"></button><span class="gturn" id="gturn"></span>' : "") +
+      (c.on ? '<button data-g="clock" aria-label="Start or pause the clock" id="gplay"></button><span class="gturn" id="gturn"></span><span class="gtotal" id="gtotal" title="Total game time, every player\'s time added up"></span>' : "") +
       '<button data-g="phones" aria-label="Phone remotes" id="gphones">📱</button><button data-g="dice" aria-label="Dice and coins">⚄</button><button data-g="mana" aria-label="Mana and storm">●</button>' +
       '<button data-g="log" aria-label="Game log">≡</button><button data-g="exit" aria-label="Leave the table">✕</button>';
   }
@@ -372,6 +372,17 @@
     }
     const play = $("#gplay"); if (play) play.textContent = c.running ? "❚❚" : "▶";
     const turn = $("#gturn"); if (turn) turn.textContent = "T" + c.turn;
+    const tot = $("#gtotal"); if (tot) tot.textContent = "⏱ " + fmt(totalTime());
+  }
+  // Joe's idea: the whole game's time, every player's time added up.
+  const totalTime = () => game.players.reduce((n, p) => n + (p.time || 0), 0);
+  // Phones count the total forward themselves from a starting point, so the table doesn't send it every second.
+  // The point only moves when the clock starts, stops, or drifts (like after Fat Finger Return).
+  function totalMark() {
+    const c = game.clock, now = R() ? R().now() : Date.now(), actual = totalTime(), m = c.mark;
+    const guess = m ? m.tot + (m.run ? now - m.at : 0) : -1;
+    if (!m || m.run !== !!c.running || Math.abs(guess - actual) > 1500) c.mark = { tot: actual, at: now, run: !!c.running };
+    return c.mark;
   }
   // Running total near the life number for the last few seconds of taps.
   const pending = {};
@@ -665,7 +676,7 @@
     return {
       life: game.life, day: game.day || "",
       players: game.players.map((p) => ({ id: p.id, name: p.name, color: p.color, art: p.art || "", art2: p.art2 || "", artY: artY(p), isCmd: !!p.isCmd, life: p.life, c: p.c, cmd: p.cmd, ko: !!p.ko })),
-      clock: { on: !!c.on, active: c.active, holder: c.holder, running: !!c.running, turn: c.turn, undo: undoOpen() ? undoPass.by : -1 },
+      clock: { on: !!c.on, active: c.active, holder: c.holder, running: !!c.running, turn: c.turn, undo: undoOpen() ? undoPass.by : -1, tot: Math.round(totalMark().tot), since: c.running ? totalMark().at : 0 },
     };
   }
   function applyRemote(op, pid) {
