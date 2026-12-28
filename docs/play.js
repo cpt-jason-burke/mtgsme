@@ -394,6 +394,7 @@
   const ruleLink = (num) => (APP().CR() && APP().CR().rules[num] ? '<button class="gm-rl" data-rule="' + num + '">rule ' + num + "</button>" : "");
 
   function playerMenu(pid, tab) {
+    if (tab !== "player") pickingArt2 = false;
     const p = P(pid), opps = game.players.filter((q) => q.id !== pid);
     const tabs = '<div class="gm-tabs">' + [["player", "Player"], ["counters", "Counters"], ["cmd", "Commander damage"]].map(([k, l]) => '<button data-tab="' + k + '" class="' + (k === tab ? "on" : "") + '">' + l + "</button>").join("") + "</div>";
     let body = tabs;
@@ -402,7 +403,7 @@
       const profs = store.get(PROFILES, []);
       body += '<label class="gm-lbl">Name</label><input class="gm-in" id="pname" value="' + esc(p.name) + '" maxlength="18" autocomplete="off">' +
         '<label class="gm-lbl">Background art (any card)</label><input class="gm-in" id="part" placeholder="Search a card name" autocomplete="off" autocapitalize="none"><div id="partres" class="gm-res"></div>' +
-        (p.art ? '<label class="gm-lbl">Art versions of ' + esc(artLabel(p.art)) + '</label><div id="partalt" class="gm-alts"><p class="gm-note">Finding other arts…</p></div>' : "") +
+        (p.art && window.Scry && Scry.state.enabled ? '<label class="gm-lbl">Art versions of ' + esc(artLabel(p.art)) + '</label><div id="partalt" class="gm-alts"><p class="gm-note">Finding other arts…</p></div>' : "") +
         (cmd.length ? '<div class="gm-row">' + cmd.map((n) => '<button class="gm-chip" data-setart="' + esc(n) + '">Use ' + esc(n.split(",")[0]) + "</button>").join("") + "</div>" : "") +
         '<div class="gm-row"><button class="gm-chip" data-art2>Partner or second commander art' + (p.art2 ? ": " + esc(artLabel(p.art2)) : "") + "</button>" + (p.art2 ? '<button class="gm-chip" data-clear2>Remove</button>' : "") + "</div>" +
         '<label class="gm-lbl">Color</label><div class="gm-row">' + COLORS.map((c) => '<button class="gm-sw' + (c === p.color ? " on" : "") + '" data-color="' + c + '" style="background:' + c + '"></button>').join("") + "</div>" +
@@ -431,6 +432,7 @@
       if (t.dataset.day !== undefined) { game.day = t.dataset.day; save(); return playerMenu(pid, "counters"); }
       if (t.dataset.cmdd) { const [from, slot, d] = t.dataset.cmdd.split(":").map(Number); changeCmd(pid, from, slot, d); haptic(); return playerMenu(pid, "cmd"); }
       if (t.dataset.color) { p.color = t.dataset.color; save(); render(); return playerMenu(pid, "player"); }
+      if (t.dataset.setalt) { p.art = t.dataset.setalt; pickingArt2 = false; save(); render(); return playerMenu(pid, "player"); }
       if (t.dataset.setart) { if (pickingArt2) { p.art2 = t.dataset.setart; pickingArt2 = false; } else p.art = t.dataset.setart; save(); render(); return playerMenu(pid, "player"); }
       if (t.dataset.art2 !== undefined) { pickingArt2 = true; $("#part").placeholder = "Search the partner's card"; $("#part").focus(); return; }
       if (t.dataset.clear2 !== undefined) { p.art2 = null; save(); render(); return playerMenu(pid, "player"); }
@@ -442,7 +444,10 @@
     const alts = $("#partalt");
     if (alts && window.Scry && Scry.arts) Scry.arts(Scry.artName(p.art)).then((list) => {
       if (!alts.isConnected) return;
-      alts.innerHTML = list.length > 1 ? list.slice(0, 40).map((a) => '<button class="gm-alt' + (a.v === p.art ? " on" : "") + '" data-setart="' + esc(a.v) + '" style="background-image:url(&quot;' + esc(a.art) + '&quot;)"><i>' + esc(a.label) + "</i></button>").join("") : '<p class="gm-note">This card has only one art.</p>';
+      Scry.artIn(list, p.art, (cur) => {
+      if (!alts.isConnected) return;
+      alts.innerHTML = list.length > 1 ? list.slice(0, 60).map((a) => '<button class="gm-alt' + (a.v === cur ? " on" : "") + '" data-setalt="' + esc(a.v) + '" style="background-image:url(&quot;' + esc(a.art) + '&quot;)"><i>' + esc(a.label) + "</i></button>").join("") : '<p class="gm-note">This card has only one art.</p>';
+      });
     }).catch(() => { if (alts.isConnected) alts.innerHTML = '<p class="gm-note">Couldn\'t reach the card search.</p>'; });
     const name = $("#pname");
     if (name) name.addEventListener("change", () => { p.name = name.value.trim() || p.name; save(); render(); });

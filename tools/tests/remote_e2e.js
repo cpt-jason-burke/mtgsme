@@ -244,8 +244,8 @@ async function until(fn, what, ms) {
     await table.route(/cards\/search/, (r) => r.fulfill({ json: { object: "list", has_more: false, data: [pr("m21", "1", "a"), pr("sld", "3", "b")] } }));
     await table.$eval('[data-menu="0"]', (e) => e.click());
     await until(() => table.$$eval("#partalt .gm-alt", (b) => b.length === 2), "two arts in the menu");
-    eq(await table.$eval('#partalt [data-setart="Solemn Simulacrum@sld/3"]', (e) => e.classList.contains("on")), true, "the phone's pick is marked");
-    await table.$eval('#partalt [data-setart="Solemn Simulacrum@m21/1"]', (e) => e.click());
+    eq(await table.$eval('#partalt [data-setalt="Solemn Simulacrum@sld/3"]', (e) => e.classList.contains("on")), true, "the phone's pick is marked");
+    await table.$eval('#partalt [data-setalt="Solemn Simulacrum@m21/1"]', (e) => e.click());
     await until(() => table.$eval('.pinner[data-pid="0"] .pbg', (e) => e.dataset.art === "Solemn Simulacrum@m21/1"), "new art on the table");
     await until(() => p1.$eval(".me .bg", (e) => e.dataset.art === "Solemn Simulacrum@m21/1"), "and on the phone");
     await table.$eval("#gmodal [data-x]", (e) => e.click());

@@ -210,16 +210,37 @@
     if (j < 1) return get(name, cb);
     getPrint(k.slice(0, j), k.slice(j + 1), (p) => (p && p.img ? cb(p.img) : get(name, cb)));
   }
-  // The different pictures a card has been printed with, newest first: one printing for each illustration.
+  // The different pictures a card has been printed with, newest first: one printing for each illustration
+  // (Scryfall's unique=art), so even basic lands need only a page or two.
   async function arts(name) {
+    if (!state.enabled) return [];
+    let url = API + "/cards/search?unique=art&order=released&dir=desc&q=" + encodeURIComponent('!"' + name + '" game:paper');
     const seen = new Set(), out = [];
-    for (const p of await printings(name)) {
-      if (!p.img || !p.img.art) continue;
-      const k = p.ill || p.set + "/" + p.num;
-      if (seen.has(k)) continue;
-      seen.add(k); out.push({ v: name + "@" + p.set + "/" + p.num, art: p.img.art, label: (p.setName || p.set.toUpperCase()) + (p.date ? " · " + p.date.slice(0, 4) : "") });
+    for (let page = 0; url && page < 2; page++) {
+      const res = await fetch(url, { headers: { Accept: "application/json" } });
+      if (res.status === 404) break;
+      if (!res.ok) throw new Error("Scryfall answered " + res.status);
+      const j = await res.json();
+      for (const p of j.data.map(slim)) {
+        if (!p.img || !p.img.art) continue;
+        const k = p.ill || p.set + "/" + p.num;
+        if (seen.has(k)) continue;
+        seen.add(k); out.push({ v: name + "@" + p.set + "/" + p.num, art: p.img.art, label: (p.setName || p.set.toUpperCase()) + (p.date ? " · " + p.date.slice(0, 4) : "") });
+      }
+      url = j.has_more ? j.next_page : null;
+      if (url) await new Promise((r) => setTimeout(r, 110));
     }
     return out;
   }
-  root.Scry = { get, getPrint, printings, printingsMany, test, state, setEnabled, art, arts, artName };
+  // Which tile shows the art in use: the exact printing, or for a plain card name, the usual printing's picture.
+  function artIn(list, v, cb) {
+    const s = String(v || "");
+    if (s.includes("@")) return cb(list.find((a) => a.v === s) ? s : "");
+    get(s, (img) => {
+      if (!img || !img.art) return cb("");
+      const hit = list.find((a) => a.v === s + "@" + img.set + "/" + img.num) || list.find((a) => a.art === img.art);
+      cb(hit ? hit.v : "");
+    });
+  }
+  root.Scry = { get, getPrint, printings, printingsMany, test, state, setEnabled, art, arts, artIn, artName };
 })(self);
