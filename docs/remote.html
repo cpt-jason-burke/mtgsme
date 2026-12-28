@@ -67,9 +67,14 @@ h2{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute
 .artfoot [data-art-close]{color:inherit;font-weight:700}
 .dot{width:10px;height:10px;border-radius:50%;background:#7cc493}.dot.off{background:var(--bad)}
 .lostbtn{display:block;margin:12px auto 0;background:rgba(160,20,10,.92);color:#fff;border:2px solid #ff7a6a;border-radius:14px;padding:10px 20px;font:inherit;font-size:20px;font-weight:800;animation:plostpulse 1.6s ease-out infinite}
+.korow{display:flex;justify-content:center;gap:10px;margin-top:10px}
+.kob{border:1px solid rgba(255,255,255,.3);background:rgba(0,0,0,.45);color:#fff;border-radius:999px;padding:6px 14px;font:inherit;font-size:14px;font-weight:700}
+.kob.back{display:block;margin:10px auto 0;background:#f0c24b;color:#1a1300;border-color:#f0c24b}
+.scoopmsg{margin:10px auto 0;text-align:center;font-weight:900;font-size:20px;text-shadow:0 2px 8px #000;animation:pfloat 3.2s ease-in-out infinite}
+@keyframes pfloat{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-8px) rotate(2deg)}}
 .lostbtn small{display:block;font-size:12px;font-weight:600;margin-top:2px}
 @keyframes plostpulse{0%{box-shadow:0 0 0 0 rgba(255,80,60,.6)}70%{box-shadow:0 0 0 14px rgba(255,80,60,0)}100%{box-shadow:0 0 0 0 rgba(255,80,60,0)}}
-.me.ko{filter:grayscale(1) brightness(.6)}
+.me.ko>*:not(#lost){filter:grayscale(1) brightness(.6)}.me.ko #lost{position:relative;z-index:2}
 .me.ko::before{content:"☠";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:120px;color:rgba(255,255,255,.35);pointer-events:none;z-index:1}
 .me.dying::after{content:"";position:absolute;inset:0;z-index:5;pointer-events:none;background:radial-gradient(circle,rgba(255,50,20,.75),rgba(90,0,0,.95));animation:pbleed 1.8s ease-out var(--dd,0s) forwards}
 @keyframes pbleed{0%{opacity:0}12%{opacity:1}100%{opacity:0}}

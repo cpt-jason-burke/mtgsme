@@ -124,8 +124,10 @@
   function setRunning(on) { const c = game.clock; clockTick(); c.running = on; c.last = Date.now(); save(); update(); }
   const living = () => game.players.filter((p) => !p.ko);
   // Marks a player out of the game, with a short death animation on their panel.
-  function markDead(pid) {
+  const SCOOP_TEXT = "I scooped because im a biggity bitch";
+  function markDead(pid, scoop) {
     const p = P(pid); if (!p || p.ko) return;
+    p.scoop = !!scoop;
     const c = game.clock;
     if (c.on) clockTick();   // time up to now belongs to whoever held priority
     p.ko = true; log({ pid, kind: "ko", d: 0, v: 1 });
@@ -134,6 +136,24 @@
     haptic(); save(); update();
     const inner = $('.pinner[data-pid="' + pid + '"]');
     if (inner) { inner.classList.remove("dying"); void inner.offsetWidth; inner.classList.add("dying"); setTimeout(() => inner.classList.remove("dying"), 1800); }
+  }
+  // Takes back a death or a scoop.
+  function revive(pid) {
+    const p = P(pid); if (!p || !p.ko) return;
+    p.ko = false; p.scoop = false; log({ pid, kind: "ko", d: 0, v: 0 }); save(); update();
+  }
+  // The ☠ button on each panel: mark dead, scoop, or bring back. The menu is the "are you sure".
+  function koMenu(pid) {
+    const p = P(pid); if (!p) return;
+    const body = p.ko
+      ? "<p class=\"gm-note\">" + esc(p.name) + (p.scoop ? " scooped." : " is out of the game.") + "</p><div class=\"gm-row\"><button class=\"gm-chip\" data-kogo=\"back\">↩ Back in the game</button></div>"
+      : "<p class=\"gm-note\">Take " + esc(p.name) + " out of the game?</p><div class=\"gm-row\"><button class=\"gm-chip\" data-kogo=\"dead\">☠ Dead</button><button class=\"gm-chip\" data-kogo=\"scoop\">🏳 Scoop</button></div>";
+    modal(p.ko ? "Out of the game" : "Dead or scoop?", body, (e) => {
+      const t = e.target.closest("[data-kogo]"); if (!t) return;
+      $("#gmodal").innerHTML = "";
+      if (t.dataset.kogo === "back") revive(pid); else markDead(pid, t.dataset.kogo === "scoop");
+      update();
+    });
   }
   // Tapping your own clock passes the turn; tapping someone else's gives them priority; tapping it again hands it back.
   function clockTap(pid) {
@@ -306,6 +326,8 @@
       '<div class="ptiles">' + tiles + "</div>" +
       (game.clock.on ? '<button class="pclock" data-clock="' + p.id + '"><b data-ct="' + p.id + '">0:00</b><i data-cs="' + p.id + '"></i></button>' : "") +
       '<div class="pdead" aria-hidden="true">☠</div>' +
+      '<div class="pscoop" data-scoop="' + p.id + '">' + esc(SCOOP_TEXT) + "</div>" +
+      '<button class="pko" data-kob="' + p.id + '" aria-label="Dead, scoop, or back in the game">☠</button>' +
       '<button class="plost hidden" data-lost="' + p.id + '"></button>' +
       '<button class="pundo hidden" data-undo="' + p.id + '">↩ Fat Finger Return</button>' +
       "</div></div>";
@@ -345,6 +367,7 @@
       const inner = $('.pinner[data-pid="' + p.id + '"]');
       if (inner) {
         inner.classList.toggle("ko", p.ko);
+        inner.classList.toggle("scooped", !!(p.ko && p.scoop));
         inner.classList.toggle("active", c.on && c.active === p.id);
         inner.classList.toggle("holder", c.on && c.holder === p.id && c.holder !== c.active);
       }
@@ -469,6 +492,7 @@
       if (b.dataset.undo) return fatFingerReturn();
       if (b.dataset.menu) return playerMenu(+b.dataset.menu, "player");
       if (b.dataset.lost) return markDead(+b.dataset.lost);
+      if (b.dataset.kob) return koMenu(+b.dataset.kob);
       const a = b.dataset.g;
       if (a === "exit") return close();
       if (a === "clock") { haptic(); return setRunning(!game.clock.running); }
@@ -549,7 +573,7 @@
       if (t.dataset.iscmd !== undefined) { p.isCmd = !p.isCmd; save(); setBanner(pid); return playerMenu(pid, "player"); }
       if (t.dataset.prof) { const f = store.get(PROFILES, [])[+t.dataset.prof]; Object.assign(p, { name: f.name, art: f.art, art2: f.art2 || null, artY: f.artY != null ? f.artY : null, isCmd: !!f.isCmd, color: f.color || p.color }); save(); render(); return playerMenu(pid, "player"); }
       if (t.dataset.saveprof !== undefined) { const profs = store.get(PROFILES, []).filter((f) => f.name !== p.name); profs.push({ name: p.name, art: p.art, art2: p.art2, artY: p.artY, isCmd: !!p.isCmd, color: p.color }); store.set(PROFILES, profs.slice(-30)); return playerMenu(pid, "player"); }
-      if (t.dataset.ko !== undefined) { if (!p.ko) { markDead(pid); return playerMenu(pid, "player"); } p.ko = false; log({ pid, kind: "ko", d: 0, v: 0 }); save(); update(); return playerMenu(pid, "player"); }
+      if (t.dataset.ko !== undefined) { if (!p.ko) markDead(pid); else revive(pid); return playerMenu(pid, "player"); }
     });
     hydrateArt(bg);
     const alts = $("#partalt");
@@ -675,7 +699,7 @@
     const c = game.clock;
     return {
       life: game.life, day: game.day || "",
-      players: game.players.map((p) => ({ id: p.id, name: p.name, color: p.color, art: p.art || "", art2: p.art2 || "", artY: artY(p), isCmd: !!p.isCmd, life: p.life, c: p.c, cmd: p.cmd, ko: !!p.ko })),
+      players: game.players.map((p) => ({ id: p.id, name: p.name, color: p.color, art: p.art || "", art2: p.art2 || "", artY: artY(p), isCmd: !!p.isCmd, life: p.life, c: p.c, cmd: p.cmd, ko: !!p.ko, scoop: !!(p.ko && p.scoop) })),
       clock: { on: !!c.on, active: c.active, holder: c.holder, running: !!c.running, turn: c.turn, undo: undoOpen() ? undoPass.by : -1, tot: Math.round(totalMark().tot), since: c.running ? totalMark().at : 0 },
     };
   }
@@ -689,6 +713,9 @@
     } else if (op.a === "counter") {
       // "ko" is the phone's death button; it counts only when the table also sees a loss
       if (op.k === "ko") { const q = P(pid); if (q && !q.ko && losses(q).length) markDead(pid); return; }
+      // the phone's always-there buttons; the phone asks "are you sure" first
+      if (op.k === "die" || op.k === "scoop") return markDead(pid, op.k === "scoop");
+      if (op.k === "revive") return revive(pid);
       const def = COUNTERS.find((x) => x.k === op.k);
       if (def) changeCounter(pid, def.k, def.flag ? 1 : Math.sign(d));
     } else if (op.a === "clock" && game.clock.on) { if (op.k === "undo") fatFingerReturn(pid); else clockTap(pid); }

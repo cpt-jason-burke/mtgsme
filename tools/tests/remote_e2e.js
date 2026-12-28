@@ -244,6 +244,25 @@ async function until(fn, what, ms) {
     for (let n = 0; n < 4 && (await active()) !== 1; n++) { const a = await active(); await table.$eval('[data-clock="' + a + '"]', (e) => e.click()); await table.waitForTimeout(150); }
     eq(await active(), 1, "player 2's turn again");
   });
+  await t("dead and scoop buttons are always there, ask first, and can be undone", async () => {
+    eq(await p2.$('[data-a="dead"]'), null, "no lethal, so no lethal button");
+    await p2.click('[data-a="scoop"]');
+    await until(() => table.$eval('.pinner[data-pid="1"]', (e) => e.classList.contains("ko") && e.classList.contains("scooped")), "table marks player 2 as scooped");
+    eq(await table.$eval('[data-scoop="1"]', (e) => getComputedStyle(e).display !== "none" && e.textContent), "I scooped because im a biggity bitch", "with the floating text");
+    await until(() => p2.$eval(".scoopmsg", (e) => e.textContent === "I scooped because im a biggity bitch"), "phone shows it too");
+    await p2.click('[data-a="revive"]');
+    await until(() => table.$eval('.pinner[data-pid="1"]', (e) => !e.classList.contains("ko") && !e.classList.contains("scooped")), "phone brings them back");
+    await table.$eval('[data-kob="1"]', (e) => e.click());
+    await table.$eval('[data-kogo="dead"]', (e) => e.click());
+    await until(() => table.$eval('.pinner[data-pid="1"]', (e) => e.classList.contains("ko") && !e.classList.contains("scooped")), "table's ☠ button marks dead");
+    await until(() => p2.$eval(".me", (e) => e.classList.contains("ko")), "phone 2 shows it's out");
+    await table.$eval('[data-kob="1"]', (e) => e.click());
+    await table.$eval('[data-kogo="back"]', (e) => e.click());
+    await until(() => p2.$eval(".me", (e) => !e.classList.contains("ko")), "and back in from the table");
+    const active = () => table.$eval(".pinner.active", (e) => +e.dataset.pid);
+    for (let n = 0; n < 4 && (await active()) !== 1; n++) { const a = await active(); await table.$eval('[data-clock="' + a + '"]', (e) => e.click()); await table.waitForTimeout(150); }
+    eq(await active(), 1, "player 2's turn again");
+  });
   await t("a long funny name fits on the table's name banner", async () => {
     const long = "Sir Reginald Fluffington the Unshuffled";
     p1._answer = long;

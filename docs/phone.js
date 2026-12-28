@@ -383,7 +383,10 @@
       clearTimeout(dyingTimer); dyingTimer = setTimeout(() => { const b = $(".me"); if (b) b.classList.remove("dying"); }, left);
     }
   }
-  const lostHTML = (me, why) => me.ko ? '<div class="lost">☠ You\'re out of the game</div>' : why.length ? '<button class="lostbtn" data-a="dead">☠ I\'m dead<small>' + esc(why[0][0]) + " · rule " + esc(why[0][1]) + "</small></button>" : "";
+  const lostHTML = (me, why) => me.ko
+    ? '<div class="lost">☠ You\'re out of the game</div>' + (me.scoop ? '<div class="scoopmsg">I scooped because im a biggity bitch</div>' : "") + '<button class="kob back" data-a="revive">↩ Back in the game</button>'
+    : (why.length ? '<button class="lostbtn" data-a="dead">☠ I\'m dead<small>' + esc(why[0][0]) + " · rule " + esc(why[0][1]) + "</small></button>" : "") +
+      '<div class="korow"><button class="kob" data-a="die">☠ Dead</button><button class="kob" data-a="scoop">🏳 Scoop</button></div>';
   function hydrateArt() {
     const el = $("[data-art]"); if (!el || !el.dataset.art || !window.Scry) return;
     const v = el.dataset.art;
@@ -495,7 +498,7 @@
   function patch() {
     const me = P(mySeat());
     $("#life").textContent = me.life;
-    $("#lost").innerHTML = lostHTML(me, losses(me, players()));
+    const lh = lostHTML(me, losses(me, players())), lb = $("#lost"); if (lb.innerHTML !== lh) lb.innerHTML = lh;   // rewriting it would lose a tap mid-press
     koFx(me);
     const bg = $(".me .bg"); if (bg) bg.style.backgroundPosition = posCss(me);
     posSync(me);
@@ -573,6 +576,9 @@
     if (a === "join") return join($("#code").value);
     if (a === "clock") return send({ a: "clock" });
     if (a === "dead") { if (!confirm("Mark yourself as out of the game?")) return; haptic(); return send({ a: "counter", k: "ko" }); }
+    if (a === "die") { if (!confirm("Mark yourself dead?")) return; haptic(); return send({ a: "counter", k: "die" }); }
+    if (a === "scoop") { if (!confirm("Scoop and leave the game?")) return; haptic(); return send({ a: "counter", k: "scoop" }); }
+    if (a === "revive") { if (!confirm("Come back into the game?")) return; haptic(); return send({ a: "counter", k: "revive" }); }
     if (a === "undo") { haptic(); selfTurnAt = Date.now(); return send({ a: "clock", k: "undo" }); }   // takes back a turn passed by mistake
     if (a === "tsound") { alertOpts.sound = !alertOpts.sound; store.set(ALERT, alertOpts); unlockAudio(); if (alertOpts.sound) setTimeout(chime, 60); return render(); }
     if (a === "tbuzz") { alertOpts.buzz = !alertOpts.buzz; store.set(ALERT, alertOpts); if (alertOpts.buzz && canBuzz) { try { navigator.vibrate(120); } catch (e) { /* not allowed */ } } return render(); }
