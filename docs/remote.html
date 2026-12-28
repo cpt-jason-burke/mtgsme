@@ -61,9 +61,9 @@ h2{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute
 .delta.neg{color:#ff9a86}.delta.on{opacity:1}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:22px}
 .steps button{padding:12px 0;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:rgba(0,0,0,.45);font-size:17px;font-weight:700}
-.clock{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;background:#171617;border:1px solid var(--line2);border-radius:14px;padding:10px 12px}
+.clock{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;background:#171617;border:1px solid var(--line2);border-radius:14px;padding:10px 12px}
 .clock.mine{border-color:var(--ember-hi)}
-.clock button{border:1px solid var(--ember-hi);background:var(--ember);color:#160a03;border-radius:10px;padding:8px 12px;font-weight:700;white-space:nowrap}
+.clock button{border:1px solid var(--ember-hi);background:var(--ember);color:#160a03;border-radius:10px;padding:8px 12px;font-weight:700;white-space:nowrap}.clock button.undo{flex-basis:100%;background:#f0c24b;border-color:#f0c24b;color:#1a1300;padding:12px;font-size:16px}
 .cmds,.table{display:flex;flex-direction:column;gap:8px}
 .cmd,.ct{display:flex;align-items:center;gap:10px;background:#171617;border:1px solid var(--line);border-radius:14px;padding:8px 10px}
 .cmd i{width:14px;height:14px;border-radius:50%;background:var(--pc);flex:none}

@@ -168,6 +168,47 @@ async function until(fn, what, ms) {
     await until(() => table.$eval('.pinner[data-pid="1"]', (e) => e.classList.contains("active")), "player 2's turn");
     await until(() => p2.$eval(".clock", (e) => e.textContent.includes("Your turn")), "phone 2 sees its turn");
   });
+  await t("Fat Finger Return on the phone takes the turn back", async () => {
+    await until(() => p1.$('[data-a="undo"]'), "Fat Finger Return on phone 1");
+    eq(await p2.$('[data-a="undo"]'), null, "only the player who passed sees it");
+    const turns = () => table.evaluate(() => JSON.parse(localStorage.getItem("game-v1")).log.filter((e) => e.kind === "turn").length);
+    await table.waitForTimeout(500);   // the table saves a moment after a change
+    const before = await turns();
+    await p1.click('[data-a="undo"]');
+    await until(() => table.$eval('.pinner[data-pid="0"]', (e) => e.classList.contains("active")), "player 1's turn again");
+    await until(() => p1.$eval(".clock", (e) => e.textContent.includes("Your turn")), "phone 1 sees its turn again");
+    await until(async () => !(await p1.$('[data-a="undo"]')), "Fat Finger Return gone from the phone");
+    await until(async () => (await turns()) === before - 1, "the pass is out of the game log");
+  });
+  await t("Fat Finger Return on the table takes the turn back", async () => {
+    const tap = (sel) => table.$eval(sel, (e) => e.click());
+    await tap('[data-clock="0"]');
+    await until(() => table.$eval('.pinner[data-pid="1"]', (e) => e.classList.contains("active")), "player 2's turn");
+    await until(() => table.$eval('[data-undo="0"]', (e) => !e.classList.contains("hidden")), "button on player 1's panel");
+    eq(await table.$eval('[data-undo="1"]', (e) => e.classList.contains("hidden")), true, "not on player 2's panel");
+    if (process.env.SHOTS) await table.screenshot({ path: path.join(process.env.SHOTS, "table-undo.png") });
+    await tap('[data-undo="0"]');
+    await until(() => table.$eval('.pinner[data-pid="0"]', (e) => e.classList.contains("active")), "player 1's turn again");
+    eq(await table.$eval('[data-undo="0"]', (e) => e.classList.contains("hidden")), true, "button gone");
+    // pass for real again, so the game is where the next tests expect it
+    await tap('[data-clock="0"]');
+    await until(() => p2.$eval(".clock", (e) => e.textContent.includes("Your turn")), "phone 2 sees its turn");
+  });
+  await t("passing the turn skips a player who has lost", async () => {
+    const tap = (sel) => table.$eval(sel, (e) => e.click());
+    const active = () => table.$eval(".pinner.active", (e) => +e.dataset.pid);
+    for (let i = 0; i < 19; i++) await p2.click('[data-cmd="0:0:1"]');
+    await until(() => table.$eval('[data-cv="1:0:0"]', (e) => e.textContent === "21"), "21 commander damage on player 2");
+    await until(() => table.$eval('[data-lost="1"]', (e) => !e.classList.contains("hidden")), "table shows player 2 has lost");
+    await tap('[data-clock="1"]'); await until(async () => (await active()) === 2, "player 3's turn");
+    await tap('[data-clock="2"]'); await until(async () => (await active()) === 0, "player 1's turn");
+    await tap('[data-clock="0"]'); await until(async () => (await active()) === 2, "player 2 is skipped");
+    // put player 2 back in, and the turn back where the next tests expect it
+    for (let i = 0; i < 19; i++) await p2.click('[data-cmd="0:0:-1"]');
+    await until(() => table.$eval('[data-lost="1"]', (e) => e.classList.contains("hidden")), "player 2 back in");
+    await tap('[data-clock="2"]'); await until(async () => (await active()) === 0, "player 1's turn");
+    await tap('[data-clock="0"]'); await until(async () => (await active()) === 1, "player 2's turn again");
+  });
   await t("renaming on the phone", async () => {
     p1._answer = "Jason";
     await p1.click('[data-a="rename"]');

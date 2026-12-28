@@ -128,11 +128,56 @@
     if (pid === c.holder && c.holder !== c.active) { c.holder = c.active; }
     else if (pid !== c.active) { c.holder = pid; }
     else if (pid === c.active && c.holder !== c.active) { c.holder = c.active; }
-    else nextTurn();
+    else {
+      // passing the turn: keep what's needed to take it back for a few seconds ("Fat Finger Return")
+      const back = { g: game, by: c.active, turn: c.turn, turnUsed: c.turnUsed, warned: c.warned, at: Date.now() };
+      nextTurn();
+      if (c.active !== back.by) {
+        const last = game.log[game.log.length - 1];
+        back.to = c.active; back.toTime = P(c.active).time; back.entry = last && last.kind === "turn" ? last : null;
+        setUndo(back); save(); update(); return;
+      }
+    }
+    clearUndo();
     save(); update();
   }
+  // ---------- Fat Finger Return: take back a turn passed by mistake ----------
+  const UNDO_MS = 10000;
+  let undoPass = null;
+  function setUndo(back) {
+    clearUndo();
+    undoPass = back;
+    back.timer = setTimeout(() => { if (undoPass === back) { undoPass = null; save(); update(); } }, UNDO_MS);
+  }
+  function clearUndo() { if (undoPass) { clearTimeout(undoPass.timer); undoPass = null; } }
+  // Only while the turn is still sitting with the player it was passed to: any other clock change,
+  // or the passer being marked out, ends it.
+  function undoOpen() {
+    const u = undoPass, c = game && game.clock;
+    if (!u || u.g !== game || !c.on || c.active !== u.to || c.holder !== u.to) return null;
+    const back = P(u.by); return back && !back.ko ? u : null;
+  }
+  // pid: the player asking (a phone), or none for the button on the table
+  function fatFingerReturn(pid) {
+    const u = undoOpen(), c = game && game.clock;
+    if (!u || (pid != null && pid !== u.by)) return;
+    clockTick();
+    // the time the clock ran for the next player goes back to the one who passed
+    const back = P(u.by), next = P(u.to), ran = next ? Math.max(0, Math.min(next.time - u.toTime, next.time)) : 0;
+    if (next) next.time -= ran;
+    back.time += ran;
+    c.active = c.holder = u.by; c.turn = u.turn; c.turnUsed = u.turnUsed + ran; c.warned = u.warned;
+    const i = u.entry ? game.log.indexOf(u.entry) : -1;
+    if (i >= 0) game.log.splice(i, 1);
+    // anything noted in those seconds happened during the passer's turn
+    game.log.forEach((e) => { if (e.t >= u.at) { e.turn = u.turn; e.active = u.by; } });
+    clearUndo(); haptic(); save(); update();
+  }
   function nextTurn() {
-    const c = game.clock, order = game.players.map((p) => p.id), alive = living().map((p) => p.id);
+    const c = game.clock, order = game.players.map((p) => p.id);
+    // skip anyone out of the game: marked out, or at a loss the table shows (0 life, 10 poison, 21 commander damage)
+    let alive = living().filter((p) => !losses(p).length).map((p) => p.id);
+    if (!alive.length) alive = living().map((p) => p.id);
     if (!alive.length) return;
     let i = order.indexOf(c.active);
     for (let n = 0; n < order.length; n++) {
@@ -215,6 +260,7 @@
       '<div class="ptiles">' + tiles + "</div>" +
       (game.clock.on ? '<button class="pclock" data-clock="' + p.id + '"><b data-ct="' + p.id + '">0:00</b><i data-cs="' + p.id + '"></i></button>' : "") +
       '<button class="plost hidden" data-lost="' + p.id + '"></button>' +
+      '<button class="pundo hidden" data-undo="' + p.id + '">↩ Fat Finger Return</button>' +
       "</div></div>";
   }
   const shortName = (n) => (/^Player \d+$/.test(n) ? "P" + n.slice(7) : n.split(" ")[0].slice(0, 7));
@@ -246,6 +292,7 @@
       const b = $('[data-badges="' + p.id + '"]');
       if (b) b.innerHTML = COUNTERS.filter((d) => p.c[d.k]).map((d) => '<span title="' + esc(d.label) + '">' + d.icon + (d.flag ? "" : "<b>" + p.c[d.k] + "</b>") + "</span>").join("") + (game.day && p.id === game.players[0].id ? '<span>' + (game.day === "day" ? "☀︎" : "☾") + "</span>" : "") + (host && host.code && host.seats[p.id] ? '<span title="Using a phone">📱</span>' : "");
       for (const q of game.players) [0, 1].forEach((slot) => { const el = $('[data-cv="' + p.id + ":" + q.id + ":" + slot + '"]'); if (el) { const v = (p.cmd[q.id] || [0, 0])[slot]; el.textContent = v; el.parentElement.classList.toggle("lethal", v >= 21); el.parentElement.classList.toggle("some", v > 0); } });
+      const un = $('[data-undo="' + p.id + '"]'); if (un) { const u = undoOpen(); un.classList.toggle("hidden", !(u && u.by === p.id)); }
       const lost = $('[data-lost="' + p.id + '"]'), why = losses(p);
       if (lost) { lost.classList.toggle("hidden", !why.length || p.ko); lost.innerHTML = why.length ? "☠ " + esc(why[0][0]) + " · rule " + why[0][1] + "<br><small>Tap to mark out</small>" : ""; }
     }
@@ -306,6 +353,7 @@
     g.addEventListener("click", (e) => {
       const b = e.target.closest("button"); if (!b) return;
       if (b.dataset.clock) return clockTap(+b.dataset.clock);
+      if (b.dataset.undo) return fatFingerReturn();
       if (b.dataset.menu) return playerMenu(+b.dataset.menu, "player");
       if (b.dataset.lost) { const p = P(+b.dataset.lost); p.ko = true; log({ pid: p.id, kind: "ko", d: 0, v: 1 }); if (game.clock.active === p.id) nextTurn(); save(); update(); return; }
       const a = b.dataset.g;
@@ -475,7 +523,7 @@
     return {
       life: game.life, day: game.day || "",
       players: game.players.map((p) => ({ id: p.id, name: p.name, color: p.color, art: p.art || "", art2: p.art2 || "", life: p.life, c: p.c, cmd: p.cmd, ko: !!p.ko })),
-      clock: { on: !!c.on, active: c.active, holder: c.holder, running: !!c.running, turn: c.turn },
+      clock: { on: !!c.on, active: c.active, holder: c.holder, running: !!c.running, turn: c.turn, undo: undoOpen() ? undoPass.by : -1 },
     };
   }
   function applyRemote(op, pid) {
@@ -488,7 +536,7 @@
     } else if (op.a === "counter") {
       const def = COUNTERS.find((x) => x.k === op.k);
       if (def) changeCounter(pid, def.k, def.flag ? 1 : Math.sign(d));
-    } else if (op.a === "clock" && game.clock.on) clockTap(pid);
+    } else if (op.a === "clock" && game.clock.on) { if (op.k === "undo") fatFingerReturn(pid); else clockTap(pid); }
     else if (op.a === "name") {
       const n = Array.from(String(op.s || "").trim()).slice(0, 18).join("");
       if (!n || n === P(pid).name) return;
