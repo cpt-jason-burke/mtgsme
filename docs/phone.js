@@ -562,9 +562,9 @@
     if (a === "join") return join($("#code").value);
     if (a === "clock") return send({ a: "clock" });
     if (a === "dead") { if (!confirm("Mark yourself as out of the game?")) return; haptic(); return send({ a: "counter", k: "ko" }); }
-    if (a === "undo") { haptic(); selfTurnAt = Date.now(); return send({ a: "clock", k: "undo" }); }
+    if (a === "undo") { haptic(); selfTurnAt = Date.now(); return send({ a: "clock", k: "undo" }); }   // takes back a turn passed by mistake
     if (a === "tsound") { alertOpts.sound = !alertOpts.sound; store.set(ALERT, alertOpts); unlockAudio(); if (alertOpts.sound) setTimeout(chime, 60); return render(); }
-    if (a === "tbuzz") { alertOpts.buzz = !alertOpts.buzz; store.set(ALERT, alertOpts); if (alertOpts.buzz && canBuzz) navigator.vibrate(120); return render(); }   // takes back a turn passed by mistake
+    if (a === "tbuzz") { alertOpts.buzz = !alertOpts.buzz; store.set(ALERT, alertOpts); if (alertOpts.buzz && canBuzz) { try { navigator.vibrate(120); } catch (e) { /* not allowed */ } } return render(); }
     if (a === "seats") { picking = true; msg = ""; return render(); }
     if (a === "back") { picking = false; msg = ""; return render(); }
     if (a === "art") return openArt();
