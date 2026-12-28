@@ -35,12 +35,13 @@
             ".write": "auth != null && data.parent().parent().child('created').val() > now - 86400000 && ((!data.exists() && data.parent().parent().child('members').child(auth.uid).exists() && newData.child('uid').val() === auth.uid) || (data.parent().parent().child('host').val() === auth.uid && !newData.exists()))",
             ".validate": "newData.hasChildren(['uid', 'a', 't'])",
             "uid": { ".validate": "newData.isString()" },
-            "a": { ".validate": "newData.isString() && newData.val().matches(/^(life|cmd|counter|clock|name)$/)" },
+            "a": { ".validate": "newData.isString() && newData.val().matches(/^(life|cmd|counter|clock|name|art)$/)" },
             "d": { ".validate": "newData.isNumber() && newData.val() >= -50 && newData.val() <= 50" },
             "from": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 5" },
             "slot": { ".validate": "newData.isNumber() && (newData.val() === 0 || newData.val() === 1)" },
             "k": { ".validate": "newData.isString() && newData.val().length <= 12" },
             "s": { ".validate": "newData.isString() && newData.val().length <= 18" },
+            "n": { ".validate": "newData.isString() && newData.val().length <= 150" },
             "t": { ".validate": "newData.val() === now" },
             "$other": { ".validate": false }
           }

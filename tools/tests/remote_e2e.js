@@ -84,6 +84,24 @@ async function until(fn, what, ms) {
     for (let i = 0; i < 10; i++) await p1.click('.lb[data-d="1"]', { delay: 0 });
     await until(async () => (await tlife(0)) === 52, "table life 52");
   });
+  await t("holding + on the phone adds 10 at a time, like the table", async () => {
+    const before = await tlife(0);
+    await p1.bringToFront();
+    const box = await p1.$('.lb[data-d="1"]').then((b) => b.boundingBox());
+    await p1.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
+    // held until it has repeated, not for a set time: timers run slowly when several test pages share one machine
+    const plife = () => p1.$eval("#life", (e) => +e.textContent);
+    await p1.mouse.down();
+    await until(async () => (await plife()) >= before + 20, "held life on the phone", 15000);
+    await p1.mouse.up();
+    await p1.waitForTimeout(800);
+    const got = await until(async () => { const v = await tlife(0); return v === (await plife()) ? v - before : 0; }, "table caught up") ;
+    if (got < 20 || got % 10) throw new Error("held change was " + got + ", expected tens with no extra +1");
+    await p1.click('.steps button:nth-child(2)'); await p1.click('.steps button:nth-child(2)');   // −5 twice to get back toward 40
+    await until(async () => (await tlife(0)) === before + got - 10, "steps still work");
+    const life = await tlife(0);
+    await p1.click('.lb[data-d="-1"]'); await until(async () => (await tlife(0)) === life - 1, "a quick tap still counts 1");
+  });
   await t("phone 2 joins by typing the code and can't take player 1", async () => {
     await p2.goto(base + "remote.html");
     await p2.fill("#code", code.toLowerCase());
@@ -107,6 +125,35 @@ async function until(fn, what, ms) {
     await until(() => table.$eval('[data-badges="0"]', (e) => e.textContent.includes("♛")), "monarch moves");
     await until(() => table.$eval('[data-badges="1"]', (e) => !e.textContent.includes("♛")), "monarch leaves player 2");
   });
+  await t("holding a counter's + repeats it", async () => {
+    await p2.bringToFront();   // a page in the background has its timers paused
+    const btn = await p2.$('[data-ct="energy:1"]'); await btn.scrollIntoViewIfNeeded();
+    const box = await btn.boundingBox();
+    await p2.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
+    const before = await p2.$eval('[data-ctv="energy"]', (e) => +e.textContent);
+    await p2.mouse.down();
+    await until(() => p2.$eval('[data-ctv="energy"]', (e, b) => +e.textContent >= b + 2, before), "energy up by 2 or more while held", 15000);
+    await p2.mouse.up();
+  });
+  await t("while one finger holds, another finger's tap still counts once", async () => {
+    await p2.bringToFront();
+    const r = await p2.evaluate(async () => {
+      const q = (s) => document.querySelector(s), wait = (ms) => new Promise((r) => setTimeout(r, ms));
+      const life = () => +q("#life").textContent, exp = () => +q('[data-ctv="exp"]').textContent;
+      const fire = (el, type, id) => el.dispatchEvent(new PointerEvent(type, { pointerId: id, bubbles: true, isPrimary: id === 1 }));
+      const l0 = life(), x0 = exp();
+      fire(q('.lb[data-d="1"]'), "pointerdown", 1);
+      const t0 = Date.now(); while (life() < l0 + 10 && Date.now() - t0 < 15000) await wait(50);
+      const tap = q('[data-ct="exp:1"]');
+      fire(tap, "pointerdown", 2); fire(tap, "pointerup", 2); tap.click();   // a second finger taps a counter
+      await wait(100);
+      fire(q('.lb[data-d="1"]'), "pointerup", 1); q('.lb[data-d="1"]').click();   // the held finger lets go
+      const t1 = Date.now(); while (exp() !== x0 + 1 && Date.now() - t1 < 8000) await wait(50);
+      await wait(800);
+      return { life: life() - l0, exp: exp() - x0 };
+    });
+    if (r.life < 10 || r.life % 10 || r.exp !== 1) throw new Error(JSON.stringify(r));
+  });
   if (process.env.SHOTS) {   // SHOTS=folder saves pictures of both screens to look at
     await p2.screenshot({ path: path.join(process.env.SHOTS, "phone.png"), fullPage: true });
     await p1.screenshot({ path: path.join(process.env.SHOTS, "phone-top.png") });
@@ -126,9 +173,26 @@ async function until(fn, what, ms) {
     await p1.click('[data-a="rename"]');
     await until(() => table.$eval('.pinner[data-pid="0"] .pname', (e) => e.textContent === "Jason"), "name on table");
   });
+  await t("phone picks background art from a card search, and the table shows it", async () => {
+    await p1.route(/cards\/autocomplete/, (r) => r.fulfill({ json: { object: "catalog", data: ["Sol Ring", "Solemn Simulacrum"] } }));
+    await p1.bringToFront();
+    await p1.click('[data-a="art"]');
+    await p1.fill("#artq", "sol");
+    await until(() => p1.$('[data-art-pick="Solemn Simulacrum"]'), "search results");
+    await p1.click('[data-art-pick="Solemn Simulacrum"]');
+    await until(() => table.$eval('.pinner[data-pid="0"] .pbg', (e) => e.dataset.art === "Solemn Simulacrum"), "art on the table");
+    await until(() => p1.$eval(".me .bg", (e) => e.dataset.art === "Solemn Simulacrum"), "art on the phone");
+    await until(() => p2.$eval('.cmd span', () => true), "phone 2 still fine");
+    await p1.click('[data-a="art"]');
+    await p1.click("[data-art-clear]");
+    await until(() => table.$eval('.pinner[data-pid="0"] .pbg', (e) => e.dataset.art === ""), "art cleared on the table");
+    if (await p1.$(".artpick")) throw new Error("picker still open");
+  });
   await t("table frees a seat and the phone is asked to pick again", async () => {
+    await p2.click('[data-a="art"]');   // a search window open on the phone closes with the seat
     await table.click('[data-rfree="1"]');
     await until(() => p2.$(".seat"), "seat list on phone 2");
+    if (await p2.$(".artpick")) throw new Error("background search still open on the seat list");
     await until(() => p2.$eval(".err", (e) => e.textContent.includes("freed")), "freed message");
     await p2.click('.seat[data-seat="2"]');
     await until(() => p2.$("#life"), "phone 2 on player 3");

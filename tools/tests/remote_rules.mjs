@@ -64,6 +64,8 @@ await deny("phone 1 sends an unknown action", push(p1.r(R + "/ops"), { uid: p1.u
 await deny("phone 1 sends a huge change", push(p1.r(R + "/ops"), { uid: p1.uid, a: "life", d: -9999, t: serverTimestamp() }));
 await deny("phone 1 sends extra fields", push(p1.r(R + "/ops"), { uid: p1.uid, a: "life", d: 1, t: serverTimestamp(), x: "y" }));
 await deny("phone 1 sends a long name", push(p1.r(R + "/ops"), { uid: p1.uid, a: "name", s: "x".repeat(40), t: serverTimestamp() }));
+await allow("phone 1 picks background art", push(p1.r(R + "/ops"), { uid: p1.uid, a: "art", n: "Atraxa, Praetors' Voice", t: serverTimestamp() }));
+await deny("phone 1 sends a very long card name", push(p1.r(R + "/ops"), { uid: p1.uid, a: "art", n: "x".repeat(200), t: serverTimestamp() }));
 const ops = (await get(host.r(R + "/ops"))).val() || {};
 const first = Object.keys(ops)[0];
 await deny("phone 1 deletes a change", remove(p1.r(R + "/ops/" + first)));
