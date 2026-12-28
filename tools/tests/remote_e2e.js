@@ -271,6 +271,41 @@ async function until(fn, what, ms) {
   });
   await t("no page errors", async () => { if (errors.length) throw new Error(errors.join(" | ")); });
 
+  // Turning the table sideways, with iPad Safari's habit of reporting the old width and height
+  // at the first resize: every panel's name and commander damage tiles must end up inside it.
+  await t("turned screen keeps every label inside its panel", async () => {
+    const tv = await device(820, 1180);
+    try {
+      await tv.goto(base + "index.html");
+      await tv.waitForFunction(() => window.MTGPlay, null, { timeout: 30000 });
+      await tv.click('nav.tabbar [data-tab="play"]');
+      await tv.click('[data-p="count"][data-v="4"]');
+      await tv.click('[data-p="start"]');
+      await tv.waitForSelector("#game .pinner");
+      const inside = () => tv.$$eval("#game .pcell", (cs) => cs.every((c) => {
+        const r = c.getBoundingClientRect();
+        return [".pname", ".ptiles"].every((sel) => {
+          const n = c.querySelector(sel).getBoundingClientRect();
+          return n.width > 0 && n.left >= r.left - 1 && n.right <= r.right + 1 && n.top >= r.top - 1 && n.bottom <= r.bottom + 1;
+        });
+      }));
+      if (!(await inside())) throw new Error("labels outside their panels before turning");
+      // keep reporting the portrait size while the window turns, then put the real values back without another event
+      await tv.evaluate(() => {
+        const w = innerWidth, h = innerHeight;
+        window.__real = ["innerWidth", "innerHeight"].map((k) => [k, Object.getOwnPropertyDescriptor(window, k)]);
+        Object.defineProperty(window, "innerWidth", { configurable: true, get: () => w });
+        Object.defineProperty(window, "innerHeight", { configurable: true, get: () => h });
+      });
+      await tv.setViewportSize({ width: 1180, height: 820 });
+      await tv.waitForTimeout(100);
+      await tv.evaluate(() => window.__real.forEach(([k, d]) => { if (d) Object.defineProperty(window, k, d); else delete window[k]; }));
+      eq(await tv.evaluate(() => innerWidth), 1180, "real width back");
+      await until(async () => (await tv.$$eval("#game .pcell", (cs) => cs.map((c) => c.dataset.rot).join())) === "180,180,0,0" && (await inside()), "panels laid out for the turned screen", 5000);
+      if (process.env.SHOTS) await tv.screenshot({ path: path.join(process.env.SHOTS, "table-turned.png") });
+    } finally { await tv.context().close(); }
+  });
+
   await browser.close(); server.close();
   console.log("e2e: " + pass + " passed, " + fail + " failed");
   process.exit(fail ? 1 : 0);
