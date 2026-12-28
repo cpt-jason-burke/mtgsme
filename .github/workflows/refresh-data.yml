@@ -53,6 +53,8 @@ jobs:
             rm -rf cards_lean cards_with_rulings
             python3 tools/build_cards.py /tmp/mse cards_lean lean
             python3 tools/build_cards.py /tmp/mse cards_with_rulings
+            # the card and rules files the "Ask the judge" helper reads (docs/data/judge)
+            python3 tools/build_judge.py || echo "Judge data build failed; keeping the previous judge data."
             touch /tmp/cards-built
           else
             cp /tmp/rules_CR.prev rules_CR.txt

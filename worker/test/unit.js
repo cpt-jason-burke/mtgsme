@@ -1,0 +1,382 @@
+// Unit tests for the judge helper: lookups against the real built files,
+// name folding that matches the Python builder, sign-in token checks, and the
+// Claude question loop with a stand-in client.  Run: node test/unit.js
+import assert from "node:assert/strict";
+import { readFileSync, existsSync } from "node:fs";
+import { execFileSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
+import path from "node:path";
+import Anthropic from "@anthropic-ai/sdk";
+import { Data, DataError, norm, prefix, MAX_TOOL_TEXT } from "../src/data.js";
+import { verifyIdToken, AuthError, _resetKeys } from "../src/auth.js";
+import { askJudge, JudgeError, MAX_ROUNDS, MAX_PER_ROUND, MAX_LOOKUPS } from "../src/judge.js";
+
+const here = path.dirname(fileURLToPath(import.meta.url));
+const repo = path.resolve(here, "../..");
+const judgeDir = path.join(repo, "docs/data/judge");
+let fails = 0, passes = 0;
+async function t(name, fn) {
+  try { await fn(); passes++; } catch (e) { fails++; console.log("FAIL", name, "\n ", e && e.stack || e); }
+}
+
+// A fetcher that serves docs/data/judge from disk, counting requests.
+function diskFetcher(counter = { n: 0 }) {
+  return async (url) => {
+    counter.n++;
+    const rel = url.replace("https://data.test/judge/", "");
+    const f = path.join(judgeDir, rel);
+    if (!f.startsWith(judgeDir) || !existsSync(f)) return new Response("nope", { status: 404 });
+    return new Response(readFileSync(f), { status: 200, headers: { "content-type": "application/json" } });
+  };
+}
+const data = () => new Data("https://data.test/judge", diskFetcher());
+
+// ---------- norm() matches tools/build_judge.py ----------
+await t("norm matches Python", async () => {
+  const names = ["Æther Vial", "Jötun Grunt", "Lim-Dûl's Vault", "Borrowing 100,000 Arrows", "Armed // Dangerous",
+    "Sol Ring", "Ætherize", "Dandân", "Séance", "Kongming, \"Sleeping Dragon\"", "Bartholomew del Rey", "Œ test", "", "!!!"];
+  const py = execFileSync("python3", ["-c", `
+import json,sys,re,unicodedata
+def norm(s):
+    s = s.lower().replace("æ", "ae").replace("œ", "oe")
+    s = unicodedata.normalize("NFKD", s)
+    s = "".join(c for c in s if not unicodedata.category(c).startswith("M"))
+    return re.sub(r"[^a-z0-9]", "", s)
+print(json.dumps([norm(n) for n in json.load(sys.stdin)]))`], { input: JSON.stringify(names) }).toString();
+  assert.deepEqual(names.map(norm), JSON.parse(py));
+  // and the builder's own norm() is that same function
+  const src = readFileSync(path.join(repo, "tools/build_judge.py"), "utf8");
+  assert.match(src, /s = s\.lower\(\)\.replace\("æ", "ae"\)\.replace\("œ", "oe"\)/);
+  assert.equal(prefix("ab", 4), "ab__");
+  assert.equal(prefix("abcdef", 3), "abc");
+});
+
+// ---------- cards ----------
+await t("exact card", async () => {
+  const r = await data().lookupCard("Rhystic Study");
+  assert.match(r, /^## Rhystic Study\n/);
+  assert.match(r, /Whenever an opponent casts a spell/);
+});
+await t("card in a split file (th -> deeper)", async () => {
+  const th = JSON.parse(readFileSync(path.join(judgeDir, "c/th.json"), "utf8"));
+  assert.equal(th._split, true);
+  const r = await data().lookupCard("Thassa's Oracle");
+  assert.match(r, /^## Thassa's Oracle\n/);
+});
+await t("case, accents and punctuation don't matter", async () => {
+  const a = await data().lookupCard("aether vial");
+  const b = await data().lookupCard("Æther Vial");
+  assert.match(a, /^## Aether Vial/);
+  assert.equal(a, b);
+  assert.match(await data().lookupCard("THASSAS ORACLE"), /^## Thassa's Oracle/);
+});
+await t("split card by full name gives both halves", async () => {
+  const r = await data().lookupCard("Armed // Dangerous");
+  assert.match(r, /## Armed\n/);
+  assert.match(r, /## Dangerous\n/);
+});
+await t("double-faced card by back face", async () => {
+  const r = await data().lookupCard("Bearer of Overwhelming Truths");
+  assert.match(r, /Daring Sleuth/);
+});
+await t("near miss suggests names", async () => {
+  const r = await data().lookupCard("Rhystic Stud");
+  assert.match(r, /Close names: .*Rhystic Study/);
+});
+await t("unknown card", async () => {
+  assert.match(await data().lookupCard("Zzqx Nonexistent Card"), /No card named/);
+  assert.match(await data().lookupCard("   "), /Give the card's name/);
+  assert.match(await data().lookupCard("x"), /No card named|Close names/);
+});
+await t("long card text is capped", async () => {
+  // Find the longest card block and check it comes back capped.
+  let longest = ["", ""];
+  for (const f of ["c/ch.json", "c/co.json", "c/fo.json"]) {
+    const p = path.join(judgeDir, f);
+    if (!existsSync(p)) continue;
+    const j = JSON.parse(readFileSync(p, "utf8"));
+    for (const [k, v] of Object.entries(j)) if (typeof v === "string" && v.length > longest[1].length) longest = [k, v];
+  }
+  const name = longest[1].split("\n", 1)[0].slice(3);
+  const r = await data().lookupCard(name);
+  assert.ok(r.length <= MAX_TOOL_TEXT + 80, "length " + r.length);
+});
+
+// ---------- rules ----------
+await t("rule with subrules", async () => {
+  const r = await data().getRule("702.19");
+  assert.match(r, /^702\.19 Trample\n702\.19a /);
+  assert.match(r, /702\.19b /);
+  assert.doesNotMatch(r, /702\.190/);
+});
+await t("702.1 is not 702.10", async () => {
+  const r = await data().getRule("702.1");
+  assert.match(r, /^702\.1 /);
+  assert.doesNotMatch(r, /^702\.10/m);
+});
+await t("one subrule, written loosely", async () => {
+  assert.match(await data().getRule("CR 702.19B"), /^702\.19b /);
+  assert.match(await data().getRule("rule 702.19b."), /^702\.19b /);
+});
+await t("section lists its parts", async () => {
+  const r = await data().getRule("702");
+  assert.match(r, /^702\. Keyword Abilities/);
+  assert.match(r, /702\.19 Trample/);
+  assert.ok(r.length <= MAX_TOOL_TEXT + 80);
+});
+await t("bad and missing rules", async () => {
+  assert.match(await data().getRule("hello"), /not a rule number/);
+  assert.match(await data().getRule("702.999"), /no rule 702\.999/);
+  assert.match(await data().getRule("999.1"), /no rule 999\.1/);
+  assert.match(await data().getRule("../../x"), /not a rule number/);
+});
+await t("search finds keywords and glossary", async () => {
+  const r = await data().searchRules("trample and deathtouch");
+  assert.match(r, /702\.19 Trample/);
+  assert.match(r, /702\.2 Deathtouch/);
+  assert.match(r, /Glossary "Trample"/);
+  assert.match(r, /effective /);
+  const c = await data().searchRules("commander damage");
+  assert.match(c, /903/);
+  assert.match(await data().searchRules("the and of"), /Give a few words/);
+  assert.match(await data().searchRules("qqqzzz"), /Nothing matched/);
+});
+await t("data errors are DataError", async () => {
+  const d = new Data("https://down.test/judge", async () => new Response("x", { status: 500 }));
+  await assert.rejects(() => d.getRule("702.19x"), DataError);
+  const d2 = new Data("https://down2.test/judge", async () => { throw new Error("down"); });
+  await assert.rejects(() => d2.lookupCard("Thoughtseize"), DataError);
+  assert.throws(() => new Data(""), DataError);
+  await assert.rejects(() => data().file("../secret.json"), DataError);
+});
+await t("files are cached", async () => {
+  const n = { n: 0 };
+  const d = new Data("https://data.test/judge", diskFetcher(n));
+  await d.getRule("613.1"); const a = n.n;
+  await d.getRule("613.2"); assert.equal(n.n, a);
+});
+
+// ---------- sign-in tokens ----------
+const enc = (o) => Buffer.from(JSON.stringify(o)).toString("base64url");
+const pair = await crypto.subtle.generateKey({ name: "RSASSA-PKCS1-v1_5", modulusLength: 2048, publicExponent: new Uint8Array([1, 0, 1]), hash: "SHA-256" }, true, ["sign", "verify"]);
+const other = await crypto.subtle.generateKey({ name: "RSASSA-PKCS1-v1_5", modulusLength: 2048, publicExponent: new Uint8Array([1, 0, 1]), hash: "SHA-256" }, true, ["sign", "verify"]);
+const jwk = { ...(await crypto.subtle.exportKey("jwk", pair.publicKey)), kid: "k1", alg: "RS256", use: "sig" };
+const jwksFetcher = (count) => async () => { count && count.n++; return new Response(JSON.stringify({ keys: [jwk] }), { headers: { "cache-control": "public, max-age=20000" } }); };
+async function sign(body, { key = pair.privateKey, kid = "k1", alg = "RS256" } = {}) {
+  const h = enc({ alg, kid, typ: "JWT" }), b = enc(body);
+  const s = await crypto.subtle.sign("RSASSA-PKCS1-v1_5", key, new TextEncoder().encode(h + "." + b));
+  return h + "." + b + "." + Buffer.from(s).toString("base64url");
+}
+const now = 1_800_000_000;
+const good = { aud: "mtgsme-play", iss: "https://securetoken.google.com/mtgsme-play", sub: "uidA1", iat: now - 100, exp: now + 3000, auth_time: now - 100 };
+const v = (tok, extra = {}) => verifyIdToken(tok, "mtgsme-play", { jwksURL: "https://keys.test", fetcher: jwksFetcher(), now, ...extra });
+
+await t("good token", async () => { _resetKeys(); assert.equal(await v(await sign(good)), "uidA1"); });
+await t("bad tokens are refused", async () => {
+  const cases = [
+    ["expired", { ...good, exp: now - 1 }],
+    ["wrong project", { ...good, aud: "other" }],
+    ["wrong issuer", { ...good, iss: "https://evil.test/mtgsme-play" }],
+    ["future iat", { ...good, iat: now + 1000 }],
+    ["future auth_time", { ...good, auth_time: now + 1000 }],
+    ["no sub", { ...good, sub: "" }],
+    ["odd sub", { ...good, sub: "a/b" }],
+    ["no exp", { ...good, exp: undefined }],
+  ];
+  for (const [name, body] of cases) { _resetKeys(); await assert.rejects(v(await sign(body)), AuthError, name); }
+  _resetKeys();
+  await assert.rejects(v(await sign(good, { key: other.privateKey })), AuthError, "other key");
+  await assert.rejects(v(await sign(good, { kid: "k2" })), AuthError, "unknown kid");
+  await assert.rejects(v(await sign(good, { alg: "HS256" })), AuthError, "alg");
+  const tok = await sign(good);
+  const [h, b, s] = tok.split(".");
+  await assert.rejects(v(h + "." + enc({ ...good, sub: "uidB" }) + "." + s), AuthError, "edited body");
+  await assert.rejects(v(h + "." + b), AuthError, "two parts");
+  await assert.rejects(v(""), AuthError, "empty");
+  await assert.rejects(v(undefined), AuthError, "missing");
+  await assert.rejects(v("x".repeat(5000)), AuthError, "huge");
+  await assert.rejects(v("@@.@@.@@"), AuthError, "garbage");
+});
+await t("keys are fetched once, and not again for every unknown key", async () => {
+  _resetKeys();
+  const count = { n: 0 };
+  const o = { fetcher: jwksFetcher(count) };
+  await v(await sign(good), o); await v(await sign(good), o);
+  assert.equal(count.n, 1);
+  await assert.rejects(v(await sign(good, { kid: "nope" }), o), AuthError);
+  await assert.rejects(v(await sign(good, { kid: "nope" }), o), AuthError);
+  assert.equal(count.n, 1);
+});
+await t("key server down", async () => {
+  _resetKeys();
+  await assert.rejects(v(await sign(good), { fetcher: async () => new Response("x", { status: 500 }) }), AuthError);
+  await assert.rejects(v(await sign(good), { fetcher: async () => { throw new Error("down"); } }), AuthError);
+});
+
+// ---------- the Claude loop ----------
+function fakeClient(script) {
+  const calls = [];
+  return {
+    calls,
+    beta: { messages: { create: async (params, opts) => {
+      calls.push({ params: JSON.parse(JSON.stringify(params)), opts });
+      const step = script[calls.length - 1];
+      if (!step) throw new Error("unexpected call " + calls.length);
+      if (step instanceof Error) throw step;
+      return { model: params.model, usage: { input_tokens: 10, output_tokens: 5 }, ...step };
+    } } },
+  };
+}
+const toolUse = (id, name, input) => ({ type: "tool_use", id, name, input });
+const env = { ANTHROPIC_API_KEY: "test" };
+const apiErr = (Cls, status) => new Cls(status, { type: "error", error: { type: "x", message: "m" } }, "m", new Headers());
+
+await t("tool loop: lookups then answer", async () => {
+  const c = fakeClient([
+    { stop_reason: "tool_use", content: [{ type: "thinking", thinking: "", signature: "s" }, toolUse("t1", "lookup_card", { name: "Rhystic Study" }), toolUse("t2", "get_rule", { number: "702.19b" })] },
+    { stop_reason: "tool_use", content: [toolUse("t3", "search_rules", { query: "trample" })] },
+    { stop_reason: "end_turn", content: [{ type: "text", text: "Yes.\nBecause (CR 702.19b)." }] },
+  ]);
+  const r = await askJudge(env, data(), "Does trample work?", { client: c });
+  assert.equal(r.text, "Yes.\nBecause (CR 702.19b).");
+  assert.equal(r.rounds, 3);
+  assert.equal(c.calls.length, 3);
+  const p0 = c.calls[0].params;
+  assert.equal(p0.model, "claude-opus-5-6");
+  assert.deepEqual(p0.thinking, { type: "adaptive" });
+  assert.deepEqual(p0.output_config, { effort: "medium" });
+  assert.deepEqual(p0.betas, ["server-side-fallback-2026-07-01"]);
+  assert.equal(p0.fallbacks, "default");
+  assert.deepEqual(p0.cache_control, { type: "ephemeral" });
+  assert.equal(p0.tool_choice, undefined);
+  assert.match(p0.system, /took effect/);
+  // Round 2 carries round 1's reply unchanged, then the tool results.
+  const m = c.calls[1].params.messages;
+  assert.equal(m.length, 3);
+  assert.equal(m[1].role, "assistant");
+  assert.equal(m[1].content[0].type, "thinking");
+  assert.equal(m[2].content.length, 2);
+  assert.equal(m[2].content[0].tool_use_id, "t1");
+  assert.match(m[2].content[0].content, /^## Rhystic Study/);
+  assert.match(m[2].content[1].content, /^702\.19b /);
+  assert.equal(c.calls[2].params.messages.length, 5);
+});
+await t("tool loop: stops after MAX_ROUNDS with tool_choice none", async () => {
+  const script = [];
+  for (let i = 0; i < MAX_ROUNDS; i++) script.push({ stop_reason: "tool_use", content: [toolUse("t" + i, "get_rule", { number: "100.1" })] });
+  script.push({ stop_reason: "end_turn", content: [{ type: "text", text: "Final." }] });
+  const c = fakeClient(script);
+  const r = await askJudge(env, data(), "q?", { client: c });
+  assert.equal(r.text, "Final.");
+  assert.equal(c.calls.length, MAX_ROUNDS + 1);
+  assert.deepEqual(c.calls[MAX_ROUNDS].params.tool_choice, { type: "none" });
+  for (let i = 0; i < MAX_ROUNDS; i++) assert.equal(c.calls[i].params.tool_choice, undefined);
+});
+await t("tool loop: lookups are capped per reply and per question", async () => {
+  const many = (p, n) => Array.from({ length: n }, (_, i) => toolUse(p + i, "get_rule", { number: "100.1" }));
+  const c = fakeClient([
+    { stop_reason: "tool_use", content: many("a", MAX_PER_ROUND + 2) },
+    { stop_reason: "tool_use", content: many("b", MAX_PER_ROUND) },
+    { stop_reason: "tool_use", content: many("c", 3) },
+    { stop_reason: "end_turn", content: [{ type: "text", text: "Done." }] },
+  ]);
+  const r = await askJudge(env, data(), "q?", { client: c });
+  assert.equal(r.text, "Done.");
+  const res = (i) => c.calls[i].params.messages.at(-1).content;
+  const r1 = res(1), r2 = res(2), r3 = res(3);
+  assert.equal(r1.length, MAX_PER_ROUND + 2);
+  assert.equal(r1.filter((x) => !x.is_error).length, MAX_PER_ROUND);
+  assert.match(r1.at(-1).content, /Too many lookups at once/);
+  assert.equal(r2.filter((x) => !x.is_error).length, MAX_LOOKUPS - MAX_PER_ROUND);
+  assert.equal(r3.length, 3);
+  assert.ok(r3.every((x) => x.is_error && /No more lookups/.test(x.content)));
+  for (const [i, x] of [...r1, ...r2, ...r3].entries()) assert.ok(x.tool_use_id, "every call answered " + i);
+});
+await t("tool loop: bad tool input becomes an error result", async () => {
+  const c = fakeClient([
+    { stop_reason: "tool_use", content: [toolUse("a", "lookup_card", {}), toolUse("b", "get_rule", { number: 5 }), toolUse("c", "nuke", { x: 1 }), toolUse("d", "search_rules", { query: "x".repeat(300) })] },
+    { stop_reason: "end_turn", content: [{ type: "text", text: "ok" }] },
+  ]);
+  await askJudge(env, data(), "q?", { client: c });
+  const res = c.calls[1].params.messages[2].content;
+  assert.equal(res.length, 4);
+  for (const r of res) assert.equal(r.is_error, true);
+});
+await t("tool loop: data outage is told to Claude, not thrown", async () => {
+  const bad = new Data("https://down3.test/judge", async () => new Response("x", { status: 503 }));
+  const c = fakeClient([
+    { stop_reason: "tool_use", content: [toolUse("a", "lookup_card", { name: "Sol Ring" })] },
+    { stop_reason: "end_turn", content: [{ type: "text", text: "Couldn't look it up." }] },
+  ]);
+  const r = await askJudge(env, bad, "q?", { client: c });
+  assert.equal(r.text, "Couldn't look it up.");
+  assert.equal(c.calls[1].params.messages[2].content[0].is_error, true);
+  assert.doesNotMatch(c.calls[0].params.system, /took effect/);
+});
+await t("refusal", async () => {
+  const r = await askJudge(env, data(), "q?", { client: fakeClient([{ stop_reason: "refusal", content: [] }]) });
+  assert.equal(r.refused, true);
+});
+await t("refusal mid tool call runs no tools", async () => {
+  const c = fakeClient([{ stop_reason: "refusal", content: [toolUse("a", "lookup_card", { name: "Sol" })] }]);
+  const r = await askJudge(env, data(), "q?", { client: c });
+  assert.equal(r.refused, true);
+  assert.equal(c.calls.length, 1);
+});
+await t("max_tokens with text is cut, without text fails as spent", async () => {
+  const r = await askJudge(env, data(), "q?", { client: fakeClient([{ stop_reason: "max_tokens", content: [{ type: "text", text: "Partial" }] }]) });
+  assert.equal(r.cut, true);
+  await assert.rejects(askJudge(env, data(), "q?", { client: fakeClient([{ stop_reason: "max_tokens", content: [toolUse("a", "lookup_card", { name: "S" })] }]) }),
+    (e) => e instanceof JudgeError && e.kind === "failed" && e.spent === true);
+});
+await t("API errors map to kinds and spent", async () => {
+  const cases = [
+    [apiErr(Anthropic.RateLimitError, 429), "busy"],
+    [apiErr(Anthropic.AuthenticationError, 401), "config"],
+    [apiErr(Anthropic.PermissionDeniedError, 403), "config"],
+    [apiErr(Anthropic.BadRequestError, 400), "failed"],
+    [apiErr(Anthropic.InternalServerError, 529), "busy"],
+    [apiErr(Anthropic.InternalServerError, 500), "failed"],
+    [new Anthropic.APIConnectionTimeoutError({ message: "t" }), "failed"],
+    [new Error("weird"), "failed"],
+  ];
+  for (const [err, kind] of cases) {
+    await assert.rejects(askJudge(env, data(), "q?", { client: fakeClient([err]) }),
+      (e) => e instanceof JudgeError && e.kind === kind && e.spent === false, kind + " " + err.constructor.name);
+  }
+  // An error after a paid round counts as spent.
+  await assert.rejects(askJudge(env, data(), "q?", { client: fakeClient([
+    { stop_reason: "tool_use", content: [toolUse("a", "get_rule", { number: "100.1" })] }, apiErr(Anthropic.InternalServerError, 500)]) }),
+    (e) => e instanceof JudgeError && e.spent === true);
+});
+await t("deadline", async () => {
+  let clock = 0;
+  const c = fakeClient([
+    { stop_reason: "tool_use", content: [toolUse("a", "get_rule", { number: "100.1" })] },
+  ]);
+  const orig = c.beta.messages.create;
+  c.beta.messages.create = async (p, o) => { const r = await orig(p, o); clock += 96_000; return r; };
+  await assert.rejects(askJudge(env, data(), "q?", { client: c, now: () => clock }),
+    (e) => e instanceof JudgeError && /time/.test(e.message) && e.spent === true);
+  assert.ok(c.calls[0].opts.timeout <= 90_000);
+});
+await t("no key", async () => {
+  await assert.rejects(askJudge({}, data(), "q?"), (e) => e instanceof JudgeError && e.kind === "config");
+});
+await t("Haiku gets no fallbacks; settings are honored", async () => {
+  const c = fakeClient([{ stop_reason: "end_turn", content: [{ type: "text", text: "ok" }] }]);
+  await askJudge({ ...env, CLAUDE_MODEL: "claude-haiku-5-5", CLAUDE_EFFORT: "low" }, data(), "q?", { client: c });
+  assert.equal(c.calls[0].params.fallbacks, undefined);
+  assert.equal(c.calls[0].params.betas, undefined);
+  assert.deepEqual(c.calls[0].params.output_config, { effort: "low" });
+  const c2 = fakeClient([{ stop_reason: "end_turn", content: [{ type: "text", text: "ok" }] }]);
+  await askJudge({ ...env, CLAUDE_MODEL: "claude-sonnet-5-6" }, data(), "q?", { client: c2 });
+  assert.equal(c2.calls[0].params.fallbacks, "default");
+});
+await t("empty answer fails", async () => {
+  await assert.rejects(askJudge(env, data(), "q?", { client: fakeClient([{ stop_reason: "end_turn", content: [] }]) }),
+    (e) => e instanceof JudgeError && e.spent);
+});
+
+console.log(`unit: ${passes} passed, ${fails} failed`);
+process.exit(fails ? 1 : 0);

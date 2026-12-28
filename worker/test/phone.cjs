@@ -1,0 +1,206 @@
+// Browser check of the phone's "Ask the judge" box (docs/judge.js), with the judge helper and
+// Firebase faked in the page. Run: NODE_PATH="$(npm root -g)" node worker/test/phone.cjs
+// (needs Playwright; CHROMIUM_PATH can name a Chromium to use).
+"use strict";
+const path = require("path"), http = require("http"), fs = require("fs");
+const { chromium } = require("playwright");
+const DOCS = path.join(__dirname, "..", "..", "docs");
+const JUDGE = "https://judge.test";
+
+// A bare page with the suggestion box and judge.js, like remote.html once a seat is picked.
+const PAGE = `<!doctype html><html><head><meta charset="utf-8"><style>:root{--line:#333;--line2:#444;--ember:#e60;--ember-hi:#f80;--bad:#f44;--mute:#999}</style></head>
+<body><div id="app"></div><section id="ideabox" hidden><h2>Suggestions</h2></section>
+<script src="judge.js"></script></body></html>`;
+
+const server = http.createServer((req, res) => {
+  const u = req.url.split("?")[0];
+  if (u === "/test.html") { res.writeHead(200, { "content-type": "text/html" }); return res.end(PAGE); }
+  const f = path.join(DOCS, u);
+  if (!f.startsWith(DOCS) || !fs.existsSync(f)) { res.writeHead(404); return res.end(); }
+  res.writeHead(200, { "content-type": "text/javascript" });
+  fs.createReadStream(f).pipe(res);
+});
+
+let pass = 0, fail = 0;
+async function t(name, fn) { try { await fn(); pass++; } catch (e) { fail++; console.log("FAIL " + name + ": " + String(e.message).split("\n")[0]); } }
+const eq = (a, b, what) => { if (a !== b) throw new Error((what || "value") + ": expected " + JSON.stringify(b) + ", got " + JSON.stringify(a)); };
+async function until(fn, what, ms) {
+  const end = Date.now() + (ms || 5000); let last;
+  while (Date.now() < end) { try { last = await fn(); if (last) return last; } catch (e) { last = e.message; } await new Promise((r) => setTimeout(r, 50)); }
+  throw new Error("timed out waiting for " + what + (last ? " (last: " + last + ")" : ""));
+}
+
+(async () => {
+  await new Promise((r) => server.listen(0, "127.0.0.1", r));
+  const base = "http://127.0.0.1:" + server.address().port + "/test.html";
+  const browser = await chromium.launch(process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH, args: ["--no-sandbox", "--disable-setuid-sandbox", "--no-zygote", "--use-gl=angle", "--use-angle=swiftshader", "--in-process-gpu"] } : {});
+  const errors = [];
+
+  // judge: a function(path, body, headers) => {status, json} or "hang" or "drop"
+  async function phone({ url = JUDGE, configured = true, room = "ABCDEF", judge, signedIn = true } = {}) {
+    const ctx = await browser.newContext({ viewport: { width: 390, height: 844 } });
+    const calls = [];
+    await ctx.addInitScript(({ url, configured, room, signedIn }) => {
+      window.MTGSME_JUDGE = { url };
+      if (room) localStorage.setItem("phone-remote-v1", JSON.stringify({ code: room }));
+      const user = signedIn ? { getIdToken: async () => "tok-123" } : null;
+      window.MTGRemote = { available: () => configured, connect: async () => ({ F: { getAuth: () => ({ currentUser: user }) } }) };
+    }, { url, configured, room, signedIn });
+    await ctx.route(JUDGE + "/**", async (r) => {
+      const req = r.request(), p = new URL(req.url()).pathname;
+      const body = req.postDataJSON ? (() => { try { return req.postDataJSON(); } catch (e) { return null; } })() : null;
+      calls.push({ path: p, body, auth: req.headers().authorization });
+      const out = judge ? await judge(p, body) : { status: 200, json: p === "/left" ? { left: 5, full: null } : { answer: "Yes.", left: 4 } };
+      if (out === "drop") return r.abort();
+      if (out === "hang") return;   // never answers
+      return r.fulfill({ status: out.status, contentType: "application/json", body: JSON.stringify(out.json) });
+    });
+    const page = await ctx.newPage();
+    page.on("pageerror", (e) => errors.push(e.message));
+    await page.goto(base);
+    page.calls = calls; page.ctx = ctx;
+    return page;
+  }
+  const seat = (p) => p.evaluate(() => { document.getElementById("ideabox").hidden = false; });
+  const vis = (p, sel) => p.$eval(sel, (e) => !e.hidden).catch(() => null);
+  const txt = (p, sel) => p.$eval(sel, (e) => e.textContent);
+
+  await t("no box when the judge has no address", async () => {
+    const p = await phone({ url: "" }); await seat(p);
+    eq(await p.$("#judgebox"), null, "box"); await p.ctx.close();
+  });
+  await t("no box for a plain http address on the real site", async () => {
+    const p = await phone({ url: "http://judge.example.com" }); await seat(p);
+    eq(await p.$("#judgebox"), null, "box"); await p.ctx.close();
+  });
+  await t("no box when Firebase isn't set up", async () => {
+    const p = await phone({ configured: false }); await seat(p);
+    eq(await p.$("#judgebox"), null, "box"); await p.ctx.close();
+  });
+
+  await t("box sits above the suggestion box and follows it", async () => {
+    const p = await phone();
+    eq(await vis(p, "#judgebox"), false, "hidden before a seat");
+    eq(p.calls.length, 0, "no calls before a seat");
+    await seat(p);
+    await until(() => vis(p, "#judgebox"), "box shown");
+    eq(await p.evaluate(() => document.getElementById("judgebox").nextElementSibling.id), "ideabox", "order");
+    await until(() => txt(p, "#judgeleft").then((s) => s.includes("5 questions left")), "left count");
+    eq(p.calls[0].path, "/left"); eq(p.calls[0].body.room, "ABCDEF"); eq(p.calls[0].auth, "Bearer tok-123");
+    await p.evaluate(() => { document.getElementById("ideabox").hidden = true; });
+    await until(async () => (await vis(p, "#judgebox")) === false, "box hidden again");
+    await seat(p);
+    await until(() => vis(p, "#judgebox"), "shown again");
+    eq(p.calls.filter((c) => c.path === "/left").length, 1, "left fetched once per room");
+    await p.ctx.close();
+  });
+
+  await t("asking shows the answer as plain text and counts down", async () => {
+    const p = await phone({ judge: async (path) => path === "/left" ? { status: 200, json: { left: 2 } }
+      : { status: 200, json: { answer: "<img src=x onerror=window.hacked=1>Yes, per CR 702.19c.", left: 1 } } });
+    await seat(p);
+    await until(() => txt(p, "#judgeleft").then((s) => s.includes("2 questions")), "left 2");
+    eq(await p.$eval("#judgesend", (b) => b.disabled), true, "Ask off while empty");
+    await p.fill("#judgetext", "ok");
+    eq(await p.$eval("#judgesend", (b) => b.disabled), true, "Ask off under 3 letters");
+    await p.fill("#judgetext", "Does trample go through deathtouch?");
+    await p.click("#judgesend");
+    await until(() => vis(p, "#judgeans"), "answer");
+    const a = await txt(p, "#judgeans");
+    if (!a.includes("You asked: Does trample go through deathtouch?") || !a.includes("<img src=x")) throw new Error("answer text: " + a);
+    eq(await p.evaluate(() => !!window.hacked || !!document.querySelector("#judgeans img")), false, "no html run");
+    eq(await vis(p, "#judgenote"), true, "AI note");
+    eq(await p.$eval("#judgetext", (e) => e.value), "", "box cleared");
+    await until(() => txt(p, "#judgeleft").then((s) => s.includes("1 question left")), "left 1 (singular)");
+    const ask = p.calls.find((c) => c.path === "/ask");
+    eq(ask.body.room, "ABCDEF"); eq(ask.body.question, "Does trample go through deathtouch?");
+    await p.reload(); await seat(p);
+    await until(() => vis(p, "#judgeans"), "answer kept after reload");
+    await p.ctx.close();
+  });
+
+  await t("only one question goes out per tap", async () => {
+    let n = 0;
+    const p = await phone({ judge: async (path) => { if (path === "/ask") { n++; await new Promise((r) => setTimeout(r, 400)); } return { status: 200, json: { answer: "Yes.", left: 4 } }; } });
+    await seat(p);
+    await p.fill("#judgetext", "Does this work twice?");
+    await p.evaluate(() => { const b = document.getElementById("judgesend"); b.click(); b.click(); b.click(); });
+    await until(() => vis(p, "#judgeans"), "answer");
+    eq(n, 1, "asks sent"); await p.ctx.close();
+  });
+
+  await t("used up: Ask stays off with a plain message", async () => {
+    const p = await phone({ judge: async (path) => path === "/left" ? { status: 200, json: { left: 0, full: "game" } } : { status: 429, json: { error: "limit_game", message: "You've used all 5 of your questions for this game.", left: 0 } } });
+    await seat(p);
+    await until(() => txt(p, "#judgeleft").then((s) => s.includes("used all your questions")), "used up text");
+    await p.fill("#judgetext", "One more question please");
+    eq(await p.$eval("#judgesend", (b) => b.disabled), true, "Ask off");
+    await p.ctx.close();
+  });
+
+  await t("helper errors show its plain message and keep the question", async () => {
+    const p = await phone({ judge: async (path) => path === "/left" ? { status: 200, json: { left: 3 } } : { status: 503, json: { error: "busy", message: "The judge is busy right now. Try again in a minute.", left: 3 } } });
+    await seat(p);
+    await p.fill("#judgetext", "Does ward stop my spell?");
+    await p.click("#judgesend");
+    await until(() => txt(p, "#judgemsg").then((s) => s.includes("busy")), "busy message");
+    eq(await p.$eval("#judgemsg", (e) => e.className.includes("bad")), true, "shown as a problem");
+    eq(await p.$eval("#judgetext", (e) => e.value), "Does ward stop my spell?", "question kept");
+    eq(await p.$eval("#judgesend", (b) => b.disabled), false, "can try again");
+    eq(await vis(p, "#judgeans"), false, "no answer");
+    await p.ctx.close();
+  });
+
+  await t("no connection and a reply that isn't JSON are handled", async () => {
+    let mode = "drop";
+    const p = await phone({ judge: async (path) => path === "/left" ? { status: 200, json: { left: 3 } } : mode === "drop" ? "drop" : { status: 502, json: null } });
+    await seat(p);
+    await p.fill("#judgetext", "Is this a legal block?");
+    await p.click("#judgesend");
+    await until(() => txt(p, "#judgemsg").then((s) => s.includes("Couldn't reach the judge")), "no connection text");
+    mode = "bad";
+    await p.click("#judgesend");
+    await until(() => txt(p, "#judgemsg").then((s) => s.includes("couldn't answer")), "fallback text");
+    await p.ctx.close();
+  });
+
+  await t("the draft is kept if the page reloads", async () => {
+    const p = await phone();
+    await seat(p);
+    await p.fill("#judgetext", "Half typed question");
+    await p.reload(); await seat(p);
+    await until(() => p.$eval("#judgetext", (e) => e.value === "Half typed question"), "draft back");
+    await p.ctx.close();
+  });
+
+  await t("not signed in or no room gives a plain message", async () => {
+    const p = await phone({ signedIn: false });
+    await seat(p);
+    await p.fill("#judgetext", "What does ward do?");
+    await p.click("#judgesend");
+    await until(() => txt(p, "#judgemsg").then((s) => s.includes("isn't signed in")), "sign-in text");
+    await p.ctx.close();
+    const q = await phone({ room: "" });
+    await seat(q);
+    await q.fill("#judgetext", "What does ward do?");
+    await q.click("#judgesend");
+    await until(() => txt(q, "#judgemsg").then((s) => s.includes("Join a game first")), "no room text");
+    eq(q.calls.length, 0, "nothing sent without a room");
+    await q.ctx.close();
+  });
+
+  await t("a new room gets its own count", async () => {
+    const p = await phone();
+    await seat(p);
+    await until(() => p.calls.length === 1, "first left");
+    await p.evaluate(() => { localStorage.setItem("phone-remote-v1", JSON.stringify({ code: "GHJKLM" })); const i = document.getElementById("ideabox"); i.hidden = true; i.hidden = false; });
+    await until(() => p.calls.length === 2, "second left");
+    eq(p.calls[1].body.room, "GHJKLM"); await p.ctx.close();
+  });
+
+  await t("no page errors", async () => { if (errors.length) throw new Error(errors.join(" | ")); });
+
+  await browser.close(); server.close();
+  console.log("phone: " + pass + " passed, " + fail + " failed");
+  process.exit(fail ? 1 : 0);
+})();

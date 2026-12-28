@@ -1,0 +1,16 @@
+{
+  "name": "mtgsme-judge",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "test": "node test/unit.js && node test/run.js",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.25.0"
+  },
+  "devDependencies": {
+    "wrangler": "4.177.0"
+  }
+}

@@ -1,0 +1,173 @@
+// Card and rules lookups for the judge, read from the small files that
+// tools/build_judge.py writes to docs/data/judge/ (served by GitHub Pages).
+// norm() and prefix() must match tools/build_judge.py exactly.
+
+export const MAX_TOOL_TEXT = 6000;   // most characters one lookup hands to Claude
+export const MAX_PREFIX = 12;       // longest card-file prefix; keep in step with MAXLEN in tools/build_judge.py
+
+export function norm(s) {
+  return String(s).toLowerCase().replace(/æ/g, "ae").replace(/œ/g, "oe")
+    .normalize("NFKD").replace(/\p{M}/gu, "").replace(/[^a-z0-9]/g, "");
+}
+
+export function prefix(n, length) {
+  return (n + "_".repeat(length)).slice(0, length);
+}
+
+function cap(text, note) {
+  if (text.length <= MAX_TOOL_TEXT) return text;
+  return text.slice(0, MAX_TOOL_TEXT) + "\n[cut short: " + note + "]";
+}
+
+export class DataError extends Error {}
+
+// One cache per Worker instance. Files change at most once a day.
+const cache = new Map();   // url -> { v, until }
+const CACHE_MAX = 40;
+const CACHE_MS = 3600 * 1000;
+
+export class Data {
+  constructor(baseURL, fetcher = fetch) {
+    if (!/^https?:\/\/[^\s]+$/.test(baseURL || "")) throw new DataError("DATA_URL is not set");
+    this.base = baseURL.replace(/\/+$/, "");
+    this.fetcher = (...a) => fetcher(...a);   // a bare fetch must not be called as a method
+  }
+
+  // Returns the parsed file, or null when it doesn't exist.
+  async file(path) {
+    if (!/^[a-z0-9_]+(\/[a-z0-9_]+)?\.json$/.test(path)) throw new DataError("bad path " + path);
+    const url = this.base + "/" + path;
+    const hit = cache.get(url);
+    if (hit && hit.until > Date.now()) {
+      cache.delete(url); cache.set(url, hit);   // most recently used last
+      return hit.v;
+    }
+    let res;
+    try {
+      res = await this.fetcher(url, { cf: { cacheTtl: 3600, cacheEverything: true } });
+    } catch (e) {
+      throw new DataError("could not reach the card data: " + e.message);
+    }
+    let v;
+    if (res.status === 404) v = null;
+    else if (!res.ok) throw new DataError("card data answered " + res.status);
+    else {
+      try { v = await res.json(); } catch { throw new DataError("card data was not readable"); }
+      if (!v || typeof v !== "object") throw new DataError("card data was not readable");
+    }
+    cache.delete(url);
+    cache.set(url, { v, until: Date.now() + CACHE_MS });
+    while (cache.size > CACHE_MAX) cache.delete(cache.keys().next().value);
+    return v;
+  }
+
+  // ---- cards ----
+
+  async cardEntry(n) {
+    for (let len = 2; len <= MAX_PREFIX; len++) {
+      const f = await this.file("c/" + prefix(n, len) + ".json");
+      if (!f) return { hit: null, near: [] };
+      if (f._split === true) continue;
+      if (typeof f[n] === "string") return { hit: f[n], near: [] };
+      const near = Object.keys(f).filter((k) => k.startsWith(n) || n.startsWith(k)).slice(0, 5)
+        .map((k) => String(f[k]).split("\n", 1)[0].replace(/^## /, ""));
+      return { hit: null, near };
+    }
+    return { hit: null, near: [] };
+  }
+
+  async lookupCard(name) {
+    name = String(name || "").trim();
+    const parts = name.includes("//") ? name.split("//").map((s) => s.trim()).filter(Boolean) : [name];
+    const out = [];
+    for (const part of parts.slice(0, 3)) {
+      const n = norm(part);
+      if (!n) { out.push("Give the card's name."); continue; }
+      const { hit, near } = await this.cardEntry(n);
+      if (hit) out.push(cap(hit, "more rulings left out"));
+      else if (near.length) out.push(`No card is named exactly "${part}". Close names: ${near.join("; ")}.`);
+      else out.push(`No card named "${part}" was found. Check the spelling.`);
+    }
+    return cap(out.join("\n\n"), "ask for one card at a time");
+  }
+
+  // ---- rules ----
+
+  async getRule(number) {
+    const raw = String(number || "").trim();
+    const m = raw.replace(/^(cr|rule)\s*/i, "").replace(/\s+/g, "").replace(/\.$/, "")
+      .match(/^(\d{3})(?:\.(\d{1,3})([a-z])?)?$/i);
+    if (!m) return `"${raw}" is not a rule number. Rule numbers look like 702.19 or 702.19b.`;
+    const sec = m[1];
+    const num = m[2] ? `${sec}.${m[2]}${(m[3] || "").toLowerCase()}` : sec;
+    const rules = await this.file("r/" + sec + ".json");
+    if (!rules || typeof rules[num] !== "string") return `There is no rule ${num}.`;
+    const lines = [];
+    if (num === sec) {
+      // A whole section is too long, so list its parts.
+      lines.push(`${sec}. ${rules[sec]}`);
+      for (const [k, t] of Object.entries(rules)) {
+        if (/^\d{3}\.\d+$/.test(k)) lines.push(`${k} ${t.length > 90 ? t.slice(0, 90) + "..." : t}`);
+      }
+      return cap(lines.join("\n"), `look up one part, like ${sec}.1`);
+    }
+    const kids = m[3] ? null : new RegExp("^" + num.replace(".", "\\.") + "[a-z]$");
+    for (const [k, t] of Object.entries(rules)) {
+      if (k === num || (kids && kids.test(k))) lines.push(`${k} ${t}`);
+    }
+    return cap(lines.join("\n"), `look up one subrule, like ${num}a`);
+  }
+
+  async searchRules(query) {
+    const q = String(query || "").toLowerCase();
+    const words = [...new Set(q.match(/[a-z0-9]+/g) || [])].filter((w) => w.length >= 3 && !STOP.has(w));
+    if (!words.length) return "Give a few words to search for, like \"trample deathtouch\".";
+    const index = await this.file("index.json");
+    if (!index) throw new DataError("rules index is missing");
+    const score = (text) => {
+      const t = text.toLowerCase();
+      const tw = new Set(t.match(/[a-z0-9]+/g) || []);
+      let s = 0;
+      for (const w of words) if (tw.has(w)) s += 2; else if (t.includes(w)) s += 1;
+      if (t.length >= 3 && q.includes(t)) s += 3;   // the whole name is in the question
+      return s;
+    };
+    const hits = [];
+    for (const [num, title] of Object.entries(index.headings || {})) {
+      const s = score(title);
+      if (s) hits.push({ s: s + 1, line: `${num} ${title}` });
+    }
+    for (const [phrase, num] of Object.entries(index.kw || {})) {
+      const s = score(phrase);
+      if (s) hits.push({ s, line: `${num} (keyword "${phrase}")` });
+    }
+    const terms = [];
+    for (const term of index.glossary || []) {
+      const s = score(term);
+      if (s) terms.push({ s: s + 1, term });
+    }
+    terms.sort((a, b) => b.s - a.s);
+    if (terms.length) {
+      const g = (await this.file("g.json")) || {};
+      for (const { s, term } of terms.slice(0, 4)) {
+        const d = String(g[term] || "").replace(/\u2028/g, " ");
+        hits.push({ s, line: `Glossary "${term}": ${d.length > 400 ? d.slice(0, 400) + "..." : d}` });
+      }
+    }
+    hits.sort((a, b) => b.s - a.s);
+    const seen = new Set();
+    const lines = [];
+    for (const h of hits) {
+      if (seen.has(h.line)) continue;
+      seen.add(h.line); lines.push(h.line);
+      if (lines.length >= 10) break;
+    }
+    if (!lines.length) return `Nothing matched "${query}". Try other words, or look up a rule number.`;
+    return cap(`Comprehensive Rules (effective ${index.effective || "unknown"}). Matches:\n` + lines.join("\n"),
+      "search with fewer words");
+  }
+}
+
+const STOP = new Set(["the", "and", "for", "with", "that", "this", "what", "when", "does", "how", "can",
+  "into", "from", "your", "you", "are", "its", "it's", "has", "have", "who", "why", "will", "would",
+  "rule", "rules", "card", "cards", "magic", "about", "there", "then", "than", "while", "which"]);

@@ -1,0 +1,29 @@
+# Cloudflare Worker for "Ask the judge". See worker/README.md.
+name = "mtgsme-judge"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[vars]
+ALLOWED_ORIGINS = "https://cpt-jason-burke.github.io"
+FIREBASE_PROJECT = "mtgsme-play"
+FIREBASE_DB_URL = "https://mtgsme-play-default-rtdb.firebaseio.com"
+DATA_URL = "https://cpt-jason-burke.github.io/mtgsme/data/judge"
+CLAUDE_MODEL = "claude-opus-5-6"
+CLAUDE_EFFORT = "medium"
+PER_PLAYER_PER_GAME = "5"
+PER_PLAYER_PER_DAY = "15"
+PER_DAY_TOTAL = "60"
+TIME_ZONE = "America/New_York"
+# ANTHROPIC_API_KEY is a secret, never written here.
+
+[[durable_objects.bindings]]
+name = "LIMITS"
+class_name = "Limits"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Limits"]
+
+[observability]
+enabled = true
