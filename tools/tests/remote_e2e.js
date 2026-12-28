@@ -366,6 +366,50 @@ async function until(fn, what, ms) {
     await table.$eval("#gmodal [data-x]", (e) => e.click());
     await table.$eval('[data-g="phones"]', (e) => e.click());   // later tests use the phone window
   });
+  await t("move players: drag one onto another, or tap two, to swap seats and turns", async () => {
+    await table.evaluate(() => { const m = document.querySelector("#gmodal"); if (m) m.innerHTML = ""; });
+    const order = () => table.evaluate(() => JSON.parse(localStorage.getItem("game-v1")).players.map((p) => p.id).join(","));
+    const before = await order();
+    await table.$eval('[data-g="menu"]', (e) => e.click());
+    await table.$eval("[data-arrange]", (e) => e.click());
+    await until(() => table.$("#game.arranging .garrange"), "seat moving shows its note");
+    const box = async (pid) => { const b = await (await table.$('.pinner[data-pid="' + pid + '"]')).boundingBox(); return { x: b.x + b.width / 2, y: b.y + b.height / 2 }; };
+    const life0 = await tlife(0);
+    const a = await box(0), b = await box(1);
+    await table.mouse.move(a.x, a.y); await table.mouse.down();
+    await table.mouse.move((a.x + b.x) / 2, (a.y + b.y) / 2, { steps: 4 });
+    await table.mouse.move(b.x, b.y, { steps: 4 });
+    await until(() => table.$('.pinner[data-pid="1"].droptarget'), "the panel under the finger lights up");
+    await table.mouse.up();
+    const ids = before.split(",");
+    [ids[0], ids[1]] = [ids[1], ids[0]];
+    await until(async () => (await order()) === ids.join(","), "players 1 and 2 swapped by dragging");
+    eq(await tlife(0), life0, "a drag doesn't change anyone's life");
+    // tap, then tap another
+    const c = await box(0), d = await box(2);
+    await table.mouse.click(c.x, c.y);
+    await until(() => table.$('.pinner[data-pid="0"].picked'), "first tap picks a player");
+    await table.mouse.click(d.x, d.y);
+    const i0 = ids.indexOf("0"), i2 = ids.indexOf("2"); [ids[i0], ids[i2]] = [ids[i2], ids[i0]];
+    await until(async () => (await order()) === ids.join(","), "two taps swap them");
+    eq(await tlife(0), life0, "taps in seat moving don't change life");
+    // put the seats back as they were, for the tests after this one
+    for (let n = 0; n < 6 && (await order()) !== before; n++) {
+      const now = (await order()).split(","), want = before.split(","), i = now.findIndex((x, k) => x !== want[k]);
+      const e1 = await box(now[i]), e2 = await box(want[i]);
+      await table.mouse.click(e1.x, e1.y); await until(() => table.$('.pinner[data-pid="' + now[i] + '"].picked'), "pick");
+      await table.mouse.click(e2.x, e2.y); await until(async () => (await order()).split(",")[i] === want[i], "swap back");
+    }
+    eq(await order(), before, "seats back as before");
+    await table.$eval("[data-arrange-done]", (e) => e.click());
+    eq(await table.$("#game.arranging"), null, "Done ends seat moving");
+    await p1.bringToFront();
+    await until(() => p1.$eval(".me", (e) => !!e), "phone still on its player");
+    const l = await tlife(0);
+    await p1.click('.lb[data-d="-1"]');
+    await until(async () => (await tlife(0)) === l - 1, "phone still changes the same player after the move");
+    await table.$eval('[data-g="phones"]', (e) => e.click());   // later tests use the phone window
+  });
   await t("table frees a seat and the phone is asked to pick again", async () => {
     await p2.click('[data-a="art"]');   // a search window open on the phone closes with the seat
     await table.click('[data-rfree="1"]');
