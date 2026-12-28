@@ -88,7 +88,8 @@
       const a = P(c.active); label = (a ? esc(a.name) + "'s turn" : "Turn " + c.turn);
       if (c.running) btn = "Take priority";
     }
-    return '<div class="clock' + (c.active === me.id ? " mine" : "") + '"><span>' + label + " · turn " + esc(c.turn) + "</span>" + (btn ? '<button data-a="clock">' + btn + "</button>" : "") + "</div>";
+    const undo = c.undo === me.id ? '<button data-a="undo" class="undo">↩ Fat Finger Return</button>' : "";
+    return '<div class="clock' + (c.active === me.id ? " mine" : "") + '"><span>' + label + " · turn " + esc(c.turn) + "</span>" + (btn ? '<button data-a="clock">' + btn + "</button>" : "") + undo + "</div>";
   }
   function renderPlayer(me) {
     const opps = players().filter((q) => q.id !== me.id), why = losses(me, players());
@@ -354,6 +355,7 @@
     const a = b.dataset.a;
     if (a === "join") return join($("#code").value);
     if (a === "clock") return send({ a: "clock" });
+    if (a === "undo") { haptic(); return send({ a: "clock", k: "undo" }); }   // takes back a turn passed by mistake
     if (a === "seats") { picking = true; msg = ""; return render(); }
     if (a === "back") { picking = false; msg = ""; return render(); }
     if (a === "art") return openArt();
