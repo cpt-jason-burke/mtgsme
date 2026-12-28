@@ -2,12 +2,12 @@
 // name folding that matches the Python builder, sign-in token checks, and the
 // Claude question loop with a stand-in client.  Run: node test/unit.js
 import assert from "node:assert/strict";
-import { readFileSync, existsSync } from "node:fs";
+import { readFileSync, existsSync, readdirSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 import Anthropic from "@anthropic-ai/sdk";
-import { Data, DataError, norm, prefix, MAX_TOOL_TEXT, distance, closeNames } from "../src/data.js";
+import { Data, DataError, norm, prefix, MAX_TOOL_TEXT, MAX_FETCHES, distance, closeNames } from "../src/data.js";
 import { verifyIdToken, AuthError, KeysError, _resetKeys } from "../src/auth.js";
 import { askJudge, JudgeError, MAX_ROUNDS, MAX_PER_ROUND, MAX_LOOKUPS, DEADLINE_MS, ANSWER_RESERVE_MS, usesFallbacks } from "../src/judge.js";
 import { RULINGS, rulingsBlock } from "../src/rulings.js";
@@ -165,6 +165,60 @@ await t("files are cached", async () => {
   const d = new Data("https://data.test/judge", diskFetcher(n));
   await d.getRule("613.1"); const a = n.n;
   await d.getRule("613.2"); assert.equal(n.n, a);
+});
+
+// Serves docs/data/judge from disk under any host, logging each path, with
+// index.json optionally swapped out (to test an old or out-of-step list).
+function hostFetcher(host, seen, index) {
+  return async (url) => {
+    const rel = url.replace(host + "/", "");
+    seen.push(rel);
+    if (rel === "index.json" && index !== undefined) return new Response(JSON.stringify(index), { status: 200 });
+    const f = path.join(judgeDir, rel);
+    if (!f.startsWith(judgeDir) || !existsSync(f)) return new Response("nope", { status: 404 });
+    return new Response(readFileSync(f), { status: 200 });
+  };
+}
+const realIndex = JSON.parse(readFileSync(path.join(judgeDir, "index.json"), "utf8"));
+await t("card lookups go straight to the card's own file", async () => {
+  assert.ok(Array.isArray(realIndex.split) && realIndex.split.length > 50, "index.json lists the split prefixes");
+  // Every listed prefix really is a split file, and every split file is listed.
+  const onDisk = readdirSync(path.join(judgeDir, "c")).map((f) => f.slice(0, -5))
+    .filter((k) => JSON.parse(readFileSync(path.join(judgeDir, "c", k + ".json"), "utf8"))._split === true);
+  assert.deepEqual([...onDisk].sort(), [...realIndex.split].sort());
+  const seen = [];
+  const d = new Data("https://jump1.test/judge", hostFetcher("https://jump1.test/judge", seen));
+  for (const name of ["Invasion of Zendikar", "Invasion of Ikoria", "Sol Ring", "Atraxa, Praetors' Voice"]) {
+    assert.match(await d.lookupCard(name), new RegExp("^## " + name.replace(/[.,']/g, ".")), name);
+  }
+  const cards = seen.filter((p) => p.startsWith("c/"));
+  assert.equal(cards.length, 4, "one card file each: " + cards.join(" "));
+  assert.equal(seen.filter((p) => p === "index.json").length, 1, "the list is read once");
+  assert.match(await d.lookupCard("Invasion of Zendikarr"), /Close names: Invasion of Zendikar/);
+});
+await t("an old or out-of-step list still finds the card", async () => {
+  for (const [host, index] of [["https://jump2.test/judge", { ...realIndex, split: undefined }],     // older data, no list
+                               ["https://jump3.test/judge", { ...realIndex, split: [] }],          // list says nothing is split
+                               ["https://jump4.test/judge", { ...realIndex, split: [...realIndex.split, "so", "sol", "solr", "solri"] }],   // claims more
+                               ["https://jump5.test/judge", null]]) {                              // no index at all
+    const seen = [];
+    const d = new Data(host, hostFetcher(host, seen, index));
+    assert.match(await d.lookupCard("Sol Ring"), /^## Sol Ring/, host);
+    assert.match(await d.lookupCard("Invasion of Zendikar"), /^## Invasion of Zendikar/, host);
+    assert.match(await d.lookupCard("No Such Card Qq"), /No card named/, host);
+  }
+});
+await t("one question can't fetch more than its share of files", async () => {
+  const seen = [];
+  const d = new Data("https://budget.test/judge", hostFetcher("https://budget.test/judge", seen));
+  for (let i = 0; i < MAX_FETCHES; i++) await d.file("r/" + (100 + i) + ".json").catch(() => {});
+  assert.equal(seen.length, MAX_FETCHES);
+  await assert.rejects(() => d.getRule("702.19"), (e) => e instanceof DataError && /no more lookups/.test(e.message));
+  assert.equal(seen.length, MAX_FETCHES, "nothing more was fetched");
+  // Cached files still answer.
+  assert.equal(typeof (await d.file("r/100.json")), "object");
+  // Card + DB + keys + every Claude round stay under Cloudflare's free-plan 50.
+  assert.ok(MAX_FETCHES + 1 + 3 + MAX_ROUNDS + 1 <= 50);
 });
 
 // ---------- sign-in tokens ----------

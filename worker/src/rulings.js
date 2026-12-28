@@ -36,7 +36,7 @@ export const RULINGS = [
   {
     title: "Killing the only blocker after blocks (Beast Within)",
     cards: ["Beast Within"],
-    text: "After blockers are declared, players get priority and can cast instants (CR 509.2). The attacker stays blocked even with no blocker left (CR 509.1h) and deals no combat damage unless it has trample (CR 510.1c, 702.19b). Beast Within's Beast token arrived after blocks, so it isn't blocking. To get the attacker through, remove the blocker before blocks.",
+    text: "After blockers are declared, players get priority and can cast instants (CR 509.2). The attacker stays blocked even with no blocker left (CR 509.1h) and deals no combat damage unless it has trample (CR 510.1c, 702.19d). Beast Within's Beast token arrived after blocks, so it isn't blocking. To get the attacker through, remove the blocker before blocks.",
   },
   {
     title: "Avatar Aang: all four kinds of bending in one turn",

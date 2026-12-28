@@ -157,15 +157,24 @@
       say("");
     } catch (e) {
       say(e.say || "The judge couldn't answer that one.", true);
+      // A dropped or slow connection leaves the count unknown: the helper may
+      // still have answered and counted it, so ask again once the reply is done.
+      if (e.message === "net") setTimeout(refreshLeft, 0);
     } finally {
       busy = false; showLeft();
     }
   });
 
   // Show the box exactly when phone.js shows the suggestion box (a player's own screen).
+  // phone.js hides and shows that box again on every redraw, so ask for the count
+  // only when the box really appears, or when the game code changes under it.
+  let shownFor = "";
   const follow = () => {
+    const was = box.hidden;
     box.hidden = ideas.hidden;
-    if (!box.hidden) refreshLeft();
+    if (box.hidden) return;
+    const code = room();
+    if (was || code !== shownFor) { shownFor = code; refreshLeft(); }
   };
   new MutationObserver(follow).observe(ideas, { attributes: true, attributeFilter: ["hidden"] });
   follow();

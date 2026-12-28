@@ -95,6 +95,32 @@ async function until(fn, what, ms) {
     await p.ctx.close();
   });
 
+  await t("a redraw doesn't ask for the count again", async () => {
+    const p = await phone();
+    await seat(p);
+    await until(() => p.calls.filter((c) => c.path === "/left").length === 1, "first count");
+    // phone.js hides and shows the suggestion box in one go on every redraw.
+    for (let i = 0; i < 5; i++) await p.evaluate(() => { const b = document.getElementById("ideabox"); b.hidden = true; b.hidden = false; });
+    await new Promise((r) => setTimeout(r, 300));
+    eq(p.calls.filter((c) => c.path === "/left").length, 1, "count checks after redraws");
+    // A redraw for a new game code does ask.
+    await p.evaluate(() => { localStorage.setItem("phone-remote-v1", JSON.stringify({ code: "GHJKLM" })); const b = document.getElementById("ideabox"); b.hidden = true; b.hidden = false; });
+    await until(() => p.calls.some((c) => c.path === "/left" && c.body.room === "GHJKLM"), "count for the new game");
+    await p.ctx.close();
+  });
+
+  await t("after a dropped connection the count is asked for again", async () => {
+    let lefts = 0;
+    const p = await phone({ judge: async (path) => path === "/left" ? { status: 200, json: { left: ++lefts === 1 ? 4 : 3 } } : "drop" });
+    await seat(p);
+    await until(() => txt(p, "#judgeleft").then((s) => s.includes("4 questions left")), "first count");
+    await p.fill("#judgetext", "Does lifelink work with infect?");
+    await p.click("#judgesend");
+    await until(() => txt(p, "#judgemsg").then((s) => s.includes("Couldn't reach the judge")), "no connection text");
+    await until(() => txt(p, "#judgeleft").then((s) => s.includes("3 questions left")), "count asked again");
+    await p.ctx.close();
+  });
+
   await t("asking shows the answer as plain text and counts down", async () => {
     const p = await phone({ judge: async (path) => path === "/left" ? { status: 200, json: { left: 2 } }
       : { status: 200, json: { answer: "<img src=x onerror=window.hacked=1>Yes, per CR 702.19c.", left: 1 } } });
@@ -218,7 +244,7 @@ async function until(fn, what, ms) {
     } });
     await seat(p);
     await until(() => txt(p, "#judgeleft").then((s) => s.includes("5 questions left")), "first count");
-    await p.evaluate(() => { const i = document.getElementById("ideabox"); i.hidden = true; i.hidden = false; });
+    await p.evaluate(async () => { const i = document.getElementById("ideabox"); i.hidden = true; await new Promise((r) => setTimeout(r, 30)); i.hidden = false; });
     await until(() => lefts === 2, "second count asked");
     await p.fill("#judgetext", "Does trample go through deathtouch?");
     await p.click("#judgesend");
@@ -240,7 +266,7 @@ async function until(fn, what, ms) {
     await until(() => txt(p, "#judgeleft").then((s) => s.includes("5 questions left")), "first count");
     await p.fill("#judgetext", "Does trample go through deathtouch?");
     await p.click("#judgesend");
-    await p.evaluate(() => { const i = document.getElementById("ideabox"); i.hidden = true; i.hidden = false; });
+    await p.evaluate(async () => { const i = document.getElementById("ideabox"); i.hidden = true; await new Promise((r) => setTimeout(r, 30)); i.hidden = false; });
     await until(() => lefts === 2, "count checked while the question is out");
     await new Promise((r) => setTimeout(r, 100));
     release();

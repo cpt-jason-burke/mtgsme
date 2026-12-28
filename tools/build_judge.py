@@ -77,6 +77,9 @@ for name, b in blocks.items():
 entries.pop("", None)
 
 
+split_prefixes = []   # prefixes whose file only says "_split", listed in index.json
+
+
 def write_cards(keys, length, cdir):
     groups = {}
     for k in keys:
@@ -87,6 +90,7 @@ def write_cards(keys, length, cdir):
         size = len(json.dumps(data, ensure_ascii=False).encode())
         if size > LIMIT and length < MAXLEN:
             dump(os.path.join(cdir, p + ".json"), {"_split": True})
+            split_prefixes.append(p)
             count += 1 + write_cards(ks, length + 1, cdir)
         else:
             dump(os.path.join(cdir, p + ".json"), data)
@@ -131,6 +135,9 @@ if os.path.exists(old) and not os.path.exists(out):
 shutil.rmtree(old, ignore_errors=True)
 try:
     ncards = write_cards(sorted(entries), 2, os.path.join(tmp, "c"))
+    # The Worker reads this list to fetch a card's own file straight away,
+    # instead of one file for each prefix length.
+    index["split"] = sorted(split_prefixes)
     for sec, d in sections.items():
         dump(os.path.join(tmp, "r", sec + ".json"), d, sort=False)   # keep rule order
     dump(os.path.join(tmp, "index.json"), index, sort=False)

@@ -5,6 +5,10 @@
 export const FETCH_MS = 8000;          // longest wait for one card or rules file
 export const MAX_TOOL_TEXT = 6000;   // most characters one lookup hands to Claude
 export const MAX_PREFIX = 12;       // longest card-file prefix; keep in step with MAXLEN in tools/build_judge.py
+// Most files one question may fetch. Cloudflare's free plan allows 50 outside
+// calls per request; the rest go to sign-in keys (1), the game database (3) and
+// Claude (up to 7 rounds).
+export const MAX_FETCHES = 28;
 
 export function norm(s) {
   return String(s).toLowerCase().replace(/æ/g, "ae").replace(/œ/g, "oe")
@@ -64,6 +68,7 @@ export class Data {
     this.base = baseURL.replace(/\/+$/, "");
     this.fetcher = (...a) => fetcher(...a);   // a bare fetch must not be called as a method
     this.until = Infinity;   // Date.now() time after which lookups give up (set by the judge loop)
+    this.fetches = 0;        // files fetched for this question (cached ones don't count)
   }
 
   // Returns the parsed file, or null when it doesn't exist.
@@ -77,6 +82,8 @@ export class Data {
     }
     const wait = Math.min(FETCH_MS, this.until - Date.now());
     if (!(wait > 0)) throw new DataError("ran out of time for lookups");
+    if (this.fetches >= MAX_FETCHES) throw new DataError("no more lookups for this question; answer from what you have");
+    this.fetches++;
     let res;
     try {
       res = await this.fetcher(url, { cf: { cacheTtl: 3600, cacheEverything: true }, signal: AbortSignal.timeout(wait) });
@@ -99,9 +106,23 @@ export class Data {
   // ---- cards ----
 
   async cardEntry(n) {
-    for (let len = 2; len <= MAX_PREFIX; len++) {
+    // index.json lists the prefixes that were split into longer ones, so the
+    // card's own file is known without walking down through them. Without the
+    // list (older data), or if it is out of step, the walk below still works.
+    let len = 2;
+    const index = await this.file("index.json").catch((e) => { if (e instanceof DataError) return null; throw e; });
+    if (index && Array.isArray(index.split)) {
+      if (!this.split) this.split = new Set(index.split);
+      while (len < MAX_PREFIX && this.split.has(prefix(n, len))) len++;
+    }
+    const jumped = len > 2;
+    for (; len <= MAX_PREFIX; len++) {
       const f = await this.file("c/" + prefix(n, len) + ".json");
-      if (!f) return { hit: null, near: [] };
+      if (!f) {
+        // The list was newer or older than the card files: walk down from the top.
+        if (jumped && len > 2) { this.split = new Set(); return this.cardEntry(n); }
+        return { hit: null, near: [] };
+      }
       if (f._split === true) continue;
       if (typeof f[n] === "string") return { hit: f[n], near: [] };
       const near = closeNames(n, Object.keys(f).filter((k) => typeof f[k] === "string"))
@@ -210,5 +231,5 @@ export class Data {
 }
 
 const STOP = new Set(["the", "and", "for", "with", "that", "this", "what", "when", "does", "how", "can",
-  "into", "from", "your", "you", "are", "its", "it's", "has", "have", "who", "why", "will", "would",
+  "into", "from", "your", "you", "are", "its", "has", "have", "who", "why", "will", "would",
   "rule", "rules", "card", "cards", "magic", "about", "there", "then", "than", "while", "which"]);
