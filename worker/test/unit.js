@@ -251,7 +251,33 @@ await t("a made-up card late in a question still says it wasn't found", async ()
   const d = new Data(host, hostFetcher(host, seen));
   await d.lookupCard("Invasion of Ikoria");
   d.fetches = MAX_FETCHES - 1;   // one fetch left: the missing file uses it, the check above can't run
-  assert.match(await d.lookupCard("Invasion of Qqqzz"), /No card named/);
+  const out = await d.lookupCard("Invasion of Qqqzz");
+  assert.match(out, /Couldn't finish looking up "Invasion of Qqqzz"/);
+  assert.doesNotMatch(out, /No card named/, "never claims it isn't a card when it couldn't check");
+  // A failing card server is a failed lookup, not "no such card".
+  const host2 = "https://jump11.test/judge";
+  const base = hostFetcher(host2, []);
+  const d2 = new Data(host2, async (url) => (/c\/sol\.json$/.test(url) ? new Response("x", { status: 503 }) : base(url)));
+  d2.splitP = Promise.resolve(new Set([...realIndex.split, "so", "sol", "solr"]));   // out of step
+  await assert.rejects(() => d2.lookupCard("Sol Ring"), DataError);
+});
+await t("lookups side by side share a fetch of the same file", async () => {
+  const seen = [];
+  const host = "https://jump12.test/judge";
+  const d = new Data(host, hostFetcher(host, seen));
+  const outs = await Promise.all([d.lookupCard("Sol Ring"), d.lookupCard("Sol Ring"), d.lookupCard("Solemn Simulacrum")]);
+  outs.forEach((o) => assert.match(o, /^## Sol/));
+  const counts = {};
+  for (const x of seen) counts[x] = (counts[x] || 0) + 1;
+  for (const [k, n] of Object.entries(counts)) assert.equal(n, 1, k + " fetched " + n + " times");
+  assert.equal(d.fetches, seen.length);
+});
+await t("a strange error reading the list doesn't stop card lookups", async () => {
+  const host = "https://jump13.test/judge";
+  const base = hostFetcher(host, []);
+  const d = new Data(host, async (url) => { if (url.endsWith("/index.json")) return { status: 200, ok: true, json: async () => { throw new TypeError("odd"); } }; return base(url); });
+  assert.match(await d.lookupCard("Sol Ring"), /^## Sol Ring/);
+  assert.match(await d.lookupCard("Invasion of Zendikar"), /^## Invasion of Zendikar/);
 });
 await t("one question can't fetch more than its share of files", async () => {
   const seen = [];

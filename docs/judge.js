@@ -83,7 +83,12 @@
     asking = true;
     // Failed or not, a count check sent before this point may be older than the
     // helper's count, so only later checks are trusted.
-    try { return await send1(path, body); } finally {
+    try { return await send1(path, body); } catch (e) {
+      // A dropped or slow connection leaves the count unknown: the helper may
+      // still have answered and counted it, so ask again once this is over.
+      if (e.message === "net") again = true;
+      throw e;
+    } finally {
       asking = false; askDone = ++tick;
       if (again) { again = false; refreshLeft(); }   // a check that waited for the question
     }
@@ -128,11 +133,11 @@
   async function refreshLeft() {
     const code = room();
     if (!code) return;
+    if (code !== leftFor) { left = null; full = null; leftFor = code; showLeft(); }
     // A check sent now would be thrown away (a question is out) or is already out:
     // send one more once that is over.
     if (asking || checking === code) { again = true; return; }
     lastCheck = Date.now();
-    if (code !== leftFor) { left = null; full = null; leftFor = code; showLeft(); }
     checking = code;
     const seq = tick + 1;   // the number call() is about to give this check
     try {
@@ -167,9 +172,6 @@
       say("");
     } catch (e) {
       say(e.say || "The judge couldn't answer that one.", true);
-      // A dropped or slow connection leaves the count unknown: the helper may
-      // still have answered and counted it, so ask again once the reply is done.
-      if (e.message === "net") setTimeout(refreshLeft, 0);
     } finally {
       busy = false; showLeft();
     }

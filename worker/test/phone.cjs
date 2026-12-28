@@ -146,6 +146,20 @@ async function until(fn, what, ms) {
     await p.ctx.close();
   });
 
+  await t("a new game while a question is out drops the old game's count at once", async () => {
+    let release; const slow = new Promise((r) => { release = r; });
+    const p = await phone({ judge: async (path, body) => path === "/left" ? { status: 200, json: { left: body.room === "ABCDEF" ? 1 : 5 } } : (await slow, { status: 200, json: { answer: "Yes.", left: 0 } }) });
+    await seat(p);
+    await until(() => txt(p, "#judgeleft").then((s) => s.includes("1 question left")), "old game's count");
+    await p.fill("#judgetext", "Is this a legal target?");
+    await p.click("#judgesend");
+    await p.evaluate(async () => { localStorage.setItem("phone-remote-v1", JSON.stringify({ code: "GHJKLM" })); const i = document.getElementById("ideabox"); i.hidden = true; await new Promise((r) => setTimeout(r, 30)); i.hidden = false; });
+    await until(() => txt(p, "#judgeleft").then((s) => !s.includes("1 question left")), "old count gone");
+    release();
+    await until(() => txt(p, "#judgeleft").then((s) => s.includes("5 questions left")), "new game's count after the question");
+    await p.ctx.close();
+  });
+
   await t("after a dropped connection the count is asked for again", async () => {
     let lefts = 0;
     const p = await phone({ judge: async (path) => path === "/left" ? { status: 200, json: { left: ++lefts === 1 ? 4 : 3 } } : "drop" });
@@ -287,6 +301,28 @@ async function until(fn, what, ms) {
     await p.click("#judgesend");
     await until(() => txt(p, "#judgeleft").then((s) => s.includes("4 questions left")), "count after the question");
     release();
+    await new Promise((r) => setTimeout(r, 200));
+    const s2 = await txt(p, "#judgeleft");
+    if (!s2.includes("4 questions left")) throw new Error("older count came back: " + s2);
+    await p.ctx.close();
+  });
+  await t("a count check sent before a dropped question can't land after it", async () => {
+    let release; const slow = new Promise((r) => { release = r; });
+    let lefts = 0;
+    const p = await phone({ judge: async (path) => {
+      if (path === "/left") { const n = ++lefts; if (n === 2) { await slow; return { status: 200, json: { left: 5 } }; } return { status: 200, json: { left: n === 1 ? 5 : 4 } }; }
+      return "drop";
+    } });
+    await seat(p);
+    await until(() => txt(p, "#judgeleft").then((s) => s.includes("5 questions left")), "first count");
+    await p.evaluate(async () => { const i = document.getElementById("ideabox"); i.hidden = true; await new Promise((r) => setTimeout(r, 30)); i.hidden = false; });
+    await until(() => lefts === 2, "a count check is out");
+    await p.fill("#judgetext", "Does ward trigger on copies?");
+    await p.click("#judgesend");
+    await until(() => txt(p, "#judgemsg").then((s) => s.includes("Couldn't reach the judge")), "dropped");
+    release();   // the old check answers late, with the count from before the question
+    await until(() => lefts === 3, "a fresh check follows");
+    await until(() => txt(p, "#judgeleft").then((s) => s.includes("4 questions left")), "the newer count");
     await new Promise((r) => setTimeout(r, 200));
     const s2 = await txt(p, "#judgeleft");
     if (!s2.includes("4 questions left")) throw new Error("older count came back: " + s2);

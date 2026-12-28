@@ -25,6 +25,8 @@ function cap(text, note) {
 }
 
 export class DataError extends Error {}
+// Out of time or of lookups for this question: nothing is wrong with the data.
+export class LookupLimit extends DataError {}
 
 // Edit distance, with a swap of two neighbouring letters counted as one change,
 // stopping early once it passes max. Names here are short, so this stays cheap.
@@ -69,6 +71,7 @@ export class Data {
     this.fetcher = (...a) => fetcher(...a);   // a bare fetch must not be called as a method
     this.until = Infinity;   // Date.now() time after which lookups give up (set by the judge loop)
     this.fetches = 0;        // files fetched for this question (cached ones don't count)
+    this.inflight = new Map();   // url -> promise of a fetch under way
   }
 
   // Returns the parsed file, or null when it doesn't exist.
@@ -80,9 +83,18 @@ export class Data {
       cache.delete(url); cache.set(url, hit);   // most recently used last
       return hit.v;
     }
+    // Lookups side by side can want the same file: they share one fetch.
+    const pending = this.inflight.get(url);
+    if (pending) return pending;
+    const p = this.fetchFile(url);
+    this.inflight.set(url, p);
+    try { return await p; } finally { this.inflight.delete(url); }
+  }
+
+  async fetchFile(url) {
     const wait = Math.min(FETCH_MS, this.until - Date.now());
-    if (!(wait > 0)) throw new DataError("ran out of time for lookups");
-    if (this.fetches >= MAX_FETCHES) throw new DataError("no more lookups for this question; answer from what you have");
+    if (!(wait > 0)) throw new LookupLimit("ran out of time for lookups");
+    if (this.fetches >= MAX_FETCHES) throw new LookupLimit("no more lookups for this question; answer from what you have");
     this.fetches++;
     let res;
     try {
@@ -110,8 +122,8 @@ export class Data {
     // card's own file is known without walking down through them. Without the
     // list (older data, or index.json unreadable) the walk below still works.
     // Lookups run side by side, so they share one read of the list.
-    this.splitP = this.splitP || this.file("index.json")
-      .catch((e) => { if (e instanceof DataError) return null; throw e; })
+    // Any trouble reading it just means walking, as with older data.
+    this.splitP = this.splitP || this.file("index.json").catch(() => null)
       .then((index) => new Set(index && Array.isArray(index.split) ? index.split : []));
     const split = await this.splitP;
     let len = 2;
@@ -123,8 +135,12 @@ export class Data {
         // No file: either no card starts this way, or the list is out of step
         // with the card files. The file one letter up tells which.
         if (jumped && len > 2) {
-          // If that check can't be made (out of time or lookups), the list most likely holds.
-          const up = await this.file("c/" + prefix(n, len - 1) + ".json").catch((e) => { if (e instanceof DataError) return { _split: true }; throw e; });
+          // Out of time or lookups for that check: say so, never "no such card".
+          let up;
+          try { up = await this.file("c/" + prefix(n, len - 1) + ".json"); } catch (e) {
+            if (e instanceof LookupLimit) return { hit: null, near: [], unsure: true };
+            throw e;
+          }
           if (!(up && up._split === true)) { this.splitP = Promise.resolve(new Set()); return this.cardEntry(n); }
         }
         return { hit: null, near: [] };
@@ -144,14 +160,19 @@ export class Data {
     // The whole name first (some names hold "//", like SP//dr), then each face of "A // B".
     const whole = await this.cardEntry(norm(name));
     if (whole.hit) return cap(whole.hit, "more rulings left out");
+    if (whole.unsure && !name.includes("//")) return this.unsure(name);
     if (!name.includes("//")) return this.missing(name, whole.near);
     const out = [], seen = new Set();
     for (const part of name.split("//").map((x) => x.trim()).filter(Boolean).slice(0, 3)) {
-      const { hit, near } = await this.cardEntry(norm(part));
+      const { hit, near, unsure } = await this.cardEntry(norm(part));
       if (hit) { if (!seen.has(hit)) { seen.add(hit); out.push(cap(hit, "more rulings left out")); } }
-      else out.push(this.missing(part, near));
+      else out.push(unsure ? this.unsure(part) : this.missing(part, near));
     }
     return cap(out.join("\n\n") || this.missing(name, whole.near), "ask for one card at a time");
+  }
+
+  unsure(name) {
+    return `Couldn't finish looking up "${name}": no more lookups for this question. Don't say it isn't a card; answer from what you have.`;
   }
 
   missing(name, near) {
