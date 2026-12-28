@@ -210,22 +210,25 @@
     if (!g || !game) return;
     const W = window.innerWidth, H = window.innerHeight, portrait = H >= W;
     const n = game.players.length, L = seatCells(n, portrait);
+    // On a TV everyone faces the same screen, so every panel stands upright instead of facing its seat.
+    const tv = opts.screen === "tv";
     let panels = "", style;
     if (portrait) {
       style = "grid-template-columns:1fr 56px 1fr;grid-template-rows:repeat(" + L.rows + ",1fr)";
-      game.players.forEach((p, i) => { const c = L.cells[i]; panels += panel(p, c.rot, "grid-row:" + (c.row + 1) + ";grid-column:" + (c.col + 1) + (c.span ? " / span " + c.span : "")); });
+      game.players.forEach((p, i) => { const c = L.cells[i]; panels += panel(p, tv ? 0 : c.rot, "grid-row:" + (c.row + 1) + ";grid-column:" + (c.col + 1) + (c.span ? " / span " + c.span : "")); });
       panels += '<div class="gbar vertical" style="grid-column:2;grid-row:1 / span ' + (n % 2 ? L.rows - 1 : L.rows) + '">' + toolbar() + "</div>";
     } else {
       // two rows of panels with the toolbar between them; each row divides its width evenly
       style = "grid-template-columns:1fr;grid-template-rows:1fr 56px 1fr";
       const top = game.players.slice(0, L.top), bottom = game.players.slice(L.top).reverse();
-      panels += '<div class="grow" style="grid-row:1">' + top.map((p) => panel(p, 180, "")).join("") + "</div>";
+      panels += '<div class="grow" style="grid-row:1">' + top.map((p) => panel(p, tv ? 0 : 180, "")).join("") + "</div>";
       panels += '<div class="gbar" style="grid-row:2">' + toolbar() + "</div>";
       panels += '<div class="grow" style="grid-row:3">' + bottom.map((p) => panel(p, 0, "")).join("") + "</div>";
     }
-    const menu = $("#gmodal"), keep = menu ? menu.innerHTML : "";   // a menu open on the table stays open through a turn
-    g.innerHTML = '<div class="ggrid" style="' + style + '">' + panels + '</div><div id="gmodal"></div>';
-    if (keep) $("#gmodal").innerHTML = keep;
+    // a menu open on the table stays open, and keeps working, through a turn of the screen
+    const menu = $("#gmodal");
+    g.innerHTML = '<div class="ggrid" style="' + style + '">' + panels + "</div>" + (menu ? "" : '<div id="gmodal"></div>');
+    if (menu) g.appendChild(menu);
     lastPortrait = portrait;
     sizePanels(); hydrateArt(g); update();
     // iPad Safari can finish laying out a turned screen after the resize event, so each panel is
@@ -453,6 +456,7 @@
       '<label class="gm-lbl">Chess clock</label><div class="gm-row"><button class="gm-chip' + (c.on ? " on" : "") + '" data-clockon>' + (c.on ? "On" : "Off") + "</button>" +
       [0, 1, 2, 3, 5].map((m) => '<button class="gm-chip' + (c.limit === m ? " on" : "") + '" data-limit="' + m + '">' + (m ? m + " min turns" : "No turn limit") + "</button>").join("") + "</div>" +
       '<div class="gm-row"><button class="gm-chip" data-resetclock>Reset all clocks</button></div>' +
+      '<label class="gm-lbl">Screen</label><div class="gm-row">' + [["table", "Tablet on the table"], ["tv", "TV or casting"]].map(([k, l]) => '<button class="gm-chip' + ((opts.screen || "table") === k ? " on" : "") + '" data-screen="' + k + '">' + l + "</button>").join("") + '</div><div class="gm-note">Tablet turns each player\'s numbers to face their seat. TV keeps every player upright.</div>' +
       '<label class="gm-lbl">Device</label><div class="gm-row"><button class="gm-chip' + (opts.haptics ? " on" : "") + '" data-hap>Haptic taps ' + (opts.haptics ? "on" : "off") + '</button></div><div class="gm-note">Haptics work on iPhone (iOS 18 or later). iPads have no haptic motor.</div>';
     modal("Game", body, (e) => {
       const t = e.target.closest("button"); if (!t) return;
@@ -464,6 +468,7 @@
       if (t.dataset.clockon !== undefined) { c.on = !c.on; c.running = false; opts.clock = c.on; store.set(OPTS, opts); save(); closeModal(); return render(); }
       if (t.dataset.limit) { c.limit = +t.dataset.limit; c.warned = 0; opts.limit = c.limit; store.set(OPTS, opts); save(); return gameMenu(); }
       if (t.dataset.resetclock !== undefined) { game.players.forEach((p) => (p.time = 0)); Object.assign(c, { turn: 1, turnUsed: 0, running: false, active: game.players[0].id, holder: game.players[0].id, warned: 0 }); save(); closeModal(); return; }
+      if (t.dataset.screen) { opts.screen = t.dataset.screen; store.set(OPTS, opts); render(); return gameMenu(); }
       if (t.dataset.hap !== undefined) { opts.haptics = !opts.haptics; store.set(OPTS, opts); haptic(); return gameMenu(); }
     });
   }
