@@ -693,7 +693,7 @@
       '<div class="chips"><button class="chip' + (opts.random ? " on" : "") + '" data-p="random">Random seating</button></div>' +
       (profs.length ? '<div class="d" style="margin-top:10px">Saved players: ' + profs.map((f) => esc(f.name)).join(", ") + " · load them from a player's menu during the game</div>" : "") +
       '<div class="chips"><button class="btn primary" data-p="start">' + (g ? "Start a new game" : "Start game") + "</button></div></div></section>" +
-      '<div class="d" style="margin:14px 2px">Set the iPad in the middle of the table. Each panel faces its player. Tap the top of a panel for +1 and the bottom for −1; hold for 10. Tap a player\'s name for counters, commander damage and art. With the clock on, tap your own clock to pass the turn, or another player\'s clock to give them priority.</div>';
+      '<div class="d" style="margin:14px 2px">Set the iPad in the middle of the table. Each panel faces its player (casting to a TV? Pick TV in the ☰ menu to keep them all upright). Tap the top of a panel for +1 and the bottom for −1; hold for 10. Tap a player\'s name for counters, commander damage and art. With the clock on, tap your own clock to pass the turn, or another player\'s clock to give them priority.</div>';
     el.innerHTML = h;
   }
   function initSetup() {
