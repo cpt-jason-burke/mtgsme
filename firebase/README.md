@@ -9,7 +9,7 @@ the table checks each one before it counts.
 1. Go to https://console.firebase.google.com and create a project. Google
    Analytics isn't needed.
 2. **Build → Realtime Database → Create database.** Pick the US location and
-   start in **locked mode**.
+   start in **locked mode**. (Done for project mtgsme-play.)
 3. On the database's **Rules** tab, paste everything in `database.rules.json`
    from this folder and press **Publish**.
 4. **Build → Authentication → Get started → Sign-in method → Anonymous →
