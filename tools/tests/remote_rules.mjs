@@ -72,6 +72,27 @@ await deny("phone 1 deletes a change", remove(p1.r(R + "/ops/" + first)));
 await deny("phone 1 edits a change", set(p1.r(R + "/ops/" + first + "/d"), -20));
 await allow("host deletes a change it applied", remove(host.r(R + "/ops/" + first)));
 
+// the suggestion box: phones in the room write, only the table reads
+const I = "ideas/" + C;
+const idea = (u, text) => ({ uid: u.uid, who: "B", text, t: serverTimestamp() });
+await allow("phone 1 sends a suggestion", push(p1.r(I), idea(p1, "More counters")));
+await deny("stranger sends a suggestion without joining", push(stranger.r(I), idea(stranger, "spam")));
+await deny("phone 1 sends one as phone 2", push(p1.r(I), idea(p2, "not mine")));
+await deny("an empty suggestion", push(p1.r(I), idea(p1, "")));
+await deny("a suggestion over 500 letters", push(p1.r(I), idea(p1, "x".repeat(501))));
+await deny("a suggestion with extra junk", push(p1.r(I), { ...idea(p1, "hi"), junk: 1 }));
+await deny("phone 1 reads the suggestions", get(p1.r(I)));
+await deny("phone 2 reads the suggestions", get(p2.r(I)));
+await deny("signed-out reader of the suggestions", restGet(I));
+const ideaKey = Object.keys((await get(host.r(I))).val() || {})[0];
+if (!ideaKey) { fail++; console.log("FAIL the table can't read the suggestion"); } else pass++;
+await deny("phone 1 deletes its suggestion", remove(p1.r(I + "/" + ideaKey)));
+await deny("phone 1 changes its suggestion", set(p1.r(I + "/" + ideaKey + "/text"), "changed"));
+await allow("table deletes a suggestion it saved", remove(host.r(I + "/" + ideaKey)));
+await allow("phone 1 sends another", push(p1.r(I), idea(p1, "Dark mode")));
+await deny("phone 1 deletes all suggestions", remove(p1.r(I)));
+await allow("table deletes all suggestions", remove(host.r(I)));
+
 await allow("host closes joining", set(host.r(R + "/open"), false));
 await deny("new phone can't join a closed room", set(stranger.r(R + "/members/" + stranger.uid), serverTimestamp()));
 await allow("host rewrites the seats", set(host.r(R + "/seats"), { 1: p1.uid, 0: p2.uid }));

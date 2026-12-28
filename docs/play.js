@@ -10,7 +10,11 @@
     set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* storage blocked */ } },
   };
   const APP = () => window.MTGSME;   // card data, rules and the open deck, provided by app.js
-  const SAVE = "game-v1", PROFILES = "profiles-v1", OPTS = "play-opts-v1";
+  const SAVE = "game-v1", PROFILES = "profiles-v1", OPTS = "play-opts-v1", IDEAS = "play-ideas-v1";
+  // How far down the card art the panel shows, 0 (top) to 100 (bottom). Faces sit near the top of most art.
+  const artY = (p) => (p && p.artY != null ? p.artY : 30);
+  // The same number moves a wide panel's art up or down and a tall panel's left or right; untouched, it stays centred across.
+  const artPos = (p) => (p && p.artY != null ? p.artY + "% " + p.artY + "%" : "center 30%");
   const { COLORS, COUNTERS } = window.MTGPlayShared;
   const REMOTE = "remote-room-v1";   // the phone-remote room code, so a reload keeps the same room
   const opts = Object.assign({ count: 4, life: 40, clock: true, limit: 0, random: false, haptics: true }, store.get(OPTS, {}));
@@ -41,7 +45,7 @@
     const seats = (o.seats || []).slice(0, o.count);
     const prev = game ? game.players.map((p) => p.id) : [];   // seats are passed in the current players' order
     let players = Array.from({ length: o.count }, (_, i) => ({
-      id: i, name: (seats[i] && seats[i].name) || "Player " + (i + 1), art: (seats[i] && seats[i].art) || null, art2: (seats[i] && seats[i].art2) || null,
+      id: i, name: (seats[i] && seats[i].name) || "Player " + (i + 1), art: (seats[i] && seats[i].art) || null, art2: (seats[i] && seats[i].art2) || null, artY: seats[i] && seats[i].artY != null ? seats[i].artY : null,
       color: (seats[i] && seats[i].color) || COLORS[i % COLORS.length], life: o.life, c: {}, cmd: {}, ko: false, time: 0,
     }));
     if (o.random) players = shuffle(players);
@@ -242,7 +246,7 @@
     g.innerHTML = '<div class="ggrid" style="' + style + '">' + panels + "</div>" + (menu ? "" : '<div id="gmodal"></div>');
     if (menu) g.appendChild(menu);
     lastPortrait = portrait;
-    setGlow(); sizePanels(); hydrateArt(g); update();
+    setGlow(); ideaBadge(); sizePanels(); hydrateArt(g); update();
     // iPad Safari can finish laying out a turned screen after the resize event, so each panel is
     // sized again whenever its space changes. Otherwise a panel keeps its old size and its corners
     // (name, clock, commander damage) end up clipped off.
@@ -267,7 +271,7 @@
     const tiles = opps.map((q) => [0, q.art2 ? 1 : -1].filter((s) => s >= 0).map((slot) =>
       '<button class="ctile2" data-cmd="' + p.id + ":" + q.id + ":" + slot + '" style="--pc:' + q.color + '" data-art="' + esc(slot ? q.art2 : q.art) + '"><b data-cv="' + p.id + ":" + q.id + ":" + slot + '">0</b><i>' + esc(shortName(q.name)) + "</i></button>").join("")).join("");
     return '<div class="pcell" data-rot="' + rot + '" style="' + pos + '"><div class="pinner" data-pid="' + p.id + '" style="--pc:' + p.color + '">' +
-      '<div class="pbg" data-art="' + esc(p.art) + '"></div>' +
+      '<div class="pbg" data-art="' + esc(p.art) + '" style="background-position:' + artPos(p) + '"></div>' +
       '<div class="pzone plus" data-z="' + p.id + ':1"><span>+</span></div><div class="pzone minus" data-z="' + p.id + ':-1"><span>−</span></div>' +
       '<button class="pname" data-menu="' + p.id + '">' + esc(p.name) + "</button>" +
       '<div class="plife" data-life="' + p.id + '"></div><div class="pdelta" data-delta="' + p.id + '"></div>' +
@@ -417,6 +421,7 @@
       body += '<label class="gm-lbl">Name</label><input class="gm-in" id="pname" value="' + esc(p.name) + '" maxlength="18" autocomplete="off">' +
         '<label class="gm-lbl">Background art (any card)</label><input class="gm-in" id="part" placeholder="Search a card name" autocomplete="off" autocapitalize="none"><div id="partres" class="gm-res"></div>' +
         (p.art && window.Scry && Scry.state.enabled ? '<label class="gm-lbl">Art versions of ' + esc(artLabel(p.art)) + '</label><div id="partalt" class="gm-alts"><p class="gm-note">Finding other arts…</p></div>' : "") +
+        (p.art ? '<label class="gm-lbl" for="pary">Picture position</label><input type="range" class="gm-range" id="pary" data-pid="' + p.id + '" min="0" max="100" step="5" value="' + artY(p) + '" aria-label="Move the picture up or down"><div class="gm-note">Slide to choose which part of the art shows.</div>' : "") +
         (cmd.length ? '<div class="gm-row">' + cmd.map((n) => '<button class="gm-chip" data-setart="' + esc(n) + '">Use ' + esc(n.split(",")[0]) + "</button>").join("") + "</div>" : "") +
         '<div class="gm-row"><button class="gm-chip" data-art2>Partner or second commander art' + (p.art2 ? ": " + esc(artLabel(p.art2)) : "") + "</button>" + (p.art2 ? '<button class="gm-chip" data-clear2>Remove</button>' : "") + "</div>" +
         '<label class="gm-lbl">Color</label><div class="gm-row">' + COLORS.map((c) => '<button class="gm-sw' + (c === p.color ? " on" : "") + '" data-color="' + c + '" style="background:' + c + '"></button>').join("") + "</div>" +
@@ -445,12 +450,12 @@
       if (t.dataset.day !== undefined) { game.day = t.dataset.day; save(); return playerMenu(pid, "counters"); }
       if (t.dataset.cmdd) { const [from, slot, d] = t.dataset.cmdd.split(":").map(Number); changeCmd(pid, from, slot, d); haptic(); return playerMenu(pid, "cmd"); }
       if (t.dataset.color) { p.color = t.dataset.color; save(); render(); return playerMenu(pid, "player"); }
-      if (t.dataset.setalt) { p.art = t.dataset.setalt; pickingArt2 = false; save(); render(); return playerMenu(pid, "player"); }
-      if (t.dataset.setart) { if (pickingArt2) { p.art2 = t.dataset.setart; pickingArt2 = false; } else p.art = t.dataset.setart; save(); render(); return playerMenu(pid, "player"); }
+      if (t.dataset.setalt) { p.art = t.dataset.setalt; p.artY = null; pickingArt2 = false; save(); render(); return playerMenu(pid, "player"); }
+      if (t.dataset.setart) { if (pickingArt2) { p.art2 = t.dataset.setart; pickingArt2 = false; } else { p.art = t.dataset.setart; p.artY = null; } save(); render(); return playerMenu(pid, "player"); }
       if (t.dataset.art2 !== undefined) { pickingArt2 = true; $("#part").placeholder = "Search the partner's card"; $("#part").focus(); return; }
       if (t.dataset.clear2 !== undefined) { p.art2 = null; save(); render(); return playerMenu(pid, "player"); }
-      if (t.dataset.prof) { const f = store.get(PROFILES, [])[+t.dataset.prof]; Object.assign(p, { name: f.name, art: f.art, art2: f.art2 || null, color: f.color || p.color }); save(); render(); return playerMenu(pid, "player"); }
-      if (t.dataset.saveprof !== undefined) { const profs = store.get(PROFILES, []).filter((f) => f.name !== p.name); profs.push({ name: p.name, art: p.art, art2: p.art2, color: p.color }); store.set(PROFILES, profs.slice(-30)); return playerMenu(pid, "player"); }
+      if (t.dataset.prof) { const f = store.get(PROFILES, [])[+t.dataset.prof]; Object.assign(p, { name: f.name, art: f.art, art2: f.art2 || null, artY: f.artY != null ? f.artY : null, color: f.color || p.color }); save(); render(); return playerMenu(pid, "player"); }
+      if (t.dataset.saveprof !== undefined) { const profs = store.get(PROFILES, []).filter((f) => f.name !== p.name); profs.push({ name: p.name, art: p.art, art2: p.art2, artY: p.artY, color: p.color }); store.set(PROFILES, profs.slice(-30)); return playerMenu(pid, "player"); }
       if (t.dataset.ko !== undefined) { if (!p.ko) { markDead(pid); return playerMenu(pid, "player"); } p.ko = false; log({ pid, kind: "ko", d: 0, v: 0 }); save(); update(); return playerMenu(pid, "player"); }
     });
     hydrateArt(bg);
@@ -462,6 +467,8 @@
       alts.innerHTML = list.length > 1 ? list.slice(0, 60).map((a) => '<button class="gm-alt' + (a.v === cur ? " on" : "") + '" data-setalt="' + esc(a.v) + '" style="background-image:url(&quot;' + esc(a.art) + '&quot;)"><i>' + esc(a.label) + "</i></button>").join("") : '<p class="gm-note">This card has only one art.</p>';
       });
     }).catch(() => { if (alts.isConnected) alts.innerHTML = '<p class="gm-note">Couldn\'t reach the card search.</p>'; });
+    const ys = $("#pary");
+    if (ys) ys.addEventListener("input", () => { p.artY = +ys.value; setArtY(pid); save(); });
     const name = $("#pname");
     if (name) name.addEventListener("change", () => { p.name = name.value.trim() || p.name; save(); render(); });
     const art = $("#part");
@@ -492,10 +499,11 @@
       '<div class="gm-row"><button class="gm-chip" data-resetclock>Reset all clocks</button></div>' +
       '<label class="gm-lbl">Screen</label><div class="gm-row">' + [["table", "Tablet on the table"], ["tv", "TV or casting"]].map(([k, l]) => '<button class="gm-chip' + ((opts.screen || "table") === k ? " on" : "") + '" data-screen="' + k + '">' + l + "</button>").join("") + '</div><div class="gm-note">Tablet turns each player\'s numbers to face their seat. TV keeps every player upright.</div>' +
       '<label class="gm-lbl">Turn glow</label><div class="gm-row">' + GLOWS.map(([k, l, c]) => '<button class="gm-chip' + ((opts.glow || "ember") === k ? " on" : "") + '" data-glow="' + k + '">' + (c ? '<i class="gm-dot" style="background:' + c + '"></i>' : "") + l + "</button>").join("") + "</div>" +
+      '<label class="gm-lbl">Suggestion box</label><div class="gm-row"><button class="gm-chip" data-ideas>Read suggestions (' + store.get(IDEAS, []).length + ")</button></div>" +
       '<label class="gm-lbl">Device</label><div class="gm-row"><button class="gm-chip' + (opts.haptics ? " on" : "") + '" data-hap>Haptic taps ' + (opts.haptics ? "on" : "off") + '</button></div><div class="gm-note">Haptics work on iPhone (iOS 18 or later). iPads have no haptic motor.</div>';
     modal("Game", body, (e) => {
       const t = e.target.closest("button"); if (!t) return;
-      const keep = () => game.players.map((p) => ({ name: p.name, art: p.art, art2: p.art2, color: p.color }));
+      const keep = () => game.players.map((p) => ({ name: p.name, art: p.art, art2: p.art2, artY: p.artY, color: p.color }));
       if (t.dataset.n) { if (!confirm("Start a new " + t.dataset.n + "-player game?")) return; opts.count = +t.dataset.n; store.set(OPTS, opts); newGame({ ...opts, life: game.life, seats: keep() }); closeModal(); return render(); }
       if (t.dataset.life) { if (!confirm("Start a new game at " + t.dataset.life + " life?")) return; opts.life = +t.dataset.life; store.set(OPTS, opts); newGame({ ...opts, count: game.players.length, seats: keep() }); closeModal(); return render(); }
       if (t.dataset.restart !== undefined) { if (!confirm("Reset life, counters and clocks?")) return; newGame({ ...opts, count: game.players.length, life: game.life, clock: c.on, limit: c.limit, seats: keep() }); closeModal(); return render(); }
@@ -503,6 +511,7 @@
       if (t.dataset.clockon !== undefined) { c.on = !c.on; c.running = false; opts.clock = c.on; store.set(OPTS, opts); save(); closeModal(); return render(); }
       if (t.dataset.limit) { c.limit = +t.dataset.limit; c.warned = 0; opts.limit = c.limit; store.set(OPTS, opts); save(); return gameMenu(); }
       if (t.dataset.resetclock !== undefined) { game.players.forEach((p) => (p.time = 0)); Object.assign(c, { turn: 1, turnUsed: 0, running: false, active: game.players[0].id, holder: game.players[0].id, warned: 0 }); save(); closeModal(); return; }
+      if (t.dataset.ideas !== undefined) return ideasMenu();
       if (t.dataset.glow) { opts.glow = t.dataset.glow; store.set(OPTS, opts); setGlow(); return gameMenu(); }
       if (t.dataset.screen) { opts.screen = t.dataset.screen; store.set(OPTS, opts); render(); return gameMenu(); }
       if (t.dataset.hap !== undefined) { opts.haptics = !opts.haptics; store.set(OPTS, opts); haptic(); return gameMenu(); }
@@ -563,7 +572,7 @@
     const c = game.clock;
     return {
       life: game.life, day: game.day || "",
-      players: game.players.map((p) => ({ id: p.id, name: p.name, color: p.color, art: p.art || "", art2: p.art2 || "", life: p.life, c: p.c, cmd: p.cmd, ko: !!p.ko })),
+      players: game.players.map((p) => ({ id: p.id, name: p.name, color: p.color, art: p.art || "", art2: p.art2 || "", artY: artY(p), life: p.life, c: p.c, cmd: p.cmd, ko: !!p.ko })),
       clock: { on: !!c.on, active: c.active, holder: c.holder, running: !!c.running, turn: c.turn, undo: undoOpen() ? undoPass.by : -1 },
     };
   }
@@ -588,11 +597,16 @@
       const btn = $('.pinner[data-pid="' + pid + '"] .pname'); if (btn) btn.textContent = n;
       flashPanel(pid);
       document.querySelectorAll('#game [data-cmd$=":' + pid + ':0"] i, #game [data-cmd$=":' + pid + ':1"] i').forEach((el) => (el.textContent = shortName(n)));
+    } else if (op.a === "art" && op.k === "y") {
+      // the phone's picture-position slider: d is -50..50, so 0..100 down the art
+      const y = Math.max(0, Math.min(100, Math.round((d + 50) / 5) * 5));
+      if (y === artY(P(pid))) return;
+      P(pid).artY = y; save(); setArtY(pid);
     } else if (op.a === "art") {
       // a card name from the phone's search; an empty one clears the background
       const n = Array.from(String(op.n || "").replace(/[\u0000-\u001f]/g, "").trim()).slice(0, 150).join("") || null;
       if (n === (P(pid).art || null)) return;
-      P(pid).art = n; save();
+      P(pid).art = n; P(pid).artY = null; save(); setArtY(pid);
       // in place, like a rename, so a window open on the table stays open
       const cells = [...document.querySelectorAll('#game .pinner[data-pid="' + pid + '"] .pbg, #game [data-cmd$=":' + pid + ':0"]')];
       // and the commander damage window, if it's open with this player's row
@@ -603,6 +617,56 @@
         if (n && window.Scry) Scry.art(n, (img) => { if (img && el.dataset.art === n) el.style.backgroundImage = 'url("' + img.art + '")'; });
       });
     }
+  }
+  // ---------- suggestion box ----------
+  // Ideas players send from their phones. They're kept on this device until someone clears them.
+  // Returns false when it couldn't be kept here, so it stays in the database for the next try.
+  const ideaTimes = {};
+  function gotIdea(v) {
+    const list = store.get(IDEAS, []);
+    if (list.some((x) => x.t === v.t && x.text === v.text)) return true;
+    // more than 5 a minute from one phone is dropped, so one phone can't flood the box
+    const now = Date.now(), times = (ideaTimes[v.uid] || []).filter((t) => t > now - 60000);
+    if (times.length >= 5) return true;
+    ideaTimes[v.uid] = times.concat(now);
+    list.push({ who: v.who.slice(0, 30), text: v.text.slice(0, 500), t: v.t, seen: false });
+    store.set(IDEAS, list.slice(-200));
+    const kept = store.get(IDEAS, []).some((x) => x.t === v.t && x.text === v.text);
+    ideaBadge();
+    return kept;
+  }
+  function ideaBadge() {
+    const b = $('#game [data-g="menu"]'); if (!b) return;
+    const n = store.get(IDEAS, []).filter((x) => !x.seen).length;
+    let i = b.querySelector(".gbadge");
+    if (!n) { if (i) i.remove(); return; }
+    if (!i) { i = document.createElement("i"); i.className = "gbadge"; b.appendChild(i); }
+    i.textContent = n > 9 ? "9+" : n;
+    b.setAttribute("aria-label", "Game menu, " + n + " new suggestion" + (n === 1 ? "" : "s"));
+  }
+  const ideasText = (list) => list.map((x) => "- " + (x.who ? x.who + ": " : "") + x.text.replace(/\s+/g, " ").trim()).join("\n");
+  function ideasMenu(msg) {
+    const list = store.get(IDEAS, []);
+    const when = (t) => new Date(t).toLocaleString([], { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
+    const body = (msg ? '<div class="gm-result">' + esc(msg) + "</div>" : "") +
+      (list.length ? '<div class="gm-ideas">' + list.slice().reverse().map((x) => '<div class="gm-idea' + (x.seen ? "" : " new") + '"><b>' + esc(x.who || "A player") + "</b><span>" + esc(when(x.t)) + "</span><p>" + esc(x.text) + "</p></div>").join("") + "</div>" +
+        '<div class="gm-row"><button class="gm-chip on" data-copyideas>Copy all</button><button class="gm-chip" data-clearideas>Clear all</button></div>' +
+        '<div class="gm-note">Copy them and paste them to Claude to talk them through.</div>'
+        : '<div class="gm-note">No suggestions yet. Players can send one from the bottom of their phone remote.</div>');
+    if (list.some((x) => !x.seen)) { store.set(IDEAS, list.map((x) => Object.assign({}, x, { seen: true }))); ideaBadge(); }
+    modal("Suggestions", body, async (e) => {
+      const t = e.target.closest("button"); if (!t) return;
+      if (t.dataset.copyideas !== undefined) {
+        const text = "Suggestions from the Play phone remotes:\n" + ideasText(store.get(IDEAS, []));
+        try { await navigator.clipboard.writeText(text); return ideasMenu("Copied " + list.length + " suggestion" + (list.length === 1 ? "" : "s") + "."); }
+        catch (err) { return ideasMenu("Couldn't copy here. Press and hold a suggestion to select its text instead."); }
+      }
+      if (t.dataset.clearideas !== undefined) { if (!confirm("Delete every suggestion on this device?")) return; store.set(IDEAS, []); ideaBadge(); return ideasMenu(); }
+    });
+  }
+  function setArtY(pid) {
+    const el = $('#game .pinner[data-pid="' + pid + '"] .pbg'); if (el) el.style.backgroundPosition = artPos(P(pid));
+    const s = $("#pary"); if (s && +s.dataset.pid === pid) s.value = artY(P(pid));
   }
   // A quick ring around a player's panel when their phone changes their name or background, so the table sees it happen.
   function flashPanel(pid) {
@@ -619,7 +683,7 @@
     if (!R() || !R().available() || !game) return null;
     const saved = store.get(REMOTE, null);
     if (resumeOnly && !saved) return null;
-    if (!host) host = R().Host({ snapshot, apply: applyRemote, changed: remoteChanged });
+    if (!host) host = R().Host({ snapshot, apply: applyRemote, changed: remoteChanged, idea: gotIdea });
     if (host.code || host.starting) return host;
     host.starting = true; host.error = "";
     try {
@@ -750,7 +814,7 @@
       if (a === "discard") { if (confirm("End this game? Its life totals and log will be cleared.")) { game = null; store.set(SAVE, null); stopRemote(); } }
       if (a === "start") {
         if (game && !confirm("Start a new game? The current one will be replaced.")) return;
-        const seats = game ? game.players.map((p) => ({ name: p.name, art: p.art, art2: p.art2, color: p.color })) : [];
+        const seats = game ? game.players.map((p) => ({ name: p.name, art: p.art, art2: p.art2, artY: p.artY, color: p.color })) : [];
         const deck = APP().deck();
         if (!seats.length && deck && deck.commanders && deck.commanders[0]) seats.push({ name: "Player 1", art: deck.commanders[0], art2: deck.commanders[1] || null });
         newGame({ ...opts, seats });

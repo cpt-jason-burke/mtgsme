@@ -255,6 +255,14 @@ async function until(fn, what, ms) {
     await p1.click('[data-art-pick="Solemn Simulacrum@sld/3"]');
     await until(() => table.$eval('.pinner[data-pid="0"] .pbg', (e) => e.dataset.art === "Solemn Simulacrum@sld/3"), "that art on the table");
     await until(() => p1.$eval('[data-art-pick="Solemn Simulacrum@sld/3"]', (e) => e.classList.contains("on")), "marked as picked");
+    // picture position: the slider moves the art on the table and on the phone
+    await until(() => p1.$eval("#artpos", (e) => !e.hidden), "position slider shows once there's art");
+    eq(await table.$eval('.pinner[data-pid="0"] .pbg', (e) => e.style.backgroundPosition), "center 30%", "starts near the top");
+    await p1.$eval("#arty", (e) => { e.value = 80; e.dispatchEvent(new Event("input", { bubbles: true })); });
+    await until(() => table.$eval('.pinner[data-pid="0"] .pbg', (e) => e.style.backgroundPosition === "80% 80%"), "table art moved to 80%");
+    await until(() => p1.$eval(".me .bg", (e) => e.style.backgroundPosition === "80% 80%"), "phone art moved too");
+    await p1.waitForTimeout(500);
+    eq(await p1.$eval("#arty", (e) => +e.value), 80, "slider stays where it was put");
     await p1.click("[data-art-close]");
     await until(async () => !(await p1.$(".artpick")), "Done closes it");
   });
@@ -268,12 +276,35 @@ async function until(fn, what, ms) {
     await table.$eval('#partalt [data-setalt="Solemn Simulacrum@m21/1"]', (e) => e.click());
     await until(() => table.$eval('.pinner[data-pid="0"] .pbg', (e) => e.dataset.art === "Solemn Simulacrum@m21/1"), "new art on the table");
     await until(() => p1.$eval(".me .bg", (e) => e.dataset.art === "Solemn Simulacrum@m21/1"), "and on the phone");
+    await until(() => table.$("#pary"), "position slider in the table menu");
+    eq(await table.$eval("#pary", (e) => +e.value), 30, "a new art starts near the top again");
+    await table.$eval("#pary", (e) => { e.value = 10; e.dispatchEvent(new Event("input", { bubbles: true })); });
+    eq(await table.$eval('.pinner[data-pid="0"] .pbg', (e) => e.style.backgroundPosition), "10% 10%", "table slider moves the art");
+    await until(() => p1.$eval(".me .bg", (e) => e.style.backgroundPosition === "10% 10%"), "and the phone follows");
     await table.$eval("#gmodal [data-x]", (e) => e.click());
     await table.$eval('[data-g="phones"]', (e) => e.click());   // the phone window was open before; later tests use it
     await p1.click('[data-a="art"]');
     await p1.click("[data-art-clear]");
     await until(() => table.$eval('.pinner[data-pid="0"] .pbg', (e) => e.dataset.art === ""), "art cleared on the table");
     if (await p1.$(".artpick")) throw new Error("picker still open");
+  });
+  await t("suggestion box: a phone sends an idea and the table keeps it", async () => {
+    await p2.bringToFront();
+    eq(await p2.$eval("#ideabox", (e) => e.hidden), false, "box shows under the remote");
+    eq(await p2.$eval("#ideasend", (e) => e.disabled), true, "Send waits for some text");
+    await p2.fill("#ideatext", "Add a <b>dark</b> mode");
+    await p2.click("#ideasend");
+    await until(() => p2.$eval("#ideamsg", (e) => e.textContent.includes("Sent")), "phone says it sent");
+    eq(await p2.$eval("#ideatext", (e) => e.value), "", "box cleared");
+    await until(() => table.$eval('[data-g="menu"] .gbadge', (e) => e.textContent === "1"), "table shows 1 new suggestion");
+    await table.$eval('[data-g="menu"]', (e) => e.click());
+    await table.$eval("[data-ideas]", (e) => e.click());
+    await until(() => table.$eval(".gm-idea p", (e) => e.textContent === "Add a <b>dark</b> mode"), "the suggestion, shown as plain text");
+    eq(await table.$eval(".gm-idea b", (e) => e.textContent), "Player 2", "with who sent it");
+    eq(await table.$('[data-g="menu"] .gbadge'), null, "badge goes once read");
+    eq(await table.evaluate(() => JSON.parse(localStorage.getItem("play-ideas-v1")).length), 1, "kept on the table");
+    await table.$eval("#gmodal [data-x]", (e) => e.click());
+    await table.$eval('[data-g="phones"]', (e) => e.click());   // later tests use the phone window
   });
   await t("table frees a seat and the phone is asked to pick again", async () => {
     await p2.click('[data-a="art"]');   // a search window open on the phone closes with the seat

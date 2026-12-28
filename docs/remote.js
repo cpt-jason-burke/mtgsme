@@ -116,6 +116,15 @@
         }
       };
       offs.push(F.onChildAdded(roomRef(c, code, "ops"), (s) => { queue.push(s); drain(); }));
+      // Suggestions from phones: kept on this device, then taken off the database. Before those rules are
+      // published, reading them is refused; the rest of the room works the same.
+      if (opts.idea) offs.push(F.onChildAdded(F.ref(c.db, "ideas/" + code), (s) => {
+        const v = s.val() || {};
+        if (h.code !== code) return;
+        let kept = true;
+        try { if (typeof v.text === "string" && v.text.trim()) kept = opts.idea({ uid: String(v.uid || ""), who: String(v.who || ""), text: v.text, t: +v.t || Date.now() }) !== false; } catch (e) { kept = false; }
+        if (kept) F.remove(s.ref).catch(() => {});   // not kept: left for the next time this table connects
+      }, () => {}));
       const onl = (v) => { h.online = v; opts.changed(); if (v) publish(true); };
       c.online.cbs.push(onl); offs.push(() => { c.online.cbs = c.online.cbs.filter((f) => f !== onl); });
       publish(true);
@@ -151,6 +160,8 @@
     h.stop = async () => {
       stopListening();
       const code = h.code; h.code = null; h.seats = {}; h.members = {}; h.ready = false;
+      // suggestions first: the rules only let the table delete them while its room is still there
+      if (c && code) await c.F.remove(c.F.ref(c.db, "ideas/" + code)).catch(() => {});
       if (c && code) await c.F.remove(roomRef(c, code)).catch(() => {});
       opts.changed();
     };
@@ -204,6 +215,7 @@
       for (const k of Object.keys(seats)) if (seats[k] === c.uid && +k !== pid) await c.F.remove(roomRef(c, p.code, "seats/" + k)).catch(() => {});
     };
     p.release = (pid) => c.F.remove(roomRef(c, p.code, "seats/" + pid));
+    p.idea = (text, who) => c.F.push(c.F.ref(c.db, "ideas/" + p.code), { uid: c.uid, who: String(who || "").slice(0, 30), text: String(text).slice(0, 500), t: c.F.serverTimestamp() });
     p.send = (op) => c.F.push(roomRef(c, p.code, "ops"), Object.assign({ uid: c.uid, t: c.F.serverTimestamp() }, op));
     p.leave = async (room) => {
       stopListening();
@@ -220,6 +232,7 @@
   async function deleteRoom(code) {
     if (!CODE_RE.test(code || "")) return;
     const c = await connect();
+    await c.F.remove(c.F.ref(c.db, "ideas/" + code)).catch(() => {});   // before the room: the rules need it to still be there
     await c.F.remove(roomRef(c, code)).catch(() => {});   // the rules refuse unless this device made it
   }
 
