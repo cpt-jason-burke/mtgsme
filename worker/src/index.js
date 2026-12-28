@@ -6,7 +6,9 @@
 // answer. The Claude key lives only here, as a Worker secret.
 //
 // POST /ask   {room, question}  ->  {answer, left}
-// POST /left  {room}            ->  {left}
+// POST /left  {room}            ->  {left, full}
+//   left: the player's questions left this game; full: which limit is used up
+//   ("game", "device" for this phone today, "total" for everyone today) or null.
 //
 // The answer is plain text, so a later voice step can read it aloud as is.
 
@@ -88,93 +90,104 @@ function log(event, fields) {
 
 export default {
   async fetch(request, env, ctx) {
-    const s = settings(env);
-    const origin = request.headers.get("Origin") || "";
-    const h = cors(origin, s);
-    const url = new URL(request.url);
-    const route = url.pathname.replace(/\/+$/, "");
-
-    if (request.method === "OPTIONS") {
-      return new Response(null, { status: h["Access-Control-Allow-Origin"] ? 204 : 403, headers: h });
-    }
-    if (route === "" && request.method === "GET") return reply(200, { ok: true }, h);
-    if (route !== "/ask" && route !== "/left") return fail(404, "bad_request", h);
-    if (request.method !== "POST") return fail(405, "bad_request", h);
-    // Only the app's own pages may ask. (Other callers would still need a seat in a game.)
-    if (!h["Access-Control-Allow-Origin"]) return fail(403, "bad_request", h);
-    if (!s.project || !s.dbURL || !env.LIMITS) return fail(503, "off", h);
-
-    // ---- read the request ----
-    const raw = await request.text().catch(() => "");
-    if (!raw || raw.length > MAX_BODY) return fail(400, "bad_request", h);
-    let body;
-    try { body = JSON.parse(raw); } catch { return fail(400, "bad_request", h); }
-    if (!body || typeof body !== "object") return fail(400, "bad_request", h);
-    const room = typeof body.room === "string" ? body.room.trim().toUpperCase() : "";
-    const question = route === "/ask" && typeof body.question === "string"
-      ? body.question.replace(/[\u0000-\u0008\u000b-\u001f\u007f]/g, "").trim() : "";
-    if (route === "/ask" && (question.length < 3 || question.length > MAX_QUESTION)) return fail(400, "bad_request", h);
-
-    // ---- who is asking, and are they in this game ----
-    const token = (request.headers.get("Authorization") || "").replace(/^Bearer\s+/i, "");
-    let uid;
     try {
-      uid = await verifyIdToken(token, s.project, { jwksURL: s.jwksURL });
+      return await handle(request, env);
     } catch (e) {
-      if (e instanceof AuthError) return fail(401, "signin", h);
-      throw e;
-    }
-    let seat;
-    try {
-      seat = await checkSeat(s.dbURL, room, uid, token);
-    } catch (e) {
-      if (e instanceof RoomError) {
-        if (e.code === "bad_request") return fail(400, "bad_request", h);
-        if (e.code === "db") { log("db_error", { msg: e.message }); return fail(503, "busy", h); }
-        return fail(403, e.code, h);
-      }
-      throw e;
-    }
-
-    // ---- the allowance ----
-    const day = today(s.timeZone);
-    const items = [
-      { name: "game", k: `g|${room}|${seat.created}|${uid}`, max: s.perGame },
-      { name: "device", k: `u|${day}|${uid}`, max: s.perDevice },
-      { name: "total", k: `d|${day}`, max: s.perDay },
-    ];
-    const limits = env.LIMITS.get(env.LIMITS.idFromName("all"));
-    if (route === "/left") {
-      const p = await limits.peek(items);
-      return reply(200, { left: p.ok ? p.left : 0, full: p.full }, h);
-    }
-    const r = await limits.reserve(items);
-    if (!r.ok) {
-      log("limit", { full: r.full });
-      return fail(429, "limit_" + r.full, h, { left: 0 });
-    }
-
-    // ---- ask ----
-    const started = Date.now();
-    try {
-      const data = new Data(env.DATA_URL);
-      const out = await askJudge(env, data, question);
-      log("answered", { model: out.model, rounds: out.rounds, ms: Date.now() - started, refused: out.refused, ...out.usage });
-      const answer = out.refused
-        ? "I can't answer that one. Try asking it a different way."
-        : out.text + (out.cut ? "\n(The answer was cut short.)" : "");
-      return reply(200, { answer, left: r.left }, h);
-    } catch (e) {
-      // Give the player their question back. Once Claude has been paid for,
-      // the daily counters keep it, so a fault can't run up the bill.
-      const back = [items[0].k];
-      if (!(e instanceof JudgeError && e.spent)) back.push(items[1].k, items[2].k);
-      await limits.refund(back).catch(() => {});
-      const kind = e instanceof JudgeError ? e.kind : e instanceof DataError ? "data" : "bug";
-      log("ask_failed", { kind, spent: !!(e && e.spent), msg: String(e && e.message).slice(0, 300), ms: Date.now() - started });
-      if (kind === "config") return fail(503, "off", h, { left: r.left + 1 });
-      if (kind === "busy") return fail(503, "busy", h, { left: r.left + 1 });
-      return fail(502, "failed", h, { left: r.left + 1 });
+      log("bug", { msg: String(e && e.message).slice(0, 300) });
+      let h = {};
+      try { h = cors(request.headers.get("Origin") || "", settings(env)); } catch { /* no headers */ }
+      return fail(500, "failed", h);
     }
   },
 };
+
+async function handle(request, env) {
+  const s = settings(env);
+  const origin = request.headers.get("Origin") || "";
+  const h = cors(origin, s);
+  const url = new URL(request.url);
+  const route = url.pathname.replace(/\/+$/, "");
+
+  if (request.method === "OPTIONS") {
+    return new Response(null, { status: h["Access-Control-Allow-Origin"] ? 204 : 403, headers: h });
+  }
+  if (route === "" && request.method === "GET") return reply(200, { ok: true }, h);
+  if (route !== "/ask" && route !== "/left") return fail(404, "bad_request", h);
+  if (request.method !== "POST") return fail(405, "bad_request", h);
+  // Only the app's own pages may ask. (Other callers would still need a seat in a game.)
+  if (!h["Access-Control-Allow-Origin"]) return fail(403, "bad_request", h);
+  if (!s.project || !s.dbURL || !env.DATA_URL || !env.LIMITS) return fail(503, "off", h);
+
+  // ---- read the request ----
+  const raw = await request.text().catch(() => "");
+  if (!raw || raw.length > MAX_BODY) return fail(400, "bad_request", h);
+  let body;
+  try { body = JSON.parse(raw); } catch { return fail(400, "bad_request", h); }
+  if (!body || typeof body !== "object") return fail(400, "bad_request", h);
+  const room = typeof body.room === "string" ? body.room.trim().toUpperCase() : "";
+  const question = route === "/ask" && typeof body.question === "string"
+    ? body.question.replace(/[\u0000-\u0008\u000b-\u001f\u007f]/g, "").trim() : "";
+  if (route === "/ask" && (question.length < 3 || question.length > MAX_QUESTION)) return fail(400, "bad_request", h);
+
+  // ---- who is asking, and are they in this game ----
+  const token = (request.headers.get("Authorization") || "").replace(/^Bearer\s+/i, "");
+  let uid;
+  try {
+    uid = await verifyIdToken(token, s.project, { jwksURL: s.jwksURL });
+  } catch (e) {
+    if (e instanceof AuthError) return fail(401, "signin", h);
+    throw e;
+  }
+  let seat;
+  try {
+    seat = await checkSeat(s.dbURL, room, uid, token);
+  } catch (e) {
+    if (e instanceof RoomError) {
+      if (e.code === "bad_request") return fail(400, "bad_request", h);
+      if (e.code === "db") { log("db_error", { msg: e.message }); return fail(503, "busy", h); }
+      return fail(403, e.code, h);
+    }
+    throw e;
+  }
+
+  // ---- the allowance ----
+  const day = today(s.timeZone);
+  const items = [
+    { name: "game", k: `g|${room}|${seat.created}|${uid}`, max: s.perGame },
+    { name: "device", k: `u|${day}|${uid}`, max: s.perDevice },
+    { name: "total", k: `d|${day}`, max: s.perDay },
+  ];
+  const limits = env.LIMITS.get(env.LIMITS.idFromName("all"));
+  if (route === "/left") {
+    const p = await limits.peek(items);
+    return reply(200, { left: p.left, full: p.full }, h);
+  }
+  const r = await limits.reserve(items);
+  if (!r.ok) {
+    log("limit", { full: r.full });
+    return fail(429, "limit_" + r.full, h, { left: r.left, full: r.full });
+  }
+
+  // ---- ask ----
+  const started = Date.now();
+  try {
+    const data = new Data(env.DATA_URL);
+    const out = await askJudge(env, data, question);
+    log("answered", { model: out.model, rounds: out.rounds, ms: Date.now() - started, refused: out.refused, ...out.usage });
+    const answer = out.refused
+      ? "I can't answer that one. Try asking it a different way."
+      : out.text + (out.cut ? "\n(The answer was cut short.)" : "");
+    return reply(200, { answer, left: r.left }, h);
+  } catch (e) {
+    // Give the player their question back. Once Claude has been paid for,
+    // the daily counters keep it, so a fault can't run up the bill.
+    const back = [items[0].k];
+    if (!(e instanceof JudgeError && e.spent)) back.push(items[1].k, items[2].k);
+    await limits.refund(back).catch(() => {});
+    const kind = e instanceof JudgeError ? e.kind : e instanceof DataError ? "data" : "bug";
+    log("ask_failed", { kind, spent: !!(e && e.spent), msg: String(e && e.message).slice(0, 300), ms: Date.now() - started });
+    if (kind === "config") return fail(503, "off", h, { left: r.left + 1 });
+    if (kind === "busy") return fail(503, "busy", h, { left: r.left + 1 });
+    return fail(502, "failed", h, { left: r.left + 1 });
+  }
+}

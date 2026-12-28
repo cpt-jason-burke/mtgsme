@@ -78,17 +78,23 @@ export class Data {
 
   async lookupCard(name) {
     name = String(name || "").trim();
-    const parts = name.includes("//") ? name.split("//").map((s) => s.trim()).filter(Boolean) : [name];
-    const out = [];
-    for (const part of parts.slice(0, 3)) {
-      const n = norm(part);
-      if (!n) { out.push("Give the card's name."); continue; }
-      const { hit, near } = await this.cardEntry(n);
-      if (hit) out.push(cap(hit, "more rulings left out"));
-      else if (near.length) out.push(`No card is named exactly "${part}". Close names: ${near.join("; ")}.`);
-      else out.push(`No card named "${part}" was found. Check the spelling.`);
+    if (!norm(name)) return "Give the card's name.";
+    // The whole name first (some names hold "//", like SP//dr), then each face of "A // B".
+    const whole = await this.cardEntry(norm(name));
+    if (whole.hit) return cap(whole.hit, "more rulings left out");
+    if (!name.includes("//")) return this.missing(name, whole.near);
+    const out = [], seen = new Set();
+    for (const part of name.split("//").map((x) => x.trim()).filter(Boolean).slice(0, 3)) {
+      const { hit, near } = await this.cardEntry(norm(part));
+      if (hit) { if (!seen.has(hit)) { seen.add(hit); out.push(cap(hit, "more rulings left out")); } }
+      else out.push(this.missing(part, near));
     }
-    return cap(out.join("\n\n"), "ask for one card at a time");
+    return cap(out.join("\n\n") || this.missing(name, whole.near), "ask for one card at a time");
+  }
+
+  missing(name, near) {
+    return near.length ? `No card is named exactly "${name}". Close names: ${near.join("; ")}.`
+      : `No card named "${name}" was found. Check the spelling.`;
   }
 
   // ---- rules ----

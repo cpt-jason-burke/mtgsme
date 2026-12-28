@@ -177,6 +177,11 @@ await t("sign-in is required and checked", async () => {
   assert.equal(r.status, 401);
   r = await ask(A, await token(uid("A"), { aud: "someone-else" }), "ABCDEF", "Does trample work?");
   assert.equal(r.status, 401);
+  // A good header and body with a signature that isn't base64 at all: still a sign-in answer, with CORS.
+  const [hd, bd] = tA.split(".");
+  r = await ask(A, hd + "." + bd + ".$$not*base64$$", "ABCDEF", "Does trample work?");
+  assert.equal(r.status, 401); assert.equal(r.body.error, "signin");
+  assert.equal(r.headers.get("access-control-allow-origin"), ORIGIN);
   assert.equal(claude.calls.length, calls, "no Claude call without a good sign-in");
 });
 await t("seat checks", async () => {
@@ -307,6 +312,10 @@ await t("per-player daily limit, and which failures keep the daily count", async
   assert.equal((await ask(B, tP, "BBBBBB", "Real question two?")).status, 200);
   const r = await ask(B, tP, "BBBBBB", "Real question three?");
   assert.equal(r.status, 429); assert.equal(r.body.error, "limit_device");
+  // The game count is still the game count; the daily limit is named apart.
+  assert.equal(r.body.left, 98); assert.equal(r.body.full, "device");
+  const l = await left(B, tP, "BBBBBB");
+  assert.equal(l.left, 98); assert.equal(l.full, "device");
 });
 await t("whole-table daily limit", async () => {
   // Total so far: 1 (paid fail) + 2 = 3. Two more fit.
@@ -318,7 +327,7 @@ await t("whole-table daily limit", async () => {
   assert.equal(r.status, 429); assert.equal(r.body.error, "limit_total");
   assert.match(r.body.message, /come back tomorrow/);
   const l = await left(B, tR, "BBBBBB");
-  assert.equal(l.left, 0); assert.equal(l.full, "total");
+  assert.equal(l.left, 100); assert.equal(l.full, "total");
 });
 B.stop();
 if (fails) console.log(B.log().slice(-3000));
@@ -344,6 +353,14 @@ await t("no Claude key: says it isn't set up, and gives the question back", asyn
   assert.equal((await left(D, tS, "CCCCCC")).left, 5);
 });
 D.stop();
+const E = await startWorker({ DATA_URL: "", FIREBASE_DB_URL: `http://127.0.0.1:${db2.port}` });
+await t("no card data address: says it isn't set up, and counts nothing", async () => {
+  const n = claude.calls.length;
+  const r = await ask(E, tS, "CCCCCC", "Is it set up?");
+  assert.equal(r.status, 503); assert.equal(r.body.error, "off");
+  assert.equal(claude.calls.length, n);
+});
+E.stop();
 
 for (const s of [keys, data, api, db2]) s.s.close();
 console.log(`end-to-end: ${passes} passed, ${fails} failed`);

@@ -9,7 +9,7 @@ import path from "node:path";
 import Anthropic from "@anthropic-ai/sdk";
 import { Data, DataError, norm, prefix, MAX_TOOL_TEXT } from "../src/data.js";
 import { verifyIdToken, AuthError, _resetKeys } from "../src/auth.js";
-import { askJudge, JudgeError, MAX_ROUNDS, MAX_PER_ROUND, MAX_LOOKUPS } from "../src/judge.js";
+import { askJudge, JudgeError, MAX_ROUNDS, MAX_PER_ROUND, MAX_LOOKUPS, DEADLINE_MS } from "../src/judge.js";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const repo = path.resolve(here, "../..");
@@ -74,6 +74,14 @@ await t("split card by full name gives both halves", async () => {
   const r = await data().lookupCard("Armed // Dangerous");
   assert.match(r, /## Armed\n/);
   assert.match(r, /## Dangerous\n/);
+});
+await t("a name with // in it is looked up whole first", async () => {
+  const r = await data().lookupCard("SP//dr, Piloted by Peni");
+  assert.match(r, /^## SP\/\/dr, Piloted by Peni\n/);
+});
+await t("both faces of one card come back once", async () => {
+  const r = await data().lookupCard("Fire // Ice");
+  assert.equal(r.split("## Fire\n").length - 1, 1, r.slice(0, 200));
 });
 await t("double-faced card by back face", async () => {
   const r = await data().lookupCard("Bearer of Overwhelming Truths");
@@ -207,6 +215,10 @@ await t("keys are fetched once, and not again for every unknown key", async () =
   await assert.rejects(v(await sign(good, { kid: "nope" }), o), AuthError);
   assert.equal(count.n, 1);
 });
+await t("a signature that isn't base64 is a sign-in error, not a crash", async () => {
+  const [hd, bd] = (await sign(good)).split(".");
+  await assert.rejects(v(hd + "." + bd + ".$$not*base64$$"), AuthError);
+});
 await t("key server down", async () => {
   _resetKeys();
   await assert.rejects(v(await sign(good), { fetcher: async () => new Response("x", { status: 500 }) }), AuthError);
@@ -260,6 +272,20 @@ await t("tool loop: lookups then answer", async () => {
   assert.match(m[2].content[0].content, /^## Rhystic Study/);
   assert.match(m[2].content[1].content, /^702\.19b /);
   assert.equal(c.calls[2].params.messages.length, 5);
+});
+await t("each call has no SDK retry and ends inside the deadline", async () => {
+  let clock = 0;
+  const c = fakeClient([
+    { stop_reason: "tool_use", content: [toolUse("t", "get_rule", { number: "100.1" })] },
+    { stop_reason: "end_turn", content: [{ type: "text", text: "ok" }] },
+  ]);
+  const real = c.beta.messages.create;
+  c.beta.messages.create = async (p, o) => { const r = await real(p, o); clock += 30_000; return r; };
+  await askJudge(env, data(), "q?", { client: c, now: () => clock });
+  assert.equal(c.calls[0].opts.maxRetries, 0);
+  assert.equal(c.calls[0].opts.timeout, DEADLINE_MS);
+  assert.equal(c.calls[1].opts.timeout, DEADLINE_MS - 30_000);
+  assert.ok(DEADLINE_MS <= 100_000, "well under the phone's 120 s wait");
 });
 await t("tool loop: stops after MAX_ROUNDS with tool_choice none", async () => {
   const script = [];

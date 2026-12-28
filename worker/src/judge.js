@@ -7,7 +7,7 @@ import { DataError } from "./data.js";
 export const MAX_ROUNDS = 6;          // tool rounds before Claude must answer
 export const MAX_PER_ROUND = 8;       // lookups run from one reply
 export const MAX_LOOKUPS = 16;        // lookups in all, so one question stays inside the free plan's CPU time
-export const DEADLINE_MS = 100_000;   // whole question, all rounds together
+export const DEADLINE_MS = 90_000;    // whole question, all rounds together; under the phone's 120 s wait
 
 export const SYSTEM = `You are the rules judge at a casual Magic: The Gathering table (mostly Commander games). Players type questions on their phones, mid-game, and read your answer on the phone.
 
@@ -95,7 +95,7 @@ export async function askJudge(env, data, question, { client, now = () => Date.n
   client = client || new Anthropic({
     apiKey: env.ANTHROPIC_API_KEY,
     baseURL: env.ANTHROPIC_BASE_URL || undefined,
-    maxRetries: 1,
+    maxRetries: 0,   // a retry could run past the deadline; the player can just ask again
   });
   const index = await data.file("index.json").catch(() => null);
   const system = SYSTEM + (index && index.effective
@@ -126,7 +126,7 @@ export async function askJudge(env, data, question, { client, now = () => Date.n
     }
     let res;
     try {
-      res = await client.beta.messages.create(params, { timeout: Math.min(left, 90_000) });
+      res = await client.beta.messages.create(params, { timeout: left, maxRetries: 0 });
     } catch (e) {
       if (e instanceof Anthropic.RateLimitError) throw new JudgeError("busy", "Claude is rate limited", { spent });
       if (e instanceof Anthropic.AuthenticationError || e instanceof Anthropic.PermissionDeniedError) {

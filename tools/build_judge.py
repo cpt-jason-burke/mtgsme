@@ -122,15 +122,29 @@ index = {
     "glossary": sorted(cr.get("glossary", {})),
 }
 
-# Write to a fresh folder, then swap it in, so a failed run leaves the old files.
-tmp = out + ".tmp"
+# Write to a fresh folder, then swap it in, so a failed run leaves the old files
+# (and no half-written folder behind for the workflow to commit).
+tmp, old = out + ".tmp", out + ".old"
 shutil.rmtree(tmp, ignore_errors=True)
-ncards = write_cards(sorted(entries), 2, os.path.join(tmp, "c"))
-for sec, d in sections.items():
-    dump(os.path.join(tmp, "r", sec + ".json"), d, sort=False)   # keep rule order
-dump(os.path.join(tmp, "index.json"), index, sort=False)
-dump(os.path.join(tmp, "g.json"), cr.get("glossary", {}))
-shutil.rmtree(out, ignore_errors=True)
-os.rename(tmp, out)
+shutil.rmtree(old, ignore_errors=True)
+try:
+    ncards = write_cards(sorted(entries), 2, os.path.join(tmp, "c"))
+    for sec, d in sections.items():
+        dump(os.path.join(tmp, "r", sec + ".json"), d, sort=False)   # keep rule order
+    dump(os.path.join(tmp, "index.json"), index, sort=False)
+    dump(os.path.join(tmp, "g.json"), cr.get("glossary", {}))
+except BaseException:
+    shutil.rmtree(tmp, ignore_errors=True)
+    raise
+if os.path.exists(out):
+    os.rename(out, old)
+try:
+    os.rename(tmp, out)
+except BaseException:
+    if os.path.exists(old) and not os.path.exists(out):
+        os.rename(old, out)   # put the previous files back
+    shutil.rmtree(tmp, ignore_errors=True)
+    raise
+shutil.rmtree(old, ignore_errors=True)
 print(f"build_judge: {len(blocks)} cards ({len(entries)} names) in {ncards} files, "
       f"{len(sections)} rule sections, {len(headings)} headings")

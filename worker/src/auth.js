@@ -56,8 +56,13 @@ export async function verifyIdToken(token, projectId, { jwksURL = GOOGLE_JWKS, f
   const body = part(bits[1]);
   if (head.alg !== "RS256" || typeof head.kid !== "string") throw new AuthError("bad token type");
   const key = await keyFor(head.kid, jwksURL, fetcher, now);
-  const ok = await crypto.subtle.verify("RSASSA-PKCS1-v1_5", key, b64url(bits[2]),
-    new TextEncoder().encode(bits[0] + "." + bits[1]));
+  let ok;
+  try {
+    ok = await crypto.subtle.verify("RSASSA-PKCS1-v1_5", key, b64url(bits[2]),
+      new TextEncoder().encode(bits[0] + "." + bits[1]));
+  } catch {
+    throw new AuthError("bad signature");
+  }
   if (!ok) throw new AuthError("bad signature");
   const skew = 300;
   if (body.aud !== projectId) throw new AuthError("wrong project");

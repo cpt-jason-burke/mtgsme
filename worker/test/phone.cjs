@@ -138,6 +138,26 @@ async function until(fn, what, ms) {
     await p.ctx.close();
   });
 
+  await t("a daily limit says so and leaves Ask on for later", async () => {
+    let fullNow = "total";
+    const p = await phone({ judge: async (path) => path === "/left" ? { status: 200, json: { left: 4, full: fullNow } }
+      : { status: 429, json: { error: "limit_device", message: "You've used all your questions for today.", left: 4, full: "device" } } });
+    await seat(p);
+    await until(() => txt(p, "#judgeleft").then((s) => s.includes("used all of today's")), "table limit text");
+    await p.fill("#judgetext", "Is this still allowed?");
+    eq(await p.$eval("#judgesend", (b) => b.disabled), false, "Ask stays on");
+    await p.click("#judgesend");
+    await until(() => txt(p, "#judgemsg").then((s) => s.includes("for today")), "device message");
+    await until(() => txt(p, "#judgeleft").then((s) => s.includes("all your questions for today")), "device text");
+    // Next time the box shows, it looks again, and the limit has lifted.
+    fullNow = null;
+    await p.evaluate(() => { const i = document.getElementById("ideabox"); i.hidden = true; });
+    await new Promise((r) => setTimeout(r, 100));
+    await seat(p);
+    await until(() => txt(p, "#judgeleft").then((s) => s.includes("4 questions left")), "limit lifted");
+    await p.ctx.close();
+  });
+
   await t("helper errors show its plain message and keep the question", async () => {
     const p = await phone({ judge: async (path) => path === "/left" ? { status: 200, json: { left: 3 } } : { status: 503, json: { error: "busy", message: "The judge is busy right now. Try again in a minute.", left: 3 } } });
     await seat(p);

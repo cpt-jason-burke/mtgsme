@@ -48,16 +48,18 @@
   const put = (s, k, v) => { try { s.setItem(k, JSON.stringify(v)); } catch (e) { /* storage blocked */ } };
   const room = () => { const r = get(localStorage, ROOM_KEY, null); return r && typeof r.code === "string" ? r.code : ""; };
 
-  let busy = false, left = null, leftFor = "";
+  let busy = false, left = null, full = null, leftFor = "";   // full: "game", "device", "total" or null
 
   const state = () => {
     $("judgecount").textContent = text.value.length + " / " + MAX;
-    send.disabled = busy || text.value.trim().length < 3 || left === 0;
+    send.disabled = busy || text.value.trim().length < 3 || left === 0;   // a daily limit can lift, so only the game count turns Ask off
   };
   const say = (t, bad) => { msg.textContent = t; msg.className = "small" + (bad ? " bad" : " mute"); };
   const showLeft = () => {
-    leftEl.textContent = left == null ? "Ask a rules question about the cards in this game."
-      : left === 0 ? "You've used all your questions for this game."
+    leftEl.textContent = left === 0 ? "You've used all your questions for this game."
+      : full === "device" ? "You've used all your questions for today."
+      : full === "total" ? "The table has used all of today's questions. They come back tomorrow."
+      : left == null ? "Ask a rules question about the cards in this game."
       : "Ask a rules question about the cards in this game. You have " + left + (left === 1 ? " question" : " questions") + " left this game.";
     state();
   };
@@ -95,6 +97,7 @@
     }
     const data = await res.json().catch(() => ({}));
     if (typeof data.left === "number") left = data.left;
+    full = typeof data.full === "string" ? data.full : null;
     if (!res.ok) throw Object.assign(new Error(data.error || "http " + res.status), { say: data.message || "The judge couldn't answer that one." });
     return data;
   }
@@ -104,8 +107,8 @@
     if (!code || leftFor === code) return;
     leftFor = code;
     try {
-      const d = await call("/left", { room: code });
-      if (typeof d.left === "number") left = d.left;
+      await call("/left", { room: code });
+      if (full === "device" || full === "total") leftFor = "";   // a daily limit: look again next time the box shows
     } catch (e) {
       leftFor = "";   // try again next time the box shows
     }
