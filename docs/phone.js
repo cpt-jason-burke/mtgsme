@@ -31,6 +31,56 @@
     hapticEl.click();
   }
 
+  // ---------- your-turn alert ----------
+  // A short chime, and a buzz where the phone allows it (Android; iPhones don't let a web page vibrate
+  // on its own), when the table passes the turn to this phone's player. Sound needs one tap on the page
+  // first, which every player makes anyway, and on iPhone it follows the silent switch.
+  const ALERT = "phone-turn-alert-v1";
+  const alertOpts = Object.assign({ sound: true, buzz: true }, store.get(ALERT, {}) || {});
+  const canBuzz = typeof navigator.vibrate === "function";
+  let audio = null, lastTurnKey = null, selfTurnAt = 0;
+  function unlockAudio() {
+    try {
+      const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
+      if (!audio) audio = new AC();
+      if (audio.state === "suspended") audio.resume().catch(() => {});
+    } catch (e) { audio = null; }
+  }
+  document.addEventListener("pointerdown", unlockAudio, { capture: true, passive: true });
+  function chime() {
+    if (!audio || audio.state !== "running") return;
+    const t0 = audio.currentTime;
+    [[880, 0], [1320, 0.16]].forEach(([f, at]) => {
+      const o = audio.createOscillator(), g = audio.createGain();
+      o.type = "sine"; o.frequency.value = f;
+      g.gain.setValueAtTime(0.0001, t0 + at); g.gain.exponentialRampToValueAtTime(0.35, t0 + at + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, t0 + at + 0.3);
+      o.connect(g); g.connect(audio.destination); o.start(t0 + at); o.stop(t0 + at + 0.32);
+    });
+  }
+  function turnAlert() {
+    if (alertOpts.sound) chime();
+    if (alertOpts.buzz && canBuzz) { try { navigator.vibrate([140, 70, 140]); } catch (e) { /* not allowed */ } }
+    document.body.classList.remove("yourturn"); void document.body.offsetWidth; document.body.classList.add("yourturn");
+    clearTimeout(turnAlert.t); turnAlert.t = setTimeout(() => document.body.classList.remove("yourturn"), 2600);
+  }
+  // Called on every update from the table: alerts once when the turn moves to this phone's player.
+  function turnCheck() {
+    const s = st(), c = (s && s.clock) || {}, me = mySeat();
+    const key = c.on && me != null ? c.active + ":" + c.turn : null;
+    const prev = lastTurnKey; lastTurnKey = key;
+    if (prev == null || key == null || key === prev || c.active !== me) return;
+    if (Date.now() - selfTurnAt < 4000) return;   // this phone just took the turn back itself
+    turnAlert();
+  }
+  function alertRow() {
+    const c = (st() && st().clock) || {};
+    if (!c.on) return "";
+    return "<h2>Your turn alert</h2><div class=\"alerts\">" +
+      '<button class="ct alt' + (alertOpts.sound ? " on" : "") + '" data-a="tsound"><span class="ic">🔊</span>Sound ' + (alertOpts.sound ? "on" : "off") + "</button>" +
+      (canBuzz ? '<button class="ct alt' + (alertOpts.buzz ? " on" : "") + '" data-a="tbuzz"><span class="ic">📳</span>Vibrate ' + (alertOpts.buzz ? "on" : "off") + "</button>" : "") +
+      "</div>" + (canBuzz ? "" : '<p class="mute small">iPhones don\'t let a web page vibrate by itself, so you get the sound and a flash. The sound follows your silent switch.</p>');
+  }
+
   // ---------- room data ----------
   const st = () => (room && room.state) || null;
   const players = () => { const s = st(); return s ? Object.values(s.players || {}).filter(Boolean) : []; };
@@ -106,7 +156,7 @@
         '<div class="steps">' + [-10, -5, 5, 10].map((d) => '<button data-d="' + d + '">' + (d > 0 ? "+" : "−") + Math.abs(d) + "</button>").join("") + "</div>" +
       "</div>" +
       (online ? "" : '<p class="err center">Reconnecting… your taps will go through once you\'re back online.</p>') +
-      clockRow(me) +
+      clockRow(me) + alertRow() +
       (opps.length ? '<h2>Commander damage you took</h2><div class="cmds">' + opps.map((q) => [0, q.art2 ? 1 : -1].filter((s) => s >= 0).map((slot) => {
         const v = cmdOf(me, q.id)[slot];
         return '<div class="cmd' + (v >= 21 ? " lethal" : "") + '" style="--pc:' + q.color + '"><i></i><span>' + esc(q.name) + (slot ? " (partner)" : "") + '</span><button data-cmd="' + q.id + ":" + slot + ':-1" aria-label="Less">−</button><b data-cv="' + q.id + ":" + slot + '">' + v + '</b><button data-cmd="' + q.id + ":" + slot + ':1" aria-label="More">+</button></div>';
@@ -421,6 +471,7 @@
     room = r;
     if (before != null && mySeat() == null && !picking) msg = "The table freed your player. Pick again.";
     checkWait();
+    turnCheck();
     if (view === "game" && mySeat() != null && !picking && $("#life") && sameShape()) return patch();
     render();
   }
@@ -511,7 +562,9 @@
     if (a === "join") return join($("#code").value);
     if (a === "clock") return send({ a: "clock" });
     if (a === "dead") { if (!confirm("Mark yourself as out of the game?")) return; haptic(); return send({ a: "counter", k: "ko" }); }
-    if (a === "undo") { haptic(); return send({ a: "clock", k: "undo" }); }   // takes back a turn passed by mistake
+    if (a === "undo") { haptic(); selfTurnAt = Date.now(); return send({ a: "clock", k: "undo" }); }   // takes back a turn passed by mistake
+    if (a === "tsound") { alertOpts.sound = !alertOpts.sound; store.set(ALERT, alertOpts); unlockAudio(); if (alertOpts.sound) setTimeout(chime, 60); return render(); }
+    if (a === "tbuzz") { alertOpts.buzz = !alertOpts.buzz; store.set(ALERT, alertOpts); if (alertOpts.buzz && canBuzz) { try { navigator.vibrate(120); } catch (e) { /* not allowed */ } } return render(); }
     if (a === "seats") { picking = true; msg = ""; return render(); }
     if (a === "back") { picking = false; msg = ""; return render(); }
     if (a === "art") return openArt();
