@@ -107,7 +107,10 @@ async function until(fn, what, ms) {
     await p2.fill("#code", code.toLowerCase());
     await p2.click('[data-a="join"]');
     await until(() => p2.$$eval(".seat", (s) => s.length === 3), "seats on phone 2");
-    eq(await p2.$eval('.seat[data-seat="0"]', (e) => e.disabled), true, "player 1 disabled");
+    eq(await p2.$eval('.seat[data-seat="0"]', (e) => e.classList.contains("taken")), true, "player 1 shown as taken");
+    await p2.click('.seat[data-seat="0"]');
+    await until(() => p2.$eval(".err", (e) => e.textContent.includes("tap Free next to")), "taken seat explains how to free it");
+    eq(await p2.$("#life"), null, "a taken seat isn't joined");
     await p2.click('.seat[data-seat="1"]');
     await until(() => p2.$("#life"), "phone 2 controls");
   });
@@ -543,6 +546,7 @@ async function until(fn, what, ms) {
       if (process.env.SHOTS) await tv.screenshot({ path: path.join(process.env.SHOTS, "table-tv.png") });
       await tv.click('[data-glow="red"]');
       await until(() => tv.$eval("#game", (e) => e.dataset.glow === "red" && getComputedStyle(e.querySelector(".pinner.active") || e).boxShadow.includes("255, 77, 77")), "red turn glow", 5000);
+      eq(await tv.$eval(".pinner.active", (e) => getComputedStyle(e, "::before").boxShadow.includes("255, 77, 77") && getComputedStyle(e, "::before").zIndex === "1"), true, "turn ring sits above the background art");
       await tv.click('[data-glow="off"]');
       await until(() => tv.$eval(".pinner.active", (e) => getComputedStyle(e).boxShadow === "none"), "glow off", 5000);
       await tv.click('[data-glow="ember"]');
