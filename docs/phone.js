@@ -96,7 +96,7 @@
     const c = me.c || {};
     const keepScroll = window.scrollY;
     app.innerHTML =
-      '<div class="me' + (me.ko ? " ko" : "") + '" style="--pc:' + me.color + '"><div class="bg" data-art="' + esc(waits.art ? waits.art.v : me.art) + '"></div>' +
+      '<div class="me" style="--pc:' + me.color + '"><div class="bg" data-art="' + esc(waits.art ? waits.art.v : me.art) + '"></div>' +
         '<div class="top"><button class="name" data-a="rename">' + esc(waits.name ? waits.name.v : me.name) + ' ✎</button><span class="topr"><button class="artbtn" data-a="art">🖼 Background</button><span class="dot' + (online ? "" : " off") + '" title="' + (online ? "Connected" : "Reconnecting") + '"></span></span></div>' +
         '<div id="lost">' + lostHTML(me, why) + "</div>" +
         '<div class="liferow"><button class="lb" data-d="-1" aria-label="Lose 1 life. Hold to lose 10 at a time.">−</button><div class="life"><span id="life">' + esc(me.life) + '</span><span class="delta" id="delta"></span></div><button class="lb" data-d="1" aria-label="Gain 1 life. Hold to gain 10 at a time.">+</button></div>' +
@@ -121,6 +121,7 @@
     window.scrollTo(0, keepScroll);
     shape = shapeKey();
     hydrateArt();
+    koFx(me);
   }
   // ---------- background art picker ----------
   // It sits outside #app, so a redraw from the table doesn't close it while someone types.
@@ -193,6 +194,21 @@
     }
   }
 
+  // The out-of-the-game look, and the death animation when it starts. A redraw mid-animation carries on where it was.
+  let koSeen = null, dyingUntil = 0, dyingTimer = 0;
+  function koFx(me) {
+    const box = $(".me"); if (!box) return;
+    const seat = mySeat(), now = Date.now();
+    if (me.ko && koSeen && koSeen.seat === seat && !koSeen.ko) dyingUntil = now + 1800;
+    koSeen = { seat, ko: !!me.ko };
+    box.classList.toggle("ko", !!me.ko);
+    const left = me.ko ? dyingUntil - now : 0;
+    box.classList.toggle("dying", left > 0);
+    if (left > 0) {
+      box.style.setProperty("--dd", -(1800 - left) + "ms");
+      clearTimeout(dyingTimer); dyingTimer = setTimeout(() => { const b = $(".me"); if (b) b.classList.remove("dying"); }, left);
+    }
+  }
   const lostHTML = (me, why) => me.ko ? '<div class="lost">☠ You\'re out of the game</div>' : why.length ? '<button class="lostbtn" data-a="dead">☠ I\'m dead<small>' + esc(why[0][0]) + " · rule " + esc(why[0][1]) + "</small></button>" : "";
   function hydrateArt() {
     const el = $("[data-art]"); if (!el || !el.dataset.art || !window.Scry) return;
@@ -303,11 +319,7 @@
     const me = P(mySeat());
     $("#life").textContent = me.life;
     $("#lost").innerHTML = lostHTML(me, losses(me, players()));
-    const box = $(".me");
-    if (box && box.classList.contains("ko") !== !!me.ko) {
-      box.classList.toggle("ko", !!me.ko);
-      if (me.ko) { box.classList.remove("dying"); void box.offsetWidth; box.classList.add("dying"); setTimeout(() => box.classList.remove("dying"), 1800); }
-    }
+    koFx(me);
     document.querySelectorAll("[data-cv]").forEach((el) => {
       const [from, slot] = el.dataset.cv.split(":").map(Number), v = cmdOf(me, from)[slot];
       el.textContent = v; el.parentElement.classList.toggle("lethal", v >= 21);

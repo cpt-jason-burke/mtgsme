@@ -122,8 +122,11 @@
   // Marks a player out of the game, with a short death animation on their panel.
   function markDead(pid) {
     const p = P(pid); if (!p || p.ko) return;
+    const c = game.clock;
+    if (c.on) clockTick();   // time up to now belongs to whoever held priority
     p.ko = true; log({ pid, kind: "ko", d: 0, v: 1 });
-    if (game.clock.on && game.clock.active === pid) nextTurn();
+    if (c.on && c.active === pid) nextTurn();
+    else if (c.on && c.holder === pid) c.holder = c.active;   // priority goes back to the player whose turn it is
     haptic(); save(); update();
     const inner = $('.pinner[data-pid="' + pid + '"]');
     if (inner) { inner.classList.remove("dying"); void inner.offsetWidth; inner.classList.add("dying"); setTimeout(() => inner.classList.remove("dying"), 1800); }
