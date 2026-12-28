@@ -85,7 +85,7 @@
     const u = c.image_uris || (c.card_faces && c.card_faces[0].image_uris) || null;
     return { img: u ? { art: u.art_crop, small: u.small, normal: u.normal, large: u.large || u.normal } : null, prices: c.prices || {}, finishes: c.finishes || [],
       set: c.set, setName: c.set_name, num: c.collector_number, date: c.released_at, rarity: c.rarity, promo: !!c.promo, frame: (c.frame_effects || []).join(" "), border: c.border_color,
-      year: c.frame, full: !!c.full_art, ptypes: c.promo_types || [] };
+      year: c.frame, full: !!c.full_art, ptypes: c.promo_types || [], ill: c.illustration_id || (c.card_faces && c.card_faces[0].illustration_id) || "" };
   };
   function psave() {
     try { const keys = Object.keys(pmem); if (keys.length > 4000) keys.slice(0, keys.length - 4000).forEach((k) => delete pmem[k]); localStorage.setItem("scry-print-v1", JSON.stringify({ day, m: pmem })); } catch (e) { /* ignore */ }
@@ -200,5 +200,26 @@
 
   function setEnabled(on) { state.enabled = on; try { localStorage.setItem("scry-enabled", on ? "1" : "0"); } catch (e) { /* ignore */ } }
 
-  root.Scry = { get, getPrint, printings, printingsMany, test, state, setEnabled };
+  // Play backgrounds: "Card Name" uses the card's usual art, and "Card Name@set/number" one printing's art.
+  const artName = (v) => { const s = String(v || ""), i = s.lastIndexOf("@"); return i > 0 ? s.slice(0, i) : s; };
+  function art(v, cb) {
+    const s = String(v || ""), i = s.lastIndexOf("@"), name = artName(s);
+    if (!name) return cb(null);
+    if (i < 0) return get(name, cb);
+    const k = s.slice(i + 1), j = k.indexOf("/");
+    if (j < 1) return get(name, cb);
+    getPrint(k.slice(0, j), k.slice(j + 1), (p) => (p && p.img ? cb(p.img) : get(name, cb)));
+  }
+  // The different pictures a card has been printed with, newest first: one printing for each illustration.
+  async function arts(name) {
+    const seen = new Set(), out = [];
+    for (const p of await printings(name)) {
+      if (!p.img || !p.img.art) continue;
+      const k = p.ill || p.set + "/" + p.num;
+      if (seen.has(k)) continue;
+      seen.add(k); out.push({ v: name + "@" + p.set + "/" + p.num, art: p.img.art, label: (p.setName || p.set.toUpperCase()) + (p.date ? " · " + p.date.slice(0, 4) : "") });
+    }
+    return out;
+  }
+  root.Scry = { get, getPrint, printings, printingsMany, test, state, setEnabled, art, arts, artName };
 })(self);

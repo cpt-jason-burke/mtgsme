@@ -277,9 +277,11 @@
   function hydrateArt(root) {
     root.querySelectorAll("[data-art]").forEach((el) => {
       const n = el.dataset.art; if (!n || !window.Scry) return;
-      Scry.get(n, (img) => { if (img) el.style.backgroundImage = 'url("' + img.art + '")'; });
+      Scry.art(n, (img) => { if (img && el.dataset.art === n) el.style.backgroundImage = 'url("' + img.art + '")'; });
     });
   }
+  // A background's card name, without the printing it picks ("Sol Ring@c21/263" reads "Sol Ring").
+  const artLabel = (v) => String(v || "").replace(/@[^@]*$/, "").split(",")[0];
   // Refresh numbers and highlights without rebuilding the panels (so a held finger is not interrupted).
   function update() {
     if (!open || !game) return;
@@ -400,8 +402,9 @@
       const profs = store.get(PROFILES, []);
       body += '<label class="gm-lbl">Name</label><input class="gm-in" id="pname" value="' + esc(p.name) + '" maxlength="18" autocomplete="off">' +
         '<label class="gm-lbl">Background art (any card)</label><input class="gm-in" id="part" placeholder="Search a card name" autocomplete="off" autocapitalize="none"><div id="partres" class="gm-res"></div>' +
+        (p.art ? '<label class="gm-lbl">Art versions of ' + esc(artLabel(p.art)) + '</label><div id="partalt" class="gm-alts"><p class="gm-note">Finding other arts…</p></div>' : "") +
         (cmd.length ? '<div class="gm-row">' + cmd.map((n) => '<button class="gm-chip" data-setart="' + esc(n) + '">Use ' + esc(n.split(",")[0]) + "</button>").join("") + "</div>" : "") +
-        '<div class="gm-row"><button class="gm-chip" data-art2>Partner or second commander art' + (p.art2 ? ": " + esc(p.art2.split(",")[0]) : "") + "</button>" + (p.art2 ? '<button class="gm-chip" data-clear2>Remove</button>' : "") + "</div>" +
+        '<div class="gm-row"><button class="gm-chip" data-art2>Partner or second commander art' + (p.art2 ? ": " + esc(artLabel(p.art2)) : "") + "</button>" + (p.art2 ? '<button class="gm-chip" data-clear2>Remove</button>' : "") + "</div>" +
         '<label class="gm-lbl">Color</label><div class="gm-row">' + COLORS.map((c) => '<button class="gm-sw' + (c === p.color ? " on" : "") + '" data-color="' + c + '" style="background:' + c + '"></button>').join("") + "</div>" +
         '<label class="gm-lbl">Profiles</label><div class="gm-row">' + profs.map((f, i) => '<button class="gm-chip" data-prof="' + i + '">' + esc(f.name) + "</button>").join("") + '<button class="gm-chip on" data-saveprof>Save as profile</button></div>' +
         '<div class="gm-row"><button class="gm-chip' + (p.ko ? " on" : "") + '" data-ko>' + (p.ko ? "Back in the game" : "Mark as knocked out") + "</button></div>";
@@ -436,6 +439,11 @@
       if (t.dataset.ko !== undefined) { p.ko = !p.ko; log({ pid, kind: "ko", d: 0, v: p.ko ? 1 : 0 }); if (p.ko && game.clock.active === pid) nextTurn(); save(); return playerMenu(pid, "player"); }
     });
     hydrateArt(bg);
+    const alts = $("#partalt");
+    if (alts && window.Scry && Scry.arts) Scry.arts(Scry.artName(p.art)).then((list) => {
+      if (!alts.isConnected) return;
+      alts.innerHTML = list.length > 1 ? list.slice(0, 40).map((a) => '<button class="gm-alt' + (a.v === p.art ? " on" : "") + '" data-setart="' + esc(a.v) + '" style="background-image:url(&quot;' + esc(a.art) + '&quot;)"><i>' + esc(a.label) + "</i></button>").join("") : '<p class="gm-note">This card has only one art.</p>';
+    }).catch(() => { if (alts.isConnected) alts.innerHTML = '<p class="gm-note">Couldn\'t reach the card search.</p>'; });
     const name = $("#pname");
     if (name) name.addEventListener("change", () => { p.name = name.value.trim() || p.name; save(); render(); });
     const art = $("#part");
@@ -562,7 +570,7 @@
       flashPanel(pid);
       cells.forEach((el) => {
         el.dataset.art = n || ""; el.style.backgroundImage = "";
-        if (n && window.Scry) Scry.get(n, (img) => { if (img && el.dataset.art === n) el.style.backgroundImage = 'url("' + img.art + '")'; });
+        if (n && window.Scry) Scry.art(n, (img) => { if (img && el.dataset.art === n) el.style.backgroundImage = 'url("' + img.art + '")'; });
       });
     }
   }

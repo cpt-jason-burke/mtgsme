@@ -49,6 +49,11 @@ h2{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute
 .artres{display:flex;flex-direction:column;gap:6px;margin-top:10px;max-height:50vh;overflow:auto}
 .artres button{text-align:left;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:10px 12px}.artres button:active{background:rgba(143,224,166,.25);border-color:#8fe0a6}
 .artfoot{display:flex;justify-content:space-between;margin-top:12px}
+.artname{margin:2px 0 8px}
+.artgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.artres .alt{position:relative;aspect-ratio:4/3;padding:0;border:2px solid transparent;border-radius:10px;background:#222 center/cover;overflow:hidden}
+.artres .alt.on{border-color:#8fe0a6}
+.artres .alt i{position:absolute;left:0;right:0;bottom:0;padding:3px 6px;font-size:11px;font-style:normal;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.85));white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .artfoot button{background:none;border:0;color:var(--mute);padding:8px 4px}
 .artfoot [data-art-close]{color:inherit;font-weight:700}
 .dot{width:10px;height:10px;border-radius:50%;background:#7cc493}.dot.off{background:var(--bad)}
