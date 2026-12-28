@@ -174,7 +174,10 @@
     clearUndo(); haptic(); save(); update();
   }
   function nextTurn() {
-    const c = game.clock, order = game.players.map((p) => p.id), alive = living().map((p) => p.id);
+    const c = game.clock, order = game.players.map((p) => p.id);
+    // skip anyone out of the game: marked out, or at a loss the table shows (0 life, 10 poison, 21 commander damage)
+    let alive = living().filter((p) => !losses(p).length).map((p) => p.id);
+    if (!alive.length) alive = living().map((p) => p.id);
     if (!alive.length) return;
     let i = order.indexOf(c.active);
     for (let n = 0; n < order.length; n++) {

@@ -194,6 +194,21 @@ async function until(fn, what, ms) {
     await tap('[data-clock="0"]');
     await until(() => p2.$eval(".clock", (e) => e.textContent.includes("Your turn")), "phone 2 sees its turn");
   });
+  await t("passing the turn skips a player who has lost", async () => {
+    const tap = (sel) => table.$eval(sel, (e) => e.click());
+    const active = () => table.$eval(".pinner.active", (e) => +e.dataset.pid);
+    for (let i = 0; i < 19; i++) await p2.click('[data-cmd="0:0:1"]');
+    await until(() => table.$eval('[data-cv="1:0:0"]', (e) => e.textContent === "21"), "21 commander damage on player 2");
+    await until(() => table.$eval('[data-lost="1"]', (e) => !e.classList.contains("hidden")), "table shows player 2 has lost");
+    await tap('[data-clock="1"]'); await until(async () => (await active()) === 2, "player 3's turn");
+    await tap('[data-clock="2"]'); await until(async () => (await active()) === 0, "player 1's turn");
+    await tap('[data-clock="0"]'); await until(async () => (await active()) === 2, "player 2 is skipped");
+    // put player 2 back in, and the turn back where the next tests expect it
+    for (let i = 0; i < 19; i++) await p2.click('[data-cmd="0:0:-1"]');
+    await until(() => table.$eval('[data-lost="1"]', (e) => e.classList.contains("hidden")), "player 2 back in");
+    await tap('[data-clock="2"]'); await until(async () => (await active()) === 0, "player 1's turn");
+    await tap('[data-clock="0"]'); await until(async () => (await active()) === 1, "player 2's turn again");
+  });
   await t("renaming on the phone", async () => {
     p1._answer = "Jason";
     await p1.click('[data-a="rename"]');
