@@ -178,9 +178,21 @@
       panels += '<div class="gbar" style="grid-row:2">' + toolbar() + "</div>";
       panels += '<div class="grow" style="grid-row:3">' + bottom.map((p) => panel(p, 0, "")).join("") + "</div>";
     }
+    const menu = $("#gmodal"), keep = menu ? menu.innerHTML : "";   // a menu open on the table stays open through a turn
     g.innerHTML = '<div class="ggrid" style="' + style + '">' + panels + '</div><div id="gmodal"></div>';
+    if (keep) $("#gmodal").innerHTML = keep;
+    lastPortrait = portrait;
     sizePanels(); hydrateArt(g); update();
+    // iPad Safari can finish laying out a turned screen after the resize event, so each panel is
+    // sized again whenever its space changes. Otherwise a panel keeps its old size and its corners
+    // (name, clock, commander damage) end up clipped off.
+    if (window.ResizeObserver) {
+      if (!cellWatch) cellWatch = new ResizeObserver(() => { cancelAnimationFrame(cellWatch.f); cellWatch.f = requestAnimationFrame(relayout); });
+      cellWatch.disconnect();
+      g.querySelectorAll(".pcell").forEach((c) => cellWatch.observe(c));
+    }
   }
+  let lastPortrait = null, cellWatch = null;
   // Rotated panels swap their width and height so text faces the seat.
   function sizePanels() {
     document.querySelectorAll("#game .pcell").forEach((cell) => {
@@ -592,6 +604,7 @@
     ensureHost(true);   // reconnect phones after a reload
   }
   function close() {
+    if (cellWatch) cellWatch.disconnect();
     if (game && game.clock.running) setRunning(false);
     open = false; stopTicking();
     const g = $("#game"); if (g) g.classList.add("hidden");
@@ -599,7 +612,15 @@
     if (wake) { wake.release().catch(() => {}); wake = null; }
     renderSetup();
   }
-  window.addEventListener("resize", () => { if (open) { render(); } });
+  // A turn of the screen picks the other layout; any other size change only resizes the panels.
+  // It looks again a little later, because iPad Safari can report the old width and height at first.
+  function relayout() {
+    if (!open || !game) return;
+    if ((window.innerHeight >= window.innerWidth) !== lastPortrait) render(); else sizePanels();
+  }
+  const onTurn = () => { relayout(); clearTimeout(onTurn.a); clearTimeout(onTurn.b); onTurn.a = setTimeout(relayout, 250); onTurn.b = setTimeout(relayout, 800); };
+  window.addEventListener("resize", onTurn);
+  window.addEventListener("orientationchange", onTurn);
 
   // ---------- the Play tab (outside a game) ----------
   function renderSetup() {
