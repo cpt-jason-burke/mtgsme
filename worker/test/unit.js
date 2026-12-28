@@ -334,6 +334,8 @@ await t("misspelled card names get close names back", async () => {
 await t("server-side fallbacks only on models that take them", async () => {
   for (const m of ["claude-opus-5-6", "claude-opus-5-5", "claude-opus-5", "claude-sonnet-5-6", "claude-fable-5-2"]) assert.ok(usesFallbacks(m), m);
   for (const m of ["claude-sonnet-5", "claude-fable-5", "claude-haiku-5-5", "claude-opus-5-6-x"]) assert.ok(!usesFallbacks(m), m);
+  assert.ok(usesFallbacks("claude-opus-5-7", "on"), "a newer model can be switched on");
+  assert.ok(!usesFallbacks("claude-opus-5-6", "off"), "and the list can be switched off");
   const c = fakeClient([{ stop_reason: "end_turn", content: [{ type: "text", text: "ok" }] }]);
   await askJudge({ ...env, CLAUDE_MODEL: "claude-haiku-5-5" }, data(), "q?", { client: c });
   assert.equal(c.calls[0].params.fallbacks, undefined);
@@ -376,6 +378,7 @@ await t("a slow lookup round still leaves time for the answer", async () => {
   assert.ok(results.every((r) => r.is_error), "both lookups say they failed");
   assert.equal(out.text, "Answer from what I have.");
   assert.ok(c.calls[1].opts.timeout >= ANSWER_RESERVE_MS - 3000, "the answer still gets its time: " + c.calls[1].opts.timeout);
+  assert.deepEqual(c.calls[1].params.tool_choice, { type: "none" }, "no time for lookups, so that call is the answer");
 });
 await t("a gateway timeout counts as maybe paid", async () => {
   for (const st of [408, 504]) {
@@ -465,11 +468,17 @@ await t("API errors map to kinds and spent", async () => {
     await assert.rejects(askJudge(env, data(), "q?", { client: fakeClient([err]) }),
       (e) => e instanceof JudgeError && e.kind === kind && e.spent === false, kind + " " + err.constructor.name);
   }
-  // A timeout or lost connection may come after Claude did the work, so it counts as paid.
-  for (const err of [new Anthropic.APIConnectionTimeoutError({ message: "t" }), new Anthropic.APIConnectionError({ message: "c" }), new Error("weird")]) {
+  // A timeout may come after Claude did the work, so it counts as paid.
+  await assert.rejects(askJudge(env, data(), "q?", { client: fakeClient([new Anthropic.APIConnectionTimeoutError({ message: "t" })]) }),
+    (e) => e instanceof JudgeError && e.kind === "failed" && e.spent === true, "timeout");
+  // Claude unreachable on the first call: nothing billed, so an outage doesn't use up the day.
+  for (const err of [new Anthropic.APIConnectionError({ message: "c" }), new Error("weird")]) {
     await assert.rejects(askJudge(env, data(), "q?", { client: fakeClient([err]) }),
-      (e) => e instanceof JudgeError && e.kind === "failed" && e.spent === true, err.constructor.name);
+      (e) => e instanceof JudgeError && e.kind === "failed" && e.spent === false, err.constructor.name);
   }
+  // ...but once a round has gone through, any later failure keeps the daily counts.
+  const c2 = fakeClient([{ stop_reason: "tool_use", content: [toolUse("t1", "get_rule", { number: "702.19b" })] }, new Anthropic.APIConnectionError({ message: "c" })]);
+  await assert.rejects(askJudge(env, data(), "q?", { client: c2 }), (e) => e instanceof JudgeError && e.spent === true, "after a paid round");
   // An error after a paid round counts as spent.
   await assert.rejects(askJudge(env, data(), "q?", { client: fakeClient([
     { stop_reason: "tool_use", content: [toolUse("a", "get_rule", { number: "100.1" })] }, apiErr(Anthropic.InternalServerError, 500)]) }),

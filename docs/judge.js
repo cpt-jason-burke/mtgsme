@@ -73,11 +73,18 @@
     $("judgenote").hidden = false;
   };
 
-  // The helper counts a question the moment it's asked, so the count in the
-  // reply to the newest request is the true one, whichever reply lands last.
-  let sent = 0, applied = 0;
+  // Which reply's count to trust: a question's reply always (the helper counts
+  // or gives back the question then), a count check's only if it was sent after
+  // the last question's reply came and no question is out now.
+  let tick = 0, askDone = 0, asking = false;
+  const fresh = (path, seq) => path === "/ask" || (!asking && seq > askDone);
   async function call(path, body) {
-    const seq = ++sent;
+    if (path !== "/ask") return send1(path, body);
+    asking = true;
+    try { return await send1(path, body); } finally { asking = false; }
+  }
+  async function send1(path, body) {
+    const seq = ++tick;
     const c = await window.MTGRemote.connect();
     const user = c.F.getAuth().currentUser;
     if (!user) throw Object.assign(new Error("signin"), { say: "Your phone isn't signed in. Reload the page." });
@@ -100,8 +107,8 @@
       clearTimeout(timer);
     }
     const data = await res.json().catch(() => ({}));
-    if (room() === body.room && seq > applied) {   // never an earlier game's count, or an older reply's
-      applied = seq;
+    if (path === "/ask") { askDone = ++tick; asking = false; }
+    if (room() === body.room && fresh(path, seq)) {   // never an earlier game's count, or a stale one
       if (typeof data.left === "number") left = data.left;
       full = typeof data.full === "string" ? data.full : null;
     }
@@ -118,10 +125,12 @@
     if (!code || checking === code) return;
     if (code !== leftFor) { left = null; full = null; leftFor = code; showLeft(); }
     checking = code;
+    const seq = tick + 1;   // the number call() is about to give this check
     try {
       await call("/left", { room: code });
     } catch (e) {
-      if (room() === code) { left = null; full = null; }   // unknown: let the player try, the helper decides
+      // Unknown: let the player try, the helper decides. Not over a newer count, though.
+      if (room() === code && fresh("/left", seq)) { left = null; full = null; }
     } finally {
       if (checking === code) checking = "";
     }

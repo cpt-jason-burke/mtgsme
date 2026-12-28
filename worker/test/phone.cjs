@@ -229,6 +229,26 @@ async function until(fn, what, ms) {
     if (!s2.includes("4 questions left")) throw new Error("older count came back: " + s2);
     await p.ctx.close();
   });
+  await t("a question given back after a failure shows the right count", async () => {
+    let release; const slow = new Promise((r) => { release = r; });
+    let lefts = 0;
+    const p = await phone({ judge: async (path) => {
+      if (path === "/left") { lefts++; return { status: 200, json: { left: lefts === 1 ? 5 : 4 } }; }
+      await slow; return { status: 503, json: { error: "busy", message: "The judge is busy right now. Your question wasn't counted.", left: 5 } };
+    } });
+    await seat(p);
+    await until(() => txt(p, "#judgeleft").then((s) => s.includes("5 questions left")), "first count");
+    await p.fill("#judgetext", "Does trample go through deathtouch?");
+    await p.click("#judgesend");
+    await p.evaluate(() => { const i = document.getElementById("ideabox"); i.hidden = true; i.hidden = false; });
+    await until(() => lefts === 2, "count checked while the question is out");
+    await new Promise((r) => setTimeout(r, 100));
+    release();
+    await until(() => txt(p, "#judgemsg").then((s) => s.includes("busy")), "busy shown");
+    const s2 = await txt(p, "#judgeleft");
+    if (!s2.includes("5 questions left")) throw new Error("wrong count after the give-back: " + s2);
+    await p.ctx.close();
+  });
   await t("a slow answer about the old game doesn't land on the new one", async () => {
     let release; const slow = new Promise((r) => { release = r; });
     const p = await phone({ judge: async (path, body) => {

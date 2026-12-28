@@ -89,7 +89,10 @@ const FALLBACK_MODELS = new Set([
   "claude-opus-5-6", "claude-opus-5-5", "claude-opus-5",
   "claude-sonnet-5-6", "claude-sonnet-5-5",
 ]);
-export function usesFallbacks(model) {
+// CLAUDE_FALLBACKS = "on" or "off" in wrangler.toml overrides the list (for a newer model).
+export function usesFallbacks(model, setting = "") {
+  if (setting === "on") return true;
+  if (setting === "off") return false;
   return FALLBACK_MODELS.has(model);
 }
 
@@ -98,6 +101,9 @@ export function usesFallbacks(model) {
 export async function askJudge(env, data, question, { client, now = () => Date.now(), start = now() } = {}) {
   if (!env.ANTHROPIC_API_KEY && !client) throw new JudgeError("config", "ANTHROPIC_API_KEY is not set");
   const model = env.CLAUDE_MODEL || "claude-opus-5-6";
+  if (!env.CLAUDE_FALLBACKS && !FALLBACK_MODELS.has(model) && !model.startsWith("claude-haiku")) {
+    console.log(JSON.stringify({ event: "no_fallbacks", model }));   // a newer model may need CLAUDE_FALLBACKS = "on"
+  }
   const effort = env.CLAUDE_EFFORT || "medium";
   client = client || new Anthropic({
     apiKey: env.ANTHROPIC_API_KEY,
@@ -114,7 +120,9 @@ export async function askJudge(env, data, question, { client, now = () => Date.n
   for (let round = 1; ; round++) {
     const left = DEADLINE_MS - (now() - start);
     if (left < 5000) throw new JudgeError("failed", "ran out of time", { spent });
-    const last = round > MAX_ROUNDS;
+    // Once there's no time left for lookups, this call has to be the answer.
+    const lookupMs = left - ANSWER_RESERVE_MS;
+    const last = round > MAX_ROUNDS || lookupMs <= 0;
     const params = {
       model,
       max_tokens: 8000,
@@ -126,7 +134,7 @@ export async function askJudge(env, data, question, { client, now = () => Date.n
       cache_control: { type: "ephemeral" },
     };
     if (last) params.tool_choice = { type: "none" };
-    if (usesFallbacks(model)) {
+    if (usesFallbacks(model, env.CLAUDE_FALLBACKS)) {
       params.betas = ["server-side-fallback-2026-07-01"];
       params.fallbacks = "default";
     }
@@ -149,9 +157,11 @@ export async function askJudge(env, data, question, { client, now = () => Date.n
       if (e instanceof Anthropic.APIError && (e.status === 408 || e.status === 504)) {
         throw new JudgeError("failed", "Claude call timed out: " + String(e.message).slice(0, 300), { spent: true });
       }
-      if (e instanceof Anthropic.APIConnectionError) throw new JudgeError("failed", "Claude call failed: " + String(e.message).slice(0, 300), { spent: true });
+      if (e instanceof Anthropic.APIConnectionTimeoutError) throw new JudgeError("failed", "Claude call timed out", { spent: true });
+      // Other errors (Claude unreachable, a refused connection) mostly come before anything is
+      // billed, so an outage doesn't use up the table's day. The Console spending limit covers the rest.
       if (e instanceof Anthropic.APIError) throw new JudgeError("failed", "Claude call failed: " + String(e.message).slice(0, 300), { spent });
-      throw new JudgeError("failed", "Claude call failed: " + String(e && e.message).slice(0, 300), { spent: true });
+      throw new JudgeError("failed", "Claude call failed: " + String(e && e.message).slice(0, 300), { spent });
     }
     spent = true;
     const u = res.usage || {};
@@ -171,7 +181,8 @@ export async function askJudge(env, data, question, { client, now = () => Date.n
       messages.push({ role: "assistant", content });   // passed back unchanged
       // The lookups run side by side and must finish in time to leave room for the answer;
       // one that runs out of time tells Claude so, and the deadline check above ends the loop.
-      data.until = Date.now() + (DEADLINE_MS - (now() - start)) - ANSWER_RESERVE_MS;
+      // Data checks its time on the real clock; this hands it what is left of the question's time.
+      data.until = Date.now() + Math.max(0, DEADLINE_MS - (now() - start) - ANSWER_RESERVE_MS);
       let results;
       try {
       results = await Promise.all(calls.map(async (call, i) => {

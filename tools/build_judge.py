@@ -126,6 +126,8 @@ index = {
 # (and no half-written folder behind for the workflow to commit).
 tmp, old = out + ".tmp", out + ".old"
 shutil.rmtree(tmp, ignore_errors=True)
+if os.path.exists(old) and not os.path.exists(out):
+    os.rename(old, out)   # an earlier run stopped half way: put its saved copy back first
 shutil.rmtree(old, ignore_errors=True)
 try:
     ncards = write_cards(sorted(entries), 2, os.path.join(tmp, "c"))

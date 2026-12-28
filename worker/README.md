@@ -50,6 +50,8 @@ The real backstop on cost is the monthly spend limit you set in the Claude Conso
 Edit `[vars]` in `wrangler.toml` (model, effort, limits, time zone) and merge to main; the
 deploy workflow runs again on its own. `CLAUDE_MODEL` takes a Claude model id. Claude Opus 5.6
 (the default) needs the Claude account's 30-day data retention, which is the standard setting.
+For a model newer than this code knows, set `CLAUDE_FALLBACKS = "on"` so questions Claude
+declines are retried on a fallback model (the logs say `no_fallbacks` when it's off).
 
 ## Known limits
 
