@@ -682,7 +682,8 @@
       (list.length ? '<div class="gm-ideas">' + list.slice().reverse().map((x) => '<div class="gm-idea' + (x.seen ? "" : " new") + '"><b>' + esc(x.who || "A player") + "</b><span>" + esc(when(x.t)) + "</span><p>" + esc(x.text) + "</p></div>").join("") + "</div>" +
         '<div class="gm-row"><button class="gm-chip on" data-copyideas>Copy all</button><button class="gm-chip" data-clearideas>Clear all</button></div>' +
         '<div class="gm-note">Copy them and paste them to Claude to talk them through.</div>'
-        : '<div class="gm-note">No suggestions yet. Players can send one from the bottom of their phone remote.</div>');
+        : '<div class="gm-note">No suggestions yet. Players can send one from the bottom of their phone remote.</div>') +
+      (host && host.ideasOff ? '<div class="gm-note bad">Suggestions are off: Firebase refused them. Publish the newest rules in the Firebase console, and they turn on within about 20 seconds.</div>' : "");
     if (list.some((x) => !x.seen)) { store.set(IDEAS, list.map((x) => Object.assign({}, x, { seen: true }))); ideaBadge(); }
     modal("Suggestions", body, async (e) => {
       const t = e.target.closest("button"); if (!t) return;

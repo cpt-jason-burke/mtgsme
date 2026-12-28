@@ -117,14 +117,33 @@
       };
       offs.push(F.onChildAdded(roomRef(c, code, "ops"), (s) => { queue.push(s); drain(); }));
       // Suggestions from phones: kept on this device, then taken off the database. Before those rules are
-      // published, reading them is refused; the rest of the room works the same.
-      if (opts.idea) offs.push(F.onChildAdded(F.ref(c.db, "ideas/" + code), (s) => {
-        const v = s.val() || {};
-        if (h.code !== code) return;
-        let kept = true;
-        try { if (typeof v.text === "string" && v.text.trim()) kept = opts.idea({ uid: String(v.uid || ""), who: String(v.who || ""), text: v.text, t: +v.t || Date.now() }) !== false; } catch (e) { kept = false; }
-        if (kept) F.remove(s.ref).catch(() => {});   // not kept: left for the next time this table connects
-      }, () => {}));
+      // published, reading them is refused; the rest of the room works the same, and the table tries again
+      // every 20 seconds, so publishing the rules later starts them with no reload.
+      if (opts.idea) {
+        let ideaOff = null, ideaTry = null;
+        const watchIdeas = () => {
+          ideaTry = null;
+          if (h.code !== code) return;
+          let refused = false;
+          ideaOff = F.onChildAdded(F.ref(c.db, "ideas/" + code), (s) => {
+            const v = s.val() || {};
+            if (h.code !== code) return;
+            if (h.ideasOff) { h.ideasOff = false; opts.changed(); }
+            let kept = true;
+            try { if (typeof v.text === "string" && v.text.trim()) kept = opts.idea({ uid: String(v.uid || ""), who: String(v.who || ""), text: v.text, t: +v.t || Date.now() }) !== false; } catch (e) { kept = false; }
+            if (kept) F.remove(s.ref).catch(() => {});   // not kept: left for the next time this table connects
+          }, (e) => {
+            refused = true; ideaOff = null;
+            if (h.code !== code) return;
+            if (denied(e) && !h.ideasOff) { h.ideasOff = true; opts.changed(); }
+            ideaTry = setTimeout(watchIdeas, 20000);
+          });
+          // A listen that isn't refused within a few seconds is working, even with no suggestions yet.
+          setTimeout(() => { if (!refused && h.code === code && h.ideasOff) { h.ideasOff = false; opts.changed(); } }, 4000);
+        };
+        watchIdeas();
+        offs.push(() => { if (ideaTry) clearTimeout(ideaTry); ideaTry = null; if (ideaOff) ideaOff(); ideaOff = null; });
+      }
       const onl = (v) => { h.online = v; opts.changed(); if (v) publish(true); };
       c.online.cbs.push(onl); offs.push(() => { c.online.cbs = c.online.cbs.filter((f) => f !== onl); });
       publish(true);

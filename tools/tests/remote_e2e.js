@@ -318,6 +318,36 @@ async function until(fn, what, ms) {
     await until(() => table.$eval('.pinner[data-pid="0"] .pbg', (e) => e.dataset.art === ""), "art cleared on the table");
     if (await p1.$(".artpick")) throw new Error("picker still open");
   });
+  await t("suggestion box before the new rules: clear messages, then it turns on by itself", async () => {
+    // The emulator's rules, as in ROOT/firebase, with the suggestions part taken out (as before Jason pastes them).
+    const full = JSON.parse(fs.readFileSync(path.join(ROOT, "firebase", "database.rules.json"), "utf8"));
+    const old = JSON.parse(JSON.stringify(full)); delete old.rules.ideas;
+    const putRules = (r) => new Promise((ok, bad) => {
+      const body = JSON.stringify(r);
+      const q = http.request({ host: "127.0.0.1", port: 9000, method: "PUT", path: "/.settings/rules.json?ns=demo-mtg-default-rtdb", headers: { Authorization: "Bearer owner", "content-type": "application/json", "content-length": Buffer.byteLength(body) } },
+        (res) => { res.resume(); res.on("end", () => (res.statusCode === 200 ? ok() : bad(new Error("rules PUT " + res.statusCode)))); });
+      q.on("error", bad); q.end(body);
+    });
+    await putRules(old);
+    try {
+      await table.reload(); await table.waitForFunction(() => window.MTGSME && window.MTGPlay, null, { timeout: 30000 }); await table.click('nav.tabbar [data-tab="play"]'); await table.click('[data-p="resume"]'); await table.waitForSelector("#game .pinner"); await until(() => table.$eval('[data-badges="1"]', (e) => e.textContent.includes("📱")), "phones back on the table");
+      await p2.bringToFront();
+      await p2.fill("#ideatext", "Rules test");
+      await p2.click("#ideasend");
+      await until(() => p2.$eval("#ideamsg", (e) => e.textContent.includes("aren't switched on")), "phone explains suggestions are off");
+      eq(await p2.$eval("#ideatext", (e) => e.value), "Rules test", "text kept");
+      await table.$eval('[data-g="menu"]', (e) => e.click());
+      await table.$eval("[data-ideas]", (e) => e.click());
+      await until(() => table.$eval("#gmodal", (e) => e.textContent.includes("Suggestions are off")), "table says suggestions are off");
+      await table.$eval("#gmodal [data-x]", (e) => e.click());
+    } finally { await putRules(full); }
+    await p2.click("#ideasend");
+    await until(() => p2.$eval("#ideamsg", (e) => e.textContent.includes("Sent")), "phone sends once the rules are back");
+    await until(() => table.evaluate(() => (JSON.parse(localStorage.getItem("play-ideas-v1") || "[]")).some((x) => x.text === "Rules test")), "table picks it up with no reload", 30000);
+    await table.evaluate(() => localStorage.setItem("play-ideas-v1", "[]"));
+    await table.reload(); await table.waitForFunction(() => window.MTGSME && window.MTGPlay, null, { timeout: 30000 }); await table.click('nav.tabbar [data-tab="play"]'); await table.click('[data-p="resume"]'); await table.waitForSelector("#game .pinner"); await until(() => table.$eval('[data-badges="1"]', (e) => e.textContent.includes("📱")), "phones back on the table");
+    await table.$eval('[data-g="phones"]', (e) => e.click());   // later tests use the phone window
+  });
   await t("suggestion box: a phone sends an idea and the table keeps it", async () => {
     await p2.bringToFront();
     eq(await p2.$eval("#ideabox", (e) => e.hidden), false, "box shows under the remote");
