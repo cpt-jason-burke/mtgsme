@@ -229,6 +229,19 @@ async function until(fn, what, ms) {
     for (let n = 0; n < 4 && (await active()) !== 1; n++) { const a = await active(); await table.$eval('[data-clock="' + a + '"]', (e) => e.click()); await table.waitForTimeout(150); }
     eq(await active(), 1, "player 2's turn again");
   });
+  await t("a long funny name fits on the table's name banner", async () => {
+    const long = "Sir Reginald Fluffington the Unshuffled";
+    p1._answer = long;
+    await p1.click('[data-a="rename"]');
+    await until(() => table.$eval('.pinner[data-pid="0"] .pname', (e) => e.textContent === "Sir Reginald Fluffington the Unshuffled"), "long name on table");
+    const fit = await table.$eval('.pinner[data-pid="0"]', (el) => {
+      const b = el.querySelector(".pname").getBoundingClientRect(), r = el.getBoundingClientRect();
+      return { wide: b.width >= r.width - 2, thin: b.height <= 40 };
+    });
+    eq(fit.wide, true, "the banner runs across the whole panel");
+    eq(fit.thin, true, "and stays thin");
+    await until(() => p1.$eval("#pnote", (e) => e.textContent.includes("✓")), "the phone says the table has it");
+  });
   await t("renaming on the phone", async () => {
     p1._answer = "Jason";
     await p1.click('[data-a="rename"]');
@@ -263,6 +276,23 @@ async function until(fn, what, ms) {
     await until(() => p1.$eval(".me .bg", (e) => e.style.backgroundPosition === "80% 80%"), "phone art moved too");
     await p1.waitForTimeout(500);
     eq(await p1.$eval("#arty", (e) => +e.value), 80, "slider stays where it was put");
+    // commander: mark the art as theirs, add a partner, and both names show under the player's name
+    await until(() => p1.$eval("#artcmd", (e) => !e.hidden), "commander switch shows once there's art");
+    await p1.click("#iscmd");
+    await until(() => table.$eval('.pinner[data-pid="0"] .pcn', (e) => e.textContent === "Solemn Simulacrum").catch(() => false), "commander name under the player's name");
+    await until(() => p1.$("[data-partner]"), "partner button shows");
+    await p1.click("[data-partner]");
+    await p1.fill("#artq", "sol");
+    await until(() => p1.$('[data-art-pick="Sol Ring"]'), "partner search results");
+    await p1.click('[data-art-pick="Sol Ring"]');
+    await until(() => table.$eval('.pinner[data-pid="0"] .pcn', (e) => e.textContent === "Solemn Simulacrum & Sol Ring").catch(() => false), "both commanders in the banner");
+    await until(() => table.$('[data-cmd="1:0:1"]'), "the partner gets its own commander damage tile");
+    eq(await table.$eval('.pinner[data-pid="0"] .pbg', (e) => e.dataset.art), "Solemn Simulacrum@sld/3", "the partner doesn't change the background");
+    await until(() => p1.$eval("#pnote", (e) => e.textContent.includes("✓")), "the phone says the table has the partner");
+    await p1.click("[data-partner-clear]");
+    await until(async () => !(await table.$('[data-cmd="1:0:1"]')), "partner removed");
+    await p1.click("#iscmd");
+    await until(async () => !(await table.$('.pinner[data-pid="0"] .pcn')), "commander line gone when unticked");
     await p1.click("[data-art-close]");
     await until(async () => !(await p1.$(".artpick")), "Done closes it");
   });
@@ -435,6 +465,18 @@ async function until(fn, what, ms) {
       await tv.click('[data-glow="off"]');
       await until(() => tv.$eval(".pinner.active", (e) => getComputedStyle(e).boxShadow === "none"), "glow off", 5000);
       await tv.click('[data-glow="ember"]');
+      const life = () => tv.$eval(".plife", (e) => { const c = getComputedStyle(e); return { size: parseFloat(c.fontSize), color: c.color }; });
+      const small = await life();
+      eq(small.color === "rgb(255, 255, 255)", false, "life number takes the player's color");
+      await tv.click('[data-lsize="big"]');
+      await until(async () => (await life()).size > small.size, "Big makes the life number larger", 5000);
+      await tv.click('[data-lcolor="white"]');
+      await until(async () => (await life()).color === "rgb(255, 255, 255)", "White makes it white", 5000);
+      await tv.click('[data-lsize="small"]'); await tv.click('[data-lcolor="player"]');
+      const below = () => tv.$eval(".pinner", (el) => el.querySelector(".plife").getBoundingClientRect().top - el.querySelector(".pname").getBoundingClientRect().bottom);
+      await tv.click('[data-lpos="top"]');
+      await until(async () => { const g = await below(); return g >= 0 && g < 20; }, "life sits just under the name banner", 5000);
+      await tv.click('[data-lpos="middle"]');
       await tv.click('[data-screen="table"]');
       await until(async () => (await tv.$$eval("#game .pcell", (cs) => cs.map((c) => c.dataset.rot).join())) === "180,180,0,0", "facing seats again", 5000);
     } finally { await tv.context().close(); }

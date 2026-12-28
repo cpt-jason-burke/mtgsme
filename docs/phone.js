@@ -157,7 +157,8 @@
   // ---------- background art picker ----------
   // It sits outside #app, so a redraw from the table doesn't close it while someone types.
   let artBox = null, artTimer = null, artSeq = 0;
-  function closeArt() { clearTimeout(artTimer); artSeq++; if (artBox) artBox.remove(); artBox = null; }
+  let partnerMode = false;
+  function closeArt() { clearTimeout(artTimer); artSeq++; partnerMode = false; if (artBox) artBox.remove(); artBox = null; }
   function openArt() {
     closeArt();
     artBox = document.createElement("div");
@@ -167,6 +168,8 @@
       '<div class="artres" id="artres"></div>' +
       '<div class="artpos" id="artpos" hidden><label for="arty">Picture position</label><div class="mute small">Slide to choose which part of the art shows on the table.</div>' +
       '<div class="artprev" id="artprev"></div><input type="range" id="arty" min="0" max="100" step="5" aria-label="Move the picture up or down"></div>' +
+      '<div class="artcmd" id="artcmd" hidden><label class="cmdtoggle"><input type="checkbox" id="iscmd"> This card is my commander</label>' +
+      '<div class="mute small">Your commander\'s name shows under your name on the table.</div><div id="partnerrow"></div></div>' +
       '<div class="artfoot"><button data-art-clear>Remove background</button><button data-art-close>Done</button></div></div>';
     document.body.appendChild(artBox);
     const q = artBox.querySelector("#artq"), res = artBox.querySelector("#artres");
@@ -183,8 +186,19 @@
       // Only Done closes it. On iPhone and iPad, the tap on a result first hides the keyboard, the
       // page moves, and the tap can land on the dimmed area beside the list.
       if (e.target.closest("[data-art-close]")) return closeArt();
+      if (e.target.closest("[data-partner]")) {
+        partnerMode = true; res.innerHTML = '<p class="artname">Search your partner commander <button class="addpartner" data-partner-cancel>Cancel</button></p>';
+        q.value = ""; q.placeholder = "Search your partner's name"; q.focus(); return;
+      }
+      if (e.target.closest("[data-partner-clear]")) { sendPartner(""); return; }
+      if (e.target.closest("[data-partner-cancel]")) { endPartner(); res.innerHTML = ""; return; }
       const b = e.target.closest("[data-art-pick], [data-art-clear]"); if (!b) return;
       const n = b.dataset.artPick || "";
+      if (partnerMode && n) {
+        // a partner is just a card name; its art shows on the commander damage tiles
+        endPartner(); q.blur(); res.innerHTML = "";
+        sendPartner(window.Scry && Scry.artName ? Scry.artName(n) : n); return;
+      }
       // Picking a card keeps the box open on that card's other arts; Remove and Done close it.
       if (n) { q.blur(); showArts(n, res); } else closeArt();
       const me = P(mySeat()); if (!me) return;
@@ -201,8 +215,39 @@
       posPreview(); const bg = $(".me .bg"); if (bg) bg.style.backgroundPosition = yLocal.v + "% " + yLocal.v + "%";
       clearTimeout(ySend); ySend = setTimeout(() => send({ a: "art", k: "y", d: yLocal.v - 50 }), 250);
     });
+    artBox.querySelector("#iscmd").addEventListener("change", (e) => {
+      const me = P(mySeat()); if (!me) return;
+      const on = e.target.checked;
+      if (!on && partnerMode) { endPartner(); artBox.querySelector("#artres").innerHTML = ""; }
+      expect("isCmd", on ? true : "", on ? "commander" : "commander setting");
+      send({ a: "art", k: "c", d: on ? 1 : 0 });
+    });
     posSync(P(mySeat()));
     q.focus();
+  }
+  function endPartner() {
+    partnerMode = false;
+    const q = artBox && artBox.querySelector("#artq"); if (q) { q.value = ""; q.placeholder = "Search any card name"; }
+  }
+  function sendPartner(n) {
+    const me = P(mySeat()); if (!me) return;
+    if ((me.art2 || "") === n && !waits.art2) return;
+    expect("art2", n, n ? "partner commander" : "commander list");
+    send({ a: "art", k: "p", n });
+    cmdSync(me);
+  }
+  // The "this is my commander" switch and the partner line, under the picture position.
+  function cmdSync(me) {
+    const box = artBox && artBox.querySelector("#artcmd"); if (!box) return;
+    const art = waits.art ? waits.art.v : me && me.art || "";
+    box.hidden = !art;
+    if (!art) return;
+    const on = waits.isCmd ? !!waits.isCmd.v : !!(me && me.isCmd);
+    const cb = box.querySelector("#iscmd"); if (cb.checked !== on) cb.checked = on;
+    const p2 = waits.art2 ? waits.art2.v : me && me.art2 || "";
+    const row = box.querySelector("#partnerrow");
+    const html = p2 ? '<div class="partner">Partner: <b>' + esc(p2) + '</b> <button data-partner-clear>Remove</button></div>' : (on ? '<button class="addpartner" data-partner>+ Add a partner commander</button>' : "");
+    if (row.innerHTML !== html) row.innerHTML = html;
   }
   // Which part of the art shows: 0 is the top, 100 the bottom. The slider's value counts until the table has it.
   let yLocal = null, ySend = 0;
@@ -214,6 +259,7 @@
   }
   const posCss = (me) => { const y = yOf(me); return yLocal || (me && me.artY != null) ? y + "% " + y + "%" : "center 30%"; };
   function posSync(me) {
+    cmdSync(me);
     const box = artBox && artBox.querySelector("#artpos"); if (!box) return;
     const art = waits.art ? waits.art.v : me && me.art || "";
     box.hidden = !art;
@@ -380,7 +426,7 @@
   let shape = "";
   function shapeKey() {
     const s = st(), me = mySeat();
-    return JSON.stringify([me, online, msg, note, picking, players().map((p) => [p.id, p.name, p.color, p.art, p.art2]), room.seats || {}, s.clock || {}]);
+    return JSON.stringify([me, online, msg, note, picking, players().map((p) => [p.id, p.name, p.color, p.art, p.art2, !!p.isCmd]), room.seats || {}, s.clock || {}]);
   }
   const sameShape = () => shapeKey() === shape;
   function patch() {
@@ -469,7 +515,7 @@
     if (a === "rename") {
       const me = P(mySeat()); if (!me) return;
       const n = prompt("Your name", me.name);
-      const v = n && cut(n.trim(), 18);
+      const v = n && cut(n.trim(), 40);
       if (!v || v === me.name) return;
       expect("name", v, "name");
       send({ a: "name", s: v });
