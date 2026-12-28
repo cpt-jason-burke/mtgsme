@@ -57,7 +57,7 @@
               ".validate": "newData.isString() && newData.val().length <= 12"
             },
             "s": {
-              ".validate": "newData.isString() && newData.val().length <= 18"
+              ".validate": "newData.isString() && newData.val().length <= 40"
             },
             "n": {
               ".validate": "newData.isString() && newData.val().length <= 150"

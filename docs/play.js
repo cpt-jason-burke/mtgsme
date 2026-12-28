@@ -45,7 +45,7 @@
     const seats = (o.seats || []).slice(0, o.count);
     const prev = game ? game.players.map((p) => p.id) : [];   // seats are passed in the current players' order
     let players = Array.from({ length: o.count }, (_, i) => ({
-      id: i, name: (seats[i] && seats[i].name) || "Player " + (i + 1), art: (seats[i] && seats[i].art) || null, art2: (seats[i] && seats[i].art2) || null, artY: seats[i] && seats[i].artY != null ? seats[i].artY : null,
+      id: i, name: (seats[i] && seats[i].name) || "Player " + (i + 1), art: (seats[i] && seats[i].art) || null, art2: (seats[i] && seats[i].art2) || null, artY: seats[i] && seats[i].artY != null ? seats[i].artY : null, isCmd: !!(seats[i] && seats[i].isCmd),
       color: (seats[i] && seats[i].color) || COLORS[i % COLORS.length], life: o.life, c: {}, cmd: {}, ko: false, time: 0,
     }));
     if (o.random) players = shuffle(players);
@@ -273,7 +273,7 @@
     return '<div class="pcell" data-rot="' + rot + '" style="' + pos + '"><div class="pinner" data-pid="' + p.id + '" style="--pc:' + p.color + '">' +
       '<div class="pbg" data-art="' + esc(p.art) + '" style="background-position:' + artPos(p) + '"></div>' +
       '<div class="pzone plus" data-z="' + p.id + ':1"><span>+</span></div><div class="pzone minus" data-z="' + p.id + ':-1"><span>−</span></div>' +
-      '<button class="pname" data-menu="' + p.id + '">' + esc(p.name) + "</button>" +
+      '<button class="pname" data-menu="' + p.id + '">' + banner(p) + "</button>" +
       '<div class="plife" data-life="' + p.id + '"></div><div class="pdelta" data-delta="' + p.id + '"></div>' +
       '<div class="pbadges" data-badges="' + p.id + '"></div>' +
       '<div class="ptiles">' + tiles + "</div>" +
@@ -299,6 +299,10 @@
   }
   // A background's card name, without the printing it picks ("Sol Ring@c21/263" reads "Sol Ring").
   const artLabel = (v) => String(v || "").replace(/@[^@]*$/, "").split(",")[0];
+  // The name banner: the player's name, and their commander (and partner) under it when they've marked the art as theirs.
+  const cmdLine = (p) => (p.isCmd && p.art ? artLabel(p.art) + (p.art2 ? " & " + artLabel(p.art2) : "") : "");
+  const banner = (p) => '<span class="pn">' + esc(p.name) + "</span>" + (cmdLine(p) ? '<small class="pcn">' + esc(cmdLine(p)) + "</small>" : "");
+  function setBanner(pid) { const b = $('#game .pinner[data-pid="' + pid + '"] .pname'); if (b) b.innerHTML = banner(P(pid)); }
   // Refresh numbers and highlights without rebuilding the panels (so a held finger is not interrupted).
   function update() {
     if (!open || !game) return;
@@ -418,11 +422,12 @@
     if (tab === "player") {
       const deck = APP().deck(), cmd = deck && deck.commanders || [];
       const profs = store.get(PROFILES, []);
-      body += '<label class="gm-lbl">Name</label><input class="gm-in" id="pname" value="' + esc(p.name) + '" maxlength="18" autocomplete="off">' +
+      body += '<label class="gm-lbl">Name</label><input class="gm-in" id="pname" value="' + esc(p.name) + '" maxlength="40" autocomplete="off">' +
         '<label class="gm-lbl">Background art (any card)</label><input class="gm-in" id="part" placeholder="Search a card name" autocomplete="off" autocapitalize="none"><div id="partres" class="gm-res"></div>' +
         (p.art && window.Scry && Scry.state.enabled ? '<label class="gm-lbl">Art versions of ' + esc(artLabel(p.art)) + '</label><div id="partalt" class="gm-alts"><p class="gm-note">Finding other arts…</p></div>' : "") +
         (p.art ? '<label class="gm-lbl" for="pary">Picture position</label><input type="range" class="gm-range" id="pary" data-pid="' + p.id + '" min="0" max="100" step="5" value="' + artY(p) + '" aria-label="Move the picture up or down"><div class="gm-note">Slide to choose which part of the art shows.</div>' : "") +
         (cmd.length ? '<div class="gm-row">' + cmd.map((n) => '<button class="gm-chip" data-setart="' + esc(n) + '">Use ' + esc(n.split(",")[0]) + "</button>").join("") + "</div>" : "") +
+        (p.art ? '<div class="gm-row"><button class="gm-chip' + (p.isCmd ? " on" : "") + '" data-iscmd>' + (p.isCmd ? "✓ This is my commander" : "Is this your commander?") + "</button></div>" : "") +
         '<div class="gm-row"><button class="gm-chip" data-art2>Partner or second commander art' + (p.art2 ? ": " + esc(artLabel(p.art2)) : "") + "</button>" + (p.art2 ? '<button class="gm-chip" data-clear2>Remove</button>' : "") + "</div>" +
         '<label class="gm-lbl">Color</label><div class="gm-row">' + COLORS.map((c) => '<button class="gm-sw' + (c === p.color ? " on" : "") + '" data-color="' + c + '" style="background:' + c + '"></button>').join("") + "</div>" +
         '<label class="gm-lbl">Profiles</label><div class="gm-row">' + profs.map((f, i) => '<button class="gm-chip" data-prof="' + i + '">' + esc(f.name) + "</button>").join("") + '<button class="gm-chip on" data-saveprof>Save as profile</button></div>' +
@@ -454,8 +459,9 @@
       if (t.dataset.setart) { if (pickingArt2) { p.art2 = t.dataset.setart; pickingArt2 = false; } else { p.art = t.dataset.setart; p.artY = null; } save(); render(); return playerMenu(pid, "player"); }
       if (t.dataset.art2 !== undefined) { pickingArt2 = true; $("#part").placeholder = "Search the partner's card"; $("#part").focus(); return; }
       if (t.dataset.clear2 !== undefined) { p.art2 = null; save(); render(); return playerMenu(pid, "player"); }
-      if (t.dataset.prof) { const f = store.get(PROFILES, [])[+t.dataset.prof]; Object.assign(p, { name: f.name, art: f.art, art2: f.art2 || null, artY: f.artY != null ? f.artY : null, color: f.color || p.color }); save(); render(); return playerMenu(pid, "player"); }
-      if (t.dataset.saveprof !== undefined) { const profs = store.get(PROFILES, []).filter((f) => f.name !== p.name); profs.push({ name: p.name, art: p.art, art2: p.art2, artY: p.artY, color: p.color }); store.set(PROFILES, profs.slice(-30)); return playerMenu(pid, "player"); }
+      if (t.dataset.iscmd !== undefined) { p.isCmd = !p.isCmd; save(); setBanner(pid); return playerMenu(pid, "player"); }
+      if (t.dataset.prof) { const f = store.get(PROFILES, [])[+t.dataset.prof]; Object.assign(p, { name: f.name, art: f.art, art2: f.art2 || null, artY: f.artY != null ? f.artY : null, isCmd: !!f.isCmd, color: f.color || p.color }); save(); render(); return playerMenu(pid, "player"); }
+      if (t.dataset.saveprof !== undefined) { const profs = store.get(PROFILES, []).filter((f) => f.name !== p.name); profs.push({ name: p.name, art: p.art, art2: p.art2, artY: p.artY, isCmd: !!p.isCmd, color: p.color }); store.set(PROFILES, profs.slice(-30)); return playerMenu(pid, "player"); }
       if (t.dataset.ko !== undefined) { if (!p.ko) { markDead(pid); return playerMenu(pid, "player"); } p.ko = false; log({ pid, kind: "ko", d: 0, v: 0 }); save(); update(); return playerMenu(pid, "player"); }
     });
     hydrateArt(bg);
@@ -488,6 +494,9 @@
     const k = opts.glow || "ember", c = (GLOWS.find((x) => x[0] === k) || GLOWS[0])[2];
     g.dataset.glow = k;
     if (c) g.style.setProperty("--glow", c); else g.style.removeProperty("--glow");
+    g.dataset.lsize = opts.lsize || "small";
+    g.dataset.lcolor = opts.lcolor || "player";
+    g.dataset.lpos = opts.lpos || "middle";
   }
   function gameMenu() {
     const c = game.clock;
@@ -497,13 +506,16 @@
       '<label class="gm-lbl">Chess clock</label><div class="gm-row"><button class="gm-chip' + (c.on ? " on" : "") + '" data-clockon>' + (c.on ? "On" : "Off") + "</button>" +
       [0, 1, 2, 3, 5].map((m) => '<button class="gm-chip' + (c.limit === m ? " on" : "") + '" data-limit="' + m + '">' + (m ? m + " min turns" : "No turn limit") + "</button>").join("") + "</div>" +
       '<div class="gm-row"><button class="gm-chip" data-resetclock>Reset all clocks</button></div>' +
+      '<label class="gm-lbl">Life numbers</label><div class="gm-row">' + [["small", "Smaller"], ["big", "Big"]].map(([k, l]) => '<button class="gm-chip' + ((opts.lsize || "small") === k ? " on" : "") + '" data-lsize="' + k + '">' + l + "</button>").join("") + "</div>" +
+      '<div class="gm-row">' + [["middle", "In the middle"], ["top", "Under the name"]].map(([k, l]) => '<button class="gm-chip' + ((opts.lpos || "middle") === k ? " on" : "") + '" data-lpos="' + k + '">' + l + "</button>").join("") + "</div>" +
+      '<div class="gm-row">' + [["player", "Player's color"], ["white", "White"], ["gold", "Gold"]].map(([k, l]) => '<button class="gm-chip' + ((opts.lcolor || "player") === k ? " on" : "") + '" data-lcolor="' + k + '">' + l + "</button>").join("") + "</div>" +
       '<label class="gm-lbl">Screen</label><div class="gm-row">' + [["table", "Tablet on the table"], ["tv", "TV or casting"]].map(([k, l]) => '<button class="gm-chip' + ((opts.screen || "table") === k ? " on" : "") + '" data-screen="' + k + '">' + l + "</button>").join("") + '</div><div class="gm-note">Tablet turns each player\'s numbers to face their seat. TV keeps every player upright.</div>' +
       '<label class="gm-lbl">Turn glow</label><div class="gm-row">' + GLOWS.map(([k, l, c]) => '<button class="gm-chip' + ((opts.glow || "ember") === k ? " on" : "") + '" data-glow="' + k + '">' + (c ? '<i class="gm-dot" style="background:' + c + '"></i>' : "") + l + "</button>").join("") + "</div>" +
       '<label class="gm-lbl">Suggestion box</label><div class="gm-row"><button class="gm-chip" data-ideas>Read suggestions (' + store.get(IDEAS, []).length + ")</button></div>" +
       '<label class="gm-lbl">Device</label><div class="gm-row"><button class="gm-chip' + (opts.haptics ? " on" : "") + '" data-hap>Haptic taps ' + (opts.haptics ? "on" : "off") + '</button></div><div class="gm-note">Haptics work on iPhone (iOS 18 or later). iPads have no haptic motor.</div>';
     modal("Game", body, (e) => {
       const t = e.target.closest("button"); if (!t) return;
-      const keep = () => game.players.map((p) => ({ name: p.name, art: p.art, art2: p.art2, artY: p.artY, color: p.color }));
+      const keep = () => game.players.map((p) => ({ name: p.name, art: p.art, art2: p.art2, artY: p.artY, isCmd: !!p.isCmd, color: p.color }));
       if (t.dataset.n) { if (!confirm("Start a new " + t.dataset.n + "-player game?")) return; opts.count = +t.dataset.n; store.set(OPTS, opts); newGame({ ...opts, life: game.life, seats: keep() }); closeModal(); return render(); }
       if (t.dataset.life) { if (!confirm("Start a new game at " + t.dataset.life + " life?")) return; opts.life = +t.dataset.life; store.set(OPTS, opts); newGame({ ...opts, count: game.players.length, seats: keep() }); closeModal(); return render(); }
       if (t.dataset.restart !== undefined) { if (!confirm("Reset life, counters and clocks?")) return; newGame({ ...opts, count: game.players.length, life: game.life, clock: c.on, limit: c.limit, seats: keep() }); closeModal(); return render(); }
@@ -513,6 +525,9 @@
       if (t.dataset.resetclock !== undefined) { game.players.forEach((p) => (p.time = 0)); Object.assign(c, { turn: 1, turnUsed: 0, running: false, active: game.players[0].id, holder: game.players[0].id, warned: 0 }); save(); closeModal(); return; }
       if (t.dataset.ideas !== undefined) return ideasMenu();
       if (t.dataset.glow) { opts.glow = t.dataset.glow; store.set(OPTS, opts); setGlow(); return gameMenu(); }
+      if (t.dataset.lsize) { opts.lsize = t.dataset.lsize === "big" ? "big" : "small"; store.set(OPTS, opts); setGlow(); return gameMenu(); }
+      if (t.dataset.lpos) { opts.lpos = t.dataset.lpos === "top" ? "top" : "middle"; store.set(OPTS, opts); setGlow(); return gameMenu(); }
+      if (t.dataset.lcolor) { opts.lcolor = ["player", "white", "gold"].includes(t.dataset.lcolor) ? t.dataset.lcolor : "player"; store.set(OPTS, opts); setGlow(); return gameMenu(); }
       if (t.dataset.screen) { opts.screen = t.dataset.screen; store.set(OPTS, opts); render(); return gameMenu(); }
       if (t.dataset.hap !== undefined) { opts.haptics = !opts.haptics; store.set(OPTS, opts); haptic(); return gameMenu(); }
     });
@@ -572,7 +587,7 @@
     const c = game.clock;
     return {
       life: game.life, day: game.day || "",
-      players: game.players.map((p) => ({ id: p.id, name: p.name, color: p.color, art: p.art || "", art2: p.art2 || "", artY: artY(p), life: p.life, c: p.c, cmd: p.cmd, ko: !!p.ko })),
+      players: game.players.map((p) => ({ id: p.id, name: p.name, color: p.color, art: p.art || "", art2: p.art2 || "", artY: artY(p), isCmd: !!p.isCmd, life: p.life, c: p.c, cmd: p.cmd, ko: !!p.ko })),
       clock: { on: !!c.on, active: c.active, holder: c.holder, running: !!c.running, turn: c.turn, undo: undoOpen() ? undoPass.by : -1 },
     };
   }
@@ -590,11 +605,11 @@
       if (def) changeCounter(pid, def.k, def.flag ? 1 : Math.sign(d));
     } else if (op.a === "clock" && game.clock.on) { if (op.k === "undo") fatFingerReturn(pid); else clockTap(pid); }
     else if (op.a === "name") {
-      const n = Array.from(String(op.s || "").trim()).slice(0, 18).join("");
+      const n = Array.from(String(op.s || "").trim()).slice(0, 40).join("");
       if (!n || n === P(pid).name) return;
       P(pid).name = n; save();
       // in place, so a window open on the table stays open
-      const btn = $('.pinner[data-pid="' + pid + '"] .pname'); if (btn) btn.textContent = n;
+      setBanner(pid);
       flashPanel(pid);
       document.querySelectorAll('#game [data-cmd$=":' + pid + ':0"] i, #game [data-cmd$=":' + pid + ':1"] i').forEach((el) => (el.textContent = shortName(n)));
     } else if (op.a === "art" && op.k === "y") {
@@ -602,11 +617,20 @@
       const y = Math.max(0, Math.min(100, Math.round((d + 50) / 5) * 5));
       if (y === artY(P(pid))) return;
       P(pid).artY = y; save(); setArtY(pid);
+    } else if (op.a === "art" && op.k === "c") {
+      // the phone's "this is my commander" switch
+      const on = d > 0; if (on === !!P(pid).isCmd) return;
+      P(pid).isCmd = on; save(); setBanner(pid); flashPanel(pid);
+    } else if (op.a === "art" && op.k === "p") {
+      // the phone's partner commander; an empty name removes it
+      const n = Array.from(String(op.n || "").replace(/[\u0000-\u001f]/g, "").trim()).slice(0, 150).join("") || null;
+      if (n === (P(pid).art2 || null)) return;
+      P(pid).art2 = n; save(); render(); flashPanel(pid);
     } else if (op.a === "art") {
       // a card name from the phone's search; an empty one clears the background
       const n = Array.from(String(op.n || "").replace(/[\u0000-\u001f]/g, "").trim()).slice(0, 150).join("") || null;
       if (n === (P(pid).art || null)) return;
-      P(pid).art = n; P(pid).artY = null; save(); setArtY(pid);
+      P(pid).art = n; P(pid).artY = null; if (!n) P(pid).isCmd = false; save(); setArtY(pid); setBanner(pid);
       // in place, like a rename, so a window open on the table stays open
       const cells = [...document.querySelectorAll('#game .pinner[data-pid="' + pid + '"] .pbg, #game [data-cmd$=":' + pid + ':0"]')];
       // and the commander damage window, if it's open with this player's row
@@ -814,9 +838,9 @@
       if (a === "discard") { if (confirm("End this game? Its life totals and log will be cleared.")) { game = null; store.set(SAVE, null); stopRemote(); } }
       if (a === "start") {
         if (game && !confirm("Start a new game? The current one will be replaced.")) return;
-        const seats = game ? game.players.map((p) => ({ name: p.name, art: p.art, art2: p.art2, artY: p.artY, color: p.color })) : [];
+        const seats = game ? game.players.map((p) => ({ name: p.name, art: p.art, art2: p.art2, artY: p.artY, isCmd: !!p.isCmd, color: p.color })) : [];
         const deck = APP().deck();
-        if (!seats.length && deck && deck.commanders && deck.commanders[0]) seats.push({ name: "Player 1", art: deck.commanders[0], art2: deck.commanders[1] || null });
+        if (!seats.length && deck && deck.commanders && deck.commanders[0]) seats.push({ name: "Player 1", art: deck.commanders[0], art2: deck.commanders[1] || null, isCmd: true });
         newGame({ ...opts, seats });
         return openTable();
       }

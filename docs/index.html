@@ -421,14 +421,25 @@ body.ingame{overflow:hidden}
 .pinner.holder{box-shadow:inset 0 0 0 4px #6fa8ff}
 .pinner.ko{filter:grayscale(1) brightness(.45)}
 .pzone{position:absolute;left:0;right:0;height:50%;display:flex;justify-content:center;color:rgba(255,255,255,.55);font-size:30px;font-weight:300}
-.pzone.plus{top:0;align-items:flex-start;padding-top:8px}
+.pzone.plus{top:0;align-items:flex-start;padding-top:var(--bh)}
 .pzone.minus{bottom:0;align-items:flex-end;padding-bottom:8px}
 .pzone.down{background:rgba(255,255,255,.08)}
-.plife{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;font-size:clamp(48px,18vmin,150px);font-weight:800;line-height:1;color:#fff;text-shadow:0 4px 18px rgba(0,0,0,.7);pointer-events:none;font-variant-numeric:tabular-nums}
-.pdelta{position:absolute;left:0;right:0;top:calc(50% + clamp(30px,10vmin,80px));text-align:center;font-size:22px;font-weight:800;color:#8fe0a6;opacity:0;transition:opacity .2s;pointer-events:none;text-shadow:0 2px 8px #000}
+/* life total: smaller and a little low by default, so it covers less of the art; ☰ > Life numbers changes it */
+.pinner{--lfs:clamp(34px,11vmin,100px);--ly:60%;--lt:-50%;--lk:.5;--bh:34px}
+.pinner:has(.pcn){--bh:50px}
+#game[data-lsize="big"] .pinner{--lfs:clamp(48px,18vmin,150px);--ly:50%}
+#game[data-lpos="top"] .pinner{--ly:calc(var(--bh) + 6px);--lt:0%;--lk:1}
+#game[data-lpos="top"] .pzone.plus{align-items:center;justify-content:flex-end;padding:0 18px 0 0}
+.plife{position:absolute;left:0;right:0;top:var(--ly);transform:translateY(var(--lt));text-align:center;font-size:var(--lfs);font-weight:800;line-height:1;color:var(--lc,color-mix(in srgb,var(--pc) 35%,#fff));text-shadow:0 2px 10px rgba(0,0,0,.85),0 0 2px rgba(0,0,0,.9);pointer-events:none;font-variant-numeric:tabular-nums}
+#game[data-lcolor="white"] .plife{--lc:#fff}
+#game[data-lcolor="gold"] .plife{--lc:#ffd27a}
+.pdelta{position:absolute;left:0;right:0;top:calc(var(--ly) + var(--lfs) * var(--lk) + 4px);text-align:center;font-size:22px;font-weight:800;color:#8fe0a6;opacity:0;transition:opacity .2s;pointer-events:none;text-shadow:0 2px 8px #000}
 .pdelta.neg{color:#ff9a86}.pdelta.on{opacity:1}
-.pname{position:absolute;top:10px;left:10px;z-index:2;background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.18);color:#fff;font:inherit;font-weight:700;font-size:15px;padding:6px 12px;border-radius:999px;max-width:55%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.pbadges{position:absolute;top:12px;right:12px;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;max-width:40%;pointer-events:none}
+/* name: a thin see-through banner across the top, so long names fit */
+.pname{position:absolute;top:0;left:0;right:0;z-index:2;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.35));border:0;border-bottom:1px solid rgba(255,255,255,.12);color:#fff;font:inherit;font-weight:700;font-size:clamp(13px,2.4vmin,17px);line-height:1.2;padding:6px 14px;text-align:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-shadow:0 1px 4px rgba(0,0,0,.8);backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px);display:flex;flex-direction:column;align-items:center}
+.pname .pn,.pname .pcn{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pname .pcn{font-size:.78em;font-weight:600;opacity:.85}
+.pbadges{position:absolute;top:calc(var(--bh) + 6px);right:12px;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;max-width:40%;pointer-events:none}
 .pbadges span{background:rgba(0,0,0,.6);border-radius:8px;padding:3px 7px;font-size:15px;color:#fff;display:flex;gap:3px;align-items:center}
 .pbadges b{font-size:13px}
 .ptiles{position:absolute;left:10px;bottom:10px;display:flex;gap:6px;z-index:2;max-width:60%;flex-wrap:wrap}
