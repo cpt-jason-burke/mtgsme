@@ -13,6 +13,9 @@
   const KEY = "phone-remote-v1";   // { code }
   const app = $("#app");
   let room = null, phone = null, view = "join", msg = "", busy = false, online = true, picking = false;
+  // A name or background sent from this phone shows here right away, then a note says whether the table took it.
+  const waits = {};   // kind (name or art) -> { v, label, timer }
+  let note = "", noteSeat = null;
 
   // ---------- haptics (the same trick as the table: a hidden switch gives a tick on iPhone) ----------
   let hapticEl = null;
@@ -92,11 +95,12 @@
     const c = me.c || {};
     const keepScroll = window.scrollY;
     app.innerHTML =
-      '<div class="me" style="--pc:' + me.color + '"><div class="bg" data-art="' + esc(me.art) + '"></div>' +
-        '<div class="top"><button class="name" data-a="rename">' + esc(me.name) + ' ✎</button><span class="topr"><button class="artbtn" data-a="art">🖼 Background</button><span class="dot' + (online ? "" : " off") + '" title="' + (online ? "Connected" : "Reconnecting") + '"></span></span></div>' +
+      '<div class="me" style="--pc:' + me.color + '"><div class="bg" data-art="' + esc(waits.art ? waits.art.v : me.art) + '"></div>' +
+        '<div class="top"><button class="name" data-a="rename">' + esc(waits.name ? waits.name.v : me.name) + ' ✎</button><span class="topr"><button class="artbtn" data-a="art">🖼 Background</button><span class="dot' + (online ? "" : " off") + '" title="' + (online ? "Connected" : "Reconnecting") + '"></span></span></div>' +
         '<div id="lost">' + lostHTML(me, why) + "</div>" +
         '<div class="liferow"><button class="lb" data-d="-1" aria-label="Lose 1 life. Hold to lose 10 at a time.">−</button><div class="life"><span id="life">' + esc(me.life) + '</span><span class="delta" id="delta"></span></div><button class="lb" data-d="1" aria-label="Gain 1 life. Hold to gain 10 at a time.">+</button></div>' +
         (msg ? '<p class="err" id="pmsg">' + esc(msg) + "</p>" : "") +
+        (note ? noteHTML() : "") +
         '<div class="steps">' + [-10, -5, 5, 10].map((d) => '<button data-d="' + d + '">' + (d > 0 ? "+" : "−") + Math.abs(d) + "</button>").join("") + "</div>" +
       "</div>" +
       (online ? "" : '<p class="err center">Reconnecting… your taps will go through once you\'re back online.</p>') +
@@ -138,12 +142,18 @@
       artTimer = setTimeout(() => searchArt(v, res), 250);
     });
     artBox.addEventListener("click", (e) => {
-      if (e.target === artBox || e.target.closest("[data-art-close]")) return closeArt();
+      // On a phone, the tap that hides the keyboard can land beside a result, so the dimmed area
+      // closes it only once the keyboard is down.
+      if (e.target.closest("[data-art-close]") || (e.target === artBox && document.activeElement !== q)) return closeArt();
       const b = e.target.closest("[data-art-pick], [data-art-clear]"); if (!b) return;
       const n = b.dataset.artPick || "";
       closeArt();
+      const me = P(mySeat()); if (!me) return;
+      if ((me.art || "") === n && !waits.art) { setNote(n ? "That's already your background." : "You have no background now.", 3000); return patchTop(); }
+      expect("art", n, n ? "background" : "plain background");
       send({ a: "art", n });
     });
+    q.addEventListener("keydown", (e) => { if (e.key === "Escape") closeArt(); });
     q.focus();
   }
   async function searchArt(v, res) {
@@ -175,6 +185,56 @@
     pend.t = setTimeout(() => { pend.v = 0; const e = $("#delta"); if (e) e.className = "delta"; }, 1600);
   }
 
+  // Shows a name or background change on this phone straight away, and says when the table has it.
+  const anyWait = () => Object.keys(waits).length > 0;
+  const noteHTML = () => '<p class="note' + (anyWait() ? " pending" : "") + '" id="pnote" role="status">' + esc(note) + "</p>";
+  // Changes the note, the name and the background in place, so a finger on another button doesn't lose its tap.
+  function patchTop() {
+    if (view !== "game" || !$("#life")) return;
+    const me = P(mySeat()); if (!me) return;
+    const nm = $(".me .name"); if (nm) nm.textContent = (waits.name ? waits.name.v : me.name) + " ✎";
+    const bg = $(".me .bg"), art = waits.art ? waits.art.v : me.art || "";
+    if (bg && bg.dataset.art !== art) { bg.dataset.art = art; bg.style.backgroundImage = ""; hydrateArt(); }
+    const old = $("#pnote");
+    if (note) { if (old) old.outerHTML = noteHTML(); else { const m = $("#pmsg") || $(".liferow"); m.insertAdjacentHTML("afterend", noteHTML()); } }
+    else if (old) old.remove();
+    shape = shapeKey();
+  }
+  function setNote(t, ms) {
+    note = t; noteSeat = mySeat(); clearTimeout(setNote.t);
+    if (ms) setNote.t = setTimeout(() => { if (note === t) { note = ""; patchTop(); } }, ms);
+  }
+  function clearWaits() {
+    Object.keys(waits).forEach((k) => { clearTimeout(waits[k].timer); delete waits[k]; });
+    clearTimeout(setNote.t); note = "";
+  }
+  function expect(k, v, label) {
+    if (waits[k]) clearTimeout(waits[k].timer);
+    const w = waits[k] = { v, label, timer: 0 };
+    const check = () => {
+      if (waits[k] !== w) return;
+      if (!online) { setNote("You're offline. Your new " + label + " goes to the table once you're back online."); w.timer = setTimeout(check, 3000); return patchTop(); }
+      delete waits[k];
+      setNote("The table hasn't shown your new " + label + " yet. Check that Play is open on the table, then try again.", 9000);
+      patchTop();
+    };
+    w.timer = setTimeout(check, 7000);
+    setNote("Sending your new " + label + " to the table…");
+    patchTop();
+  }
+  function checkWait() {
+    if (noteSeat != null && mySeat() !== noteSeat) { clearWaits(); return; }   // a different player now: the old change isn't this one's
+    const me = mySeat() == null ? null : P(mySeat()); if (!me) return;
+    let done = null;
+    Object.keys(waits).forEach((k) => {
+      if ((me[k] || "") !== waits[k].v) return;
+      clearTimeout(waits[k].timer); done = waits[k].label; delete waits[k];
+    });
+    if (done && !anyWait()) setNote("✓ The table shows your new " + done + ".", 3000);
+  }
+  // Card and player names are cut by characters, not code units, so an emoji is never split in half.
+  const cut = (t, n) => Array.from(t).slice(0, n).join("");
+
   // ---------- actions ----------
   async function join(code) {
     code = MTGRemote.normCode(code);
@@ -197,12 +257,14 @@
   }
   function onRoom(r, why) {
     if (!r) {
+      clearWaits();
       if (view === "game") { view = "join"; room = null; msg = why === "gone" ? "This game has ended, or the table disconnected this phone." : ""; store.set(KEY, null); render(); }
       return;
     }
     const before = mySeat();
     room = r;
     if (before != null && mySeat() == null && !picking) msg = "The table freed your player. Pick again.";
+    checkWait();
     if (view === "game" && mySeat() != null && !picking && $("#life") && sameShape()) return patch();
     render();
   }
@@ -211,7 +273,7 @@
   let shape = "";
   function shapeKey() {
     const s = st(), me = mySeat();
-    return JSON.stringify([me, online, msg, picking, players().map((p) => [p.id, p.name, p.color, p.art, p.art2]), room.seats || {}, s.clock || {}]);
+    return JSON.stringify([me, online, msg, note, picking, players().map((p) => [p.id, p.name, p.color, p.art, p.art2]), room.seats || {}, s.clock || {}]);
   }
   const sameShape = () => shapeKey() === shape;
   function patch() {
@@ -231,6 +293,7 @@
     if (!phone || mySeat() == null) return;
     haptic();
     phone.send(op).catch(() => {
+      clearWaits();
       const m = msg = "That change didn't go through. Try again."; render();
       setTimeout(() => { if (msg === m) { msg = ""; render(); } }, 5000);   // it belongs to this tap, so it doesn't linger
     });
@@ -294,12 +357,15 @@
     if (a === "rename") {
       const me = P(mySeat()); if (!me) return;
       const n = prompt("Your name", me.name);
-      if (n && n.trim()) send({ a: "name", s: n.trim().slice(0, 18) });
+      const v = n && cut(n.trim(), 18);
+      if (!v || v === me.name) return;
+      expect("name", v, "name");
+      send({ a: "name", s: v });
       return;
     }
     if (a === "leave") {
       if (!confirm("Leave this game on this phone?")) return;
-      await phone.leave(room); room = null; view = "join"; msg = ""; picking = false; store.set(KEY, null);
+      await phone.leave(room); room = null; view = "join"; msg = ""; picking = false; clearWaits(); store.set(KEY, null);
       history.replaceState(null, "", location.pathname);
       return render();
     }
