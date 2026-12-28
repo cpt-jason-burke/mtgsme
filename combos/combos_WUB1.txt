@@ -1358,6 +1358,19 @@ Steps: Activate any number of permanents you control by tapping them, adding at 
   Repeat.
 Notes: You can repeat this combo as desired during your turns to continually wipe out opponents' permanents.
 
+## Combo 101-1770-1846-1987
+Cards: High Tide + Ghostly Flicker + Vampire Charmseeker + Elesh Norn, Mother of Machines
+Color identity: WUB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); Vampire Charmseeker (battlefield); Elesh Norn, Mother of Machines (battlefield)
+Prerequisites: You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Vampire Charmseeker and the tapped Island.
+  When Vampire Charmseeker enters, it triggers twice due to Elesh Norn, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
 ## Combo 101-1987-3110
 Cards: Ghostly Flicker + Vampire Charmseeker + Council of the Absolute
 Color identity: WUB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
@@ -28458,26 +28471,4 @@ Steps: Activate Viscera Seer by sacrificing Boonweaver Giant
   When Boonweaver Giant dies, False Demise triggers, returning Boonweaver Giant from your graveyard to the battlefield
   When Boonweaver Giant enters, it triggers, returning False Demise from your graveyard to the battlefield attached to Boonweaver Giant.
   Resolve the Viscera Seer ability from step 1.
-  Repeat.
-
-## Combo 891-2438-2961
-Cards: Boonweaver Giant + Carrion Feeder + False Demise
-Color identity: WUB | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
-Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Boonweaver Giant (battlefield); Carrion Feeder (battlefield); False Demise (battlefield: attached to Boonweaver Giant)
-Steps: Activate Carrion Feeder by sacrificing Boonweaver Giant
-  When Boonweaver Giant dies, False Demise triggers, returning Boonweaver Giant from your graveyard to the battlefield
-  When Boonweaver Giant enters, it triggers, returning False Demise from your graveyard to the battlefield attached to Boonweaver Giant.
-  Resolve the Carrion Feeder ability from step 1.
-  Repeat.
-
-## Combo 891-2511-2961
-Cards: Boonweaver Giant + Bloodflow Connoisseur + False Demise
-Color identity: WUB | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal
-Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Boonweaver Giant (battlefield); Bloodflow Connoisseur (battlefield); False Demise (battlefield: attached to Boonweaver Giant)
-Steps: Activate Bloodflow Connoisseur by sacrificing Boonweaver Giant
-  When Boonweaver Giant dies, False Demise triggers, returning Boonweaver Giant from your graveyard to the battlefield
-  When Boonweaver Giant enters, it triggers, returning False Demise from your graveyard to the battlefield attached to Boonweaver Giant.
-  Resolve the Bloodflow Connoisseur ability from step 1.
   Repeat.

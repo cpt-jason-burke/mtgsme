@@ -25490,6 +25490,19 @@ Steps: Activate any number of permanents you control by tapping them, adding at 
   Repeat.
 Notes: You can repeat this combo as desired during your turns to continually wipe out opponents' permanents.
 
+## Combo 1309-1770-1846-1987
+Cards: High Tide + Ghostly Flicker + Salvager of Secrets + Elesh Norn, Mother of Machines
+Color identity: WU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); Salvager of Secrets (battlefield); Elesh Norn, Mother of Machines (battlefield)
+Prerequisites: You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Salvager of Secrets and the tapped Island.
+  When Salvager of Secrets enters, it triggers twice due to Elesh Norn, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
 ## Combo 1309-1987-3110
 Cards: Ghostly Flicker + Salvager of Secrets + Council of the Absolute
 Color identity: WU | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
@@ -31405,21 +31418,5 @@ Steps: Cast Fiend Hunter for its mana cost.
   When Fiend Hunter leaves the battlefield, Glorious Protector is returned from exile to the battlefield.
   When Glorious Protector enters, it exiles Phantom Steed until Glorious Protector leaves the battlefield. Resolve any additional effects of Glorious Protector's ETB.
   When Phantom Steed leaves the battlefield, Fiend Hunter is returned from exile to the battlefield.
-  Repeat from step 2.
-Notes: Due to differences in card templating between the various banisher effects (linked triggered abilities vs "until" clause), steps 3, 5, and 7 may return the creature to the battlefield during the resolution of the preceding step rather than creating a separate event. This should not affect the overall execution of the combo, only how many objects pass through the stack (and thus rounds of priority available per loop).
-
-## Combo 1734-3742-3839
-Cards: Fiend Hunter + Phantom Steed + Changeling Hero
-Color identity: WU | Bracket: 1+ (Exhibition) | Popularity: 42 | Commander: legal | Mana needed: {0} plus the mana cost of the creature in your hand
-Produces: Infinite creature ETB; Infinite creature LTB
-Start: Fiend Hunter (hand, battlefield, exile: Exiled by the creature on the battlefield); Phantom Steed (hand, battlefield, exile: Exiled by the creature on the battlefield); Changeling Hero (hand, battlefield, exile: Exiled by the creature on the battlefield)
-Prerequisites: Changeling Hero must be exiled by Phantom Steed, and Fiend Hunter must begin in hand. (This starting order is not fixed, and their initial positions may be interchanged as necessary.)
-Steps: Cast Fiend Hunter for its mana cost.
-  When Fiend Hunter enters, it exiles Phantom Steed until Fiend Hunter leaves the battlefield. Resolve any additional effects of Fiend Hunter's ETB.
-  When Phantom Steed leaves the battlefield, Changeling Hero is returned from exile to the battlefield.
-  When Changeling Hero enters, it exiles Fiend Hunter until Changeling Hero leaves the battlefield. Resolve any additional effects of Changeling Hero's ETB.
-  When Fiend Hunter leaves the battlefield, Phantom Steed is returned from exile to the battlefield.
-  When Phantom Steed enters, it exiles Changeling Hero until Phantom Steed leaves the battlefield. Resolve any additional effects of Phantom Steed's ETB.
-  When Changeling Hero leaves the battlefield, Fiend Hunter is returned from exile to the battlefield.
   Repeat from step 2.
 Notes: Due to differences in card templating between the various banisher effects (linked triggered abilities vs "until" clause), steps 3, 5, and 7 may return the creature to the battlefield during the resolution of the preceding step rather than creating a separate event. This should not affect the overall execution of the combo, only how many objects pass through the stack (and thus rounds of priority available per loop).

@@ -1653,6 +1653,16 @@ Steps: Cast Final Fortune by paying {R}{R}, causing you to take an extra turn af
   Activate Sundial of the Infinite by paying {1} and tapping it, ending the turn. This exiles any "you lose the game" triggers from Final Fortune before they can resolve.
   Repeat each turn.
 
+## Combo 64-1283-1987
+Cards: Ghostly Flicker + Chromatic Orrery + Warden of the Eye
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite card draw; Infinite colored mana; Infinite colorless mana; Infinite creature ETB; Infinite creature LTB; Infinite draw triggers; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Chromatic Orrery (battlefield); Warden of the Eye (battlefield)
+Steps: Activate Chromatic Orrery by tapping it, adding {C}{C}{C}{C}{C}
+  Cast Ghostly Flicker by paying {2}{U}, blinking Chromatic Orrery and Warden of the Eye
+  When Warden of the Eye enters, it triggers, returning Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
 ## Combo 64-1309-1987-4276
 Cards: Turnabout + Ghostly Flicker + Warden of the Eye + Salvager of Secrets
 Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
@@ -1665,6 +1675,19 @@ Steps: Activate any number of lands you control by tapping them, adding at least
   When Salvager of Secrets and Warden of the Eye enter the battlefield, they trigger, returning Turnabout and Ghostly Flicker from your graveyard to your hand.
   Repeat.
 Notes: If lands you control can tap to produce at least {5}{U}{U}{U}, this combo nets infinite mana. You can then stop casting Turnabout and blink one other permanent using Ghostly Flicker. You may also tap artifacts and/or creatures instead for mana if desired.
+
+## Combo 64-1418-1846-1987
+Cards: High Tide + Ghostly Flicker + Warden of the Eye + Virtue of Knowledge // Vantress Visions
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); Warden of the Eye (battlefield); Virtue of Knowledge // Vantress Visions (battlefield)
+Prerequisites: You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Warden of the Eye and the tapped Island.
+  When Warden of the Eye enters, it triggers twice due to Virtue of Knowledge, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
 
 ## Combo 64-1462-6801
 Cards: Enchanted Evening + Cleansing Meditation + Warden of the Eye
@@ -1679,6 +1702,19 @@ Steps: Activate any number of permanents you control by tapping them, adding at 
   Repeat.
 Notes: You can repeat this combo as desired during your turns to continually wipe out opponents' permanents.
 
+## Combo 64-1770-1846-1987
+Cards: High Tide + Ghostly Flicker + Warden of the Eye + Elesh Norn, Mother of Machines
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); Warden of the Eye (battlefield); Elesh Norn, Mother of Machines (battlefield)
+Prerequisites: You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Warden of the Eye and the tapped Island.
+  When Warden of the Eye enters, it triggers twice due to Elesh Norn, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
 ## Combo 64-1809-1987-4276
 Cards: Turnabout + Ghostly Flicker + Warden of the Eye + Returned Pastcaller
 Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
@@ -1691,6 +1727,46 @@ Steps: Activate any number of lands you control by tapping them, adding at least
   When Returned Pastcaller and Warden of the Eye enter the battlefield, they trigger, returning Turnabout and Ghostly Flicker from your graveyard to your hand.
   Repeat.
 Notes: If lands you control can tap to produce at least {5}{U}{U}{U}, this combo nets infinite mana. You can then stop casting Turnabout and blink one other permanent using Ghostly Flicker. You may also tap artifacts and/or creatures instead for mana if desired.
+
+## Combo 64-1846-1987-2397
+Cards: High Tide + Ghostly Flicker + Warden of the Eye + Panharmonicon
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); Warden of the Eye (battlefield); Panharmonicon (battlefield)
+Prerequisites: You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Warden of the Eye and the tapped Island.
+  When Warden of the Eye enters, it triggers twice due to Panharmonicon, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
+## Combo 64-1846-1987-5921
+Cards: High Tide + Ghostly Flicker + Warden of the Eye + Mirror Room // Fractured Realm
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); Warden of the Eye (battlefield); Mirror Room // Fractured Realm (battlefield)
+Prerequisites: Fractured Realm is unlocked.
+  You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Warden of the Eye and the tapped Island.
+  When Warden of the Eye enters, it triggers twice due to Fractured Realm, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
+## Combo 64-1846-1987-6751
+Cards: High Tide + Ghostly Flicker + Warden of the Eye + Starfield Vocalist
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); Warden of the Eye (battlefield); Starfield Vocalist (battlefield)
+Prerequisites: You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Warden of the Eye and the tapped Island.
+  When Warden of the Eye enters, it triggers twice due to Starfield Vocalist, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
 
 ## Combo 64-1987-2020
 Cards: Ghostly Flicker + Warden of the Eye + Vadrik, Astral Archmage
@@ -1902,6 +1978,27 @@ Steps: Activate up to five lands by tapping them, adding at least {2}{U}.
   Repeat.
 Notes: If you control five lands that can tap to produce at least {3}{U}, this combo nets infinite mana, and you may blink any other permanent besides Peregrine Drake.
 
+## Combo 64-1987-3941
+Cards: Ghostly Flicker + Coveted Jewel + Warden of the Eye
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Coveted Jewel (battlefield); Warden of the Eye (battlefield)
+Steps: Activate Coveted Jewel by tapping it, adding {U}{U}{U}
+  Cast Ghostly Flicker by paying {2}{U}, blinking Coveted Jewel and Warden of the Eye
+  When Warden of the Eye enters, it triggers, returning Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
+## Combo 64-1987-4002
+Cards: Ghostly Flicker + Sceptre of Eternal Glory + Warden of the Eye
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Sceptre of Eternal Glory (battlefield); Warden of the Eye (battlefield)
+Prerequisites: You control three or more lands that share a name.
+Steps: Activate Sceptre of Eternal Glory by tapping it, adding {U}{U}{U}
+  Cast Ghostly Flicker by paying {2}{U}, blinking Sceptre of Eternal Glory and Warden of the Eye
+  When Warden of the Eye enters, it triggers, returning Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
 ## Combo 64-1987-4125-4276
 Cards: Turnabout + Ghostly Flicker + Warden of the Eye + Shipwreck Dowser
 Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
@@ -2026,6 +2123,16 @@ Steps: Activate a mana-producing permanent by tapping it, adding at least {U}.
   When Warden of the Eye enters, it triggers, returning Ghostly Flicker from your graveyard to your hand.
   Repeat.
 Notes: You must blink a land as your mana-producing permanent to get infinite landfall triggers.
+
+## Combo 64-1987-5116
+Cards: Ghostly Flicker + Gilded Lotus + Warden of the Eye
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Gilded Lotus (battlefield); Warden of the Eye (battlefield)
+Steps: Activate Gilded Lotus by tapping it, adding {U}{U}{U}
+  Cast Ghostly Flicker by paying {2}{U}, blinking Gilded Lotus and Warden of the Eye
+  When Warden of the Eye enters, it triggers, returning Ghostly Flicker from your graveyard to your hand.
+  Repeat.
 
 ## Combo 64-1987-6573
 Cards: Ghostly Flicker + Warden of the Eye + Font of Magic
@@ -22131,6 +22238,16 @@ Steps: Activate Mystic Sanctuary and Chromatic Orrery by tapping them, adding {C
   When Mystic Sanctuary enters untapped, it triggers, putting Ghostly Flicker from your graveyard onto the top of your library.
   Repeat.
 
+## Combo 1283-1809-1987
+Cards: Ghostly Flicker + Chromatic Orrery + Returned Pastcaller
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite card draw; Infinite colored mana; Infinite colorless mana; Infinite creature ETB; Infinite creature LTB; Infinite draw triggers; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Chromatic Orrery (battlefield); Returned Pastcaller (battlefield)
+Steps: Activate Chromatic Orrery by tapping it, adding {C}{C}{C}{C}{C}
+  Cast Ghostly Flicker by paying {2}{U}, blinking Chromatic Orrery and Returned Pastcaller
+  When Returned Pastcaller enters, it triggers, returning Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
 ## Combo 1283-2059-2440-4183
 Cards: Saheeli, the Sun's Brilliance + Mana Echoes + Chromatic Orrery + Village Bell-Ringer
 Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}
@@ -26375,6 +26492,19 @@ Steps: Cast Lotus Petal either from your hand or from the top of your library by
   Activate Arcbound Reclaimer by removing a +1/+1 counter from it, putting Lotus Petal from your graveyard onto the top of your library.
   Repeat.
 
+## Combo 1418-1809-1846-1987
+Cards: High Tide + Ghostly Flicker + Returned Pastcaller + Virtue of Knowledge // Vantress Visions
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); Returned Pastcaller (battlefield); Virtue of Knowledge // Vantress Visions (battlefield)
+Prerequisites: You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Returned Pastcaller and the tapped Island.
+  When Returned Pastcaller enters, it triggers twice due to Virtue of Knowledge, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
 ## Combo 1418-2043-6252
 Cards: Urza, Prince of Kroog + Boommobile + Virtue of Knowledge // Vantress Visions
 Color identity: URW | Bracket: 2-3+ (Oddball) | Popularity: 0 | Commander: legal | Mana needed: {6}
@@ -29471,6 +29601,97 @@ Steps: Cast Surge to Victory by paying {4}{R}{R}, exiling Essence Flux from your
   Resolve Essence Flux, blinking Aurelia.
   Repeat from step 2 each combat phase.
 
+## Combo 1770-1809-1846-1987
+Cards: High Tide + Ghostly Flicker + Returned Pastcaller + Elesh Norn, Mother of Machines
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); Returned Pastcaller (battlefield); Elesh Norn, Mother of Machines (battlefield)
+Prerequisites: You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Returned Pastcaller and the tapped Island.
+  When Returned Pastcaller enters, it triggers twice due to Elesh Norn, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
+## Combo 1770-1846-1987-2239
+Cards: High Tide + Ghostly Flicker + Ardent Elementalist + Elesh Norn, Mother of Machines
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); Ardent Elementalist (battlefield); Elesh Norn, Mother of Machines (battlefield)
+Prerequisites: You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Ardent Elementalist and the tapped Island.
+  When Ardent Elementalist enters, it triggers twice due to Elesh Norn, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
+## Combo 1770-1846-1987-3277
+Cards: High Tide + Ghostly Flicker + Izzet Chronarch + Elesh Norn, Mother of Machines
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); Izzet Chronarch (battlefield); Elesh Norn, Mother of Machines (battlefield)
+Prerequisites: You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Izzet Chronarch and the tapped Island.
+  When Izzet Chronarch enters, it triggers twice due to Elesh Norn, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
+## Combo 1770-1846-1987-4863
+Cards: High Tide + Ghostly Flicker + Revolutionist + Elesh Norn, Mother of Machines
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); Revolutionist (battlefield); Elesh Norn, Mother of Machines (battlefield)
+Prerequisites: You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Revolutionist and the tapped Island.
+  When Revolutionist enters, it triggers twice due to Elesh Norn, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
+## Combo 1770-1846-1987-5913
+Cards: High Tide + Ghostly Flicker + Pinnacle Monk // Mystic Peak + Elesh Norn, Mother of Machines
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); Pinnacle Monk // Mystic Peak (battlefield); Elesh Norn, Mother of Machines (battlefield)
+Prerequisites: You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Pinnacle Monk and the tapped Island.
+  When Pinnacle Monk enters, it triggers twice due to Elesh Norn, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
+## Combo 1770-1846-1987-7487
+Cards: High Tide + Ghostly Flicker + Zealous Lorecaster + Elesh Norn, Mother of Machines
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); Zealous Lorecaster (battlefield); Elesh Norn, Mother of Machines (battlefield)
+Prerequisites: You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Zealous Lorecaster and the tapped Island.
+  When Zealous Lorecaster enters, it triggers twice due to Elesh Norn, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
+## Combo 1770-1846-1987-7874
+Cards: High Tide + Ghostly Flicker + The Immortal Weapons + Elesh Norn, Mother of Machines
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinitely powerful creatures you control until end of turn; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); The Immortal Weapons (battlefield); Elesh Norn, Mother of Machines (battlefield)
+Prerequisites: You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking The Immortal Weapons and the tapped Island.
+  When The Immortal Weapons enters, it triggers twice due to Elesh Norn, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
 ## Combo 1770-2043-6252
 Cards: Urza, Prince of Kroog + Boommobile + Elesh Norn, Mother of Machines
 Color identity: URW | Bracket: 2-3+ (Oddball) | Popularity: 0 | Commander: legal | Mana needed: {6}
@@ -29662,6 +29883,46 @@ Steps: Activate Pyramid of the Pantheon by tapping it, adding {U}{U}{U}.
   Kykar triggers, creating a 1/1 white Spirit creature token with flying.
   Activate Kykar by sacrificing a Spirit, adding {R}.
   Manifold Key enters.
+  Repeat.
+
+## Combo 1809-1846-1987-2397
+Cards: High Tide + Ghostly Flicker + Returned Pastcaller + Panharmonicon
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); Returned Pastcaller (battlefield); Panharmonicon (battlefield)
+Prerequisites: You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Returned Pastcaller and the tapped Island.
+  When Returned Pastcaller enters, it triggers twice due to Panharmonicon, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
+## Combo 1809-1846-1987-5921
+Cards: High Tide + Ghostly Flicker + Returned Pastcaller + Mirror Room // Fractured Realm
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); Returned Pastcaller (battlefield); Mirror Room // Fractured Realm (battlefield)
+Prerequisites: Fractured Realm is unlocked.
+  You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Returned Pastcaller and the tapped Island.
+  When Returned Pastcaller enters, it triggers twice due to Fractured Realm, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
+## Combo 1809-1846-1987-6751
+Cards: High Tide + Ghostly Flicker + Returned Pastcaller + Starfield Vocalist
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); Returned Pastcaller (battlefield); Starfield Vocalist (battlefield)
+Prerequisites: You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Returned Pastcaller and the tapped Island.
+  When Returned Pastcaller enters, it triggers twice due to Starfield Vocalist, returning High Tide and Ghostly Flicker from your graveyard to your hand.
   Repeat.
 
 ## Combo 1809-1987-2020
@@ -29874,6 +30135,27 @@ Steps: Activate up to five lands by tapping them, adding at least {2}{U}.
   Repeat.
 Notes: If you control five lands that can tap to produce at least {3}{U}, this combo nets infinite mana, and you may blink any other permanent besides Peregrine Drake.
 
+## Combo 1809-1987-3941
+Cards: Ghostly Flicker + Coveted Jewel + Returned Pastcaller
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Coveted Jewel (battlefield); Returned Pastcaller (battlefield)
+Steps: Activate Coveted Jewel by tapping it, adding {U}{U}{U}
+  Cast Ghostly Flicker by paying {2}{U}, blinking Coveted Jewel and Returned Pastcaller
+  When Returned Pastcaller enters, it triggers, returning Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
+## Combo 1809-1987-4002
+Cards: Ghostly Flicker + Sceptre of Eternal Glory + Returned Pastcaller
+Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Sceptre of Eternal Glory (battlefield); Returned Pastcaller (battlefield)
+Prerequisites: You control three or more lands that share a name.
+Steps: Activate Sceptre of Eternal Glory by tapping it, adding {U}{U}{U}
+  Cast Ghostly Flicker by paying {2}{U}, blinking Sceptre of Eternal Glory and Returned Pastcaller
+  When Returned Pastcaller enters, it triggers, returning Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
 ## Combo 1809-1987-4125-4276
 Cards: Turnabout + Ghostly Flicker + Returned Pastcaller + Shipwreck Dowser
 Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
@@ -29899,287 +30181,3 @@ Steps: Activate any number of lands you control by tapping them, adding at least
   When Revolutionist and Returned Pastcaller enter the battlefield, they trigger, returning Turnabout and Ghostly Flicker from your graveyard to your hand.
   Repeat.
 Notes: If lands you control can tap to produce at least {5}{U}{U}{U}, this combo nets infinite mana. You can then stop casting Turnabout and blink one other permanent using Ghostly Flicker. You may also tap artifacts and/or creatures instead for mana if desired.
-
-## Combo 1809-1987-4276-5913
-Cards: Turnabout + Ghostly Flicker + Returned Pastcaller + Pinnacle Monk // Mystic Peak
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite creature LTB; Infinite creature ETB; Infinite storm count; Infinite magecraft triggers; Infinite blinking; Infinite landfall triggers
-Start: Turnabout (hand); Ghostly Flicker (hand); Returned Pastcaller (battlefield); Pinnacle Monk // Mystic Peak (battlefield)
-Prerequisites: Lands you control can tap to produce at least {4}{U}{U}{U}.
-Steps: Activate any number of lands you control by tapping them, adding at least {4}{U}{U}{U}.
-  Cast Turnabout by paying {2}{U}{U}, untapping all lands you control.
-  Cast Ghostly Flicker by paying {2}{U}, blinking Pinnacle Monk and Returned Pastcaller.
-  When Pinnacle Monk and Returned Pastcaller enter the battlefield, they trigger, returning Turnabout and Ghostly Flicker from your graveyard to your hand.
-  Repeat.
-Notes: If lands you control can tap to produce at least {5}{U}{U}{U}, this combo nets infinite mana. You can then stop casting Turnabout and blink one other permanent using Ghostly Flicker. You may also tap artifacts and/or creatures instead for mana if desired.
-
-## Combo 1809-1987-4276-6991
-Cards: Turnabout + Ghostly Flicker + Returned Pastcaller + Donnie & April, Adorkable Duo
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite creature LTB; Infinite creature ETB; Infinite storm count; Infinite magecraft triggers; Infinite blinking; Infinite landfall triggers
-Start: Turnabout (hand); Ghostly Flicker (hand); Returned Pastcaller (battlefield); Donnie & April, Adorkable Duo (battlefield)
-Prerequisites: Lands you control can tap to produce at least {4}{U}{U}{U}.
-Steps: Activate any number of lands you control by tapping them, adding at least {4}{U}{U}{U}.
-  Cast Turnabout by paying {2}{U}{U}, untapping all lands you control.
-  Cast Ghostly Flicker by paying {2}{U}, blinking Donnie & April and Returned Pastcaller.
-  When Donnie & April and Returned Pastcaller enter the battlefield, they trigger, returning Turnabout and Ghostly Flicker from your graveyard to your hand.
-  Repeat.
-Notes: If lands you control can tap to produce at least {5}{U}{U}{U}, this combo nets infinite mana. You can then stop casting Turnabout and blink one other permanent using Ghostly Flicker. You may also tap artifacts and/or creatures instead for mana if desired.
-
-## Combo 1809-1987-4276-7487
-Cards: Turnabout + Ghostly Flicker + Returned Pastcaller + Zealous Lorecaster
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite creature ETB; Infinite creature LTB; Infinite blinking; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
-Start: Turnabout (hand); Ghostly Flicker (hand); Returned Pastcaller (battlefield); Zealous Lorecaster (battlefield)
-Prerequisites: Lands you control can tap to produce at least {4}{U}{U}{U}.
-Steps: Activate any number of lands you control by tapping them, adding at least {4}{U}{U}{U}.
-  Cast Turnabout by paying {2}{U}{U}, untapping all lands you control.
-  Cast Ghostly Flicker by paying {2}{U}, blinking Returned Pastcaller and Zealous Lorecaster.
-  When Returned Pastcaller and Zealous Lorecaster enter the battlefield, they trigger, returning Turnabout and Ghostly Flicker from your graveyard to your hand.
-  Repeat.
-Notes: If lands you control can tap to produce at least {5}{U}{U}{U}, this combo nets infinite mana. You can then stop casting Turnabout and blink one other permanent using Ghostly Flicker. You may also tap artifacts and/or creatures instead for mana if desired.
-
-## Combo 1809-1987-4377-4423
-Cards: Ghostly Flicker + Mystic Sanctuary + Returned Pastcaller + Walk the Aeons
-Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 0 | Commander: legal | Mana needed: {6}{U}{U} each turn
-Produces: Infinite turns; Skip your draw steps; Lock
-Start: Ghostly Flicker (hand); Mystic Sanctuary (battlefield); Returned Pastcaller (battlefield); Walk the Aeons (hand)
-Prerequisites: You control at least four Islands.
-Steps: Activate Mystic Sanctuary by tapping it, adding {U}.
-  Cast Walk the Aeons by paying its mana cost, causing you to take an extra turn after this one.
-  Cast Ghostly Flicker by paying {2}{U}, blinking Mystic Sanctuary and Returned Pastcaller.
-  When Returned Pastcaller and Mystic Sanctuary enter the battlefield, they trigger.
-  Resolve the Returned Pastcaller trigger, returning Ghostly Flicker from your graveyard to your hand.
-  Resolve the Mystic Sanctuary trigger, putting Walk the Aeons from your graveyard onto the top of your library.
-  Move to your next turn, drawing Walk the Aeons during your draw step.
-  Repeat.
-
-## Combo 1809-1987-4423-4872
-Cards: Ghostly Flicker + Mystic Sanctuary + Returned Pastcaller + Time Warp
-Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 0 | Commander: legal | Mana needed: {5}{U}{U} each turn
-Produces: Infinite turns; Skip your draw steps; Lock
-Start: Ghostly Flicker (hand); Mystic Sanctuary (battlefield); Returned Pastcaller (battlefield); Time Warp (hand)
-Prerequisites: You control at least four Islands.
-Steps: Activate Mystic Sanctuary by tapping it, adding {U}.
-  Cast Time Warp by paying its mana cost, causing you to take an extra turn after this one.
-  Cast Ghostly Flicker by paying {2}{U}, blinking Mystic Sanctuary and Returned Pastcaller.
-  When Returned Pastcaller and Mystic Sanctuary enter the battlefield, they trigger.
-  Resolve the Returned Pastcaller trigger, returning Ghostly Flicker from your graveyard to your hand.
-  Resolve the Mystic Sanctuary trigger, putting Time Warp from your graveyard onto the top of your library.
-  Move to your next turn, drawing Time Warp during your draw step.
-  Repeat.
-
-## Combo 1809-1987-4423-5733
-Cards: Ghostly Flicker + Mystic Sanctuary + Returned Pastcaller + Notorious Throng
-Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 0 | Commander: legal | Mana needed: {7}{U} each turn
-Produces: Infinite turns; Skip your draw steps; Lock
-Start: Ghostly Flicker (hand); Mystic Sanctuary (battlefield); Returned Pastcaller (battlefield); Notorious Throng (hand)
-Prerequisites: You control a Rogue that does not have summoning sickness and that cannot be blocked by an opponent.
-  You control at least four Islands.
-Steps: Deal combat damage to an opponent using a Rogue.
-  Activate Mystic Sanctuary by tapping it, adding {U}.
-  Cast Notorious Throng by paying its mana cost, causing you to take an extra turn after this one.
-  Cast Ghostly Flicker by paying {2}{U}, blinking Mystic Sanctuary and Returned Pastcaller.
-  When Returned Pastcaller and Mystic Sanctuary enter the battlefield, they trigger.
-  Resolve the Returned Pastcaller trigger, returning Ghostly Flicker from your graveyard to your hand.
-  Resolve the Mystic Sanctuary trigger, putting Notorious Throng from your graveyard onto the top of your library.
-  Move to your next turn, drawing Notorious Throng during your draw step.
-  Repeat.
-
-## Combo 1809-1987-4668
-Cards: Ghostly Flicker + Returned Pastcaller + Heliod, the Radiant Dawn // Heliod, the Warped Eclipse
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
-Start: Ghostly Flicker (hand); Returned Pastcaller (battlefield); Heliod, the Radiant Dawn // Heliod, the Warped Eclipse (battlefield)
-Prerequisites: You control an artifact, creature or land that taps to produce at least {U}
-  Opponents have drawn at least two cards this turn.
-Steps: Activate a mana-producing permanent by tapping it, adding at least {U}.
-  Cast Ghostly Flicker by paying {U}, blinking the mana-producing permanent and Returned Pastcaller.
-  When Returned Pastcaller enters, it triggers, returning Ghostly Flicker from your graveyard to your hand.
-  Repeat.
-Notes: You must blink a land as your mana-producing permanent to get infinite landfall triggers.
-
-## Combo 1809-1987-6573
-Cards: Ghostly Flicker + Returned Pastcaller + Font of Magic
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
-Produces: Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
-Start: Ghostly Flicker (hand); Returned Pastcaller (battlefield); Font of Magic (battlefield)
-Prerequisites: You control an artifact, creature or land that can enter and tap to produce at least {U}
-  You've cast a commander from the command zone two or more times this game.
-Steps: Activate a mana-producing permanent by tapping it, adding at least {U}.
-  Cast Ghostly Flicker by paying {U}, blinking the mana-producing permanent and Returned Pastcaller.
-  When Returned Pastcaller enters, it triggers, returning Ghostly Flicker from your graveyard to your hand.
-  Repeat.
-Notes: You must blink a land as your mana-producing permanent to get infinite landfall triggers.
-
-## Combo 1809-1987-6747
-Cards: Ghostly Flicker + Returned Pastcaller + Sami, Wildcat Captain
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
-Start: Ghostly Flicker (hand); Returned Pastcaller (battlefield); Sami, Wildcat Captain (battlefield)
-Prerequisites: You control an artifact, creature or land that can enter and tap to produce at least {U}
-  You control at least two artifacts.
-Steps: Activate a mana-producing permanent by tapping it, adding at least {U}.
-  Cast Ghostly Flicker by paying {U}, blinking the mana-producing permanent and Returned Pastcaller.
-  When Returned Pastcaller enters, it triggers, returning Ghostly Flicker from your graveyard to your hand.
-  Repeat.
-Notes: You must blink a land as your mana-producing permanent to get infinite landfall triggers.
-
-## Combo 1809-1987-7907
-Cards: Ghostly Flicker + Returned Pastcaller + Glamdring, Foe-hammer // Gleam of Death
-Color identity: URW | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
-Produces: Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count; Infinite creature LTB
-Start: Ghostly Flicker (hand); Returned Pastcaller (battlefield); Glamdring, Foe-hammer // Gleam of Death (battlefield: attached to another creature that has power 2 or greater)
-Prerequisites: You control an artifact, creature or land that can enter and tap to produce at least {U}
-Steps: Activate a mana-producing permanent by tapping it, adding at least {U}.
-  Cast Ghostly Flicker by paying {U}, blinking the mana-producing permanent and Returned Pastcaller.
-  When Returned Pastcaller enters, it triggers, returning Ghostly Flicker from your graveyard to your hand.
-  Repeat.
-Notes: You must blink a land as your mana-producing permanent to get infinite landfall triggers.
-
-## Combo 1809-2061-2103
-Cards: Extravagant Replication + Returned Pastcaller + Capture of Jingzhou
-Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 0 | Commander: legal
-Produces: Infinite turns; Lock
-Start: Extravagant Replication (battlefield); Returned Pastcaller (battlefield); Capture of Jingzhou (hand)
-Prerequisites: You have enough mana to cast Capture of Jingzhou each turn.
-Steps: Cast Capture of Jingzhou by paying its mana cost, causing you to take an extra turn after this one.
-  Move to your next turn.
-  At the beginning of your upkeep, Extravagant Replication triggers, creating a token copy of Returned Pastcaller.
-  When the Returned Pastcaller token enters the battlefield, it triggers, returning Capture of Jingzhou from your graveyard to your hand.
-  Repeat.
-
-## Combo 1809-2061-2104
-Cards: Extravagant Replication + Returned Pastcaller + Temporal Manipulation
-Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 0 | Commander: legal
-Produces: Infinite turns; Lock
-Start: Extravagant Replication (battlefield); Returned Pastcaller (battlefield); Temporal Manipulation (hand)
-Prerequisites: You have enough mana to cast Temporal Manipulation each turn.
-Steps: Cast Temporal Manipulation by paying its mana cost, causing you to take an extra turn after this one.
-  Move to your next turn.
-  At the beginning of your upkeep, Extravagant Replication triggers, creating a token copy of Returned Pastcaller.
-  When the Returned Pastcaller token enters the battlefield, it triggers, returning Temporal Manipulation from your graveyard to your hand.
-  Repeat.
-
-## Combo 1809-2061-3617
-Cards: Extravagant Replication + Returned Pastcaller + Time Walk
-Color identity: URW | Bracket: none (not legal) | Popularity: 0 | Commander: not legal
-Produces: Infinite turns; Lock
-Start: Extravagant Replication (battlefield); Returned Pastcaller (battlefield); Time Walk (hand)
-Prerequisites: You have enough mana to cast Time Walk each turn.
-Steps: Cast Time Walk by paying its mana cost, causing you to take an extra turn after this one.
-  Move to your next turn.
-  At the beginning of your upkeep, Extravagant Replication triggers, creating a token copy of Returned Pastcaller.
-  When the Returned Pastcaller token enters the battlefield, it triggers, returning Time Walk from your graveyard to your hand.
-  Repeat.
-
-## Combo 1809-2061-4377
-Cards: Extravagant Replication + Returned Pastcaller + Walk the Aeons
-Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 1 | Commander: legal
-Produces: Infinite turns; Lock
-Start: Extravagant Replication (battlefield); Returned Pastcaller (battlefield); Walk the Aeons (hand)
-Prerequisites: You have enough mana to cast Walk the Aeons each turn.
-Steps: Cast Walk the Aeons by paying its mana cost, causing you to take an extra turn after this one.
-  Move to your next turn.
-  At the beginning of your upkeep, Extravagant Replication triggers, creating a token copy of Returned Pastcaller.
-  When the Returned Pastcaller token enters the battlefield, it triggers, returning Walk the Aeons from your graveyard to your hand.
-  Repeat.
-
-## Combo 1809-2061-4872
-Cards: Extravagant Replication + Returned Pastcaller + Time Warp
-Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 0 | Commander: legal
-Produces: Infinite turns; Lock
-Start: Extravagant Replication (battlefield); Returned Pastcaller (battlefield); Time Warp (hand)
-Prerequisites: You have enough mana to cast Time Warp each turn.
-Steps: Cast Time Warp by paying its mana cost, causing you to take an extra turn after this one.
-  Move to your next turn.
-  At the beginning of your upkeep, Extravagant Replication triggers, creating a token copy of Returned Pastcaller.
-  When the Returned Pastcaller token enters the battlefield, it triggers, returning Time Warp from your graveyard to your hand.
-  Repeat.
-
-## Combo 1809-2061-5733
-Cards: Extravagant Replication + Returned Pastcaller + Notorious Throng
-Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 0 | Commander: legal | Mana needed: {5}{U} each turn
-Produces: Infinite turns; Lock
-Start: Extravagant Replication (battlefield); Returned Pastcaller (battlefield); Notorious Throng (hand)
-Prerequisites: You control a Rogue that does not have summoning sickness and that cannot be blocked by an opponent.
-Steps: Deal combat damage to an opponent using a Rogue
-  Cast Notorious Throng for its prowl cost by paying {5}{U}, causing you to take an extra turn after this one.
-  Move to your next turn.
-  At the beginning of your upkeep, Extravagant Replication triggers, creating a token copy of Returned Pastcaller.
-  When the Returned Pastcaller token enters the battlefield, it triggers, returning Notorious Throng from your graveyard to your hand.
-  Repeat.
-
-## Combo 1809-2103-3742
-Cards: Phantom Steed + Capture of Jingzhou + Returned Pastcaller
-Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 0 | Commander: legal | Mana needed: {3}{U}{U} each turn
-Produces: Infinite turns; Lock
-Start: Phantom Steed (battlefield); Capture of Jingzhou (hand); Returned Pastcaller (exile)
-Prerequisites: Returned Pastcaller is exiled by Phantom Steed.
-  An opponent cannot block and kill Phantom Steed.
-Steps: Cast Capture of Jingzhou by paying its mana cost, causing you to take an extra turn after this one
-  Declare Phantom Steed as an attacker. It triggers, creating a token copy of Returned Pastcaller that's tapped and attacking.
-  When the Returned Pastcaller token enters, it triggers, returning Capture of Jingzhou from your graveyard to your hand.
-  Repeat each turn
-
-## Combo 1809-2103-5144
-Cards: Ephemerate + Returned Pastcaller + Capture of Jingzhou
-Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 0 | Commander: legal | Mana needed: {3}{W}{U}{U} each turn
-Produces: Infinite turns; Lock
-Start: Ephemerate (hand); Returned Pastcaller (battlefield); Capture of Jingzhou (hand)
-Steps: Cast Capture of Jingzhou by paying its mana cost, causing you to take an extra turn after this one.
-  Cast Ephemerate by paying {W}, blinking Returned Pastcaller and exiling Ephemerate.
-  When Returned Pastcaller enters, it triggers, returning Capture of Jingzhou from your graveyard to your hand.
-  Move to your next turn. At the beginning of your upkeep, Ephemerate's rebound ability triggers, causing you to cast it from exile without paying its mana cost.
-  Resolve Ephemerate, blinking Returned Pastcaller.
-  When Returned Pastcaller enters, it triggers, returning Ephemerate from your graveyard to your hand.
-  Repeat.
-
-## Combo 1809-2103-6122
-Cards: Dour Port-Mage + Returned Pastcaller + Capture of Jingzhou
-Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 0 | Commander: legal
-Produces: Infinite turns; Lock
-Start: Dour Port-Mage (battlefield); Returned Pastcaller (hand); Capture of Jingzhou (hand)
-Prerequisites: {1}{U} available plus enough mana to cast Capture of Jingzhou and Returned Pastcaller each turn.
-Steps: Cast Capture of Jingzhou by paying its mana cost, causing you to take an extra turn after this one.
-  Cast Returned Pastcaller by paying its mana cost.
-  When Returned Pastcaller enters the battlefield, it triggers, returning Capture of Jingzhou from your graveyard to your hand.
-  Move to your next turn.
-  Activate Dour Port-Mage by paying {1}{U} and tapping it, returning Returned Pastcaller from the battlefield to your hand.
-  Dour Port-Mage triggers, causing you to draw a card.
-  Repeat.
-
-## Combo 1809-2103-7370
-Cards: Kykar, Zephyr Awakener + Capture of Jingzhou + Returned Pastcaller
-Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 0 | Commander: legal | Mana needed: {3}{U}{U} each turn
-Produces: Infinite turns; Lock
-Start: Kykar, Zephyr Awakener (battlefield); Capture of Jingzhou (hand); Returned Pastcaller (battlefield)
-Steps: Cast Capture of Jingzhou by paying its mana cost.
-  Kykar triggers, exiling Returned Pastcaller.
-  Resolve Capture of Jingzhou, causing you to take an extra turn after this one.
-  At the beginning of your end step, Kykar triggers, returning Returned Pastcaller from exile to the battlefield.
-  When Returned Pastcaller enters, it triggers, returning Capture of Jingzhou from your graveyard to your hand.
-  Repeat each turn.
-
-## Combo 1809-2103-7631
-Cards: Echocasting Symposium + Returned Pastcaller + Capture of Jingzhou
-Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 0 | Commander: legal | Mana needed: {3}{U}{U} each turn
-Produces: Infinite turns; Lock
-Start: Echocasting Symposium (exile: exiled by its paradigm ability); Returned Pastcaller (battlefield); Capture of Jingzhou (hand)
-Steps: Cast Capture of Jingzhou by paying its mana cost, causing you to take an extra turn after this one.
-  Move to your next turn. At the beginning of your precombat main phase, Echocasting Symposium's paradigm ability triggers, causing you to cast a copy of it from exile. 
-  Resolve the copy, creating a token copy of Returned Pastcaller
-  When the Returned Pastcaller token enters, it triggers, returning Capture of Jingzhou from your graveyard to your hand.
-  Repeat.
-
-## Combo 1809-2104-3742
-Cards: Phantom Steed + Temporal Manipulation + Returned Pastcaller
-Color identity: URW | Bracket: 4+ (Ruthless) | Popularity: 0 | Commander: legal | Mana needed: {3}{U}{U} each turn
-Produces: Infinite turns; Lock
-Start: Phantom Steed (battlefield); Temporal Manipulation (hand); Returned Pastcaller (exile)
-Prerequisites: Returned Pastcaller is exiled by Phantom Steed.
-  An opponent cannot block and kill Phantom Steed.
-Steps: Cast Temporal Manipulation by paying its mana cost, causing you to take an extra turn after this one
-  Declare Phantom Steed as an attacker. It triggers, creating a token copy of Returned Pastcaller that's tapped and attacking.
-  When the Returned Pastcaller token enters, it triggers, returning Temporal Manipulation from your graveyard to your hand.
-  Repeat each turn

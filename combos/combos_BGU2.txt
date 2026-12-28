@@ -1,3 +1,54 @@
+## Combo 1472-4050-4124-4871
+Cards: Tatsunari, Toad Rider + Phyrexian Altar + Pitiless Plunderer + Whip Silk
+Color identity: BGU | Bracket: 1+ (Exhibition) | Popularity: 31 | Commander: legal | Mana needed: {G}
+Produces: Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite storm count
+Start: Tatsunari, Toad Rider (battlefield); Phyrexian Altar (battlefield); Pitiless Plunderer (battlefield); Whip Silk (hand)
+Prerequisites: You do not control a Keimi token.
+Steps: Cast Whip Silk by paying {G}, targeting Tatsunari.
+  Tatsunari triggers, creating a 3/3 Keimi creature token.
+  Holding priority, activate Phyrexian Altar by sacrificing Keimi, adding {G}.
+  When Keimi dies, Pitiless Plunderer triggers, creating a Treasure token.
+  Activate Whip Silk by paying {G}, returning it to your hand.
+  Activate the Treasure by tapping and sacrificing it, adding {G}.
+  Repeat.
+
+## Combo 1477-1494-4840-5131
+Cards: Sage of Hours + Extruder + Myr Battlesphere + Muldrotha, the Gravetide
+Color identity: BGU | Bracket: 4+ (Ruthless) | Popularity: 0 | Commander: legal | Mana needed: {7} each turn
+Produces: Infinite turns; Lock
+Start: Sage of Hours (battlefield); Extruder (battlefield); Myr Battlesphere (graveyard); Muldrotha, the Gravetide (battlefield)
+Prerequisites: You haven't cast a creature spell using Muldrotha this turn.
+Steps: Cast Myr Battlesphere from your graveyard by paying {7}.
+  When Myr Battlesphere enters, it triggers, creating four 1/1 Myr artifact creature tokens.
+  Activate Extruder five times by sacrificing Myr Battlesphere and the four Myr tokens, putting five +1/+1 counters on Sage of Hours.
+  Activate Sage of Hours by removing all +1/+1 counters from it, causing you to take at least one extra turn after this one.
+  Repeat each turn.
+
+## Combo 1477-2558-6351--109
+Cards: Sword of the Meek + Extruder + Teval, the Balanced Scale
+Color identity: BGU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite creature tokens; Infinite +1/+1 counters on creatures you control; Infinite creature ETB
+Requires: Card Giving Creatures -1/-1 (battlefield)
+Start: Sword of the Meek (graveyard); Extruder (battlefield); Teval, the Balanced Scale (battlefield)
+Prerequisites: You have a way to cause a 2/2 creature to enter the battlefield under your control.
+Steps: Cause a 2/2 creature to enter the battlefield under your control, which enters as a 1/1.
+  Sword of the Meek triggers, returning itself from your graveyard to the battlefield attached to the 1/1 creature.
+  Teval triggers. Holding priority, activate Extruder by sacrificing Sword of the Meek.
+  Resolve the Teval trigger, creating a 2/2 Zombie Druid creature token.
+  Repeat from step 2.
+
+## Combo 1477-4694-7652
+Cards: Tom, Bert, and William + March of the Machines + Extruder
+Color identity: BGU | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on creatures you control; Infinite creature LTB; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite death triggers; Infinite creature sacrifice triggers
+Start: Tom, Bert, and William (battlefield); March of the Machines (battlefield); Extruder (battlefield)
+Prerequisites: Tom, Bert, and William is an artifact.
+Steps: Activate Extruder by sacrificing Tom, Bert, and William.
+  When Tom, Bert, and William die, they trigger, returning them from your graveyard to the battlefield as a noncreature artifact.
+  Because Tom, Bert, and William enter as a noncreature artifact, March of the Machines will then cause Tom, Bert, and William to be a 5/5 artifact creature.
+  Resolve the Extruder ability.
+  Repeat.
+
 ## Combo 1479-1659-3478
 Cards: Kodama of the East Tree + Dimir Aqueduct + Seed the Land
 Color identity: BGU | Bracket: 1+ (Exhibition) | Popularity: 25 | Commander: legal
@@ -5180,11 +5231,24 @@ Steps: Pay {3}{B} to cast Fateful Handoff, causing target opponent to gain contr
   Holding priority, activate Sentinel an arbitrarily large number of times by paying {0}, targeting Ruric Thar.
   Ruric Thar triggers that many times, causing its controller to draw that many cards and lose the game due to drawing from an empty library.
 
+## Combo 1846-1987-2187-2499
+Cards: High Tide + Ghostly Flicker + Possessed Skaab + Yarok, the Desecrated
+Color identity: BGU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); Possessed Skaab (battlefield); Yarok, the Desecrated (battlefield)
+Prerequisites: You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Possessed Skaab and the tapped Island.
+  When Possessed Skaab enters, it triggers twice due to Yarok, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
 ## Combo 1846-1987-2493-2499
-Cards: Yarok, the Desecrated + Archaeomancer + High Tide + Ghostly Flicker
+Cards: High Tide + Ghostly Flicker + Yarok, the Desecrated + Archaeomancer
 Color identity: BGU | Bracket: 1+ (Exhibition) | Popularity: 10 | Commander: legal
-Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite storm count
-Start: Yarok, the Desecrated (battlefield); Archaeomancer (battlefield); High Tide (hand); Ghostly Flicker (hand)
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite storm count; Infinite landfall triggers; Infinite magecraft triggers
+Start: High Tide (hand); Ghostly Flicker (hand); Yarok, the Desecrated (battlefield); Archaeomancer (battlefield)
 Prerequisites: You control at least 1 island.
 Steps: Cast High Tide.
   Tap the Island for {U}{U}.
@@ -5197,6 +5261,84 @@ Steps: Cast High Tide.
   Cast High Tide.
   Tap the island for {U}{U}{U}{U}.
   Repeat, gaining mana each itteration.
+
+## Combo 1846-1987-2499-2556
+Cards: High Tide + Ghostly Flicker + Mnemonic Wall + Yarok, the Desecrated
+Color identity: BGU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); Mnemonic Wall (battlefield); Yarok, the Desecrated (battlefield)
+Prerequisites: You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Mnemonic Wall and the tapped Island.
+  When Mnemonic Wall enters, it triggers twice due to Yarok, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
+## Combo 1846-1987-2499-3227
+Cards: High Tide + Ghostly Flicker + Scrivener + Yarok, the Desecrated
+Color identity: BGU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); Scrivener (battlefield); Yarok, the Desecrated (battlefield)
+Prerequisites: You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Scrivener and the tapped Island.
+  When Scrivener enters, it triggers twice due to Yarok, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
+## Combo 1846-1987-2499-4125
+Cards: High Tide + Ghostly Flicker + Shipwreck Dowser + Yarok, the Desecrated
+Color identity: BGU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); Shipwreck Dowser (battlefield); Yarok, the Desecrated (battlefield)
+Prerequisites: You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Shipwreck Dowser and the tapped Island.
+  When Shipwreck Dowser enters, it triggers twice due to Yarok, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
+## Combo 1846-1987-2499-4477
+Cards: High Tide + Ghostly Flicker + Greenwarden of Murasa + Yarok, the Desecrated
+Color identity: BGU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); Greenwarden of Murasa (battlefield); Yarok, the Desecrated (battlefield)
+Prerequisites: You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Greenwarden of Murasa and the tapped Island.
+  When Greenwarden of Murasa enters, it triggers twice due to Yarok, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
+## Combo 1846-1987-2499-4823
+Cards: High Tide + Ghostly Flicker + Timeless Witness + Yarok, the Desecrated
+Color identity: BGU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); Timeless Witness (battlefield); Yarok, the Desecrated (battlefield)
+Prerequisites: You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Timeless Witness and the tapped Island.
+  When Timeless Witness enters, it triggers twice due to Yarok, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
+## Combo 1846-1987-2499-6991
+Cards: High Tide + Ghostly Flicker + Donnie & April, Adorkable Duo + Yarok, the Desecrated
+Color identity: BGU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); Donnie & April, Adorkable Duo (battlefield); Yarok, the Desecrated (battlefield)
+Prerequisites: You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Donnie & April and the tapped Island.
+  When Donnie & April enters, it triggers twice due to Yarok, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
 
 ## Combo 1846-4826-5702-5954
 Cards: Springheart Nantuko + Overlord of the Hauntwoods + High Tide + Archelos, Lagoon Mystic

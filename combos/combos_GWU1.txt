@@ -23777,6 +23777,19 @@ Steps: Activate up to two lands by tapping them, adding at least {1}{U}.
   Resolve the second Cloud of Faeries trigger, untapping up to two lands.
   Repeat.
 
+## Combo 864-1770-1846-1987
+Cards: High Tide + Ghostly Flicker + Eternal Witness + Elesh Norn, Mother of Machines
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); Eternal Witness (battlefield); Elesh Norn, Mother of Machines (battlefield)
+Prerequisites: You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Eternal Witness and the tapped Island.
+  When Eternal Witness enters, it triggers twice due to Elesh Norn, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
 ## Combo 864-1987-3110
 Cards: Ghostly Flicker + Eternal Witness + Council of the Absolute
 Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal
@@ -25568,6 +25581,19 @@ Start: Falco Spara, Pactweaver (battlefield); Sensei's Divining Top (battlefield
 Steps: Activate Sensei's Divining Top's second ability by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
   Wizard Class triggers, putting a +1/+1 counter on it.
   Cast Sensei's Divining Top from the top of your library by paying {0} and removing a counter from a creature you control.
+  Repeat.
+
+## Combo 1018-1770-1846-1987
+Cards: High Tide + Ghostly Flicker + Skullwinder + Elesh Norn, Mother of Machines
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count; Target opponent returns all cards in their graveyard to their hand
+Start: High Tide (hand); Ghostly Flicker (hand); Skullwinder (battlefield); Elesh Norn, Mother of Machines (battlefield)
+Prerequisites: You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Skullwinder and the tapped Island.
+  When Skullwinder enters, it triggers twice due to Elesh Norn, returning High Tide and Ghostly Flicker from your graveyard to your hand.
   Repeat.
 
 ## Combo 1018-1987-3110
@@ -31509,29 +31535,4 @@ Steps: Activate Kwia by paying {1}{U}, blinking it.
   Resolve the Prosperous Innkeeper trigger, causing you to gain 1 life.
   Kwia triggers, creating a Lotus token.
   Activate the Lotus by tapping and sacrificing it, adding {U}{U}{U}.
-  Repeat.
-
-## Combo 1409-5070-8160
-Cards: Kwia Vigorbloom + Angelic Chorus + Deadeye Navigator
-Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {1}{U}
-Produces: Infinite lifegain; Infinite colored mana; Infinite lifegain triggers; Infinite Lotus tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite blinking
-Start: Kwia Vigorbloom (battlefield); Angelic Chorus (battlefield); Deadeye Navigator (battlefield: is paired with Kwia)
-Steps: Activate Kwia by paying {1}{U}, blinking it.
-  When Kwia enters, Deadeye Navigator's soulbond ability and Angelic Chorus trigger.
-  Resolve the Deadeye Navigator trigger, repairing it and Kwia.
-  Resolve the Angelic Chorus trigger, causing you to gain life.
-  Kwia triggers, creating a Lotus token.
-  Activate the Lotus by tapping and sacrificing it, adding {U}{U}{U}.
-  Repeat.
-
-## Combo 1409-5422-6441
-Cards: Deadeye Navigator + Elspeth, Storm Slayer + The Third Doctor
-Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {1}{U}
-Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB
-Start: Deadeye Navigator (battlefield: is paired with The Third Doctor); Elspeth, Storm Slayer (battlefield); The Third Doctor (battlefield)
-Steps: Activate The Third Doctor by paying {1}{U}, blinking it.
-  When The Third Doctor enters, it and Deadeye Navigator's soulbond ability trigger
-  Resolve the Deadeye Navigator trigger, repairing it and The Third Doctor.
-  Resolve the The Third Doctor trigger, creating two Treasure tokens.
-  Activate both Treasures by tapping and sacrificing them, adding {1}{U}.
   Repeat.

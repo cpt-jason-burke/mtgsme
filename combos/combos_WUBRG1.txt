@@ -767,6 +767,19 @@ Steps: Activate any number of lands by tapping them, adding an amount of mana.
   Repeat.
 Notes: The starting cost can be reduced by the lands you control and can tap to start, as well as those in your graveyard.
 
+## Combo 64-1846-1987-2499
+Cards: High Tide + Ghostly Flicker + Warden of the Eye + Yarok, the Desecrated
+Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); Warden of the Eye (battlefield); Yarok, the Desecrated (battlefield)
+Prerequisites: You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Warden of the Eye and the tapped Island.
+  When Warden of the Eye enters, it triggers twice due to Yarok, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
 ## Combo 64-2292-3505-8110
 Cards: Famished Worldsire + Second Sunrise + Viscera Seer + Warden of the Eye
 Color identity: WUBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{W}{W}{W}{W} at most

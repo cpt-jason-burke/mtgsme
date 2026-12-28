@@ -1,3 +1,28 @@
+## Combo 1409-5070-8160
+Cards: Kwia Vigorbloom + Angelic Chorus + Deadeye Navigator
+Color identity: GWU | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {1}{U}
+Produces: Infinite lifegain; Infinite colored mana; Infinite lifegain triggers; Infinite Lotus tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite blinking
+Start: Kwia Vigorbloom (battlefield); Angelic Chorus (battlefield); Deadeye Navigator (battlefield: is paired with Kwia)
+Steps: Activate Kwia by paying {1}{U}, blinking it.
+  When Kwia enters, Deadeye Navigator's soulbond ability and Angelic Chorus trigger.
+  Resolve the Deadeye Navigator trigger, repairing it and Kwia.
+  Resolve the Angelic Chorus trigger, causing you to gain life.
+  Kwia triggers, creating a Lotus token.
+  Activate the Lotus by tapping and sacrificing it, adding {U}{U}{U}.
+  Repeat.
+
+## Combo 1409-5422-6441
+Cards: Deadeye Navigator + Elspeth, Storm Slayer + The Third Doctor
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {1}{U}
+Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB
+Start: Deadeye Navigator (battlefield: is paired with The Third Doctor); Elspeth, Storm Slayer (battlefield); The Third Doctor (battlefield)
+Steps: Activate The Third Doctor by paying {1}{U}, blinking it.
+  When The Third Doctor enters, it and Deadeye Navigator's soulbond ability trigger
+  Resolve the Deadeye Navigator trigger, repairing it and The Third Doctor.
+  Resolve the The Third Doctor trigger, creating two Treasure tokens.
+  Activate both Treasures by tapping and sacrificing them, adding {1}{U}.
+  Repeat.
+
 ## Combo 1409-5422-6753
 Cards: Deadeye Navigator + Exalted Sunborn + The Third Doctor
 Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{U}
@@ -5934,6 +5959,32 @@ Steps: Cast Basking Broodscale by paying {1}{G}.
   Activate the Eldrazi Spawn by sacrificing it, adding {C}.
   When the Eldrazi Spawn dies, Yuna triggers, putting a +1/+1 counter on Basking Broodscale.
   Repeat from step 3.
+
+## Combo 1770-1846-1987-4477
+Cards: High Tide + Ghostly Flicker + Greenwarden of Murasa + Elesh Norn, Mother of Machines
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); Greenwarden of Murasa (battlefield); Elesh Norn, Mother of Machines (battlefield)
+Prerequisites: You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Greenwarden of Murasa and the tapped Island.
+  When Greenwarden of Murasa enters, it triggers twice due to Elesh Norn, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
+## Combo 1770-1846-1987-4823
+Cards: High Tide + Ghostly Flicker + Timeless Witness + Elesh Norn, Mother of Machines
+Color identity: GWU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); Timeless Witness (battlefield); Elesh Norn, Mother of Machines (battlefield)
+Prerequisites: You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Timeless Witness and the tapped Island.
+  When Timeless Witness enters, it triggers twice due to Elesh Norn, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
 
 ## Combo 1770-2608-4605
 Cards: Derevi, Empyrial Tactician + Preston, the Vanisher + Elesh Norn, Mother of Machines

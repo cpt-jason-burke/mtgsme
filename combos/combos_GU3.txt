@@ -1,3 +1,364 @@
+## Combo 2137-5352
+Cards: Uyo, Silent Prophet + Doppelgang
+Color identity: GU | Bracket: 1+ (Exhibition) | Popularity: 250 | Commander: legal | Mana needed: {8}{G}{U}
+Produces: Infinite mana permanents you control can produce; Infinite copies of all permanents; Infinite creature LTB; Infinite creature ETB; Infinite death triggers; Infinite magecraft triggers; Infinite landfall triggers
+Start: Uyo, Silent Prophet (battlefield); Doppelgang (hand)
+Prerequisites: You control at least three lands, at least one of which enters the battlefield untapped and can produce at least {1}.
+Steps: Cast Doppelgang by paying {6}{G}{U}, targetting two permanents.
+  Holding priority, activate Uyo by paying {2} and returning two lands to your hand, copying Doppelgang, targeting the land and another permanent.
+  Resolve the copy of Doppelgang, creating two copies of the land and two copies of the other permanent.
+  Activate the two land tokens by tapping them, adding {2}.
+  Activate Uyo by paying {2} and returning the two token lands to your hand, copying Doppelgang, targeting the land and another permanent.
+  Repeat from step 3.
+
+## Combo 2160-2743-5361
+Cards: Sundial of the Infinite + Biovisionary + Auton Soldier
+Color identity: GU | Bracket: 1+ (Exhibition) | Popularity: 7 | Commander: legal | Mana needed: {1}
+Produces: Win the game
+Start: Sundial of the Infinite (battlefield); Biovisionary (battlefield); Auton Soldier (battlefield: as a copy of Biovisionary)
+Prerequisites: You have at least three opponents.
+  Auton Soldier does not have summoning sickness.
+Steps: Attack with Auton Soldier.
+  Auton Soldier's myriad ability triggers, creating two token copies of Biovisionary that are tapped and attacking.
+  At the end of combat, the two Biovisionary tokens' sacrifice triggers from the myriad ability are put on the stack.
+  Holding priority, activate Sundial of the Infinite by paying {1} and tapping it, exiling the sacrifice triggers and ending the turn.
+  At the beginning of the next player's end step, each copy of Biovisionary triggers, causing you to win the game.
+
+## Combo 2169-2829-4694-7306
+Cards: The Ooze + Arcbound Ravager + March of the Machines + Zameck Guildmage
+Color identity: GU | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {G}{U}
+Produces: Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: The Ooze (battlefield); Arcbound Ravager (battlefield); March of the Machines (battlefield); Zameck Guildmage (battlefield)
+Prerequisites: You control at least one additional creature with a +1/+1 counter on it.
+Steps: Activate Zameck Guildmage's first ability by paying {U}{G}, causing each creature you control to enter with an additional +1/+1 counter this turn.
+  Activate Arcbound Ravager by sacrificing a creature with a +1/+1 counter on it.
+  When that creature dies, The Ooze triggers, creating a Mutagen artifact token for each +1/+1 counter on the sacrificed creature. These artifacts are also 0/0 creatures due to March of the Machines.
+  Each Mutagen artifact creature token enters with at least one +1/+1 counter on it due to Zameck Guildmage.
+  Resolve the Arcbound Ravager ability, putting a +1/+1 counter on it.
+  Repeat from step 2.
+
+## Combo 2169-2831-4050
+Cards: Zameck Guildmage + Glen Elendra Archmage + Phyrexian Altar
+Color identity: GU | Bracket: 1+ (Exhibition) | Popularity: 22 | Commander: legal | Mana needed: {G}{U}
+Produces: Infinite card draw; Infinite colored mana; Infinite +1/+1 counters on certain creatures; Infinite death triggers; Infinite draw triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
+Start: Zameck Guildmage (battlefield); Glen Elendra Archmage (battlefield); Phyrexian Altar (battlefield)
+Steps: Activate Zameck Guildmage's first ability by paying {G}{U}, causing each creature you control to enter the battlefield with an additional +1/+1 counter this turn.
+  Activate Phyrexian Altar by sacrificing Glen Elendra Archmage, adding one mana of any color.
+  When Glen Elendra Archmage dies, it triggers its persist ability, returning it from your graveyard to the battlefield with a -1/-1 counter and a +1/+1 counter on it.
+  The two counters are removed from Glen Elendra  as a state-based action.
+  Repeat from step 2 any number of times.
+  Once you have infinite mana, you amy activate Zameck Guildmage's abilities any number of times.
+
+## Combo 2169-3899--5
+Cards: Spawning Pit + Zameck Guildmage
+Color identity: GU | Bracket: 1+ (Exhibition) | Popularity: 53 | Commander: legal | Mana needed: {G}{U}
+Produces: Infinite charge counters on a permanent; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Requires: Persist Creature (battlefield)
+Start: Spawning Pit (battlefield); Zameck Guildmage (battlefield)
+Steps: Activate Zameck Guildmage's first ability by paying {G}{U}, causing your creatures to enter with an additional +1/+1 counter this turn.
+  Activate Spawning Pit by sacrificing the persist creature.
+  When the persist creature dies, its persist ability triggers, returning it from your graveyard to the battlefield with a -1/-1 counter on it and at least one +1/+1 counter on it due to Zameck Guildmage.
+  Remove a -1/-1 counter and a +1/+1 counter from that creature as a state-based action.
+  Resolve the Spawning Pit ability.
+  Repeat from step 2
+
+## Combo 2169-3899-4694-7306
+Cards: The Ooze + Spawning Pit + March of the Machines + Zameck Guildmage
+Color identity: GU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {G}{U}
+Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite charge counters on a permanent; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: The Ooze (battlefield); Spawning Pit (battlefield); March of the Machines (battlefield); Zameck Guildmage (battlefield)
+Prerequisites: You control at least one additional creature with a +1/+1 counter on it.
+Steps: Activate Zameck Guildmage's first ability by paying {U}{G}, causing each creature you control to enter with an additional +1/+1 counter this turn.
+  Activate Spawning Pit by sacrificing a creature with a +1/+1 counter on it.
+  When that creature dies, The Ooze triggers, creating a Mutagen artifact token for each +1/+1 counter on the sacrificed creature. These artifacts are also 0/0 creatures due to March of the Machines.
+  Each Mutagen artifact creature token enters with at least one +1/+1 counter on it due to Zameck Guildmage.
+  Resolve the Spawning Pit ability, putting a charge counter on it.
+  Repeat from step 2.
+
+## Combo 2169-4050--5
+Cards: Phyrexian Altar + Zameck Guildmage
+Color identity: GU | Bracket: 1+ (Exhibition) | Popularity: 72 | Commander: legal | Mana needed: {G}{U}
+Produces: Infinite colored mana; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
+Requires: Persist Creature (battlefield: without a -1/-1 counter on it)
+Start: Phyrexian Altar (battlefield); Zameck Guildmage (battlefield)
+Steps: Activate Zameck Guildmage's first ability by paying {G}{U}.
+  Activate Phyrexian Altar by sacrificing the persist creature.
+  When the persist creature dies, its persist ability triggers, returning it from your graveyard to the battlefield without a -1/-1 counter on it due to Zameck Guildmage.
+  Repeat from step 2
+
+## Combo 2169-4050-4694-7306
+Cards: The Ooze + Phyrexian Altar + March of the Machines + Zameck Guildmage
+Color identity: GU | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {G}{U}
+Produces: Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: The Ooze (battlefield); Phyrexian Altar (battlefield); March of the Machines (battlefield); Zameck Guildmage (battlefield)
+Prerequisites: You control at least one additional creature with a +1/+1 counter on it.
+Steps: Activate Zameck Guildmage's first ability by paying {U}{G}, causing each creature you control to enter with an additional +1/+1 counter this turn.
+  Activate Phyrexian Altar by sacrificing a creature with a +1/+1 counter on it, adding one mana of any color.
+  When that creature dies, The Ooze triggers, creating a Mutagen artifact token for each +1/+1 counter on the sacrificed creature. These artifacts are also 0/0 creatures due to March of the Machines.
+  Each Mutagen artifact creature token enters with at least one +1/+1 counter on it due to Zameck Guildmage.
+  Repeat from step 2.
+
+## Combo 2169-4050-4841
+Cards: Zameck Guildmage + Grazing Kelpie + Phyrexian Altar
+Color identity: GU | Bracket: 1+ (Exhibition) | Popularity: 7 | Commander: legal | Mana needed: {G}{U}
+Produces: Infinite colored mana; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
+Start: Zameck Guildmage (battlefield); Grazing Kelpie (battlefield); Phyrexian Altar (battlefield)
+Steps: Activate Zameck Guildmage's first ability by paying {G}{U}, causing each creature you control to enter the battlefield with an additional +1/+1 counter this turn.
+  Activate Phyrexian Altar by sacrificing Grazing Kelpie, adding one mana of any color.
+  Grazing Kelpie dies, triggering its persist ability, returning it from your graveyard to the battlefield with no -1/-1 counters due to Zameck Guildmage.
+  Repeat from step 2.
+
+## Combo 2169-4613-5507
+Cards: Agatha's Soul Cauldron + Inquisitive Puppet + Zameck Guildmage
+Color identity: GU | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {G}{U}
+Produces: Infinite creature ETB; Infinite creature LTB
+Start: Agatha's Soul Cauldron (battlefield); Inquisitive Puppet (exile: exiled by Agatha's Soul Cauldron); Zameck Guildmage (battlefield)
+Prerequisites: You control another creature that has at least one +1/+1 counter on it.
+Steps: Activate Zameck Guildmage's first ability by paying {G}{U}, causing each creature you control to enter the battlefield with a +1/+1 counter on it this turn.
+  Activate another creature you control that has a +1/+1 counter on it by exiling it, creating a 1/1 Human creature token that enters the battlefield with a +1/+1 counter on it due to Renata.
+  Repeat step 2 using the Human token instead.
+
+## Combo 2169-4659-4694-7306
+Cards: The Ooze + Krark-Clan Ironworks + March of the Machines + Zameck Guildmage
+Color identity: GU | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {G}{U}
+Produces: Infinite colorless mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: The Ooze (battlefield); Krark-Clan Ironworks (battlefield); March of the Machines (battlefield); Zameck Guildmage (battlefield)
+Prerequisites: You control at least one additional creature with a +1/+1 counter on it.
+Steps: Activate Zameck Guildmage's first ability by paying {U}{G}, causing each creature you control to enter with an additional +1/+1 counter this turn.
+  Activate Krark-Clan Ironworks by sacrificing a creature with a +1/+1 counter on it, adding {C}{C}.
+  When that creature dies, The Ooze triggers, creating a Mutagen artifact token for each +1/+1 counter on the sacrificed creature. These artifacts are also 0/0 creatures due to March of the Machines.
+  Each Mutagen artifact creature token enters with at least one +1/+1 counter on it due to Zameck Guildmage.
+  Repeat from step 2.
+
+## Combo 2169-4659-5003-6554
+Cards: Mister Gutsy + Nim Deathmantle + Krark-Clan Ironworks + Zameck Guildmage
+Color identity: GU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {G}{U} plus {2} if Mister Gutsy doesn't have a +1/+1 counter on it
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Mister Gutsy (battlefield); Nim Deathmantle (battlefield); Krark-Clan Ironworks (battlefield); Zameck Guildmage (battlefield)
+Steps: Activate Zameck Guildmage's first ability by paying {G}{U}.
+  Activate Krark-Clan Ironworks by sacrificing Mister Gutsy, adding {C}{C}.
+  When Mister Gutsy dies, its second ability and Nim Deathmantle trigger.
+  Resolve the Mister Gutsy trigger, creating a number of Junk tokens equal to the number of +1/+1 counters that were on it.
+  If you created a Junk token, activate Krark-Clan Ironworks by sacrificing a Junk, adding {C}{C}.
+  Resolve the Nim Deathmantle trigger, causing you to pay {4} to return Mister Gutsy from your graveyard to the battlefield with a +1/+1 counter on it, and attaching Nim Deathmantle to it.
+  Repeat from step 2.
+
+## Combo 2169-4694-5256-7306
+Cards: The Ooze + Altar of Dementia + March of the Machines + Zameck Guildmage
+Color identity: GU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {G}{U}
+Produces: Infinite mill; Infinite self-mill; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: The Ooze (battlefield); Altar of Dementia (battlefield); March of the Machines (battlefield); Zameck Guildmage (battlefield)
+Prerequisites: You control at least one additional creature with a +1/+1 counter on it.
+Steps: Activate Zameck Guildmage's first ability by paying {U}{G}, causing each creature you control to enter with an additional +1/+1 counter this turn.
+  Activate Altar of Dementia by sacrificing a creature with a +1/+1 counter on it.
+  When that creature dies, The Ooze triggers, creating a Mutagen artifact token for each +1/+1 counter on the sacrificed creature. These artifacts are also 0/0 creatures due to March of the Machines.
+  Each Mutagen artifact creature token enters with at least one +1/+1 counter on it due to Zameck Guildmage.
+  Resolve the Altar of Dementia ability, milling the targeted player a number of cards equal to the sacrificed creature's power.
+  Repeat from step 2.
+
+## Combo 2169-5256--5
+Cards: Altar of Dementia + Zameck Guildmage
+Color identity: GU | Bracket: 1+ (Exhibition) | Popularity: 83 | Commander: legal | Mana needed: {G}{U}
+Produces: Infinite mill; Infinite self-mill; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
+Requires: Persist Creature (battlefield: without a -1/-1 counter on it)
+Start: Altar of Dementia (battlefield); Zameck Guildmage (battlefield)
+Steps: Activate Zameck Guildmage's first ability by paying {G}{U}.
+  Activate Altar of Dementia by sacrificing the persist creature.
+  When the persist creature dies, its persist ability triggers, returning it from your graveyard to the battlefield without a -1/-1 counter on it due to Zameck Guildmage.
+  Resolve the Altar of Dementia ability.
+  Repeat from step 2.
+
+## Combo 2169-5641-7306
+Cards: The Ooze + Basking Broodscale + Zameck Guildmage
+Color identity: GU | Bracket: 1+ (Exhibition) | Popularity: 9 | Commander: legal | Mana needed: {1}{G}{G}{U}
+Produces: Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
+Start: The Ooze (battlefield); Basking Broodscale (hand); Zameck Guildmage (battlefield)
+Steps: Activate Zameck Guildmage's first ability by paying {G}{U}.
+  Cast Basking Broodscale by paying {1}{G}.
+  When Basking Broodscale enters with a +1/+1 counter on it due to Zameck Guildmage, it triggers, creating a 0/1 Eldrazi Spawn creature token that'll also enter with a +1/+1 counter on it.
+  Activate the Eldrazi Spawn by sacrificing it, adding {C}.
+  When the Eldrazi Spawn dies, The Ooze triggers, creating a Mutagen token.
+  Activate the Mutagen by paying {1}, tapping and sacrificing it, putting a +1/+1 counter on Basking Broodscale.
+  Basking Broodscale triggers, creating a 0/1 Eldrazi Spawn creature token that'll enter with a +1/+1 counter on it.
+  Repeat from step 4.
+
+## Combo 2174-2605-3525
+Cards: Pemmin's Aura + Juniper Order Druid + Lotus Vale
+Color identity: GU | Bracket: 1+ (Exhibition) | Popularity: 10 | Commander: legal
+Produces: Infinite colored mana
+Start: Pemmin's Aura (battlefield); Juniper Order Druid (battlefield); Lotus Vale (battlefield)
+Prerequisites: Juniper Order Druid does not have summoning sickness.
+  Pemmin's Aura attached to Juniper Order Druid.
+Steps: Activate Lotus Vale by tapping it, adding {U}{U}{U}.
+  Activate Juniper Order Druid by tapping it, untapping Lotus Vale.
+  Activate Pemmin's Aura's first ability by paying {U}, untapping Juniper Order Druid.
+  Repeat any number of times.
+  Repeat steps with a different color for infinite mana of any color.
+
+## Combo 2174-2605-4222
+Cards: Freed from the Real + Juniper Order Druid + Lotus Vale
+Color identity: GU | Bracket: 1+ (Exhibition) | Popularity: 9 | Commander: legal
+Produces: Infinite colored mana
+Start: Freed from the Real (battlefield); Juniper Order Druid (battlefield); Lotus Vale (battlefield)
+Prerequisites: Juniper Order Druid does not have summoning sickness.
+  Freed from the Real attached to Juniper Order Druid.
+Steps: Activate Lotus Vale by tapping it, adding {U}{U}{U}.
+  Activate Juniper Order Druid by tapping it, untapping Lotus Vale.
+  Activate Freed from the Real's last ability by paying {U}, untapping Juniper Order Druid.
+  Repeat any number of times.
+  Repeat steps with a different color for infinite mana of any color.
+
+## Combo 2174-2645-3230-3430
+Cards: Staff of Domination + Nyxbloom Ancient + Coral Atoll + Juniper Order Druid
+Color identity: GU | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
+Produces: Infinite blue mana; Infinite card draw; Infinite colorless mana; Infinite lifegain; Infinite mana creatures you control can produce; Infinite mana lands you control can produce; Infinite lifegain triggers; Infinite untap of lands you control; Infinite draw triggers; Infinite untap of creatures you control; Tap all creatures opponents control
+Start: Staff of Domination (battlefield); Nyxbloom Ancient (battlefield); Coral Atoll (battlefield); Juniper Order Druid (battlefield)
+Prerequisites: Juniper Order Druid doesn't have summoning sickness.
+Steps: Activate Coral Atoll by tapping it, adding {C}{C}{C}{U}{U}{U} due to Nyxbloom Ancient
+  Activate Juniper Order Druid by tapping it, untapping Coral Atoll
+  Activate Staff of Domination's third ability by paying {3} and tapping it, untapping Juniper Order Druid.
+  Activate Staff of Domination's first ability by paying {1}, untapping it.
+  Repeat.
+
+## Combo 2174-3078-3525
+Cards: Pemmin's Aura + Juniper Order Druid + Soldevi Excavations
+Color identity: GU | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal
+Produces: Infinite colorless mana
+Start: Pemmin's Aura (battlefield); Juniper Order Druid (battlefield); Soldevi Excavations (battlefield)
+Prerequisites: Juniper Order Druid does not have summoning sickness.
+  Pemmin's Aura attached to Juniper Order Druid.
+Steps: Activate Soldevi Excavations by tapping it, adding {C}{U}.
+  Activate Juniper Order Druid by tapping it, untapping Soldevi Excavations.
+  Activate Pemmin's Aura's first ability by paying {U}, untapping Juniper Order Druid.
+  Repeat any number of times.
+
+## Combo 2174-3078-4222
+Cards: Freed from the Real + Juniper Order Druid + Soldevi Excavations
+Color identity: GU | Bracket: 1+ (Exhibition) | Popularity: 3 | Commander: legal
+Produces: Infinite colorless mana
+Start: Freed from the Real (battlefield); Juniper Order Druid (battlefield); Soldevi Excavations (battlefield)
+Prerequisites: Juniper Order Druid does not have summoning sickness.
+  Freed from the Real attached to Juniper Order Druid.
+Steps: Activate Soldevi Excavations by tapping it, adding {C}{U}.
+  Activate Juniper Order Druid by tapping it, untapping Soldevi Excavations.
+  Activate Freed from the Real's last ability by paying {U}, untapping Juniper Order Druid.
+  Repeat any number of times.
+
+## Combo 2174-3201-3525
+Cards: Pemmin's Aura + Juniper Order Druid + Arixmethes, Slumbering Isle
+Color identity: GU | Bracket: 1+ (Exhibition) | Popularity: 8 | Commander: legal
+Produces: Infinite green mana
+Start: Pemmin's Aura (battlefield); Juniper Order Druid (battlefield); Arixmethes, Slumbering Isle (battlefield)
+Prerequisites: Juniper Order Druid does not have summoning sickness.
+  Pemmin's Aura attached to Juniper Order Druid.
+  Arixmethes has at least one slumber counter on it.
+Steps: Activate Arixmethes by tapping it, adding {U}{G}.
+  Activate Juniper Order Druid by tapping it, untapping Arixmethes.
+  Activate Pemmin's Aura's first ability by paying {U}, untapping Juniper Order Druid.
+  Repeat any number of times.
+
+## Combo 2174-3201-4222
+Cards: Freed from the Real + Juniper Order Druid + Arixmethes, Slumbering Isle
+Color identity: GU | Bracket: 1+ (Exhibition) | Popularity: 9 | Commander: legal
+Produces: Infinite green mana
+Start: Freed from the Real (battlefield); Juniper Order Druid (battlefield); Arixmethes, Slumbering Isle (battlefield)
+Prerequisites: Juniper Order Druid does not have summoning sickness.
+  Freed from the Real attached to Juniper Order Druid.
+  Arixmethes has at least one slumber counter on it.
+Steps: Activate Arixmethes by tapping it, adding {U}{G}.
+  Activate Juniper Order Druid by tapping it, untapping Arixmethes.
+  Activate Freed from the Real's last ability by paying {U}, untapping Juniper Order Druid.
+  Repeat any number of times.
+
+## Combo 2174-3230-3525
+Cards: Pemmin's Aura + Juniper Order Druid + Coral Atoll
+Color identity: GU | Bracket: 1+ (Exhibition) | Popularity: 6 | Commander: legal
+Produces: Infinite colorless mana; Infinite mana lands you control can produce; Infinite untap of lands you control
+Start: Pemmin's Aura (battlefield); Juniper Order Druid (battlefield); Coral Atoll (battlefield)
+Prerequisites: Juniper Order Druid does not have summoning sickness.
+  Pemmin's Aura attached to Juniper Order Druid.
+Steps: Activate Coral Atoll by tapping it, adding {C}{U}.
+  Activate Juniper Order Druid by tapping it, untapping Coral Atoll.
+  Activate Pemmin's Aura's first ability by paying {U}, untapping Juniper Order Druid.
+  Repeat any number of times.
+
+## Combo 2174-3230-4222
+Cards: Freed from the Real + Juniper Order Druid + Coral Atoll
+Color identity: GU | Bracket: 1+ (Exhibition) | Popularity: 7 | Commander: legal
+Produces: Infinite colorless mana; Infinite mana lands you control can produce; Infinite untap of lands you control
+Start: Freed from the Real (battlefield); Juniper Order Druid (battlefield); Coral Atoll (battlefield)
+Prerequisites: Juniper Order Druid does not have summoning sickness.
+  Freed from the Real attached to Juniper Order Druid.
+Steps: Activate Coral Atoll by tapping it, adding {C}{U}.
+  Activate Juniper Order Druid by tapping it, untapping Coral Atoll.
+  Activate Freed from the Real's last ability by paying {U}, untapping Juniper Order Druid.
+  Repeat any number of times.
+
+## Combo 2174-3525-3573
+Cards: Pemmin's Aura + Juniper Order Druid + Tolarian Academy
+Color identity: GU | Bracket: none (not legal) | Popularity: 0 | Commander: not legal
+Produces: Infinite mana lands you control can produce; Infinite untap of lands you control
+Start: Pemmin's Aura (battlefield); Juniper Order Druid (battlefield); Tolarian Academy (battlefield)
+Prerequisites: Juniper Order Druid does not have summoning sickness.
+  Pemmin's Aura attached to Juniper Order Druid.
+  You control at least two artifacts.
+Steps: Activate Tolarian Academy by tapping it, adding at least {U}{U}.
+  Activate Juniper Order Druid by tapping it, untapping Tolarian Academy.
+  Activate Pemmin's Aura's first ability by paying {U}, untapping Juniper Order Druid.
+  Repeat any number of times.
+
+## Combo 2174-3525-3664
+Cards: Pemmin's Aura + Juniper Order Druid + Lotus Field
+Color identity: GU | Bracket: 1+ (Exhibition) | Popularity: 20 | Commander: legal
+Produces: Infinite colored mana; Infinite mana lands you control can produce; Infinite untap of lands you control
+Start: Pemmin's Aura (battlefield); Juniper Order Druid (battlefield); Lotus Field (battlefield)
+Prerequisites: Juniper Order Druid does not have summoning sickness.
+  Pemmin's Aura attached to Juniper Order Druid.
+Steps: Activate Lotus Field by tapping it, adding {U}{U}{U}.
+  Activate Juniper Order Druid by tapping it, untapping Lotus Field.
+  Activate Pemmin's Aura's first ability by paying {U}, untapping Juniper Order Druid.
+  Repeat any number of times.
+  Repeat steps with a different color for infinite mana of any color.
+
+## Combo 2174-3525-7069
+Cards: Pemmin's Aura + Juniper Order Druid + Tectonic Split
+Color identity: GU | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
+Produces: Infinite colored mana; Infinite mana lands you control can produce; Infinite untap of lands you control
+Start: Pemmin's Aura (battlefield: attached to Juniper Order Druid); Juniper Order Druid (battlefield: without summoning sickness); Tectonic Split (battlefield)
+Prerequisites: You control an untapped land.
+Steps: Activate a land by tapping it, adding {U}{U}{U} due to Tectonic Split
+  Activate Juniper Order Druid by tapping it, untapping Tectonic Split.
+  Activate Pemmin's Aura by paying {U}, untapping Juniper Order Druid.
+  Repeat.
+
+## Combo 2174-3525-8328
+Cards: Juniper Order Druid + Pemmin's Aura + Rikala, Homarid King
+Color identity: GU | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite mana lands you control can produce; Infinite untap of lands you control
+Start: Juniper Order Druid (battlefield); Pemmin's Aura (battlefield); Rikala, Homarid King (battlefield)
+Prerequisites: You control an Island.
+  Pemmin's Aura attached to Juniper Order Druid.
+  Juniper Order Druid does not have summoning sickness.
+  Rikala has exactly three tide counters on it.
+Steps: Activate an Island by tapping it, adding {U}.
+  Rikala triggers, adding {U}.
+  Activate Juniper Order Druid by tapping it, untapping the Island.
+  Activate Pemmin's Aura by paying {U}, untapping Juniper Order Druid.
+  Repeat from step 1
+
+## Combo 2174-3573-4222
+Cards: Freed from the Real + Juniper Order Druid + Tolarian Academy
+Color identity: GU | Bracket: none (not legal) | Popularity: 0 | Commander: not legal
+Produces: Infinite mana lands you control can produce; Infinite untap of lands you control
+Start: Freed from the Real (battlefield); Juniper Order Druid (battlefield); Tolarian Academy (battlefield)
+Prerequisites: Juniper Order Druid does not have summoning sickness.
+  Freed from the Real attached to Juniper Order Druid.
+  You control at least two artifacts.
+Steps: Activate Tolarian Academy by tapping it, adding at least {U}{U}.
+  Activate Juniper Order Druid by tapping it, untapping Tolarian Academy.
+  Activate Freed from the Real's last ability by paying {U}, untapping Juniper Order Druid.
+  Repeat any number of times.
+
 ## Combo 2174-3664-4222
 Cards: Freed from the Real + Juniper Order Druid + Lotus Field
 Color identity: GU | Bracket: 1+ (Exhibition) | Popularity: 24 | Commander: legal

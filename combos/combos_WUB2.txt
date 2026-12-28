@@ -1,3 +1,25 @@
+## Combo 891-2438-2961
+Cards: Boonweaver Giant + Carrion Feeder + False Demise
+Color identity: WUB | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
+Start: Boonweaver Giant (battlefield); Carrion Feeder (battlefield); False Demise (battlefield: attached to Boonweaver Giant)
+Steps: Activate Carrion Feeder by sacrificing Boonweaver Giant
+  When Boonweaver Giant dies, False Demise triggers, returning Boonweaver Giant from your graveyard to the battlefield
+  When Boonweaver Giant enters, it triggers, returning False Demise from your graveyard to the battlefield attached to Boonweaver Giant.
+  Resolve the Carrion Feeder ability from step 1.
+  Repeat.
+
+## Combo 891-2511-2961
+Cards: Boonweaver Giant + Bloodflow Connoisseur + False Demise
+Color identity: WUB | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
+Start: Boonweaver Giant (battlefield); Bloodflow Connoisseur (battlefield); False Demise (battlefield: attached to Boonweaver Giant)
+Steps: Activate Bloodflow Connoisseur by sacrificing Boonweaver Giant
+  When Boonweaver Giant dies, False Demise triggers, returning Boonweaver Giant from your graveyard to the battlefield
+  When Boonweaver Giant enters, it triggers, returning False Demise from your graveyard to the battlefield attached to Boonweaver Giant.
+  Resolve the Bloodflow Connoisseur ability from step 1.
+  Repeat.
+
 ## Combo 891-2921-2961
 Cards: Boonweaver Giant + Bartolomé del Presidio + False Demise
 Color identity: WUB | Bracket: 2-3+ (Oddball) | Popularity: 1 | Commander: legal
@@ -12681,6 +12703,19 @@ Steps: Cast Rot Hulk by paying {3}{B}{B}.
   The Infectious Host and Rot Hulk triggers are put on the stack.
   Resolve the Infectious Host trigger, causing target player to lose 2 life.
   Repeat from step 4.
+
+## Combo 1770-1846-1987-2187
+Cards: High Tide + Ghostly Flicker + Possessed Skaab + Elesh Norn, Mother of Machines
+Color identity: WUB | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); Possessed Skaab (battlefield); Elesh Norn, Mother of Machines (battlefield)
+Prerequisites: You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Possessed Skaab and the tapped Island.
+  When Possessed Skaab enters, it triggers twice due to Elesh Norn, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
 
 ## Combo 1770-3821-3859
 Cards: Peregrine Drake + Elesh Norn, Mother of Machines + Cavern Harpy
