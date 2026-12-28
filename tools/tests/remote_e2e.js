@@ -168,6 +168,10 @@ async function until(fn, what, ms) {
     await p1.click('[data-a="clock"]');
     await until(() => table.$eval("#gplay", (e) => e.textContent === "❚❚"), "clock running");
     await until(() => p1.$eval('[data-a="clock"]', (e) => e.textContent === "End my turn"), "end turn button");
+    await until(() => table.$eval("#gtotal", (e) => /^⏱ 0:0[1-9]$/.test(e.textContent)), "table shows the total game time counting");
+    const tot = await p1.$eval("#ptotal", (e) => e.textContent);
+    await new Promise((r) => setTimeout(r, 2200));
+    eq((await p1.$eval("#ptotal", (e) => e.textContent)) !== tot, true, "phone counts the total forward too");
     await until(() => p2.$('[data-a="tsound"]'), "turn alert settings show once the clock is on");
     eq(await p2.$eval('[data-a="tsound"]', (e) => e.textContent.includes("on")), true, "sound is on to start");
     await p2.evaluate(() => { window.__vib = []; navigator.vibrate = (x) => { window.__vib.push(x); return true; }; });

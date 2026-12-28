@@ -140,8 +140,16 @@
       if (c.running) btn = "Take priority";
     }
     const undo = c.undo === me.id ? '<button data-a="undo" class="undo">↩ Fat Finger Return</button>' : "";
-    return '<div class="clock' + (c.active === me.id ? " mine" : "") + '"><span>' + label + " · turn " + esc(c.turn) + "</span>" + (btn ? '<button data-a="clock">' + btn + "</button>" : "") + undo + "</div>";
+    return '<div class="clock' + (c.active === me.id ? " mine" : "") + '"><span>' + label + " · turn " + esc(c.turn) + '<small class="ptotal">Total game time <b id="ptotal">' + fmtTotal() + "</b></small></span>" + (btn ? '<button data-a="clock">' + btn + "</button>" : "") + undo + "</div>";
   }
+  // The whole game's time, counted forward here from the table's last starting point.
+  function fmtTotal() {
+    const c = (st() && st().clock) || {};
+    const ms = Math.max(0, (+c.tot || 0) + (c.since ? Math.max(0, Date.now() - c.since) : 0));
+    const s = Math.floor(ms / 1000), h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), x = s % 60;
+    return (h ? h + ":" + String(m).padStart(2, "0") : m) + ":" + String(x).padStart(2, "0");
+  }
+  setInterval(() => { const t = document.getElementById("ptotal"); if (t) t.textContent = fmtTotal(); }, 1000);
   function renderPlayer(me) {
     const opps = players().filter((q) => q.id !== me.id), why = losses(me, players());
     const c = me.c || {};
