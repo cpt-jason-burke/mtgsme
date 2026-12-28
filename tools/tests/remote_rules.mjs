@@ -94,6 +94,20 @@ await allow("phone 1 sends another", push(p1.r(I), idea(p1, "Dark mode")));
 await deny("phone 1 deletes all suggestions", remove(p1.r(I)));
 await allow("table deletes all suggestions", remove(host.r(I)));
 
+const S = "suggestions";
+const sug = (text, who = "B") => ({ who, text, t: serverTimestamp() });
+await allow("phone 1 adds a public copy", set(p1.r(S + "/k1"), sug("More counters")));
+await allow("anyone reads the public copies with no sign-in", restGet(S));
+await deny("public copy can't be overwritten", set(p2.r(S + "/k1"), sug("changed")));
+await deny("public copy can't be deleted", remove(p1.r(S + "/k1")));
+await deny("public copies can't be wiped", remove(host.r(S)));
+await deny("an empty public copy", set(p1.r(S + "/k2"), sug("")));
+await deny("a public copy over 500 letters", set(p1.r(S + "/k3"), sug("x".repeat(501))));
+await deny("a public copy with a device id", set(p1.r(S + "/k4"), { ...sug("hi"), uid: p1.uid }));
+await deny("a public copy with a made-up time", set(p1.r(S + "/k5"), { who: "B", text: "hi", t: 5 }));
+await deny("a public copy without signing in", fetch("http://127.0.0.1:9000/" + S + "/k6.json?ns=" + NS, { method: "PUT", body: JSON.stringify({ text: "hi", t: { ".sv": "timestamp" } }) }).then((x) => { if (!x.ok) throw new Error("permission denied " + x.status); }));
+await deny("other parts stay private", restGet(R));
+
 await allow("host closes joining", set(host.r(R + "/open"), false));
 await deny("new phone can't join a closed room", set(stranger.r(R + "/members/" + stranger.uid), serverTimestamp()));
 await allow("host rewrites the seats", set(host.r(R + "/seats"), { 1: p1.uid, 0: p2.uid }));

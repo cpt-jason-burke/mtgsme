@@ -234,7 +234,13 @@
       for (const k of Object.keys(seats)) if (seats[k] === c.uid && +k !== pid) await c.F.remove(roomRef(c, p.code, "seats/" + k)).catch(() => {});
     };
     p.release = (pid) => c.F.remove(roomRef(c, p.code, "seats/" + pid));
-    p.idea = (text, who) => c.F.push(c.F.ref(c.db, "ideas/" + p.code), { uid: c.uid, who: String(who || "").slice(0, 30), text: String(text).slice(0, 500), t: c.F.serverTimestamp() });
+    p.idea = async (text, who) => {
+      who = String(who || "").slice(0, 30); text = String(text).slice(0, 500);
+      const r = c.F.push(c.F.ref(c.db, "ideas/" + p.code), { uid: c.uid, who, text, t: c.F.serverTimestamp() });
+      await r;
+      // A copy anyone can read (no room code, no device id), so Claude can bring new ones to Jason. Best effort: the table already has it.
+      await c.F.set(c.F.ref(c.db, "suggestions/" + r.key), { who, text, t: c.F.serverTimestamp() }).catch(() => {});
+    };
     p.send = (op) => c.F.push(roomRef(c, p.code, "ops"), Object.assign({ uid: c.uid, t: c.F.serverTimestamp() }, op));
     p.leave = async (room) => {
       stopListening();
