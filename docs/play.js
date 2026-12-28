@@ -243,7 +243,12 @@
     }
     // a menu open on the table stays open, and keeps working, through a turn of the screen
     const menu = $("#gmodal");
-    g.innerHTML = '<div class="ggrid" style="' + style + '">' + panels + "</div>" + (menu ? "" : '<div id="gmodal"></div>');
+    g.innerHTML = '<div class="ggrid" style="' + style + '">' + panels + "</div>" +
+      (arranging ? '<div class="garrange"><span>Drag a player onto another to swap seats, or tap one, then the other.</span><button data-arrange-done>Done</button></div>' : "") +
+      (menu ? "" : '<div id="gmodal"></div>');
+    g.classList.toggle("arranging", arranging);
+    if (!arranging) g.dataset.pick = "";
+    else if (g.dataset.pick) { const t = g.querySelector('.pinner[data-pid="' + g.dataset.pick + '"]'); if (t) t.classList.add("picked"); }
     if (menu) g.appendChild(menu);
     lastPortrait = portrait;
     setGlow(); ideaBadge(); sizePanels(); hydrateArt(g); update();
@@ -257,6 +262,28 @@
     }
   }
   let lastPortrait = null, cellWatch = null;
+  // ---------- moving seats ----------
+  // The panels go round the table in seat order, which is also the turn order, so swapping two
+  // players in the list moves both their panels and their turns. Player ids stay the same, so
+  // phones stay on their players.
+  let arranging = false, drag = null;
+  function swapSeats(a, b) {
+    const i = game.players.findIndex((p) => p.id === a), j = game.players.findIndex((p) => p.id === b);
+    if (i < 0 || j < 0 || i === j) return;
+    const list = game.players.slice(); [list[i], list[j]] = [list[j], list[i]];
+    game.players = list; save(); render(); haptic();
+    flashPanel(a); flashPanel(b);
+  }
+  function setArranging(v) {
+    arranging = !!v;
+    if (drag && drag.ghost) drag.ghost.remove();
+    drag = null; render();
+  }
+  const pidAt = (x, y) => { const el = document.elementFromPoint(x, y); const pi = el && el.closest && el.closest("#game .pinner"); return pi ? +pi.dataset.pid : null; };
+  function markDrop(pid) {
+    document.querySelectorAll("#game .pinner.droptarget").forEach((e) => e.classList.remove("droptarget"));
+    if (pid != null && drag && pid !== drag.pid) { const t = $('#game .pinner[data-pid="' + pid + '"]'); if (t) t.classList.add("droptarget"); }
+  }
   // Rotated panels swap their width and height so text faces the seat.
   function sizePanels() {
     document.querySelectorAll("#game .pcell").forEach((cell) => {
@@ -361,6 +388,13 @@
   function bind() {
     const g = $("#game");
     g.addEventListener("pointerdown", (e) => {
+      if (arranging) {
+        const pi = e.target.closest(".pinner"); if (!pi) return;
+        e.preventDefault();
+        drag = { pid: +pi.dataset.pid, x: e.clientX, y: e.clientY, moved: false, ghost: null, id: e.pointerId };
+        try { g.setPointerCapture(e.pointerId); } catch (err) { /* not every browser */ }
+        return;
+      }
       const z = e.target.closest("[data-z]"), t = e.target.closest("[data-cmd]");
       if (z) {
         const [pid, sign] = z.dataset.z.split(":").map(Number);
@@ -378,12 +412,48 @@
       if (fire && !hold.held) { if (hold.cmd) changeCmd(hold.cmd[0], hold.cmd[1], hold.cmd[2], 1); else changeLife(hold.pid, hold.sign); haptic(); }
       hold = null;
     };
-    g.addEventListener("pointerup", () => end(true));
-    g.addEventListener("pointercancel", () => end(false));
-    g.addEventListener("pointerleave", () => end(false));
+    g.addEventListener("pointermove", (e) => {
+      if (!arranging || !drag || e.pointerId !== drag.id) return;
+      if (!drag.moved && Math.hypot(e.clientX - drag.x, e.clientY - drag.y) < 12) return;
+      if (!drag.moved) {
+        drag.moved = true;
+        const src = $('#game .pinner[data-pid="' + drag.pid + '"]');
+        if (src) src.classList.add("dragging");
+        const p = P(drag.pid);
+        drag.ghost = document.createElement("div"); drag.ghost.className = "pghost"; drag.ghost.style.setProperty("--pc", p.color);
+        drag.ghost.textContent = p.name; g.appendChild(drag.ghost);
+      }
+      drag.ghost.style.left = e.clientX + "px"; drag.ghost.style.top = e.clientY + "px";
+      markDrop(pidAt(e.clientX, e.clientY));
+    });
+    const dropEnd = (e, ok) => {
+      if (!arranging || !drag || e.pointerId !== drag.id) return false;
+      const d = drag; drag = null;
+      if (d.ghost) d.ghost.remove();
+      markDrop(null);
+      document.querySelectorAll("#game .pinner.dragging").forEach((x) => x.classList.remove("dragging"));
+      if (!ok) return true;
+      if (d.moved) { const to = pidAt(e.clientX, e.clientY); if (to != null && to !== d.pid) swapSeats(d.pid, to); pickSeat(null); return true; }
+      // a tap: pick this player, then tap another to swap
+      const picked = g.dataset.pick === "" || g.dataset.pick === undefined ? null : +g.dataset.pick;
+      if (picked == null) pickSeat(d.pid);
+      else if (picked === d.pid) pickSeat(null);
+      else { pickSeat(null); swapSeats(picked, d.pid); }
+      return true;
+    };
+    function pickSeat(pid) {
+      const g2 = $("#game"); g2.dataset.pick = pid == null ? "" : pid;
+      g2.querySelectorAll(".pinner.picked").forEach((x) => x.classList.remove("picked"));
+      if (pid != null) { const t = $('#game .pinner[data-pid="' + pid + '"]'); if (t) t.classList.add("picked"); }
+    }
+    g.addEventListener("pointerup", (e) => { if (dropEnd(e, true)) return; end(true); });
+    g.addEventListener("pointercancel", (e) => { if (dropEnd(e, false)) return; end(false); });
+    g.addEventListener("pointerleave", (e) => { if (arranging) return; end(false); });
     g.addEventListener("contextmenu", (e) => e.preventDefault());
     g.addEventListener("click", (e) => {
       const b = e.target.closest("button"); if (!b) return;
+      if (b.dataset.arrangeDone !== undefined) return setArranging(false);
+      if (arranging) return;   // in seat moving, a tap picks a player instead of using its buttons
       if (b.dataset.clock) return clockTap(+b.dataset.clock);
       if (b.dataset.undo) return fatFingerReturn();
       if (b.dataset.menu) return playerMenu(+b.dataset.menu, "player");
@@ -508,7 +578,7 @@
     const c = game.clock;
     const body = '<label class="gm-lbl">New game</label><div class="gm-row">' + [2, 3, 4, 5, 6].map((n) => '<button class="gm-chip' + (n === game.players.length ? " on" : "") + '" data-n="' + n + '">' + n + " players</button>").join("") + "</div>" +
       '<div class="gm-row">' + [20, 25, 30, 40].map((l) => '<button class="gm-chip' + (l === game.life ? " on" : "") + '" data-life="' + l + '">' + l + " life</button>").join("") + "</div>" +
-      '<div class="gm-row"><button class="gm-chip on" data-restart>Restart with the same players</button><button class="gm-chip" data-seat>Randomize seating</button></div>' +
+      '<div class="gm-row"><button class="gm-chip on" data-restart>Restart with the same players</button><button class="gm-chip" data-seat>Randomize seating</button><button class="gm-chip" data-arrange>Move players to match your table</button></div>' +
       '<label class="gm-lbl">Chess clock</label><div class="gm-row"><button class="gm-chip' + (c.on ? " on" : "") + '" data-clockon>' + (c.on ? "On" : "Off") + "</button>" +
       [0, 1, 2, 3, 5].map((m) => '<button class="gm-chip' + (c.limit === m ? " on" : "") + '" data-limit="' + m + '">' + (m ? m + " min turns" : "No turn limit") + "</button>").join("") + "</div>" +
       '<div class="gm-row"><button class="gm-chip" data-resetclock>Reset all clocks</button></div>' +
@@ -526,6 +596,7 @@
       if (t.dataset.life) { if (!confirm("Start a new game at " + t.dataset.life + " life?")) return; opts.life = +t.dataset.life; store.set(OPTS, opts); newGame({ ...opts, count: game.players.length, seats: keep() }); closeModal(); return render(); }
       if (t.dataset.restart !== undefined) { if (!confirm("Reset life, counters and clocks?")) return; newGame({ ...opts, count: game.players.length, life: game.life, clock: c.on, limit: c.limit, seats: keep() }); closeModal(); return render(); }
       if (t.dataset.seat !== undefined) { game.players = shuffle(game.players); save(); closeModal(); return render(); }
+      if (t.dataset.arrange !== undefined) { closeModal(); return setArranging(true); }
       if (t.dataset.clockon !== undefined) { c.on = !c.on; c.running = false; opts.clock = c.on; store.set(OPTS, opts); save(); closeModal(); return render(); }
       if (t.dataset.limit) { c.limit = +t.dataset.limit; c.warned = 0; opts.limit = c.limit; store.set(OPTS, opts); save(); return gameMenu(); }
       if (t.dataset.resetclock !== undefined) { game.players.forEach((p) => (p.time = 0)); Object.assign(c, { turn: 1, turnUsed: 0, running: false, active: game.players[0].id, holder: game.players[0].id, warned: 0 }); save(); closeModal(); return; }
