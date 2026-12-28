@@ -123,9 +123,17 @@ export class Data {
     // list (older data, or index.json unreadable) the walk below still works.
     // Lookups run side by side, so they share one read of the list.
     // Any trouble reading it just means walking, as with older data.
-    this.splitP = this.splitP || this.file("index.json")
-      .catch((e) => { if (!(e instanceof DataError)) console.error("index_read_bug", String(e && e.stack || e).slice(0, 300)); return null; })
-      .then((index) => new Set(index && Array.isArray(index.split) ? index.split : []));
+    if (!this.splitP) {
+      const p = this.file("index.json")
+        .catch((e) => {
+          // Out of time or lookups: no fetch was made, so a later lookup may try again.
+          if (e instanceof LookupLimit && this.splitP === p) this.splitP = null;
+          else if (!(e instanceof DataError)) console.error("index_read_bug", String(e && e.stack || e).slice(0, 300));
+          return null;
+        })
+        .then((index) => new Set(index && Array.isArray(index.split) ? index.split : []));
+      this.splitP = p;
+    }
     const split = await this.splitP;
     let len = 2;
     while (len < MAX_PREFIX && split.has(prefix(n, len))) len++;
@@ -159,27 +167,37 @@ export class Data {
     name = String(name || "").trim();
     if (!norm(name)) return "Give the card's name.";
     // The whole name first (some names hold "//", like SP//dr), then each face of "A // B".
-    const whole = await this.cardEntry(norm(name));
+    if (!name.includes("//")) {
+      const r = await this.cardEntry(norm(name));   // a failed fetch is a failed lookup
+      if (r.hit) return cap(r.hit, "more rulings left out");
+      return r.unsure ? this.unsure(name, r.unsure) : this.missing(name, r.near);
+    }
+    // With faces, one part that can't be read doesn't throw away the others.
+    let failed = null;
+    const entry = async (n) => {
+      try { return await this.cardEntry(n); } catch (e) {
+        if (!(e instanceof DataError)) throw e;
+        if (!(e instanceof LookupLimit)) failed = failed || e;
+        return { hit: null, near: [], unsure: e.message };
+      }
+    };
+    const whole = await entry(norm(name));
     if (whole.hit) return cap(whole.hit, "more rulings left out");
-    if (!name.includes("//")) return whole.unsure ? this.unsure(name, whole.unsure) : this.missing(name, whole.near);
     const out = [], seen = new Set();
     let found = false;
     for (const part of name.split("//").map((x) => x.trim()).filter(Boolean).slice(0, 3)) {
-      let r;
-      try { r = await this.cardEntry(norm(part)); } catch (e) {
-        if (!(e instanceof LookupLimit)) throw e;
-        r = { hit: null, near: [], unsure: e.message };   // keep the faces already found
-      }
+      const r = await entry(norm(part));
       if (r.hit) { found = true; if (!seen.has(r.hit)) { seen.add(r.hit); out.push(cap(r.hit, "more rulings left out")); } }
       else out.push(r.unsure ? this.unsure(part, r.unsure) : this.missing(part, r.near));
     }
-    // The whole name couldn't be checked and no face was found: never say there's no such card.
-    if (whole.unsure && !found) return this.unsure(name, whole.unsure);
+    if (failed && !found) throw failed;   // nothing to show: report the failure itself
+    // The whole name couldn't be checked: say so first, so nothing below reads as "no such card".
+    if (whole.unsure) out.unshift(this.unsure(name, whole.unsure));
     return cap(out.join("\n\n") || this.missing(name, whole.near), "ask for one card at a time");
   }
 
   unsure(name, why) {
-    return `Couldn't finish looking up "${name}" (${why || "no more lookups for this question"}). Don't say it isn't a card.`;
+    return `Couldn't finish looking up "${name}" (${String(why || "no more lookups for this question").replace(/; answer from what you have$/, "")}). Don't say it isn't a card; answer from what you have.`;
   }
 
   missing(name, near) {

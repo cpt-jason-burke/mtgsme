@@ -268,8 +268,9 @@ await t("split names keep what was found and never say no card when unsure", asy
   await d.lookupCard("Invasion of Ikoria"); await d.lookupCard("Sol Ring");   // warm the files the faces need
   d.fetches = MAX_FETCHES - 1;
   const out = await d.lookupCard("Invasion of Qqq // Sol Rinx");
-  assert.match(out, /^Couldn't finish looking up "Invasion of Qqq \/\/ Sol Rinx"/);
-  assert.doesNotMatch(out, /No card/);
+  assert.match(out, /^Couldn't finish looking up "Invasion of Qqq \/\/ Sol Rinx"/, "the unchecked whole name comes first");
+  assert.match(out, /Close names: Sol Ring/, "the faces' suggestions are kept");
+  assert.match(out, /answer from what you have/);
   // A face that runs out of lookups keeps the face already found.
   const d3 = new Data("https://jump16.test/judge", hostFetcher("https://jump16.test/judge", []));
   const answers = [{ hit: null, near: [] }, { hit: "## Fire // Ice\nFire text", near: [] }];
@@ -277,6 +278,29 @@ await t("split names keep what was found and never say no card when unsure", asy
   const out3 = await d3.lookupCard("Fire // Ice");
   assert.match(out3, /^## Fire \/\/ Ice\nFire text/);
   assert.match(out3, /Couldn't finish looking up "Ice" \(no more lookups/);
+  // A face whose file can't be fetched (503) keeps the other face; with nothing found, the failure is reported.
+  const host5 = "https://jump18.test/judge";
+  const base5 = hostFetcher(host5, []);
+  const d5 = new Data(host5, async (url) => (/c\/ic[a-z_]*\.json$/.test(url) ? new Response("x", { status: 503 }) : base5(url)));
+  const out5 = await d5.lookupCard("Fire // Ice");
+  assert.ok(/^## Fire \/\/ Ice/.test(out5) || /## Fire/.test(out5), out5.slice(0, 80));
+  const d6 = new Data("https://jump19.test/judge", async () => new Response("x", { status: 503 }));
+  await assert.rejects(() => d6.lookupCard("Fire // Ice"), (e) => e instanceof DataError && /503/.test(e.message));
+  // Whole name unsure but a face found: the warning still comes first.
+  const d7 = new Data("https://jump20.test/judge", hostFetcher("https://jump20.test/judge", []));
+  const answers7 = [{ hit: null, near: [], unsure: "no more lookups for this question; answer from what you have" }, { hit: "## SP text", near: [] }, { hit: null, near: [] }];
+  d7.cardEntry = async () => answers7.shift();
+  const out7 = await d7.lookupCard("SP//dr");
+  assert.match(out7, /^Couldn't finish looking up "SP\/\/dr" \(no more lookups for this question\)\. Don't say/);
+  assert.match(out7, /## SP text/);
+  // A deadline reached before the list is read lets a later lookup read it.
+  const seen8 = [];
+  const d8 = new Data("https://jump21.test/judge", hostFetcher("https://jump21.test/judge", seen8));
+  d8.until = Date.now() - 1;
+  await assert.rejects(() => d8.lookupCard("Sol Ring"));
+  d8.until = Infinity;
+  assert.match(await d8.lookupCard("Invasion of Zendikar"), /^## Invasion of Zendikar/);
+  assert.equal(seen8.filter((p) => p.startsWith("c/")).length, 1, "the list was read after all: " + seen8.join(" "));
   // Out of time says so.
   const d4 = new Data("https://jump17.test/judge", hostFetcher("https://jump17.test/judge", []));
   d4.until = Date.now() - 1;
