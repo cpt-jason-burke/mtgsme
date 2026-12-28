@@ -212,7 +212,7 @@
     if (yLocal) return yLocal.v;
     return me && me.artY != null ? me.artY : 30;
   }
-  const posCss = (me) => (yLocal || (me && me.artY != null) ? yOf(me) + "% " + yOf(me) + "%" : "center 30%");
+  const posCss = (me) => { const y = yOf(me); return yLocal || (me && me.artY != null) ? y + "% " + y + "%" : "center 30%"; };
   function posSync(me) {
     const box = artBox && artBox.querySelector("#artpos"); if (!box) return;
     const art = waits.art ? waits.art.v : me && me.art || "";
