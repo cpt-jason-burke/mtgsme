@@ -120,7 +120,7 @@
     app.innerHTML = '<div class="card"><h1>Which player are you?</h1>' +
       players().map((p) => {
         const uid = seats[p.id], mine = uid && uid === phone.uid, taken = uid && !mine;
-        return '<button class="seat' + (taken ? " taken" : "") + (mine ? " mine" : "") + '" data-seat="' + p.id + '"' + (taken ? " disabled" : "") + ' style="--pc:' + p.color + '"><i></i><span>' + esc(p.name) + "</span><b>" + esc(p.life) + "</b><em>" + (mine ? "you" : taken ? "taken" : "") + "</em></button>";
+        return '<button class="seat' + (taken ? " taken" : "") + (mine ? " mine" : "") + '" data-seat="' + p.id + '"' + (taken ? ' data-taken="1"' : "") + ' style="--pc:' + p.color + '"><i></i><span>' + esc(p.name) + "</span><b>" + esc(p.life) + "</b><em>" + (mine ? "you" : taken ? "taken" : "") + "</em></button>";
       }).join("") +
       (players().length ? "" : '<p class="mute">Waiting for the table…</p>') +
       (msg ? '<p class="err">' + esc(msg) + "</p>" : "") +
@@ -553,9 +553,11 @@
     if (b.dataset.cmd) { const [from, slot, d] = b.dataset.cmd.split(":").map(Number); return send({ a: "cmd", from, slot, d }); }
     if (b.dataset.ct) { const [k, d] = b.dataset.ct.split(":"); return send({ a: "counter", k, d: +d }); }
     if (b.dataset.seat) {
-      const pid = +b.dataset.seat;
+      const pid = +b.dataset.seat, who = (players().find((q) => q.id === pid) || {}).name || "that player";
+      const held = () => "Another phone or browser still has " + who + ". If that's you, open the table, tap 📱 at the top, tap Free next to " + who + ", then tap " + who + " here again.";
+      if (b.dataset.taken) { msg = held(); return render(); }   // usually the same person on a new browser or a private tab
       try { await phone.claim(pid, room); picking = false; msg = ""; haptic(); }
-      catch (err) { msg = "Someone else just took that player."; }
+      catch (err) { msg = held(); }
       return render();
     }
     const a = b.dataset.a;
