@@ -209,6 +209,26 @@ async function until(fn, what, ms) {
     await tap('[data-clock="2"]'); await until(async () => (await active()) === 0, "player 1's turn");
     await tap('[data-clock="0"]'); await until(async () => (await active()) === 1, "player 2's turn again");
   });
+  await t("phone's death button marks the player out, with the animation", async () => {
+    for (let i = 0; i < 19; i++) await p2.click('[data-cmd="0:0:1"]');
+    await until(() => p2.$('[data-a="dead"]'), "phone 2 sees its death button");
+    await until(() => table.$eval('[data-lost="1"]', (e) => !e.classList.contains("hidden") && e.textContent.includes("Dead?")), "table shows the death button");
+    await p2.click('[data-a="dead"]');
+    await until(() => table.$eval('.pinner[data-pid="1"]', (e) => e.classList.contains("ko") && e.classList.contains("dying")), "player 2 out, animation playing");
+    await until(() => p2.$eval(".me", (e) => e.classList.contains("ko")), "phone 2 shows it's out");
+    eq(await table.$eval('.pinner[data-pid="1"]', (e) => e.classList.contains("active")), false, "their turn passed on");
+    // back in, damage undone, and the turn back where the next tests expect it
+    await table.$eval('[data-menu="1"]', (e) => e.click());
+    await table.$eval("[data-ko]", (e) => e.click());
+    await table.$eval("#gmodal [data-x]", (e) => e.click());
+    await table.$eval('[data-g="phones"]', (e) => e.click());
+    for (let i = 0; i < 19; i++) await p2.click('[data-cmd="0:0:-1"]');
+    await until(() => table.$eval('[data-lost="1"]', (e) => e.classList.contains("hidden")), "player 2 back in");
+    await until(() => p2.$eval(".me", (e) => !e.classList.contains("ko")), "phone 2 back in");
+    const active = () => table.$eval(".pinner.active", (e) => +e.dataset.pid);
+    for (let n = 0; n < 4 && (await active()) !== 1; n++) { const a = await active(); await table.$eval('[data-clock="' + a + '"]', (e) => e.click()); await table.waitForTimeout(150); }
+    eq(await active(), 1, "player 2's turn again");
+  });
   await t("renaming on the phone", async () => {
     p1._answer = "Jason";
     await p1.click('[data-a="rename"]');
@@ -379,6 +399,11 @@ async function until(fn, what, ms) {
       await tv.setViewportSize({ width: 1180, height: 820 });
       await until(async () => (await tv.$$eval("#game .pcell", (cs) => cs.map((c) => c.dataset.rot).join())) === "0,0,0,0" && (await inside()), "upright in landscape", 5000);
       if (process.env.SHOTS) await tv.screenshot({ path: path.join(process.env.SHOTS, "table-tv.png") });
+      await tv.click('[data-glow="red"]');
+      await until(() => tv.$eval("#game", (e) => e.dataset.glow === "red" && getComputedStyle(e.querySelector(".pinner.active") || e).boxShadow.includes("255, 77, 77")), "red turn glow", 5000);
+      await tv.click('[data-glow="off"]');
+      await until(() => tv.$eval(".pinner.active", (e) => getComputedStyle(e).boxShadow === "none"), "glow off", 5000);
+      await tv.click('[data-glow="ember"]');
       await tv.click('[data-screen="table"]');
       await until(async () => (await tv.$$eval("#game .pcell", (cs) => cs.map((c) => c.dataset.rot).join())) === "180,180,0,0", "facing seats again", 5000);
     } finally { await tv.context().close(); }

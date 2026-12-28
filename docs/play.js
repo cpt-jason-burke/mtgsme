@@ -119,6 +119,18 @@
   function stopTicking() { clearInterval(tickTimer); tickTimer = null; }
   function setRunning(on) { const c = game.clock; clockTick(); c.running = on; c.last = Date.now(); save(); update(); }
   const living = () => game.players.filter((p) => !p.ko);
+  // Marks a player out of the game, with a short death animation on their panel.
+  function markDead(pid) {
+    const p = P(pid); if (!p || p.ko) return;
+    const c = game.clock;
+    if (c.on) clockTick();   // time up to now belongs to whoever held priority
+    p.ko = true; log({ pid, kind: "ko", d: 0, v: 1 });
+    if (c.on && c.active === pid) nextTurn();
+    else if (c.on && c.holder === pid) c.holder = c.active;   // priority goes back to the player whose turn it is
+    haptic(); save(); update();
+    const inner = $('.pinner[data-pid="' + pid + '"]');
+    if (inner) { inner.classList.remove("dying"); void inner.offsetWidth; inner.classList.add("dying"); setTimeout(() => inner.classList.remove("dying"), 1800); }
+  }
   // Tapping your own clock passes the turn; tapping someone else's gives them priority; tapping it again hands it back.
   function clockTap(pid) {
     const c = game.clock;
@@ -230,7 +242,7 @@
     g.innerHTML = '<div class="ggrid" style="' + style + '">' + panels + "</div>" + (menu ? "" : '<div id="gmodal"></div>');
     if (menu) g.appendChild(menu);
     lastPortrait = portrait;
-    sizePanels(); hydrateArt(g); update();
+    setGlow(); sizePanels(); hydrateArt(g); update();
     // iPad Safari can finish laying out a turned screen after the resize event, so each panel is
     // sized again whenever its space changes. Otherwise a panel keeps its old size and its corners
     // (name, clock, commander damage) end up clipped off.
@@ -262,6 +274,7 @@
       '<div class="pbadges" data-badges="' + p.id + '"></div>' +
       '<div class="ptiles">' + tiles + "</div>" +
       (game.clock.on ? '<button class="pclock" data-clock="' + p.id + '"><b data-ct="' + p.id + '">0:00</b><i data-cs="' + p.id + '"></i></button>' : "") +
+      '<div class="pdead" aria-hidden="true">☠</div>' +
       '<button class="plost hidden" data-lost="' + p.id + '"></button>' +
       '<button class="pundo hidden" data-undo="' + p.id + '">↩ Fat Finger Return</button>' +
       "</div></div>";
@@ -299,7 +312,7 @@
       for (const q of game.players) [0, 1].forEach((slot) => { const el = $('[data-cv="' + p.id + ":" + q.id + ":" + slot + '"]'); if (el) { const v = (p.cmd[q.id] || [0, 0])[slot]; el.textContent = v; el.parentElement.classList.toggle("lethal", v >= 21); el.parentElement.classList.toggle("some", v > 0); } });
       const un = $('[data-undo="' + p.id + '"]'); if (un) { const u = undoOpen(); un.classList.toggle("hidden", !(u && u.by === p.id)); }
       const lost = $('[data-lost="' + p.id + '"]'), why = losses(p);
-      if (lost) { lost.classList.toggle("hidden", !why.length || p.ko); lost.innerHTML = why.length ? "☠ " + esc(why[0][0]) + " · rule " + why[0][1] + "<br><small>Tap to mark out</small>" : ""; }
+      if (lost) { lost.classList.toggle("hidden", !why.length || p.ko); lost.innerHTML = why.length ? "☠ Dead?<br><small>" + esc(why[0][0]) + " · rule " + why[0][1] + "<br>Tap to confirm</small>" : ""; }
     }
     updateClocks();
   }
@@ -360,7 +373,7 @@
       if (b.dataset.clock) return clockTap(+b.dataset.clock);
       if (b.dataset.undo) return fatFingerReturn();
       if (b.dataset.menu) return playerMenu(+b.dataset.menu, "player");
-      if (b.dataset.lost) { const p = P(+b.dataset.lost); p.ko = true; log({ pid: p.id, kind: "ko", d: 0, v: 1 }); if (game.clock.active === p.id) nextTurn(); save(); update(); return; }
+      if (b.dataset.lost) return markDead(+b.dataset.lost);
       const a = b.dataset.g;
       if (a === "exit") return close();
       if (a === "clock") { haptic(); return setRunning(!game.clock.running); }
@@ -438,7 +451,7 @@
       if (t.dataset.clear2 !== undefined) { p.art2 = null; save(); render(); return playerMenu(pid, "player"); }
       if (t.dataset.prof) { const f = store.get(PROFILES, [])[+t.dataset.prof]; Object.assign(p, { name: f.name, art: f.art, art2: f.art2 || null, color: f.color || p.color }); save(); render(); return playerMenu(pid, "player"); }
       if (t.dataset.saveprof !== undefined) { const profs = store.get(PROFILES, []).filter((f) => f.name !== p.name); profs.push({ name: p.name, art: p.art, art2: p.art2, color: p.color }); store.set(PROFILES, profs.slice(-30)); return playerMenu(pid, "player"); }
-      if (t.dataset.ko !== undefined) { p.ko = !p.ko; log({ pid, kind: "ko", d: 0, v: p.ko ? 1 : 0 }); if (p.ko && game.clock.active === pid) nextTurn(); save(); return playerMenu(pid, "player"); }
+      if (t.dataset.ko !== undefined) { if (!p.ko) { markDead(pid); return playerMenu(pid, "player"); } p.ko = false; log({ pid, kind: "ko", d: 0, v: 0 }); save(); update(); return playerMenu(pid, "player"); }
     });
     hydrateArt(bg);
     const alts = $("#partalt");
@@ -461,6 +474,14 @@
   }
   let pickingArt2 = false;
 
+  // The glow around the panel whose turn it is.
+  const GLOWS = [["ember", "Ember", "#e8853f"], ["player", "Player's color", ""], ["red", "Red", "#ff4d4d"], ["blue", "Blue", "#4da3ff"], ["yellow", "Yellow", "#ffd84d"], ["green", "Green", "#5be07a"], ["white", "White", "#ffffff"], ["off", "Off", ""]];
+  function setGlow() {
+    const g = $("#game"); if (!g) return;
+    const k = opts.glow || "ember", c = (GLOWS.find((x) => x[0] === k) || GLOWS[0])[2];
+    g.dataset.glow = k;
+    if (c) g.style.setProperty("--glow", c); else g.style.removeProperty("--glow");
+  }
   function gameMenu() {
     const c = game.clock;
     const body = '<label class="gm-lbl">New game</label><div class="gm-row">' + [2, 3, 4, 5, 6].map((n) => '<button class="gm-chip' + (n === game.players.length ? " on" : "") + '" data-n="' + n + '">' + n + " players</button>").join("") + "</div>" +
@@ -470,6 +491,7 @@
       [0, 1, 2, 3, 5].map((m) => '<button class="gm-chip' + (c.limit === m ? " on" : "") + '" data-limit="' + m + '">' + (m ? m + " min turns" : "No turn limit") + "</button>").join("") + "</div>" +
       '<div class="gm-row"><button class="gm-chip" data-resetclock>Reset all clocks</button></div>' +
       '<label class="gm-lbl">Screen</label><div class="gm-row">' + [["table", "Tablet on the table"], ["tv", "TV or casting"]].map(([k, l]) => '<button class="gm-chip' + ((opts.screen || "table") === k ? " on" : "") + '" data-screen="' + k + '">' + l + "</button>").join("") + '</div><div class="gm-note">Tablet turns each player\'s numbers to face their seat. TV keeps every player upright.</div>' +
+      '<label class="gm-lbl">Turn glow</label><div class="gm-row">' + GLOWS.map(([k, l, c]) => '<button class="gm-chip' + ((opts.glow || "ember") === k ? " on" : "") + '" data-glow="' + k + '">' + (c ? '<i class="gm-dot" style="background:' + c + '"></i>' : "") + l + "</button>").join("") + "</div>" +
       '<label class="gm-lbl">Device</label><div class="gm-row"><button class="gm-chip' + (opts.haptics ? " on" : "") + '" data-hap>Haptic taps ' + (opts.haptics ? "on" : "off") + '</button></div><div class="gm-note">Haptics work on iPhone (iOS 18 or later). iPads have no haptic motor.</div>';
     modal("Game", body, (e) => {
       const t = e.target.closest("button"); if (!t) return;
@@ -481,6 +503,7 @@
       if (t.dataset.clockon !== undefined) { c.on = !c.on; c.running = false; opts.clock = c.on; store.set(OPTS, opts); save(); closeModal(); return render(); }
       if (t.dataset.limit) { c.limit = +t.dataset.limit; c.warned = 0; opts.limit = c.limit; store.set(OPTS, opts); save(); return gameMenu(); }
       if (t.dataset.resetclock !== undefined) { game.players.forEach((p) => (p.time = 0)); Object.assign(c, { turn: 1, turnUsed: 0, running: false, active: game.players[0].id, holder: game.players[0].id, warned: 0 }); save(); closeModal(); return; }
+      if (t.dataset.glow) { opts.glow = t.dataset.glow; store.set(OPTS, opts); setGlow(); return gameMenu(); }
       if (t.dataset.screen) { opts.screen = t.dataset.screen; store.set(OPTS, opts); render(); return gameMenu(); }
       if (t.dataset.hap !== undefined) { opts.haptics = !opts.haptics; store.set(OPTS, opts); haptic(); return gameMenu(); }
     });
@@ -552,6 +575,8 @@
       const q = P(+op.from), slot = +op.slot;
       if (q && q.id !== pid && (slot === 0 || (slot === 1 && q.art2)) && d) changeCmd(pid, q.id, slot, Math.sign(d));
     } else if (op.a === "counter") {
+      // "ko" is the phone's death button; it counts only when the table also sees a loss
+      if (op.k === "ko") { const q = P(pid); if (q && !q.ko && losses(q).length) markDead(pid); return; }
       const def = COUNTERS.find((x) => x.k === op.k);
       if (def) changeCounter(pid, def.k, def.flag ? 1 : Math.sign(d));
     } else if (op.a === "clock" && game.clock.on) { if (op.k === "undo") fatFingerReturn(pid); else clockTap(pid); }

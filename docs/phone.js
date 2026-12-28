@@ -121,6 +121,7 @@
     window.scrollTo(0, keepScroll);
     shape = shapeKey();
     hydrateArt();
+    koFx(me);
   }
   // ---------- background art picker ----------
   // It sits outside #app, so a redraw from the table doesn't close it while someone types.
@@ -193,7 +194,22 @@
     }
   }
 
-  const lostHTML = (me, why) => me.ko ? '<div class="lost">Knocked out</div>' : why.length ? '<div class="lost">☠ ' + esc(why[0][0]) + " · rule " + esc(why[0][1]) + "</div>" : "";
+  // The out-of-the-game look, and the death animation when it starts. A redraw mid-animation carries on where it was.
+  let koSeen = null, dyingUntil = 0, dyingTimer = 0;
+  function koFx(me) {
+    const box = $(".me"); if (!box) return;
+    const seat = mySeat(), now = Date.now();
+    if (me.ko && koSeen && koSeen.seat === seat && !koSeen.ko) dyingUntil = now + 1800;
+    koSeen = { seat, ko: !!me.ko };
+    box.classList.toggle("ko", !!me.ko);
+    const left = me.ko ? dyingUntil - now : 0;
+    box.classList.toggle("dying", left > 0);
+    if (left > 0) {
+      box.style.setProperty("--dd", -(1800 - left) + "ms");
+      clearTimeout(dyingTimer); dyingTimer = setTimeout(() => { const b = $(".me"); if (b) b.classList.remove("dying"); }, left);
+    }
+  }
+  const lostHTML = (me, why) => me.ko ? '<div class="lost">☠ You\'re out of the game</div>' : why.length ? '<button class="lostbtn" data-a="dead">☠ I\'m dead<small>' + esc(why[0][0]) + " · rule " + esc(why[0][1]) + "</small></button>" : "";
   function hydrateArt() {
     const el = $("[data-art]"); if (!el || !el.dataset.art || !window.Scry) return;
     const v = el.dataset.art;
@@ -303,6 +319,7 @@
     const me = P(mySeat());
     $("#life").textContent = me.life;
     $("#lost").innerHTML = lostHTML(me, losses(me, players()));
+    koFx(me);
     document.querySelectorAll("[data-cv]").forEach((el) => {
       const [from, slot] = el.dataset.cv.split(":").map(Number), v = cmdOf(me, from)[slot];
       el.textContent = v; el.parentElement.classList.toggle("lethal", v >= 21);
@@ -374,6 +391,7 @@
     const a = b.dataset.a;
     if (a === "join") return join($("#code").value);
     if (a === "clock") return send({ a: "clock" });
+    if (a === "dead") { if (!confirm("Mark yourself as out of the game?")) return; haptic(); return send({ a: "counter", k: "ko" }); }
     if (a === "undo") { haptic(); return send({ a: "clock", k: "undo" }); }   // takes back a turn passed by mistake
     if (a === "seats") { picking = true; msg = ""; return render(); }
     if (a === "back") { picking = false; msg = ""; return render(); }
