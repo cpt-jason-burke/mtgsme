@@ -344,6 +344,19 @@ async function until(fn, what, ms) {
       eq(await tv.evaluate(() => innerWidth), 1180, "real width back");
       await until(async () => (await tv.$$eval("#game .pcell", (cs) => cs.map((c) => c.dataset.rot).join())) === "180,180,0,0" && (await inside()), "panels laid out for the turned screen", 5000);
       if (process.env.SHOTS) await tv.screenshot({ path: path.join(process.env.SHOTS, "table-turned.png") });
+      // a menu left open through a turn still works
+      await tv.click('[data-g="menu"]');
+      await tv.setViewportSize({ width: 820, height: 1180 });
+      await until(async () => (await tv.$$eval("#game .pcell", (cs) => cs.map((c) => c.dataset.rot).join())) === "90,-90,-90,90", "portrait again", 5000);
+      // TV setting: every panel upright, in both shapes, and the menu keeps working
+      await tv.click('[data-screen="tv"]');
+      await until(async () => (await tv.$$eval("#game .pcell", (cs) => cs.map((c) => c.dataset.rot).join())) === "0,0,0,0", "upright in portrait", 5000);
+      eq(await tv.$eval('[data-screen="tv"]', (e) => e.classList.contains("on")), true, "TV chip on");
+      await tv.setViewportSize({ width: 1180, height: 820 });
+      await until(async () => (await tv.$$eval("#game .pcell", (cs) => cs.map((c) => c.dataset.rot).join())) === "0,0,0,0" && (await inside()), "upright in landscape", 5000);
+      if (process.env.SHOTS) await tv.screenshot({ path: path.join(process.env.SHOTS, "table-tv.png") });
+      await tv.click('[data-screen="table"]');
+      await until(async () => (await tv.$$eval("#game .pcell", (cs) => cs.map((c) => c.dataset.rot).join())) === "180,180,0,0", "facing seats again", 5000);
     } finally { await tv.context().close(); }
   });
 
