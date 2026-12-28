@@ -96,7 +96,7 @@
     const c = me.c || {};
     const keepScroll = window.scrollY;
     app.innerHTML =
-      '<div class="me" style="--pc:' + me.color + '"><div class="bg" data-art="' + esc(waits.art ? waits.art.v : me.art) + '"></div>' +
+      '<div class="me' + (me.ko ? " ko" : "") + '" style="--pc:' + me.color + '"><div class="bg" data-art="' + esc(waits.art ? waits.art.v : me.art) + '"></div>' +
         '<div class="top"><button class="name" data-a="rename">' + esc(waits.name ? waits.name.v : me.name) + ' ✎</button><span class="topr"><button class="artbtn" data-a="art">🖼 Background</button><span class="dot' + (online ? "" : " off") + '" title="' + (online ? "Connected" : "Reconnecting") + '"></span></span></div>' +
         '<div id="lost">' + lostHTML(me, why) + "</div>" +
         '<div class="liferow"><button class="lb" data-d="-1" aria-label="Lose 1 life. Hold to lose 10 at a time.">−</button><div class="life"><span id="life">' + esc(me.life) + '</span><span class="delta" id="delta"></span></div><button class="lb" data-d="1" aria-label="Gain 1 life. Hold to gain 10 at a time.">+</button></div>' +
@@ -193,7 +193,7 @@
     }
   }
 
-  const lostHTML = (me, why) => me.ko ? '<div class="lost">Knocked out</div>' : why.length ? '<div class="lost">☠ ' + esc(why[0][0]) + " · rule " + esc(why[0][1]) + "</div>" : "";
+  const lostHTML = (me, why) => me.ko ? '<div class="lost">☠ You\'re out of the game</div>' : why.length ? '<button class="lostbtn" data-a="dead">☠ I\'m dead<small>' + esc(why[0][0]) + " · rule " + esc(why[0][1]) + "</small></button>" : "";
   function hydrateArt() {
     const el = $("[data-art]"); if (!el || !el.dataset.art || !window.Scry) return;
     const v = el.dataset.art;
@@ -303,6 +303,11 @@
     const me = P(mySeat());
     $("#life").textContent = me.life;
     $("#lost").innerHTML = lostHTML(me, losses(me, players()));
+    const box = $(".me");
+    if (box && box.classList.contains("ko") !== !!me.ko) {
+      box.classList.toggle("ko", !!me.ko);
+      if (me.ko) { box.classList.remove("dying"); void box.offsetWidth; box.classList.add("dying"); setTimeout(() => box.classList.remove("dying"), 1800); }
+    }
     document.querySelectorAll("[data-cv]").forEach((el) => {
       const [from, slot] = el.dataset.cv.split(":").map(Number), v = cmdOf(me, from)[slot];
       el.textContent = v; el.parentElement.classList.toggle("lethal", v >= 21);
@@ -374,6 +379,7 @@
     const a = b.dataset.a;
     if (a === "join") return join($("#code").value);
     if (a === "clock") return send({ a: "clock" });
+    if (a === "dead") { if (!confirm("Mark yourself as out of the game?")) return; haptic(); return send({ a: "counter", k: "ko" }); }
     if (a === "undo") { haptic(); return send({ a: "clock", k: "undo" }); }   // takes back a turn passed by mistake
     if (a === "seats") { picking = true; msg = ""; return render(); }
     if (a === "back") { picking = false; msg = ""; return render(); }
