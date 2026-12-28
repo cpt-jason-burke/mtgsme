@@ -750,9 +750,9 @@
     const list = store.get(IDEAS, []);
     const when = (t) => new Date(t).toLocaleString([], { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
     const body = (msg ? '<div class="gm-result">' + esc(msg) + "</div>" : "") +
-      (list.length ? '<div class="gm-ideas">' + list.slice().reverse().map((x) => '<div class="gm-idea' + (x.seen ? "" : " new") + '"><b>' + esc(x.who || "A player") + "</b><span>" + esc(when(x.t)) + "</span><p>" + esc(x.text) + "</p></div>").join("") + "</div>" +
+      (list.length ? '<div class="gm-ideas">' + list.slice().reverse().map((x) => '<div class="gm-idea' + (x.seen ? "" : " new") + '"><b>' + esc(x.who || "A player") + "</b><span>" + esc(when(x.t)) + '</span><button class="gm-chip gm-share" data-shareidea="' + esc(String(x.t)) + '">Share</button><p>' + esc(x.text) + "</p></div>").join("") + "</div>" +
         '<div class="gm-row"><button class="gm-chip on" data-copyideas>Copy all</button><button class="gm-chip" data-clearideas>Clear all</button></div>' +
-        '<div class="gm-note">Copy them and paste them to Claude to talk them through.</div>'
+        '<div class="gm-note">Tap Share to send one to Claude Duet, or Copy all and paste them there.</div>'
         : '<div class="gm-note">No suggestions yet. Players can send one from the bottom of their phone remote.</div>') +
       (host && host.ideasOff ? '<div class="gm-note bad">Suggestions are off: Firebase refused them. Publish the newest rules in the Firebase console, and they turn on within about 20 seconds.</div>' : "");
     if (list.some((x) => !x.seen)) { store.set(IDEAS, list.map((x) => Object.assign({}, x, { seen: true }))); ideaBadge(); }
@@ -762,6 +762,16 @@
         const text = "Suggestions from the Play phone remotes:\n" + ideasText(store.get(IDEAS, []));
         try { await navigator.clipboard.writeText(text); return ideasMenu("Copied " + list.length + " suggestion" + (list.length === 1 ? "" : "s") + "."); }
         catch (err) { return ideasMenu("Couldn't copy here. Press and hold a suggestion to select its text instead."); }
+      }
+      if (t.dataset.shareidea) {
+        const x = store.get(IDEAS, []).find((q) => String(q.t) === t.dataset.shareidea); if (!x) return;
+        const text = "Suggestion from " + (x.who || "a player") + " in the Play phone remotes:\n" + x.text;
+        if (navigator.share) {
+          try { await navigator.share({ text }); } catch (err) { if (err && err.name === "AbortError") return; return ideasMenu("Couldn't open sharing here. Try Copy all instead."); }
+          return;
+        }
+        try { await navigator.clipboard.writeText(text); return ideasMenu("Copied that suggestion. Paste it to Claude Duet."); }
+        catch (err) { return ideasMenu("Couldn't share or copy here. Press and hold the suggestion to select its text instead."); }
       }
       if (t.dataset.clearideas !== undefined) { if (!confirm("Delete every suggestion on this device?")) return; store.set(IDEAS, []); ideaBadge(); return ideasMenu(); }
     });

@@ -240,6 +240,9 @@
       await r;
       // A copy anyone can read (no room code, no device id), so Claude can bring new ones to Jason. Best effort: the table already has it.
       await c.F.set(c.F.ref(c.db, "suggestions/" + r.key), { who, text, t: c.F.serverTimestamp() }).catch(() => {});
+      // A notification on Jason's phone. Plain text with no custom headers, so the browser sends it without a preflight. Best effort.
+      const nt = window.MTGSME_NTFY;
+      if (nt) fetch(nt + "?title=" + encodeURIComponent("Magic suggestion" + (who ? " from " + who : "")), { method: "POST", body: text }).catch(() => {});
     };
     p.send = (op) => c.F.push(roomRef(c, p.code, "ops"), Object.assign({ uid: c.uid, t: c.F.serverTimestamp() }, op));
     p.leave = async (room) => {

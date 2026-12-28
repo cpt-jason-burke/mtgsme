@@ -15,7 +15,8 @@ const server = http.createServer((req, res) => {
   fs.createReadStream(f).pipe(res);
 });
 const CONFIG = `window.MTGSME_FIREBASE = { apiKey: "demo-key", authDomain: "demo-mtg.firebaseapp.com", projectId: "demo-mtg", databaseURL: "https://demo-mtg-default-rtdb.firebaseio.com", appId: "1:1:web:1" };
-window.MTGSME_FIREBASE_EMU = { auth: "127.0.0.1:9099", dbHost: "127.0.0.1", dbPort: 9000 };`;
+window.MTGSME_FIREBASE_EMU = { auth: "127.0.0.1:9099", dbHost: "127.0.0.1", dbPort: 9000 };
+window.MTGSME_NTFY = "https://ntfy.test/topic";`;
 
 let pass = 0, fail = 0;
 async function t(name, fn) { try { await fn(); pass++; } catch (e) { fail++; console.log("FAIL " + name + ": " + String(e.message).split("\n")[0]); } }
@@ -362,16 +363,25 @@ async function until(fn, what, ms) {
     await p2.bringToFront();
     eq(await p2.$eval("#ideabox", (e) => e.hidden), false, "box shows under the remote");
     eq(await p2.$eval("#ideasend", (e) => e.disabled), true, "Send waits for some text");
+    const pushes = [];
+    await p2.route(/ntfy\.test/, async (r) => { pushes.push({ url: r.request().url(), body: r.request().postData(), method: r.request().method() }); await r.fulfill({ status: 200, body: "{}", headers: { "access-control-allow-origin": "*" } }); });
     await p2.fill("#ideatext", "Add a <b>dark</b> mode");
     await p2.click("#ideasend");
     await until(() => p2.$eval("#ideamsg", (e) => e.textContent.includes("Sent")), "phone says it sent");
     eq(await p2.$eval("#ideatext", (e) => e.value), "", "box cleared");
+    await until(() => pushes.length === 1, "one phone notification sent");
+    eq(pushes[0].method + " " + pushes[0].body, "POST Add a <b>dark</b> mode", "notification carries the text");
+    eq(decodeURIComponent(pushes[0].url.split("title=")[1]), "Magic suggestion from Player 2", "and who sent it");
     await until(async () => { const j = await (await fetch("http://127.0.0.1:9000/suggestions.json?ns=demo-mtg-default-rtdb")).json(); return j && Object.values(j).some((v) => v.text === "Add a <b>dark</b> mode" && !v.uid && !v.code && v.t > 0); }, "a public copy with no room code or device id");
     await until(() => table.$eval('[data-g="menu"] .gbadge', (e) => e.textContent === "1"), "table shows 1 new suggestion");
     await table.$eval('[data-g="menu"]', (e) => e.click());
     await table.$eval("[data-ideas]", (e) => e.click());
     await until(() => table.$eval(".gm-idea p", (e) => e.textContent === "Add a <b>dark</b> mode"), "the suggestion, shown as plain text");
     eq(await table.$eval(".gm-idea b", (e) => e.textContent), "Player 2", "with who sent it");
+    await table.evaluate(() => { window.__shared = []; navigator.share = (d) => { window.__shared.push(d.text); return Promise.resolve(); }; });
+    await table.click("[data-shareidea]");
+    await until(() => table.evaluate(() => window.__shared.length === 1), "Share opens the share sheet");
+    eq(await table.evaluate(() => window.__shared[0]), "Suggestion from Player 2 in the Play phone remotes:\nAdd a <b>dark</b> mode", "with the suggestion");
     eq(await table.$('[data-g="menu"] .gbadge'), null, "badge goes once read");
     eq(await table.evaluate(() => JSON.parse(localStorage.getItem("play-ideas-v1")).length), 1, "kept on the table");
     await table.$eval("#gmodal [data-x]", (e) => e.click());
