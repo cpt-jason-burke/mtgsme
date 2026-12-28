@@ -15,7 +15,14 @@
 html{-webkit-text-size-adjust:100%;overscroll-behavior:none}
 body{margin:0;background:var(--bg);color:var(--text);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;touch-action:manipulation;
   padding:calc(12px + env(safe-area-inset-top)) 14px calc(24px + env(safe-area-inset-bottom))}
-#app{max-width:520px;margin:0 auto}
+#app,#ideabox{max-width:520px;margin:0 auto}
+#ideabox{margin-top:8px;padding-top:4px;border-top:1px solid var(--line)}
+#ideabox textarea{width:100%;font:inherit;font-size:16px;color:inherit;background:#1c1b1b;border:1px solid var(--line2);border-radius:12px;padding:10px 12px;resize:vertical}
+.idearow{display:flex;justify-content:space-between;align-items:center;margin-top:6px}
+.ideasend{background:var(--ember);border:1px solid var(--ember-hi);color:#160a03;font-weight:700;border-radius:12px;padding:9px 22px}.ideasend:disabled{opacity:.45}
+#ideamsg.ok{color:#8fe0a6}#ideamsg.bad{color:var(--bad)}
+.artpos{margin-top:12px}.artpos label{font-weight:700;margin:0}.artpos input{width:100%;padding:0;margin:6px 0 0;accent-color:var(--ember);border:0;background:none}
+.artprev{aspect-ratio:3/1;border-radius:10px;margin-top:8px;background:#222 center 30%/cover no-repeat;border:1px solid rgba(255,255,255,.15)}
 button{font:inherit;color:inherit;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
 h1{font-size:22px;margin:0 0 6px}
 h2{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:20px 2px 8px}
@@ -35,7 +42,7 @@ h2{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute
 .seat em{font-style:normal;color:var(--mute);font-size:13px;min-width:40px;text-align:right}
 .seat.taken{opacity:.45}.seat.mine{border-color:var(--ember-hi)}
 .me{position:relative;overflow:hidden;border-radius:20px;background:color-mix(in srgb,var(--pc) 35%,#111);padding:12px 12px 14px;user-select:none;-webkit-user-select:none}
-.me .bg{position:absolute;inset:0;background:center/cover no-repeat;opacity:.55}
+.me .bg{position:absolute;inset:0;background:center 30%/cover no-repeat;opacity:.55}
 .me .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.55))}
 .me>*:not(.bg){position:relative}
 .top{display:flex;align-items:center;justify-content:space-between}
@@ -97,6 +104,13 @@ h2{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute
 </head>
 <body>
 <main id="app"></main>
+<section id="ideabox" hidden aria-labelledby="ideah">
+  <h2 id="ideah">Suggestion box</h2>
+  <p class="mute small">Got an idea for this app? Send it to the table.</p>
+  <textarea id="ideatext" maxlength="500" rows="3" placeholder="Your suggestion"></textarea>
+  <div class="idearow"><span id="ideacount" class="mute small">0 / 500</span><button id="ideasend" class="ideasend" disabled>Send</button></div>
+  <p id="ideamsg" class="small" role="status"></p>
+</section>
 <script src="play-shared.js"></script>
 <script src="firebase-config.js"></script>
 <script src="remote.js"></script>

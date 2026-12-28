@@ -116,6 +116,14 @@
         }
       };
       offs.push(F.onChildAdded(roomRef(c, code, "ops"), (s) => { queue.push(s); drain(); }));
+      // Suggestions from phones: kept on this device, then taken off the database. Before those rules are
+      // published, reading them is refused; the rest of the room works the same.
+      if (opts.idea) offs.push(F.onChildAdded(F.ref(c.db, "ideas/" + code), (s) => {
+        const v = s.val() || {};
+        if (h.code !== code) return;
+        try { if (typeof v.text === "string" && v.text.trim()) opts.idea({ who: String(v.who || ""), text: v.text, t: +v.t || Date.now() }); } catch (e) { /* kept as is */ }
+        F.remove(s.ref).catch(() => {});
+      }, () => {}));
       const onl = (v) => { h.online = v; opts.changed(); if (v) publish(true); };
       c.online.cbs.push(onl); offs.push(() => { c.online.cbs = c.online.cbs.filter((f) => f !== onl); });
       publish(true);
@@ -152,6 +160,7 @@
       stopListening();
       const code = h.code; h.code = null; h.seats = {}; h.members = {}; h.ready = false;
       if (c && code) await c.F.remove(roomRef(c, code)).catch(() => {});
+      if (c && code) await c.F.remove(c.F.ref(c.db, "ideas/" + code)).catch(() => {});
       opts.changed();
     };
     return h;
@@ -204,6 +213,7 @@
       for (const k of Object.keys(seats)) if (seats[k] === c.uid && +k !== pid) await c.F.remove(roomRef(c, p.code, "seats/" + k)).catch(() => {});
     };
     p.release = (pid) => c.F.remove(roomRef(c, p.code, "seats/" + pid));
+    p.idea = (text, who) => c.F.push(c.F.ref(c.db, "ideas/" + p.code), { uid: c.uid, who: String(who || "").slice(0, 30), text: String(text).slice(0, 500), t: c.F.serverTimestamp() });
     p.send = (op) => c.F.push(roomRef(c, p.code, "ops"), Object.assign({ uid: c.uid, t: c.F.serverTimestamp() }, op));
     p.leave = async (room) => {
       stopListening();

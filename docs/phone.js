@@ -45,6 +45,7 @@
 
   // ---------- screens ----------
   function render() {
+    ideaBox.hidden = true;   // shown again with the player's screen
     if (!window.MTGRemote || !MTGRemote.available()) {
       app.innerHTML = '<div class="card"><h1>Phone remote</h1><p class="mute">Phone remotes aren\'t set up for this app yet.</p></div>';
       return;
@@ -96,7 +97,7 @@
     const c = me.c || {};
     const keepScroll = window.scrollY;
     app.innerHTML =
-      '<div class="me" style="--pc:' + me.color + '"><div class="bg" data-art="' + esc(waits.art ? waits.art.v : me.art) + '"></div>' +
+      '<div class="me" style="--pc:' + me.color + '"><div class="bg" data-art="' + esc(waits.art ? waits.art.v : me.art) + '" style="background-position:center ' + yOf(me) + '%"></div>' +
         '<div class="top"><button class="name" data-a="rename">' + esc(waits.name ? waits.name.v : me.name) + ' ✎</button><span class="topr"><button class="artbtn" data-a="art">🖼 Background</button><span class="dot' + (online ? "" : " off") + '" title="' + (online ? "Connected" : "Reconnecting") + '"></span></span></div>' +
         '<div id="lost">' + lostHTML(me, why) + "</div>" +
         '<div class="liferow"><button class="lb" data-d="-1" aria-label="Lose 1 life. Hold to lose 10 at a time.">−</button><div class="life"><span id="life">' + esc(me.life) + '</span><span class="delta" id="delta"></span></div><button class="lb" data-d="1" aria-label="Gain 1 life. Hold to gain 10 at a time.">+</button></div>' +
@@ -122,7 +123,37 @@
     shape = shapeKey();
     hydrateArt();
     koFx(me);
+    posSync(me);
+    ideaBox.hidden = false;
   }
+  // ---------- suggestion box ----------
+  // Outside #app, so a redraw from the table never wipes what someone is typing.
+  const ideaBox = $("#ideabox"), ideaText = $("#ideatext"), ideaSend = $("#ideasend"), ideaMsg = $("#ideamsg");
+  const ideaDraftKey = "phone-idea-draft";
+  ideaText.value = store.get(ideaDraftKey, "") || "";
+  const ideaState = () => {
+    const n = ideaText.value.trim().length;
+    $("#ideacount").textContent = ideaText.value.length + " / 500";
+    ideaSend.disabled = !n || ideaSend.dataset.busy === "1";
+  };
+  ideaText.addEventListener("input", () => { store.set(ideaDraftKey, ideaText.value); ideaMsg.textContent = ""; ideaMsg.className = "small"; ideaState(); });
+  ideaSend.addEventListener("click", async () => {
+    const text = ideaText.value.trim();
+    if (!text || !phone || !phone.code) return;
+    const me = mySeat() == null ? null : P(mySeat());
+    ideaSend.dataset.busy = "1"; ideaState();
+    ideaMsg.className = "small mute"; ideaMsg.textContent = "Sending…";
+    try {
+      await phone.idea(text, me ? me.name : "");
+      ideaText.value = ""; store.set(ideaDraftKey, "");
+      ideaMsg.className = "small ok"; ideaMsg.textContent = "✓ Sent. Thanks! It's waiting on the table.";
+    } catch (e) {
+      ideaMsg.className = "small bad"; ideaMsg.textContent = "Your suggestion didn't send. Try again in a moment.";
+    }
+    ideaSend.dataset.busy = ""; ideaState();
+  });
+  ideaState();
+
   // ---------- background art picker ----------
   // It sits outside #app, so a redraw from the table doesn't close it while someone types.
   let artBox = null, artTimer = null, artSeq = 0;
@@ -134,6 +165,8 @@
     artBox.innerHTML = '<div class="artcard" role="dialog" aria-label="Background art"><label for="artq">Background art</label>' +
       '<input id="artq" placeholder="Search any card name" autocomplete="off" autocapitalize="none" spellcheck="false">' +
       '<div class="artres" id="artres"></div>' +
+      '<div class="artpos" id="artpos" hidden><label for="arty">Picture position</label><div class="mute small">Slide to choose which part of the art shows on the table.</div>' +
+      '<div class="artprev" id="artprev"></div><input type="range" id="arty" min="0" max="100" step="5" aria-label="Move the picture up or down"></div>' +
       '<div class="artfoot"><button data-art-clear>Remove background</button><button data-art-close>Done</button></div></div>';
     document.body.appendChild(artBox);
     const q = artBox.querySelector("#artq"), res = artBox.querySelector("#artres");
@@ -157,10 +190,40 @@
       const me = P(mySeat()); if (!me) return;
       if ((me.art || "") === n && !waits.art) { setNote(n ? "That's already your background." : "You have no background now.", 3000); return patchTop(); }
       expect("art", n, n ? "background" : "plain background");
+      yLocal = null; clearTimeout(ySend);
       send({ a: "art", n });
+      posSync(me);
     });
     q.addEventListener("keydown", (e) => { if (e.key === "Escape") closeArt(); });
+    const ys = artBox.querySelector("#arty");
+    ys.addEventListener("input", () => {
+      yLocal = { v: +ys.value, seat: mySeat() };
+      posPreview(); const bg = $(".me .bg"); if (bg) bg.style.backgroundPosition = "center " + yLocal.v + "%";
+      clearTimeout(ySend); ySend = setTimeout(() => send({ a: "art", k: "y", d: yLocal.v - 50 }), 250);
+    });
+    posSync(P(mySeat()));
     q.focus();
+  }
+  // Which part of the art shows: 0 is the top, 100 the bottom. The slider's value counts until the table has it.
+  let yLocal = null, ySend = 0;
+  function yOf(me) {
+    if (yLocal && yLocal.seat === mySeat()) { if (me && me.artY === yLocal.v) yLocal = null; else return yLocal.v; }
+    return me && me.artY != null ? me.artY : 30;
+  }
+  function posSync(me) {
+    const box = artBox && artBox.querySelector("#artpos"); if (!box) return;
+    const art = waits.art ? waits.art.v : me && me.art || "";
+    box.hidden = !art;
+    if (!art) return;
+    const ys = artBox.querySelector("#arty");
+    if (document.activeElement !== ys && !(yLocal && yLocal.seat === mySeat())) ys.value = yOf(me);
+    const prev = artBox.querySelector("#artprev");
+    if (prev.dataset.art !== art) { prev.dataset.art = art; prev.style.backgroundImage = ""; if (window.Scry) Scry.art(art, (img) => { if (img && prev.dataset.art === art) prev.style.backgroundImage = 'url("' + img.art + '")'; }); }
+    posPreview();
+  }
+  function posPreview() {
+    const prev = artBox && artBox.querySelector("#artprev"), ys = artBox && artBox.querySelector("#arty");
+    if (prev && ys) prev.style.backgroundPosition = "center " + ys.value + "%";
   }
   // The other arts of the picked card, as pictures to tap.
   const artCache = new Map();
@@ -234,6 +297,8 @@
     const nm = $(".me .name"); if (nm) nm.textContent = (waits.name ? waits.name.v : me.name) + " ✎";
     const bg = $(".me .bg"), art = waits.art ? waits.art.v : me.art || "";
     if (bg && bg.dataset.art !== art) { bg.dataset.art = art; bg.style.backgroundImage = ""; hydrateArt(); }
+    if (bg) bg.style.backgroundPosition = "center " + yOf(me) + "%";
+    posSync(me);
     const old = $("#pnote");
     if (note) { if (old) old.outerHTML = noteHTML(); else { const m = $("#pmsg") || $(".liferow"); m.insertAdjacentHTML("afterend", noteHTML()); } }
     else if (old) old.remove();
@@ -320,6 +385,8 @@
     $("#life").textContent = me.life;
     $("#lost").innerHTML = lostHTML(me, losses(me, players()));
     koFx(me);
+    const bg = $(".me .bg"); if (bg) bg.style.backgroundPosition = "center " + yOf(me) + "%";
+    posSync(me);
     document.querySelectorAll("[data-cv]").forEach((el) => {
       const [from, slot] = el.dataset.cv.split(":").map(Number), v = cmdOf(me, from)[slot];
       el.textContent = v; el.parentElement.classList.toggle("lethal", v >= 21);
