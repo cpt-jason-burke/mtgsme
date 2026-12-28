@@ -46,9 +46,9 @@
       app.innerHTML = '<div class="card"><h1>Phone remote</h1><p class="mute">Phone remotes aren\'t set up for this app yet.</p></div>';
       return;
     }
-    if (view === "join" || !room) return renderJoin();
+    if (view === "join" || !room) { closeArt(); return renderJoin(); }
     const me = mySeat();
-    if (me == null || picking) return renderSeats(me);
+    if (me == null || picking) { closeArt(); return renderSeats(me); }
     renderPlayer(P(me));
   }
   function renderJoin() {
@@ -93,9 +93,9 @@
     const keepScroll = window.scrollY;
     app.innerHTML =
       '<div class="me" style="--pc:' + me.color + '"><div class="bg" data-art="' + esc(me.art) + '"></div>' +
-        '<div class="top"><button class="name" data-a="rename">' + esc(me.name) + ' ✎</button><span class="dot' + (online ? "" : " off") + '" title="' + (online ? "Connected" : "Reconnecting") + '"></span></div>' +
+        '<div class="top"><button class="name" data-a="rename">' + esc(me.name) + ' ✎</button><span class="topr"><button class="artbtn" data-a="art">🖼 Background</button><span class="dot' + (online ? "" : " off") + '" title="' + (online ? "Connected" : "Reconnecting") + '"></span></span></div>' +
         '<div id="lost">' + lostHTML(me, why) + "</div>" +
-        '<div class="liferow"><button class="lb" data-d="-1" aria-label="Lose 1 life">−</button><div class="life"><span id="life">' + esc(me.life) + '</span><span class="delta" id="delta"></span></div><button class="lb" data-d="1" aria-label="Gain 1 life">+</button></div>' +
+        '<div class="liferow"><button class="lb" data-d="-1" aria-label="Lose 1 life. Hold to lose 10 at a time.">−</button><div class="life"><span id="life">' + esc(me.life) + '</span><span class="delta" id="delta"></span></div><button class="lb" data-d="1" aria-label="Gain 1 life. Hold to gain 10 at a time.">+</button></div>' +
         (msg ? '<p class="err" id="pmsg">' + esc(msg) + "</p>" : "") +
         '<div class="steps">' + [-10, -5, 5, 10].map((d) => '<button data-d="' + d + '">' + (d > 0 ? "+" : "−") + Math.abs(d) + "</button>").join("") + "</div>" +
       "</div>" +
@@ -117,6 +117,50 @@
     shape = shapeKey();
     hydrateArt();
   }
+  // ---------- background art picker ----------
+  // It sits outside #app, so a redraw from the table doesn't close it while someone types.
+  let artBox = null, artTimer = null, artSeq = 0;
+  function closeArt() { clearTimeout(artTimer); artSeq++; if (artBox) artBox.remove(); artBox = null; }
+  function openArt() {
+    closeArt();
+    artBox = document.createElement("div");
+    artBox.className = "artpick";
+    artBox.innerHTML = '<div class="artcard" role="dialog" aria-label="Background art"><label for="artq">Background art</label>' +
+      '<input id="artq" placeholder="Search any card name" autocomplete="off" autocapitalize="none" spellcheck="false">' +
+      '<div class="artres" id="artres"></div>' +
+      '<div class="artfoot"><button data-art-clear>Remove background</button><button data-art-close>Done</button></div></div>';
+    document.body.appendChild(artBox);
+    const q = artBox.querySelector("#artq"), res = artBox.querySelector("#artres");
+    q.addEventListener("input", () => {
+      clearTimeout(artTimer); artSeq++;
+      const v = q.value.trim();
+      if (v.length < 2) { res.innerHTML = ""; return; }
+      artTimer = setTimeout(() => searchArt(v, res), 250);
+    });
+    artBox.addEventListener("click", (e) => {
+      if (e.target === artBox || e.target.closest("[data-art-close]")) return closeArt();
+      const b = e.target.closest("[data-art-pick], [data-art-clear]"); if (!b) return;
+      const n = b.dataset.artPick || "";
+      closeArt();
+      send({ a: "art", n });
+    });
+    q.focus();
+  }
+  async function searchArt(v, res) {
+    const seq = ++artSeq;
+    if (window.Scry && Scry.state && !Scry.state.enabled) { res.innerHTML = '<p class="mute small">Card images are turned off on this phone, so the card search is off too.</p>'; return; }
+    try {
+      const r = await fetch("https://api.scryfall.com/cards/autocomplete?q=" + encodeURIComponent(v), { headers: { Accept: "application/json" } });
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      const j = await r.json();
+      if (seq !== artSeq || !artBox) return;
+      const names = (j.data || []).slice(0, 10);
+      res.innerHTML = names.length ? names.map((n) => '<button data-art-pick="' + esc(n) + '">' + esc(n) + "</button>").join("") : '<p class="mute small">No cards match that.</p>';
+    } catch (e) {
+      if (seq === artSeq && artBox) res.innerHTML = '<p class="err small">Couldn\'t reach the card search. Check your connection and try again.</p>';
+    }
+  }
+
   const lostHTML = (me, why) => me.ko ? '<div class="lost">Knocked out</div>' : why.length ? '<div class="lost">☠ ' + esc(why[0][0]) + " · rule " + esc(why[0][1]) + "</div>" : "";
   function hydrateArt() {
     const el = $("[data-art]"); if (!el || !el.dataset.art || !window.Scry) return;
@@ -191,7 +235,46 @@
       setTimeout(() => { if (msg === m) { msg = ""; render(); } }, 5000);   // it belongs to this tap, so it doesn't linger
     });
   }
+  // Holding a button repeats it, like the table: life − / + go by 10 every 0.6 seconds,
+  // and commander damage and counters go by 1 several times a second. Lifting a held finger adds nothing more.
+  let hold = null, swallow = null;   // one held finger at a time; a second finger's taps count as usual
+  function step(b) {
+    if (b.dataset.d) { const d = +b.dataset.d * 10; bump(d); return send({ a: "life", d }); }
+    if (b.dataset.cmd) { const [from, slot, d] = b.dataset.cmd.split(":").map(Number); return send({ a: "cmd", from, slot, d }); }
+    if (b.dataset.ct) { const [k, d] = b.dataset.ct.split(":"); return send({ a: "counter", k, d: +d }); }
+  }
+  function endHold(e) {
+    if (!hold || (e && e.pointerId !== hold.id)) return;
+    clearTimeout(hold.timer);
+    if (hold.held) swallow = { key: hold.key, t: Date.now() };   // the click that follows a held press was already counted
+    hold = null;
+  }
+  app.addEventListener("pointerdown", (e) => {
+    if (hold) return;
+    const b = e.target.closest("button.lb, [data-cmd], [data-ct]:not(.flag)");
+    if (!b || b.disabled || (e.button && e.button !== 0)) return;
+    const life = !!b.dataset.d, first = 450, every = life ? 600 : 150;
+    // the page can be redrawn under a finger (a name or seat changed), so the button is found again by what it does
+    const key = life ? '.lb[data-d="' + b.dataset.d + '"]' : b.dataset.cmd ? '[data-cmd="' + b.dataset.cmd + '"]' : '[data-ct="' + b.dataset.ct + '"]';
+    const start = Date.now();
+    hold = { id: e.pointerId, key, held: false, timer: setTimeout(function rep() {
+      if (!hold) return;
+      if (Date.now() - start > 20000) return endHold();   // a lost finger-up never leaves it running
+      const now = b.isConnected ? b : app.querySelector(key);
+      if (!now) { clearTimeout(hold.timer); hold = null; return; }
+      hold.held = true; step(now);
+      hold.timer = setTimeout(rep, every);
+    }, first) };
+  });
+  ["pointerup", "pointercancel"].forEach((t) => document.addEventListener(t, endHold));
+  document.addEventListener("visibilitychange", () => endHold());
+  app.addEventListener("contextmenu", (e) => { if (e.target.closest("button")) e.preventDefault(); });
+
   app.addEventListener("click", async (e) => {
+    if (swallow) {
+      const sw = swallow; swallow = null;
+      if (Date.now() - sw.t < 1000 && e.target.closest(sw.key)) return;
+    }
     const b = e.target.closest("button"); if (!b || b.disabled) return;
     if (b.dataset.d) { const d = +b.dataset.d; bump(d); return send({ a: "life", d }); }
     if (b.dataset.cmd) { const [from, slot, d] = b.dataset.cmd.split(":").map(Number); return send({ a: "cmd", from, slot, d }); }
@@ -207,6 +290,7 @@
     if (a === "clock") return send({ a: "clock" });
     if (a === "seats") { picking = true; msg = ""; return render(); }
     if (a === "back") { picking = false; msg = ""; return render(); }
+    if (a === "art") return openArt();
     if (a === "rename") {
       const me = P(mySeat()); if (!me) return;
       const n = prompt("Your name", me.name);

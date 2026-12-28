@@ -484,6 +484,19 @@
       // in place, so a window open on the table stays open
       const btn = $('.pinner[data-pid="' + pid + '"] .pname'); if (btn) btn.textContent = n;
       document.querySelectorAll('#game [data-cmd$=":' + pid + ':0"] i, #game [data-cmd$=":' + pid + ':1"] i').forEach((el) => (el.textContent = shortName(n)));
+    } else if (op.a === "art") {
+      // a card name from the phone's search; an empty one clears the background
+      const n = String(op.n || "").replace(/[\u0000-\u001f]/g, "").trim().slice(0, 150) || null;
+      if (n === (P(pid).art || null)) return;
+      P(pid).art = n; save();
+      // in place, like a rename, so a window open on the table stays open
+      const cells = [...document.querySelectorAll('#game .pinner[data-pid="' + pid + '"] .pbg, #game [data-cmd$=":' + pid + ':0"]')];
+      // and the commander damage window, if it's open with this player's row
+      document.querySelectorAll('#gmodal [data-cmdd^="' + pid + ':0:"]').forEach((b) => { const a = b.closest(".gm-cmd") && b.closest(".gm-cmd").querySelector(".gm-cmdart"); if (a && !cells.includes(a)) cells.push(a); });
+      cells.forEach((el) => {
+        el.dataset.art = n || ""; el.style.backgroundImage = "";
+        if (n && window.Scry) Scry.get(n, (img) => { if (img && el.dataset.art === n) el.style.backgroundImage = 'url("' + img.art + '")'; });
+      });
     }
   }
   function remoteChanged() {
