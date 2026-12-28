@@ -172,6 +172,7 @@ async function until(fn, what, ms) {
     p1._answer = "Jason";
     await p1.click('[data-a="rename"]');
     await until(() => table.$eval('.pinner[data-pid="0"] .pname', (e) => e.textContent === "Jason"), "name on table");
+    await until(() => p1.$eval("#pnote", (e) => e.textContent.includes("✓")), "the phone says the table has the name");
   });
   await t("phone picks background art from a card search, and the table shows it", async () => {
     await p1.route(/cards\/autocomplete/, (r) => r.fulfill({ json: { object: "catalog", data: ["Sol Ring", "Solemn Simulacrum"] } }));
@@ -182,6 +183,7 @@ async function until(fn, what, ms) {
     await p1.click('[data-art-pick="Solemn Simulacrum"]');
     await until(() => table.$eval('.pinner[data-pid="0"] .pbg', (e) => e.dataset.art === "Solemn Simulacrum"), "art on the table");
     await until(() => p1.$eval(".me .bg", (e) => e.dataset.art === "Solemn Simulacrum"), "art on the phone");
+    await until(() => p1.$eval("#pnote", (e) => e.textContent.includes("✓")), "the phone says the table has the background");
     await until(() => p2.$eval('.cmd span', () => true), "phone 2 still fine");
     await p1.click('[data-a="art"]');
     await p1.click("[data-art-clear]");

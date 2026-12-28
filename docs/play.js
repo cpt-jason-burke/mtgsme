@@ -478,26 +478,34 @@
       if (def) changeCounter(pid, def.k, def.flag ? 1 : Math.sign(d));
     } else if (op.a === "clock" && game.clock.on) clockTap(pid);
     else if (op.a === "name") {
-      const n = String(op.s || "").trim().slice(0, 18);
-      if (!n) return;
+      const n = Array.from(String(op.s || "").trim()).slice(0, 18).join("");
+      if (!n || n === P(pid).name) return;
       P(pid).name = n; save();
       // in place, so a window open on the table stays open
       const btn = $('.pinner[data-pid="' + pid + '"] .pname'); if (btn) btn.textContent = n;
+      flashPanel(pid);
       document.querySelectorAll('#game [data-cmd$=":' + pid + ':0"] i, #game [data-cmd$=":' + pid + ':1"] i').forEach((el) => (el.textContent = shortName(n)));
     } else if (op.a === "art") {
       // a card name from the phone's search; an empty one clears the background
-      const n = String(op.n || "").replace(/[\u0000-\u001f]/g, "").trim().slice(0, 150) || null;
+      const n = Array.from(String(op.n || "").replace(/[\u0000-\u001f]/g, "").trim()).slice(0, 150).join("") || null;
       if (n === (P(pid).art || null)) return;
       P(pid).art = n; save();
       // in place, like a rename, so a window open on the table stays open
       const cells = [...document.querySelectorAll('#game .pinner[data-pid="' + pid + '"] .pbg, #game [data-cmd$=":' + pid + ':0"]')];
       // and the commander damage window, if it's open with this player's row
       document.querySelectorAll('#gmodal [data-cmdd^="' + pid + ':0:"]').forEach((b) => { const a = b.closest(".gm-cmd") && b.closest(".gm-cmd").querySelector(".gm-cmdart"); if (a && !cells.includes(a)) cells.push(a); });
+      flashPanel(pid);
       cells.forEach((el) => {
         el.dataset.art = n || ""; el.style.backgroundImage = "";
         if (n && window.Scry) Scry.get(n, (img) => { if (img && el.dataset.art === n) el.style.backgroundImage = 'url("' + img.art + '")'; });
       });
     }
+  }
+  // A quick ring around a player's panel when their phone changes their name or background, so the table sees it happen.
+  function flashPanel(pid) {
+    const el = $('#game .pinner[data-pid="' + pid + '"]'); if (!el) return;
+    const f = document.createElement("div"); f.className = "pflash";
+    el.appendChild(f); setTimeout(() => f.remove(), 1200);
   }
   function remoteChanged() {
     if (open) update();
