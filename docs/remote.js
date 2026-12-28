@@ -124,6 +124,7 @@
         const watchIdeas = () => {
           ideaTry = null;
           if (h.code !== code) return;
+          let refused = false;
           ideaOff = F.onChildAdded(F.ref(c.db, "ideas/" + code), (s) => {
             const v = s.val() || {};
             if (h.code !== code) return;
@@ -132,13 +133,13 @@
             try { if (typeof v.text === "string" && v.text.trim()) kept = opts.idea({ uid: String(v.uid || ""), who: String(v.who || ""), text: v.text, t: +v.t || Date.now() }) !== false; } catch (e) { kept = false; }
             if (kept) F.remove(s.ref).catch(() => {});   // not kept: left for the next time this table connects
           }, (e) => {
-            ideaOff = null;
+            refused = true; ideaOff = null;
             if (h.code !== code) return;
             if (denied(e) && !h.ideasOff) { h.ideasOff = true; opts.changed(); }
             ideaTry = setTimeout(watchIdeas, 20000);
           });
           // A listen that isn't refused within a few seconds is working, even with no suggestions yet.
-          setTimeout(() => { if (ideaOff && h.code === code && h.ideasOff) { h.ideasOff = false; opts.changed(); } }, 4000);
+          setTimeout(() => { if (!refused && h.code === code && h.ideasOff) { h.ideasOff = false; opts.changed(); } }, 4000);
         };
         watchIdeas();
         offs.push(() => { if (ideaTry) clearTimeout(ideaTry); ideaTry = null; if (ideaOff) ideaOff(); ideaOff = null; });
