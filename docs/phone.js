@@ -187,15 +187,16 @@
       // page moves, and the tap can land on the dimmed area beside the list.
       if (e.target.closest("[data-art-close]")) return closeArt();
       if (e.target.closest("[data-partner]")) {
-        partnerMode = true; res.innerHTML = '<p class="artname">Search your partner commander</p>';
+        partnerMode = true; res.innerHTML = '<p class="artname">Search your partner commander <button class="addpartner" data-partner-cancel>Cancel</button></p>';
         q.value = ""; q.placeholder = "Search your partner's name"; q.focus(); return;
       }
       if (e.target.closest("[data-partner-clear]")) { sendPartner(""); return; }
+      if (e.target.closest("[data-partner-cancel]")) { endPartner(); res.innerHTML = ""; return; }
       const b = e.target.closest("[data-art-pick], [data-art-clear]"); if (!b) return;
       const n = b.dataset.artPick || "";
       if (partnerMode && n) {
         // a partner is just a card name; its art shows on the commander damage tiles
-        partnerMode = false; q.blur(); q.value = ""; q.placeholder = "Search any card name"; res.innerHTML = "";
+        endPartner(); q.blur(); res.innerHTML = "";
         sendPartner(window.Scry && Scry.artName ? Scry.artName(n) : n); return;
       }
       // Picking a card keeps the box open on that card's other arts; Remove and Done close it.
@@ -217,11 +218,16 @@
     artBox.querySelector("#iscmd").addEventListener("change", (e) => {
       const me = P(mySeat()); if (!me) return;
       const on = e.target.checked;
+      if (!on && partnerMode) { endPartner(); artBox.querySelector("#artres").innerHTML = ""; }
       expect("isCmd", on ? true : "", on ? "commander" : "commander setting");
       send({ a: "art", k: "c", d: on ? 1 : 0 });
     });
     posSync(P(mySeat()));
     q.focus();
+  }
+  function endPartner() {
+    partnerMode = false;
+    const q = artBox && artBox.querySelector("#artq"); if (q) { q.value = ""; q.placeholder = "Search any card name"; }
   }
   function sendPartner(n) {
     const me = P(mySeat()); if (!me) return;
@@ -240,7 +246,7 @@
     const cb = box.querySelector("#iscmd"); if (cb.checked !== on) cb.checked = on;
     const p2 = waits.art2 ? waits.art2.v : me && me.art2 || "";
     const row = box.querySelector("#partnerrow");
-    const html = !on ? "" : p2 ? '<div class="partner">Partner: <b>' + esc(p2) + '</b> <button data-partner-clear>Remove</button></div>' : '<button class="addpartner" data-partner>+ Add a partner commander</button>';
+    const html = p2 ? '<div class="partner">Partner: <b>' + esc(p2) + '</b> <button data-partner-clear>Remove</button></div>' : (on ? '<button class="addpartner" data-partner>+ Add a partner commander</button>' : "");
     if (row.innerHTML !== html) row.innerHTML = html;
   }
   // Which part of the art shows: 0 is the top, 100 the bottom. The slider's value counts until the table has it.

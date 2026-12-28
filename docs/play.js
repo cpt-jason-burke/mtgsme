@@ -270,7 +270,7 @@
     const opps = game.players.filter((q) => q.id !== p.id);
     const tiles = opps.map((q) => [0, q.art2 ? 1 : -1].filter((s) => s >= 0).map((slot) =>
       '<button class="ctile2" data-cmd="' + p.id + ":" + q.id + ":" + slot + '" style="--pc:' + q.color + '" data-art="' + esc(slot ? q.art2 : q.art) + '"><b data-cv="' + p.id + ":" + q.id + ":" + slot + '">0</b><i>' + esc(shortName(q.name)) + "</i></button>").join("")).join("");
-    return '<div class="pcell" data-rot="' + rot + '" style="' + pos + '"><div class="pinner" data-pid="' + p.id + '" style="--pc:' + p.color + '">' +
+    return '<div class="pcell" data-rot="' + rot + '" style="' + pos + '"><div class="pinner' + (cmdLine(p) ? " hascmd" : "") + '" data-pid="' + p.id + '" style="--pc:' + p.color + '">' +
       '<div class="pbg" data-art="' + esc(p.art) + '" style="background-position:' + artPos(p) + '"></div>' +
       '<div class="pzone plus" data-z="' + p.id + ':1"><span>+</span></div><div class="pzone minus" data-z="' + p.id + ':-1"><span>−</span></div>' +
       '<button class="pname" data-menu="' + p.id + '">' + banner(p) + "</button>" +
@@ -302,7 +302,13 @@
   // The name banner: the player's name, and their commander (and partner) under it when they've marked the art as theirs.
   const cmdLine = (p) => (p.isCmd && p.art ? artLabel(p.art) + (p.art2 ? " & " + artLabel(p.art2) : "") : "");
   const banner = (p) => '<span class="pn">' + esc(p.name) + "</span>" + (cmdLine(p) ? '<small class="pcn">' + esc(cmdLine(p)) + "</small>" : "");
-  function setBanner(pid) { const b = $('#game .pinner[data-pid="' + pid + '"] .pname'); if (b) b.innerHTML = banner(P(pid)); }
+  function setBanner(pid) {
+    const el = $('#game .pinner[data-pid="' + pid + '"]'); if (!el) return;
+    el.classList.toggle("hascmd", !!cmdLine(P(pid)));
+    const b = el.querySelector(".pname"); if (b) b.innerHTML = banner(P(pid));
+  }
+  // A new background that's another card isn't the commander any more; another art of the same card still is.
+  function newArt(p, v) { if (artLabel(v) !== artLabel(p.art)) p.isCmd = false; p.art = v; p.artY = null; }
   // Refresh numbers and highlights without rebuilding the panels (so a held finger is not interrupted).
   function update() {
     if (!open || !game) return;
@@ -455,8 +461,8 @@
       if (t.dataset.day !== undefined) { game.day = t.dataset.day; save(); return playerMenu(pid, "counters"); }
       if (t.dataset.cmdd) { const [from, slot, d] = t.dataset.cmdd.split(":").map(Number); changeCmd(pid, from, slot, d); haptic(); return playerMenu(pid, "cmd"); }
       if (t.dataset.color) { p.color = t.dataset.color; save(); render(); return playerMenu(pid, "player"); }
-      if (t.dataset.setalt) { p.art = t.dataset.setalt; p.artY = null; pickingArt2 = false; save(); render(); return playerMenu(pid, "player"); }
-      if (t.dataset.setart) { if (pickingArt2) { p.art2 = t.dataset.setart; pickingArt2 = false; } else { p.art = t.dataset.setart; p.artY = null; } save(); render(); return playerMenu(pid, "player"); }
+      if (t.dataset.setalt) { newArt(p, t.dataset.setalt); pickingArt2 = false; save(); render(); return playerMenu(pid, "player"); }
+      if (t.dataset.setart) { if (pickingArt2) { p.art2 = t.dataset.setart; pickingArt2 = false; } else newArt(p, t.dataset.setart); save(); render(); return playerMenu(pid, "player"); }
       if (t.dataset.art2 !== undefined) { pickingArt2 = true; $("#part").placeholder = "Search the partner's card"; $("#part").focus(); return; }
       if (t.dataset.clear2 !== undefined) { p.art2 = null; save(); render(); return playerMenu(pid, "player"); }
       if (t.dataset.iscmd !== undefined) { p.isCmd = !p.isCmd; save(); setBanner(pid); return playerMenu(pid, "player"); }
@@ -630,7 +636,7 @@
       // a card name from the phone's search; an empty one clears the background
       const n = Array.from(String(op.n || "").replace(/[\u0000-\u001f]/g, "").trim()).slice(0, 150).join("") || null;
       if (n === (P(pid).art || null)) return;
-      P(pid).art = n; P(pid).artY = null; if (!n) P(pid).isCmd = false; save(); setArtY(pid); setBanner(pid);
+      newArt(P(pid), n); save(); setArtY(pid); setBanner(pid);
       // in place, like a rename, so a window open on the table stays open
       const cells = [...document.querySelectorAll('#game .pinner[data-pid="' + pid + '"] .pbg, #game [data-cmd$=":' + pid + ':0"]')];
       // and the commander damage window, if it's open with this player's row

@@ -426,11 +426,12 @@ body.ingame{overflow:hidden}
 .pzone.down{background:rgba(255,255,255,.08)}
 /* life total: smaller and a little low by default, so it covers less of the art; ☰ > Life numbers changes it */
 .pinner{--lfs:clamp(34px,11vmin,100px);--ly:60%;--lt:-50%;--lk:.5;--bh:34px}
-.pinner:has(.pcn){--bh:50px}
+.pinner.hascmd{--bh:50px}
 #game[data-lsize="big"] .pinner{--lfs:clamp(48px,18vmin,150px);--ly:50%}
 #game[data-lpos="top"] .pinner{--ly:calc(var(--bh) + 6px);--lt:0%;--lk:1}
+#game[data-lpos="top"] .pbadges{top:calc(var(--ly) + var(--lfs) + 8px)}
 #game[data-lpos="top"] .pzone.plus{align-items:center;justify-content:flex-end;padding:0 18px 0 0}
-.plife{position:absolute;left:0;right:0;top:var(--ly);transform:translateY(var(--lt));text-align:center;font-size:var(--lfs);font-weight:800;line-height:1;color:var(--lc,color-mix(in srgb,var(--pc) 35%,#fff));text-shadow:0 2px 10px rgba(0,0,0,.85),0 0 2px rgba(0,0,0,.9);pointer-events:none;font-variant-numeric:tabular-nums}
+.plife{position:absolute;left:0;right:0;top:var(--ly);transform:translateY(var(--lt));text-align:center;font-size:var(--lfs);font-weight:800;line-height:1;color:#fff;color:var(--lc,color-mix(in srgb,var(--pc) 35%,#fff));text-shadow:0 2px 10px rgba(0,0,0,.85),0 0 2px rgba(0,0,0,.9);pointer-events:none;font-variant-numeric:tabular-nums}
 #game[data-lcolor="white"] .plife{--lc:#fff}
 #game[data-lcolor="gold"] .plife{--lc:#ffd27a}
 .pdelta{position:absolute;left:0;right:0;top:calc(var(--ly) + var(--lfs) * var(--lk) + 4px);text-align:center;font-size:22px;font-weight:800;color:#8fe0a6;opacity:0;transition:opacity .2s;pointer-events:none;text-shadow:0 2px 8px #000}
