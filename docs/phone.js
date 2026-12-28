@@ -141,10 +141,13 @@
       if (v.length < 2) { res.innerHTML = ""; return; }
       artTimer = setTimeout(() => searchArt(v, res), 250);
     });
+    // Keeps the keyboard up while a result is pressed, so nothing moves under the finger before the tap counts.
+    res.addEventListener("mousedown", (e) => { if (e.target.closest("button")) e.preventDefault(); });
+    res.addEventListener("touchstart", () => {}, { passive: true });   // lets Safari show the pressed colour
     artBox.addEventListener("click", (e) => {
-      // On a phone, the tap that hides the keyboard can land beside a result, so the dimmed area
-      // closes it only once the keyboard is down.
-      if (e.target.closest("[data-art-close]") || (e.target === artBox && document.activeElement !== q)) return closeArt();
+      // Only Done closes it. On iPhone and iPad, the tap on a result first hides the keyboard, the
+      // page moves, and the tap can land on the dimmed area beside the list.
+      if (e.target.closest("[data-art-close]")) return closeArt();
       const b = e.target.closest("[data-art-pick], [data-art-clear]"); if (!b) return;
       const n = b.dataset.artPick || "";
       closeArt();
