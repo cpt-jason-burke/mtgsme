@@ -123,27 +123,26 @@ async function until(fn, what, ms) {
     await p.ctx.close();
   });
 
-  await t("a count check that was already out when the line dropped is checked again", async () => {
-    let lefts = 0, freeFirst;
-    const firstLeft = new Promise((r) => { freeFirst = r; });
+  await t("no count check goes out while a question is out, and one follows it", async () => {
+    let lefts = 0, freeAsk;
+    const askOut = new Promise((r) => { freeAsk = r; });
     const p = await phone({ judge: async (path) => {
-      if (path === "/left") { const n = ++lefts; if (n === 2) await firstLeft; return { status: 200, json: { left: n === 1 ? 5 : n === 2 ? 5 : 4 } }; }
-      await new Promise((r) => setTimeout(r, 150)); return "drop";
+      if (path === "/left") { ++lefts; return { status: 200, json: { left: lefts === 1 ? 5 : 4 } }; }
+      await askOut; return "drop";
     } });
     await seat(p);
     await until(() => txt(p, "#judgeleft").then((s) => s.includes("5 questions left")), "first count");
     await p.fill("#judgetext", "Can I respond to a cascade trigger?");
     await p.click("#judgesend");
-    // The box really re-shows while the question is out, so a count check goes out (and hangs).
+    // The box really re-shows while the question is out.
     await p.evaluate(async () => { const b = document.getElementById("ideabox"); b.hidden = true; await new Promise((r) => setTimeout(r, 30)); b.hidden = false; });
-    await until(() => lefts === 2, "count check out");
+    await new Promise((r) => setTimeout(r, 200));
+    eq(lefts, 1, "count checks while the question is out");
+    freeAsk();   // the line drops; the helper may have counted it
     await until(() => txt(p, "#judgemsg").then((s) => s.includes("Couldn't reach the judge")), "dropped");
-    freeFirst();   // the old check now answers with the count from before the question
-    await until(() => lefts === 3, "checked again");
     await until(() => txt(p, "#judgeleft").then((s) => s.includes("4 questions left")), "the newer count");
     await new Promise((r) => setTimeout(r, 200));
-    const s2 = await txt(p, "#judgeleft");
-    if (!s2.includes("4 questions left")) throw new Error("older count came back: " + s2);
+    if (lefts > 3) throw new Error("too many count checks: " + lefts);
     await p.ctx.close();
   });
 
@@ -294,10 +293,11 @@ async function until(fn, what, ms) {
     await p.ctx.close();
   });
   await t("a question given back after a failure shows the right count", async () => {
-    let release; const slow = new Promise((r) => { release = r; });
+    let release, released = false; const slow = new Promise((r) => { release = () => { released = true; r(); }; });
     let lefts = 0;
     const p = await phone({ judge: async (path) => {
-      if (path === "/left") { lefts++; return { status: 200, json: { left: lefts === 1 ? 5 : 4 } }; }
+      // While the question is out the helper holds it as counted (4); once given back, 5.
+      if (path === "/left") { lefts++; return { status: 200, json: { left: lefts === 1 || released ? 5 : 4 } }; }
       await slow; return { status: 503, json: { error: "busy", message: "The judge is busy right now. Your question wasn't counted.", left: 5 } };
     } });
     await seat(p);
@@ -305,10 +305,12 @@ async function until(fn, what, ms) {
     await p.fill("#judgetext", "Does trample go through deathtouch?");
     await p.click("#judgesend");
     await p.evaluate(async () => { const i = document.getElementById("ideabox"); i.hidden = true; await new Promise((r) => setTimeout(r, 30)); i.hidden = false; });
-    await until(() => lefts === 2, "count checked while the question is out");
-    await new Promise((r) => setTimeout(r, 100));
+    await new Promise((r) => setTimeout(r, 150));
+    eq(lefts, 1, "no count check while the question is out");
     release();
     await until(() => txt(p, "#judgemsg").then((s) => s.includes("busy")), "busy shown");
+    await until(() => lefts === 2, "the waiting check goes out after");
+    await new Promise((r) => setTimeout(r, 150));
     const s2 = await txt(p, "#judgeleft");
     if (!s2.includes("5 questions left")) throw new Error("wrong count after the give-back: " + s2);
     await p.ctx.close();

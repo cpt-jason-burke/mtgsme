@@ -83,7 +83,10 @@
     asking = true;
     // Failed or not, a count check sent before this point may be older than the
     // helper's count, so only later checks are trusted.
-    try { return await send1(path, body); } finally { asking = false; askDone = ++tick; }
+    try { return await send1(path, body); } finally {
+      asking = false; askDone = ++tick;
+      if (again) { again = false; refreshLeft(); }   // a check that waited for the question
+    }
   }
   async function send1(path, body) {
     const seq = ++tick;
@@ -125,7 +128,9 @@
   async function refreshLeft() {
     const code = room();
     if (!code) return;
-    if (checking === code) { again = true; return; }   // one more check once this one is back
+    // A check sent now would be thrown away (a question is out) or is already out:
+    // send one more once that is over.
+    if (asking || checking === code) { again = true; return; }
     lastCheck = Date.now();
     if (code !== leftFor) { left = null; full = null; leftFor = code; showLeft(); }
     checking = code;

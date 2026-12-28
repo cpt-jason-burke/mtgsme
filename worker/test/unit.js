@@ -215,7 +215,7 @@ await t("a made-up card costs little and keeps the shortcut", async () => {
   assert.match(await d.lookupCard(deep + "qqqzz no such card"), /No card/);
   const n1 = seen.length;
   assert.ok(n1 <= 3, "index, a missing file and the one above it: " + seen.join(" "));
-  assert.ok(d.split.size === realIndex.split.length, "the list is kept");
+  assert.equal((await d.splitP).size, realIndex.split.length, "the list is kept");
   await d.lookupCard("Invasion of Ikoria");
   assert.equal(seen.length - n1, 1, "the next card still goes straight to its file");
 });
@@ -226,6 +226,32 @@ await t("an unreadable index.json is tried once per question", async () => {
   const d = new Data(host, async (url) => (url.endsWith("/index.json") ? (seen.push("index.json"), new Response("x", { status: 503 })) : base(url)));
   for (const name of ["Sol Ring", "Invasion of Zendikar", "Counterspell"]) assert.match(await d.lookupCard(name), new RegExp("^## " + name));
   assert.equal(seen.filter((p) => p === "index.json").length, 1);
+  // Side by side, as the judge runs one reply's lookups.
+  const seen2 = [];
+  const d2 = new Data("https://jump8.test/judge", hostFetcher("https://jump8.test/judge", seen2));
+  const outs = await Promise.all(["Sol Ring", "Invasion of Zendikar", "Counterspell", "Invasion of Ikoria"].map((x) => d2.lookupCard(x)));
+  outs.forEach((o) => assert.match(o, /^## /));
+  assert.equal(seen2.filter((p) => p === "index.json").length, 1, "one read for lookups side by side");
+  assert.equal(seen2.filter((p) => p.startsWith("c/")).length, 4);
+});
+await t("an out-of-step list is dropped for the rest of the question", async () => {
+  const seen = [];
+  const host = "https://jump9.test/judge";
+  const d = new Data(host, hostFetcher(host, seen, { ...realIndex, split: [...realIndex.split, "so", "sol", "solr", "solri"] }));
+  const outs = await Promise.all(["Sol Ring", "Solemn Simulacrum", "Invasion of Zendikar"].map((x) => d.lookupCard(x)));
+  outs.forEach((o) => assert.match(o, /^## /));
+  assert.equal((await d.splitP).size, 0);
+  const n = seen.length;
+  assert.match(await d.lookupCard("Sol Ring"), /^## Sol Ring/);
+  assert.equal(seen.length, n, "cached files, no new walk past them");
+});
+await t("a made-up card late in a question still says it wasn't found", async () => {
+  const seen = [];
+  const host = "https://jump10.test/judge";
+  const d = new Data(host, hostFetcher(host, seen));
+  await d.lookupCard("Invasion of Ikoria");
+  d.fetches = MAX_FETCHES - 1;   // one fetch left: the missing file uses it, the check above can't run
+  assert.match(await d.lookupCard("Invasion of Qqqzz"), /No card named/);
 });
 await t("one question can't fetch more than its share of files", async () => {
   const seen = [];

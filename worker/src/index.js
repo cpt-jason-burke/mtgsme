@@ -145,6 +145,8 @@ async function handle(request, env) {
   }
   // The game itself is read alongside the seat check, so it adds no wait. It only
   // helps the answer, so it never fails the question (readState gives null on any trouble).
+  // A question that is then turned away has made one read for nothing; the phone
+  // turns Ask off when the game's questions are used up, so that stays rare.
   const state = route === "/ask" ? readState(s.dbURL, room, token) : null;
   let seat;
   try {

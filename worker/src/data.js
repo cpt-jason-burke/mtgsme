@@ -109,12 +109,13 @@ export class Data {
     // index.json lists the prefixes that were split into longer ones, so the
     // card's own file is known without walking down through them. Without the
     // list (older data, or index.json unreadable) the walk below still works.
-    if (!this.split) {
-      const index = await this.file("index.json").catch((e) => { if (e instanceof DataError) return null; throw e; });
-      this.split = new Set(index && Array.isArray(index.split) ? index.split : []);   // read once per question
-    }
+    // Lookups run side by side, so they share one read of the list.
+    this.splitP = this.splitP || this.file("index.json")
+      .catch((e) => { if (e instanceof DataError) return null; throw e; })
+      .then((index) => new Set(index && Array.isArray(index.split) ? index.split : []));
+    const split = await this.splitP;
     let len = 2;
-    while (len < MAX_PREFIX && this.split.has(prefix(n, len))) len++;
+    while (len < MAX_PREFIX && split.has(prefix(n, len))) len++;
     const jumped = len > 2;
     for (; len <= MAX_PREFIX; len++) {
       const f = await this.file("c/" + prefix(n, len) + ".json");
@@ -122,8 +123,9 @@ export class Data {
         // No file: either no card starts this way, or the list is out of step
         // with the card files. The file one letter up tells which.
         if (jumped && len > 2) {
-          const up = await this.file("c/" + prefix(n, len - 1) + ".json");
-          if (!(up && up._split === true)) { this.split = new Set(); return this.cardEntry(n); }
+          // If that check can't be made (out of time or lookups), the list most likely holds.
+          const up = await this.file("c/" + prefix(n, len - 1) + ".json").catch((e) => { if (e instanceof DataError) return { _split: true }; throw e; });
+          if (!(up && up._split === true)) { this.splitP = Promise.resolve(new Set()); return this.cardEntry(n); }
         }
         return { hit: null, near: [] };
       }
