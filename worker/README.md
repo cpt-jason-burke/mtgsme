@@ -22,6 +22,17 @@ The Claude key lives only here, as a Cloudflare secret. It is never in the websi
 5. Claude answers, looking up cards and rules with three tools (`lookup_card`, `get_rule`,
    `search_rules`) that read the files in `docs/data/judge/` on the live site.
 
+Besides the rules, Claude reads two more things before it answers:
+
+- **The table's earlier rulings** (`src/rulings.js`): conclusions the group worked out before,
+  each checked against the rules and the cards' official rulings. The tests check that every card
+  and rule number in them exists. To add one, copy the shape of the others; mark it Unsettled
+  when no official source decides it. Keep it to rules, with nothing about people.
+- **The current game** (`src/game.js`): the players, their commanders (when the table has marked
+  the art as their commander), life, counters, commander damage and whose turn it is, read from
+  the room, with the asking player marked. If the game can't be read, the question goes on
+  without it.
+
 If something fails before Claude is asked, the question isn't counted. If Claude was asked but
 the answer failed, only the player's game count is given back (the daily counts stay), so a fault
 can't run up the bill. A question Claude declines still counts.
@@ -56,6 +67,7 @@ declines are retried on a fallback model (the logs say `no_fallbacks` when it's 
 ## Known limits
 
 - Anyone who knows the site can make their own room and ask from it, because rooms and seats use anonymous sign-in. The most they can use is the table's daily total (`PER_DAY_TOTAL` in wrangler.toml), and the monthly spending limit in the Claude Console caps the bill. If this ever happens, lower the daily total or switch the helper off by emptying `DATA_URL`.
+- The game details are what the table app shows. The judge doesn't see the battlefield, so a question about cards in play still needs to name them.
 - Card lookups match names closely but not loosely: a very short or very garbled name may come back as "not found", and the judge then asks for more of the name.
 
 ## Testing

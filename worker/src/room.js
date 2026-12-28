@@ -18,8 +18,9 @@ async function read(dbURL, path, token, fetcher) {
   try { return await res.json(); } catch { throw new RoomError("db", "unreadable game data"); }
 }
 
-// Returns { created } (the room's start time, which tells games apart when a
-// code is reused), or throws RoomError.
+// Returns { created, seat }: the room's start time, which tells games apart
+// when a code is reused, and the player's seat (the table's id for them).
+// Throws RoomError.
 export async function checkSeat(dbURL, code, uid, token, fetcher = fetch) {
   if (!CODE_RE.test(code || "")) throw new RoomError("bad_request", "bad room code");
   const [seats, created] = await Promise.all([
@@ -28,7 +29,26 @@ export async function checkSeat(dbURL, code, uid, token, fetcher = fetch) {
   ]);
   if (typeof created !== "number") throw new RoomError("room_gone", "no such game");
   // The database hands back seats 0, 1, 2 as a list, and gappy seats as an object.
-  const holders = seats && typeof seats === "object" ? Object.values(seats) : [];
-  if (!holders.includes(uid)) throw new RoomError("not_seated", "no seat");
-  return { created };
+  const mine = seats && typeof seats === "object" ? Object.entries(seats).find(([, v]) => v === uid) : null;
+  if (!mine) throw new RoomError("not_seated", "no seat");
+  return { created, seat: Number(mine[0]) };
+}
+
+export const MAX_STATE_BYTES = 64 * 1024;   // a 6-player game's state is a few kilobytes
+
+// The table's current game (players, life, counters), for the judge to read.
+// It only helps the answer, so any problem gives null and the question goes on without it.
+export async function readState(dbURL, code, token, fetcher = fetch) {
+  if (!CODE_RE.test(code || "")) return null;
+  try {
+    const url = `${dbURL.replace(/\/+$/, "")}/rooms/${code}/state.json?auth=${encodeURIComponent(token)}`;
+    const res = await fetcher(url, { signal: AbortSignal.timeout(5000) });
+    if (!res.ok) return null;
+    const text = await res.text();
+    if (text.length > MAX_STATE_BYTES) return null;
+    const v = JSON.parse(text);
+    return v && typeof v === "object" ? v : null;
+  } catch {
+    return null;
+  }
 }

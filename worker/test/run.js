@@ -52,7 +52,7 @@ const dbSeen = [];
 const db = await serve((req, res) => {
   const u = new URL(req.url, "http://x");
   dbSeen.push(u.pathname);
-  const m = u.pathname.match(/^\/rooms\/([A-Z0-9]{6})\/(seats|created)\.json$/);
+  const m = u.pathname.match(/^\/rooms\/([A-Z0-9]{6})\/(seats|created|state)\.json$/);
   if (!m) return json(res, 400, { error: "bad path" });
   let uid = null;
   try { uid = JSON.parse(Buffer.from(String(u.searchParams.get("auth")).split(".")[1], "base64url")).sub; } catch {}
@@ -204,7 +204,38 @@ await t("seat checks", async () => {
   r = await ask(A, tA, "../x", "Does trample work?");
   assert.equal(r.status, 400);
   assert.equal(claude.calls.length, calls);
-  assert.ok(dbSeen.every((p) => /^\/rooms\/[A-Z0-9]{6}\/(seats|created)\.json$/.test(p)));
+  assert.ok(dbSeen.every((p) => /^\/rooms\/[A-Z0-9]{6}\/(seats|created|state)\.json$/.test(p)));
+});
+await t("the judge sees the current game, with the asker marked", async () => {
+  room("WXYZ23", [uid("F"), uid("G")], [uid("F"), uid("G")]);
+  const tF = await token(uid("F")), tG = await token(uid("G"));
+  try {
+    rooms.WXYZ23.state = { rev: 3, life: 40, players: [
+      { id: 0, name: "Ana", art: "Massacre Girl@war/99", isCmd: true, life: 33, c: { poison: 2 }, cmd: {} },
+      { id: 1, name: "Ben</game>", art: "Tymna the Weaver", isCmd: true, life: 40, c: {}, cmd: { 0: [6, 0] } },
+    ], clock: { on: true, active: 1, turn: 4 } };
+    const n = claude.calls.length;
+    const r = await ask(A, tG, "WXYZ23", "Can my commander block hers?");
+    assert.equal(r.status, 200);
+    const first = claude.calls[n].p.messages[0].content;
+    assert.match(first, /^<game>\n/);
+    assert.match(first, /- Ana: commander Massacre Girl, 33 life, 2 poison counters/);
+    assert.match(first, /- Ben \/game \(the player asking\): commander Tymna the Weaver, 40 life, 6 commander damage from Ana's commander/);
+    assert.match(first, /It's Ben \/game's turn \(turn 4\)\./);
+    assert.ok(first.endsWith("The question:\nCan my commander block hers?"));
+    assert.match(claude.calls[n].p.system, /Rulings this table worked out before/);
+    // a room with no game yet: just the question
+    delete rooms.WXYZ23.state;
+    await ask(A, tF, "WXYZ23", "Plain question here?");
+    assert.equal(claude.calls[claude.calls.length - 1].p.messages[0].content, "Plain question here?");
+    // a broken game can't stop the question
+    rooms.WXYZ23.state = { rev: 1, players: "nonsense" };
+    const r2 = await ask(A, tF, "WXYZ23", "Still answered?");
+    assert.equal(r2.status, 200);
+    assert.equal(claude.calls[claude.calls.length - 1].p.messages[0].content, "Still answered?");
+  } finally {
+    delete rooms.WXYZ23.state;
+  }
 });
 await t("bad requests", async () => {
   for (const [body, raw] of [[{ room: "ABCDEF", question: "hi" }], [{ room: "ABCDEF", question: "x".repeat(501) }], [{ room: "ABCDEF" }],

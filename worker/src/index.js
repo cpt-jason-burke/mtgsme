@@ -2,8 +2,9 @@
 //
 // The phone sends a rules question with its Firebase sign-in token. This
 // Worker checks the token, checks that the player holds a seat in a live game,
-// takes one question from their allowance, asks Claude, and sends back the
-// answer. The Claude key lives only here, as a Worker secret.
+// takes one question from their allowance, asks Claude (with the current
+// game from the room), and sends back the answer. The Claude key lives only
+// here, as a Worker secret.
 //
 // POST /ask   {room, question}  ->  {answer, left}
 // POST /left  {room}            ->  {left, full}
@@ -13,7 +14,8 @@
 // The answer is plain text, so a later voice step can read it aloud as is.
 
 import { verifyIdToken, AuthError, KeysError, GOOGLE_JWKS } from "./auth.js";
-import { checkSeat, RoomError } from "./room.js";
+import { checkSeat, readState, RoomError } from "./room.js";
+import { gameSummary } from "./game.js";
 import { Data, DataError } from "./data.js";
 import { askJudge, JudgeError } from "./judge.js";
 export { Limits } from "./limits.js";
@@ -141,6 +143,8 @@ async function handle(request, env) {
     if (e instanceof KeysError) { log("keys_error", { msg: e.message }); return fail(503, "busy", h); }
     throw e;
   }
+  // The game itself is read alongside the seat check; it only helps the answer, so it never fails the question.
+  const state = route === "/ask" ? readState(s.dbURL, room, token) : null;
   let seat;
   try {
     seat = await checkSeat(s.dbURL, room, uid, token);
@@ -175,8 +179,10 @@ async function handle(request, env) {
   const started = Date.now();
   try {
     const data = new Data(env.DATA_URL);
-    const out = await askJudge(env, data, question, { start: arrived });
-    log("answered", { model: out.model, rounds: out.rounds, ms: Date.now() - started, refused: out.refused, ...out.usage });
+    let game = "";
+    try { game = gameSummary(await state, seat.seat); } catch (e) { log("game_unreadable", { msg: String(e && e.message).slice(0, 200) }); }
+    const out = await askJudge(env, data, question, { start: arrived, game });
+    log("answered", { model: out.model, rounds: out.rounds, ms: Date.now() - started, refused: out.refused, game: !!game, ...out.usage });
     const answer = out.refused
       ? "I can't answer that one. Try asking it a different way."
       : out.text + (out.cut ? "\n(The answer was cut short.)" : "");
