@@ -7,7 +7,7 @@ import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 import Anthropic from "@anthropic-ai/sdk";
-import { Data, DataError, norm, prefix, MAX_TOOL_TEXT, MAX_FETCHES, distance, closeNames } from "../src/data.js";
+import { Data, DataError, LookupLimit, norm, prefix, MAX_TOOL_TEXT, MAX_FETCHES, distance, closeNames } from "../src/data.js";
 import { verifyIdToken, AuthError, KeysError, _resetKeys } from "../src/auth.js";
 import { askJudge, JudgeError, MAX_ROUNDS, MAX_PER_ROUND, MAX_LOOKUPS, DEADLINE_MS, ANSWER_RESERVE_MS, usesFallbacks } from "../src/judge.js";
 import { RULINGS, rulingsBlock } from "../src/rulings.js";
@@ -260,6 +260,27 @@ await t("a made-up card late in a question still says it wasn't found", async ()
   const d2 = new Data(host2, async (url) => (/c\/sol\.json$/.test(url) ? new Response("x", { status: 503 }) : base(url)));
   d2.splitP = Promise.resolve(new Set([...realIndex.split, "so", "sol", "solr"]));   // out of step
   await assert.rejects(() => d2.lookupCard("Sol Ring"), DataError);
+});
+await t("split names keep what was found and never say no card when unsure", async () => {
+  // Whole name unsure, faces missing: the answer is "couldn't finish", not "no card".
+  const host = "https://jump14.test/judge";
+  const d = new Data(host, hostFetcher(host, []));
+  await d.lookupCard("Invasion of Ikoria"); await d.lookupCard("Sol Ring");   // warm the files the faces need
+  d.fetches = MAX_FETCHES - 1;
+  const out = await d.lookupCard("Invasion of Qqq // Sol Rinx");
+  assert.match(out, /^Couldn't finish looking up "Invasion of Qqq \/\/ Sol Rinx"/);
+  assert.doesNotMatch(out, /No card/);
+  // A face that runs out of lookups keeps the face already found.
+  const d3 = new Data("https://jump16.test/judge", hostFetcher("https://jump16.test/judge", []));
+  const answers = [{ hit: null, near: [] }, { hit: "## Fire // Ice\nFire text", near: [] }];
+  d3.cardEntry = async () => { if (answers.length) return answers.shift(); throw new LookupLimit("no more lookups for this question"); };
+  const out3 = await d3.lookupCard("Fire // Ice");
+  assert.match(out3, /^## Fire \/\/ Ice\nFire text/);
+  assert.match(out3, /Couldn't finish looking up "Ice" \(no more lookups/);
+  // Out of time says so.
+  const d4 = new Data("https://jump17.test/judge", hostFetcher("https://jump17.test/judge", []));
+  d4.until = Date.now() - 1;
+  await assert.rejects(() => d4.lookupCard("Sol Ring"), (e) => /ran out of time/.test(e.message));
 });
 await t("lookups side by side share a fetch of the same file", async () => {
   const seen = [];

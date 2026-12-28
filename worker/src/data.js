@@ -123,7 +123,8 @@ export class Data {
     // list (older data, or index.json unreadable) the walk below still works.
     // Lookups run side by side, so they share one read of the list.
     // Any trouble reading it just means walking, as with older data.
-    this.splitP = this.splitP || this.file("index.json").catch(() => null)
+    this.splitP = this.splitP || this.file("index.json")
+      .catch((e) => { if (!(e instanceof DataError)) console.error("index_read_bug", String(e && e.stack || e).slice(0, 300)); return null; })
       .then((index) => new Set(index && Array.isArray(index.split) ? index.split : []));
     const split = await this.splitP;
     let len = 2;
@@ -138,7 +139,7 @@ export class Data {
           // Out of time or lookups for that check: say so, never "no such card".
           let up;
           try { up = await this.file("c/" + prefix(n, len - 1) + ".json"); } catch (e) {
-            if (e instanceof LookupLimit) return { hit: null, near: [], unsure: true };
+            if (e instanceof LookupLimit) return { hit: null, near: [], unsure: e.message };
             throw e;
           }
           if (!(up && up._split === true)) { this.splitP = Promise.resolve(new Set()); return this.cardEntry(n); }
@@ -160,19 +161,25 @@ export class Data {
     // The whole name first (some names hold "//", like SP//dr), then each face of "A // B".
     const whole = await this.cardEntry(norm(name));
     if (whole.hit) return cap(whole.hit, "more rulings left out");
-    if (whole.unsure && !name.includes("//")) return this.unsure(name);
-    if (!name.includes("//")) return this.missing(name, whole.near);
+    if (!name.includes("//")) return whole.unsure ? this.unsure(name, whole.unsure) : this.missing(name, whole.near);
     const out = [], seen = new Set();
+    let found = false;
     for (const part of name.split("//").map((x) => x.trim()).filter(Boolean).slice(0, 3)) {
-      const { hit, near, unsure } = await this.cardEntry(norm(part));
-      if (hit) { if (!seen.has(hit)) { seen.add(hit); out.push(cap(hit, "more rulings left out")); } }
-      else out.push(unsure ? this.unsure(part) : this.missing(part, near));
+      let r;
+      try { r = await this.cardEntry(norm(part)); } catch (e) {
+        if (!(e instanceof LookupLimit)) throw e;
+        r = { hit: null, near: [], unsure: e.message };   // keep the faces already found
+      }
+      if (r.hit) { found = true; if (!seen.has(r.hit)) { seen.add(r.hit); out.push(cap(r.hit, "more rulings left out")); } }
+      else out.push(r.unsure ? this.unsure(part, r.unsure) : this.missing(part, r.near));
     }
+    // The whole name couldn't be checked and no face was found: never say there's no such card.
+    if (whole.unsure && !found) return this.unsure(name, whole.unsure);
     return cap(out.join("\n\n") || this.missing(name, whole.near), "ask for one card at a time");
   }
 
-  unsure(name) {
-    return `Couldn't finish looking up "${name}": no more lookups for this question. Don't say it isn't a card; answer from what you have.`;
+  unsure(name, why) {
+    return `Couldn't finish looking up "${name}" (${why || "no more lookups for this question"}). Don't say it isn't a card.`;
   }
 
   missing(name, near) {
