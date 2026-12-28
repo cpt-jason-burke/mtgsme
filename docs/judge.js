@@ -81,7 +81,9 @@
   async function call(path, body) {
     if (path !== "/ask") return send1(path, body);
     asking = true;
-    try { return await send1(path, body); } finally { asking = false; }
+    // Failed or not, a count check sent before this point may be older than the
+    // helper's count, so only later checks are trusted.
+    try { return await send1(path, body); } finally { asking = false; askDone = ++tick; }
   }
   async function send1(path, body) {
     const seq = ++tick;
@@ -119,10 +121,12 @@
   // Asks the helper how many questions are left, each time the box shows
   // (a new game can reuse a code, and a daily limit can lift). A new room
   // starts from "don't know", never from the last game's count.
-  let checking = "";   // the room whose count is being asked for right now
+  let checking = "", again = false, lastCheck = 0;   // checking: the room whose count is out right now
   async function refreshLeft() {
     const code = room();
-    if (!code || checking === code) return;
+    if (!code) return;
+    if (checking === code) { again = true; return; }   // one more check once this one is back
+    lastCheck = Date.now();
     if (code !== leftFor) { left = null; full = null; leftFor = code; showLeft(); }
     checking = code;
     const seq = tick + 1;   // the number call() is about to give this check
@@ -135,6 +139,7 @@
       if (checking === code) checking = "";
     }
     showLeft();
+    if (again) { again = false; refreshLeft(); }
   }
 
   text.value = get(localStorage, DRAFT_KEY, "") || "";
@@ -166,16 +171,23 @@
   });
 
   // Show the box exactly when phone.js shows the suggestion box (a player's own screen).
-  // phone.js hides and shows that box again on every redraw, so ask for the count
-  // only when the box really appears, or when the game code changes under it.
+  // phone.js hides and shows that box again on every redraw (each turn, pause or
+  // seat change), so a redraw asks for the count only if the last check is a
+  // minute old; that still catches a new game under the same code, or a daily
+  // limit lifting. The box really appearing, or a new code, always asks.
+  const RECHECK_MS = Number(window.MTGSME_JUDGE && window.MTGSME_JUDGE.recheckMs) || 60000;   // tests set it shorter
   let shownFor = "";
   const follow = () => {
     const was = box.hidden;
     box.hidden = ideas.hidden;
     if (box.hidden) return;
     const code = room();
-    if (was || code !== shownFor) { shownFor = code; refreshLeft(); }
+    if (was || code !== shownFor || Date.now() - lastCheck > RECHECK_MS) { shownFor = code; refreshLeft(); }
   };
+  // Coming back to the phone (screen on, tab shown) checks too.
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "visible" && !box.hidden && Date.now() - lastCheck > RECHECK_MS) refreshLeft();
+  });
   new MutationObserver(follow).observe(ideas, { attributes: true, attributeFilter: ["hidden"] });
   follow();
 })();

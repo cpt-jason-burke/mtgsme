@@ -37,15 +37,15 @@ async function until(fn, what, ms) {
   const errors = [];
 
   // judge: a function(path, body, headers) => {status, json} or "hang" or "drop"
-  async function phone({ url = JUDGE, configured = true, room = "ABCDEF", judge, signedIn = true } = {}) {
+  async function phone({ url = JUDGE, configured = true, room = "ABCDEF", judge, signedIn = true, recheckMs } = {}) {
     const ctx = await browser.newContext({ viewport: { width: 390, height: 844 } });
     const calls = [];
-    await ctx.addInitScript(({ url, configured, room, signedIn }) => {
-      window.MTGSME_JUDGE = { url };
+    await ctx.addInitScript(({ url, configured, room, signedIn, recheckMs }) => {
+      window.MTGSME_JUDGE = { url, recheckMs };
       if (room) localStorage.setItem("phone-remote-v1", JSON.stringify({ code: room }));
       const user = signedIn ? { getIdToken: async () => "tok-123" } : null;
       window.MTGRemote = { available: () => configured, connect: async () => ({ F: { getAuth: () => ({ currentUser: user }) } }) };
-    }, { url, configured, room, signedIn });
+    }, { url, configured, room, signedIn, recheckMs });
     await ctx.route(JUDGE + "/**", async (r) => {
       const req = r.request(), p = new URL(req.url()).pathname;
       const body = req.postDataJSON ? (() => { try { return req.postDataJSON(); } catch (e) { return null; } })() : null;
@@ -106,6 +106,44 @@ async function until(fn, what, ms) {
     // A redraw for a new game code does ask.
     await p.evaluate(() => { localStorage.setItem("phone-remote-v1", JSON.stringify({ code: "GHJKLM" })); const b = document.getElementById("ideabox"); b.hidden = true; b.hidden = false; });
     await until(() => p.calls.some((c) => c.path === "/left" && c.body.room === "GHJKLM"), "count for the new game");
+    await p.ctx.close();
+  });
+
+  await t("a new game under the same code is noticed on a later redraw", async () => {
+    let fullNow = "game";
+    const p = await phone({ recheckMs: 300, judge: async (path) => path === "/left" ? { status: 200, json: fullNow ? { left: 0, full: "game" } : { left: 5 } } : { status: 200, json: { answer: "Yes.", left: 4 } } });
+    await seat(p);
+    await until(() => txt(p, "#judgeleft").then((s) => s.includes("used all your questions for this game")), "used up");
+    fullNow = null;   // the table starts a new game with the same code
+    await new Promise((r) => setTimeout(r, 400));
+    await p.evaluate(() => { const b = document.getElementById("ideabox"); b.hidden = true; b.hidden = false; });
+    await until(() => txt(p, "#judgeleft").then((s) => s.includes("5 questions left")), "new game's count");
+    await p.fill("#judgetext", "A question for the new game");
+    eq(await p.$eval("#judgesend", (b) => b.disabled), false, "Ask on again");
+    await p.ctx.close();
+  });
+
+  await t("a count check that was already out when the line dropped is checked again", async () => {
+    let lefts = 0, freeFirst;
+    const firstLeft = new Promise((r) => { freeFirst = r; });
+    const p = await phone({ judge: async (path) => {
+      if (path === "/left") { const n = ++lefts; if (n === 2) await firstLeft; return { status: 200, json: { left: n === 1 ? 5 : n === 2 ? 5 : 4 } }; }
+      await new Promise((r) => setTimeout(r, 150)); return "drop";
+    } });
+    await seat(p);
+    await until(() => txt(p, "#judgeleft").then((s) => s.includes("5 questions left")), "first count");
+    await p.fill("#judgetext", "Can I respond to a cascade trigger?");
+    await p.click("#judgesend");
+    // The box really re-shows while the question is out, so a count check goes out (and hangs).
+    await p.evaluate(async () => { const b = document.getElementById("ideabox"); b.hidden = true; await new Promise((r) => setTimeout(r, 30)); b.hidden = false; });
+    await until(() => lefts === 2, "count check out");
+    await until(() => txt(p, "#judgemsg").then((s) => s.includes("Couldn't reach the judge")), "dropped");
+    freeFirst();   // the old check now answers with the count from before the question
+    await until(() => lefts === 3, "checked again");
+    await until(() => txt(p, "#judgeleft").then((s) => s.includes("4 questions left")), "the newer count");
+    await new Promise((r) => setTimeout(r, 200));
+    const s2 = await txt(p, "#judgeleft");
+    if (!s2.includes("4 questions left")) throw new Error("older count came back: " + s2);
     await p.ctx.close();
   });
 

@@ -108,19 +108,23 @@ export class Data {
   async cardEntry(n) {
     // index.json lists the prefixes that were split into longer ones, so the
     // card's own file is known without walking down through them. Without the
-    // list (older data), or if it is out of step, the walk below still works.
-    let len = 2;
-    const index = await this.file("index.json").catch((e) => { if (e instanceof DataError) return null; throw e; });
-    if (index && Array.isArray(index.split)) {
-      if (!this.split) this.split = new Set(index.split);
-      while (len < MAX_PREFIX && this.split.has(prefix(n, len))) len++;
+    // list (older data, or index.json unreadable) the walk below still works.
+    if (!this.split) {
+      const index = await this.file("index.json").catch((e) => { if (e instanceof DataError) return null; throw e; });
+      this.split = new Set(index && Array.isArray(index.split) ? index.split : []);   // read once per question
     }
+    let len = 2;
+    while (len < MAX_PREFIX && this.split.has(prefix(n, len))) len++;
     const jumped = len > 2;
     for (; len <= MAX_PREFIX; len++) {
       const f = await this.file("c/" + prefix(n, len) + ".json");
       if (!f) {
-        // The list was newer or older than the card files: walk down from the top.
-        if (jumped && len > 2) { this.split = new Set(); return this.cardEntry(n); }
+        // No file: either no card starts this way, or the list is out of step
+        // with the card files. The file one letter up tells which.
+        if (jumped && len > 2) {
+          const up = await this.file("c/" + prefix(n, len - 1) + ".json");
+          if (!(up && up._split === true)) { this.split = new Set(); return this.cardEntry(n); }
+        }
         return { hit: null, near: [] };
       }
       if (f._split === true) continue;

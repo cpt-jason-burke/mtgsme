@@ -143,6 +143,9 @@ async function handle(request, env) {
     if (e instanceof KeysError) { log("keys_error", { msg: e.message }); return fail(503, "busy", h); }
     throw e;
   }
+  // The game itself is read alongside the seat check, so it adds no wait. It only
+  // helps the answer, so it never fails the question (readState gives null on any trouble).
+  const state = route === "/ask" ? readState(s.dbURL, room, token) : null;
   let seat;
   try {
     seat = await checkSeat(s.dbURL, room, uid, token);
@@ -167,9 +170,6 @@ async function handle(request, env) {
     const p = await limits.peek(items);
     return reply(200, { left: p.left, full: p.full }, h);
   }
-  // The game itself is read alongside the count; it only helps the answer, so it
-  // never fails the question (readState gives null on any trouble).
-  const state = readState(s.dbURL, room, token);
   const r = await limits.reserve(items);
   if (!r.ok) {
     log("limit", { full: r.full });

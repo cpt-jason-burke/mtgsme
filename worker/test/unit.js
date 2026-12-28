@@ -208,6 +208,25 @@ await t("an old or out-of-step list still finds the card", async () => {
     assert.match(await d.lookupCard("No Such Card Qq"), /No card named/, host);
   }
 });
+await t("a made-up card costs little and keeps the shortcut", async () => {
+  const seen = [];
+  const d = new Data("https://jump6.test/judge", hostFetcher("https://jump6.test/judge", seen));
+  const deep = realIndex.split.reduce((a, b) => (b.length > a.length ? b : a));   // the most deeply split prefix
+  assert.match(await d.lookupCard(deep + "qqqzz no such card"), /No card/);
+  const n1 = seen.length;
+  assert.ok(n1 <= 3, "index, a missing file and the one above it: " + seen.join(" "));
+  assert.ok(d.split.size === realIndex.split.length, "the list is kept");
+  await d.lookupCard("Invasion of Ikoria");
+  assert.equal(seen.length - n1, 1, "the next card still goes straight to its file");
+});
+await t("an unreadable index.json is tried once per question", async () => {
+  const seen = [];
+  const host = "https://jump7.test/judge";
+  const base = hostFetcher(host, seen);
+  const d = new Data(host, async (url) => (url.endsWith("/index.json") ? (seen.push("index.json"), new Response("x", { status: 503 })) : base(url)));
+  for (const name of ["Sol Ring", "Invasion of Zendikar", "Counterspell"]) assert.match(await d.lookupCard(name), new RegExp("^## " + name));
+  assert.equal(seen.filter((p) => p === "index.json").length, 1);
+});
 await t("one question can't fetch more than its share of files", async () => {
   const seen = [];
   const d = new Data("https://budget.test/judge", hostFetcher("https://budget.test/judge", seen));
