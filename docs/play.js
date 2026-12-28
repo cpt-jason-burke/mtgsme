@@ -11,22 +11,12 @@
   };
   const APP = () => window.MTGSME;   // card data, rules and the open deck, provided by app.js
   const SAVE = "game-v1", PROFILES = "profiles-v1", OPTS = "play-opts-v1";
-  const COLORS = ["#d06a26", "#6f9fc9", "#7cc493", "#a77bd6", "#e2765f", "#d9b84a"];
-  // Player counters. "single": only one player can have it; "each": a flag any player can have.
-  const COUNTERS = [
-    { k: "poison", label: "Poison", icon: "Φ", rule: "704.5c", lose: 10 },
-    { k: "tax", label: "Commander tax", icon: "♜", rule: "903.8", step: 2 },
-    { k: "energy", label: "Energy", icon: "ϟ", rule: "107.14" },
-    { k: "exp", label: "Experience", icon: "✦", rule: "122.1" },
-    { k: "treasure", label: "Treasure", icon: "◆", rule: "111.10a" },
-    { k: "rad", label: "Rad", icon: "☢︎", rule: "728" },
-    { k: "monarch", label: "Monarch", icon: "♛", rule: "725", flag: "single" },
-    { k: "initiative", label: "Initiative", icon: "⛨︎", rule: "726", flag: "single" },
-    { k: "blessing", label: "City's blessing", icon: "✷", rule: "702.131c", flag: "each" },
-  ];
+  const { COLORS, COUNTERS } = window.MTGPlayShared;
+  const REMOTE = "remote-room-v1";   // the phone-remote room code, so a reload keeps the same room
   const opts = Object.assign({ count: 4, life: 40, clock: true, limit: 0, random: false, haptics: true }, store.get(OPTS, {}));
   let game = store.get(SAVE, null);
   let open = false, tickTimer = null, wake = null;
+  let host = null;   // phone remotes (remote.js), once started
 
   // ---------- haptics ----------
   // iPhone Safari (iOS 18+) gives a light tick when a switch is toggled; a hidden switch is toggled on each tap.
@@ -49,6 +39,7 @@
   // ---------- game state ----------
   function newGame(o) {
     const seats = (o.seats || []).slice(0, o.count);
+    const prev = game ? game.players.map((p) => p.id) : [];   // seats are passed in the current players' order
     let players = Array.from({ length: o.count }, (_, i) => ({
       id: i, name: (seats[i] && seats[i].name) || "Player " + (i + 1), art: (seats[i] && seats[i].art) || null, art2: (seats[i] && seats[i].art2) || null,
       color: (seats[i] && seats[i].color) || COLORS[i % COLORS.length], life: o.life, c: {}, cmd: {}, ko: false, time: 0,
@@ -56,6 +47,17 @@
     if (o.random) players = shuffle(players);
     game = { v: 1, life: o.life, players, day: "", log: [], mana: { W: 0, U: 0, B: 0, R: 0, G: 0, C: 0, storm: 0 }, started: Date.now(),
       clock: { on: o.clock, limit: o.limit, active: players[0].id, holder: players[0].id, running: false, last: 0, turn: 1, turnUsed: 0, warned: 0 } };
+    // phones keep their player: the player who was in position i of the old game is id i in the new one
+    const map = {}; prev.forEach((id, i) => { if (i < o.count && o.seats && o.seats[i]) map[id] = i; });
+    if (host && host.code) host.remapSeats(map);
+    else {   // after a reload the room isn't picked up until the table opens, so the move waits for then
+      const saved = store.get(REMOTE, null);
+      if (saved && saved.code) {
+        let m = map;
+        if (saved.map) { m = {}; for (const [k, mid] of Object.entries(saved.map)) if (map[mid] != null) m[k] = map[mid]; }
+        store.set(REMOTE, { code: saved.code, map: m });
+      }
+    }
     save(true);
   }
   function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
@@ -63,6 +65,7 @@
   let saveTimer = null;
   // Writes at most every 300ms, so a steady stream of changes (like the running clock) still gets saved.
   function save(now) {
+    if (host && host.code && game) host.publish();
     if (now) { clearTimeout(saveTimer); saveTimer = null; store.set(SAVE, game); return; }
     if (!saveTimer) saveTimer = setTimeout(() => { saveTimer = null; store.set(SAVE, game); }, 300);
   }
@@ -95,13 +98,7 @@
     save(); update();
   }
   // Why a player may have lost, with the rule that says so.
-  function losses(p) {
-    const out = [];
-    if (p.life <= 0) out.push(["0 or less life", "704.5a"]);
-    if ((p.c.poison || 0) >= 10) out.push(["10 poison counters", "704.5c"]);
-    for (const [from, v] of Object.entries(p.cmd)) v.forEach((n, i) => { if (n >= 21) { const q = P(+from); out.push(["21 damage from " + (q ? q.name : "a commander") + (i ? " (partner)" : ""), "903.10a"]); } });
-    return out;
-  }
+  const losses = (p) => window.MTGPlayShared.losses(p, game.players);
 
   // ---------- chess clock ----------
   function clockTick() {
@@ -213,7 +210,7 @@
     const c = game.clock;
     return '<button data-g="menu" aria-label="Game menu">☰</button>' +
       (c.on ? '<button data-g="clock" aria-label="Start or pause the clock" id="gplay"></button><span class="gturn" id="gturn"></span>' : "") +
-      '<button data-g="dice" aria-label="Dice and coins">⚄</button><button data-g="mana" aria-label="Mana and storm">●</button>' +
+      '<button data-g="phones" aria-label="Phone remotes" id="gphones">📱</button><button data-g="dice" aria-label="Dice and coins">⚄</button><button data-g="mana" aria-label="Mana and storm">●</button>' +
       '<button data-g="log" aria-label="Game log">≡</button><button data-g="exit" aria-label="Leave the table">✕</button>';
   }
   function hydrateArt(root) {
@@ -235,7 +232,7 @@
         inner.classList.toggle("holder", c.on && c.holder === p.id && c.holder !== c.active);
       }
       const b = $('[data-badges="' + p.id + '"]');
-      if (b) b.innerHTML = COUNTERS.filter((d) => p.c[d.k]).map((d) => '<span title="' + esc(d.label) + '">' + d.icon + (d.flag ? "" : "<b>" + p.c[d.k] + "</b>") + "</span>").join("") + (game.day && p.id === game.players[0].id ? '<span>' + (game.day === "day" ? "☀︎" : "☾") + "</span>" : "");
+      if (b) b.innerHTML = COUNTERS.filter((d) => p.c[d.k]).map((d) => '<span title="' + esc(d.label) + '">' + d.icon + (d.flag ? "" : "<b>" + p.c[d.k] + "</b>") + "</span>").join("") + (game.day && p.id === game.players[0].id ? '<span>' + (game.day === "day" ? "☀︎" : "☾") + "</span>" : "") + (host && host.code && host.seats[p.id] ? '<span title="Using a phone">📱</span>' : "");
       for (const q of game.players) [0, 1].forEach((slot) => { const el = $('[data-cv="' + p.id + ":" + q.id + ":" + slot + '"]'); if (el) { const v = (p.cmd[q.id] || [0, 0])[slot]; el.textContent = v; el.parentElement.classList.toggle("lethal", v >= 21); el.parentElement.classList.toggle("some", v > 0); } });
       const lost = $('[data-lost="' + p.id + '"]'), why = losses(p);
       if (lost) { lost.classList.toggle("hidden", !why.length || p.ko); lost.innerHTML = why.length ? "☠ " + esc(why[0][0]) + " · rule " + why[0][1] + "<br><small>Tap to mark out</small>" : ""; }
@@ -306,6 +303,7 @@
       if (a === "dice") return diceMenu();
       if (a === "mana") return manaMenu();
       if (a === "log") return logView();
+      if (a === "phones") return phonesMenu();
     });
   }
 
@@ -456,6 +454,109 @@
     modal("Game log", body);
   }
 
+  // ---------- phone remotes ----------
+  // The table stays in charge: phones send requests, and each is applied here like a tap on that player's panel.
+  const R = () => window.MTGRemote;
+  // What phones see. Clock times are left out so the running clock doesn't send an update every second.
+  function snapshot() {
+    const c = game.clock;
+    return {
+      life: game.life, day: game.day || "",
+      players: game.players.map((p) => ({ id: p.id, name: p.name, color: p.color, art: p.art || "", art2: p.art2 || "", life: p.life, c: p.c, cmd: p.cmd, ko: !!p.ko })),
+      clock: { on: !!c.on, active: c.active, holder: c.holder, running: !!c.running, turn: c.turn },
+    };
+  }
+  function applyRemote(op, pid) {
+    if (!game || !P(pid)) return;
+    const d = Math.max(-50, Math.min(50, Math.trunc(+op.d || 0)));
+    if (op.a === "life" && d) changeLife(pid, d);
+    else if (op.a === "cmd") {
+      const q = P(+op.from), slot = +op.slot;
+      if (q && q.id !== pid && (slot === 0 || (slot === 1 && q.art2)) && d) changeCmd(pid, q.id, slot, Math.sign(d));
+    } else if (op.a === "counter") {
+      const def = COUNTERS.find((x) => x.k === op.k);
+      if (def) changeCounter(pid, def.k, def.flag ? 1 : Math.sign(d));
+    } else if (op.a === "clock" && game.clock.on) clockTap(pid);
+    else if (op.a === "name") {
+      const n = String(op.s || "").trim().slice(0, 18);
+      if (!n) return;
+      P(pid).name = n; save();
+      // in place, so a window open on the table stays open
+      const btn = $('.pinner[data-pid="' + pid + '"] .pname'); if (btn) btn.textContent = n;
+      document.querySelectorAll('#game [data-cmd$=":' + pid + ':0"] i, #game [data-cmd$=":' + pid + ':1"] i').forEach((el) => (el.textContent = shortName(n)));
+    }
+  }
+  function remoteChanged() {
+    if (open) update();
+    const m = $("#gmodal .gm[data-phones]"); if (m) phonesMenu();
+  }
+  // Starts phone remotes, or picks up the room this table made before a reload.
+  async function ensureHost(resumeOnly) {
+    if (!R() || !R().available() || !game) return null;
+    const saved = store.get(REMOTE, null);
+    if (resumeOnly && !saved) return null;
+    if (!host) host = R().Host({ snapshot, apply: applyRemote, changed: remoteChanged });
+    if (host.code || host.starting) return host;
+    host.starting = true; host.error = "";
+    try {
+      const code = await host.start(saved && saved.code, saved && saved.map);
+      if (host.stopAsked) { host.stopAsked = false; host.starting = false; await host.stop(); return host; }   // stopped while starting
+      store.set(REMOTE, { code });
+    }
+    catch (e) { host.stopAsked = false; host.error = e && e.message === "not-configured" ? "" : "Couldn't reach the phone service. Check the internet connection and try again."; }
+    host.starting = false; remoteChanged();
+    return host;
+  }
+  function stopRemote() {
+    const saved = store.get(REMOTE, null);
+    store.set(REMOTE, null);
+    if (host && host.starting) host.stopAsked = true;
+    else if (host && host.code) host.stop();
+    else if (saved && saved.code && R() && R().available()) R().deleteRoom(saved.code).catch(() => {});   // not picked up since a reload
+  }
+  let qrLoading = false;
+  function qrSVG(text) {
+    if (!window.qrcode) {
+      if (!qrLoading) { qrLoading = true; const sc = document.createElement("script"); sc.src = "vendor/qrcode.js"; sc.onload = remoteChanged; sc.onerror = () => { qrLoading = false; }; document.head.appendChild(sc); }
+      return "";
+    }
+    const q = window.qrcode(0, "M"); q.addData(text); q.make();
+    return q.createSvgTag({ cellSize: 4, margin: 2, scalable: true });
+  }
+  function phonesMenu() {
+    let body;
+    if (!R() || !R().available()) {
+      body = '<div class="gm-note" style="margin-top:0">Phone remotes aren\'t set up yet. Once they are, each player can join this game from their phone and change their own life and counters there.</div>';
+    } else if (!host || (!host.code && !host.starting)) {
+      body = (host && host.error ? '<div class="gm-note gm-err">' + esc(host.error) + "</div>" : "") +
+        '<div class="gm-note" style="margin-top:0">Let players change their own life, counters and commander damage from their phones. This table still shows everything, and phones need no app or account.</div>' +
+        '<div class="gm-row"><button class="gm-chip on" data-rstart>Let phones join</button></div>' +
+        '<div class="gm-note">The game\'s names and numbers go through Google\'s Firebase service while phones are connected. Ending the game deletes them.</div>';
+    } else if (!host.code) {
+      body = '<div class="gm-note" style="margin-top:0">Starting…</div>';
+    } else {
+      const url = R().joinURL(host.code), phones = Object.keys(host.members).length;
+      body = '<div class="gm-join"><div class="gm-qr">' + qrSVG(url) + '</div><div><div class="gm-lbl" style="margin-top:0">Scan, or open</div><div class="gm-url">' + esc(url.replace(/^https?:\/\//, "").replace(/#.*$/, "")) + '</div><div class="gm-lbl">and enter</div><div class="gm-code">' + esc(host.code) + "</div></div></div>" +
+        (host.online ? "" : '<div class="gm-note gm-err">This table is offline. Phones\' changes will arrive when it reconnects.</div>') +
+        (host.error ? '<div class="gm-note gm-err">' + esc(host.error) + "</div>" : "") +
+        '<label class="gm-lbl">Players</label>' + game.players.map((p) => {
+          const uid = host.seats[p.id];
+          return '<div class="gm-seat"><i style="background:' + p.color + '"></i><span>' + esc(p.name) + "</span>" + (uid ? '<em>📱 on a phone</em><button class="gm-chip" data-rfree="' + p.id + '">Free</button>' : "<em>on this table</em>") + "</div>";
+        }).join("") +
+        '<div class="gm-note">' + phones + (phones === 1 ? " phone has" : " phones have") + " joined.</div>" +
+        '<div class="gm-row"><button class="gm-chip' + (host.open ? " on" : "") + '" data-ropen>' + (host.open ? "New phones can join" : "Joining is locked") + '</button><button class="gm-chip" data-rstop>Stop phone remotes</button></div>' +
+        '<div class="gm-note">Lock joining once everyone is in. Stopping disconnects every phone and deletes this game from the phone service.</div>';
+    }
+    const bg = modal("Phone remotes", body, (e) => {
+      const t = e.target.closest("button"); if (!t) return;
+      if (t.dataset.rstart !== undefined) { ensureHost(false); return phonesMenu(); }
+      if (t.dataset.rfree) { host.freeSeat(+t.dataset.rfree); return; }
+      if (t.dataset.ropen !== undefined) { host.setOpen(!host.open); return; }
+      if (t.dataset.rstop !== undefined) { if (!confirm("Disconnect every phone?")) return; stopRemote(); return phonesMenu(); }
+    });
+    bg.querySelector(".gm").setAttribute("data-phones", "");
+  }
+
   // ---------- open / close ----------
   async function keepAwake() { try { if ("wakeLock" in navigator && open) wake = await navigator.wakeLock.request("screen"); } catch (e) { /* not allowed right now */ } }
   document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible" && open) keepAwake(); });
@@ -467,6 +568,7 @@
     g.classList.remove("hidden");
     document.body.classList.add("ingame");
     render(); startTicking(); keepAwake();
+    ensureHost(true);   // reconnect phones after a reload
   }
   function close() {
     if (game && game.clock.running) setRunning(false);
@@ -512,7 +614,7 @@
       if (a === "random") opts.random = !opts.random;
       store.set(OPTS, opts);
       if (a === "resume") return openTable();
-      if (a === "discard") { if (confirm("End this game? Its life totals and log will be cleared.")) { game = null; store.set(SAVE, null); } }
+      if (a === "discard") { if (confirm("End this game? Its life totals and log will be cleared.")) { game = null; store.set(SAVE, null); stopRemote(); } }
       if (a === "start") {
         if (game && !confirm("Start a new game? The current one will be replaced.")) return;
         const seats = game ? game.players.map((p) => ({ name: p.name, art: p.art, art2: p.art2, color: p.color })) : [];

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d0d0e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>MTGSME phone remote</title>
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{--bg:#0d0d0e;--line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.14);--text:#ece8e3;--mute:#9a948d;--ember:#d06a26;--ember-hi:#e8853f;--ember-soft:rgba(208,106,38,.14);--bad:#e2765f}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%;overscroll-behavior:none}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;touch-action:manipulation;
+  padding:calc(12px + env(safe-area-inset-top)) 14px calc(24px + env(safe-area-inset-bottom))}
+#app{max-width:520px;margin:0 auto}
+button{font:inherit;color:inherit}
+h1{font-size:22px;margin:0 0 6px}
+h2{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:20px 2px 8px}
+.mute{color:var(--mute)}.small{font-size:13px;margin:6px 2px}.center{text-align:center}
+.err{color:var(--bad)}
+.card{background:#171617;border:1px solid var(--line2);border-radius:18px;padding:18px;margin-top:8vh}
+.code{width:100%;font-size:34px;font-weight:800;letter-spacing:.3em;text-align:center;text-transform:uppercase;background:#1c1b1b;border:1px solid var(--line2);border-radius:14px;padding:12px;color:var(--ember-hi);margin:10px 0}
+.big{display:block;width:100%;padding:14px;border-radius:14px;border:1px solid var(--line2);background:#1c1b1b;font-size:17px;font-weight:700;margin-top:10px}
+.big.primary{background:var(--ember);border-color:var(--ember-hi);color:#160a03}
+.big:disabled{opacity:.6}
+.link{background:none;border:0;color:var(--mute);text-decoration:underline;padding:12px 4px;font-size:14px}
+.seat{display:flex;align-items:center;gap:12px;width:100%;margin-top:8px;padding:14px;border-radius:14px;border:1px solid var(--line2);background:#1c1b1b;text-align:left}
+.seat i{width:16px;height:16px;border-radius:50%;background:var(--pc);flex:none}
+.seat span{flex:1;font-weight:700;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.seat b{font-size:20px}
+.seat em{font-style:normal;color:var(--mute);font-size:13px;min-width:40px;text-align:right}
+.seat.taken{opacity:.45}.seat.mine{border-color:var(--ember-hi)}
+.me{position:relative;overflow:hidden;border-radius:20px;background:color-mix(in srgb,var(--pc) 35%,#111);padding:12px 12px 14px;user-select:none;-webkit-user-select:none}
+.me .bg{position:absolute;inset:0;background:center/cover no-repeat;opacity:.55}
+.me .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.55))}
+.me>*:not(.bg){position:relative}
+.top{display:flex;align-items:center;justify-content:space-between}
+.name{background:rgba(0,0,0,.5);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:6px 12px;font-weight:700;max-width:80%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dot{width:10px;height:10px;border-radius:50%;background:#7cc493}.dot.off{background:var(--bad)}
+.lost{margin:10px auto 0;width:max-content;max-width:100%;background:rgba(150,20,10,.85);border:1px solid #ff7a6a;border-radius:10px;padding:4px 10px;font-size:13px;font-weight:700}
+.liferow{display:flex;align-items:center;justify-content:space-between;margin-top:8px}
+.lb{width:82px;height:110px;border-radius:18px;border:1px solid rgba(255,255,255,.2);background:rgba(0,0,0,.45);font-size:44px;font-weight:300}
+.lb:active,.steps button:active,.cmd button:active,.ct button:active{background:rgba(255,255,255,.18)}
+.life{position:relative;font-size:84px;font-weight:800;line-height:1;text-shadow:0 4px 18px rgba(0,0,0,.7);font-variant-numeric:tabular-nums;text-align:center;flex:1}
+.delta{position:absolute;left:0;right:0;top:100%;font-size:20px;color:#8fe0a6;opacity:0;transition:opacity .2s}
+.delta.neg{color:#ff9a86}.delta.on{opacity:1}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:22px}
+.steps button{padding:12px 0;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:rgba(0,0,0,.45);font-size:17px;font-weight:700}
+.clock{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;background:#171617;border:1px solid var(--line2);border-radius:14px;padding:10px 12px}
+.clock.mine{border-color:var(--ember-hi)}
+.clock button{border:1px solid var(--ember-hi);background:var(--ember);color:#160a03;border-radius:10px;padding:8px 12px;font-weight:700;white-space:nowrap}
+.cmds,.table{display:flex;flex-direction:column;gap:8px}
+.cmd,.ct{display:flex;align-items:center;gap:10px;background:#171617;border:1px solid var(--line);border-radius:14px;padding:8px 10px}
+.cmd i{width:14px;height:14px;border-radius:50%;background:var(--pc);flex:none}
+.cmd span,.ct .l{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cmd b,.ct b{min-width:30px;text-align:center;font-size:20px}
+.cmd button,.ct button{width:44px;height:40px;border-radius:10px;border:1px solid var(--line2);background:#252322;font-size:20px}
+.cmd.lethal{border-color:#ff5a4a}
+.cts{display:flex;flex-direction:column;gap:8px}
+.ct .ic{width:24px;text-align:center;font-size:20px}
+.ct.on{border-color:rgba(208,106,38,.6)}.ct.on b{color:var(--ember-hi)}
+.ct.flag{width:100%;text-align:left;padding:12px 10px}
+.ct.flag.on{background:var(--ember-soft);color:var(--ember-hi)}
+.table{flex-direction:row;flex-wrap:wrap}
+.tp{flex:1 1 30%;background:#171617;border:1px solid var(--line);border-left:4px solid var(--pc);border-radius:12px;padding:8px 10px;display:flex;justify-content:space-between;gap:6px}
+.tp span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tp.mine{border-color:var(--ember-hi);border-left-color:var(--pc)}.tp.ko{opacity:.4}
+.foot{display:flex;justify-content:space-between;margin-top:14px}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script src="play-shared.js"></script>
+<script src="firebase-config.js"></script>
+<script src="remote.js"></script>
+<script src="scry.js"></script>
+<script src="phone.js"></script>
+</body>
+</html>

@@ -498,7 +498,8 @@ const { chromium } = require('playwright');
    - Rules: a search.
    - Decks: import a list and check the Combos block.
    - Settings: the About text.
-5. Look at a phone screenshot of every new screen. After pushing, confirm the "Refresh card data" run and the Pages deployment both finish green.
+5. For Play phone remotes (`docs/remote.js`, `docs/phone.js`, `firebase/database.rules.json`), run `bash tools/tests/remote.sh`: it starts the Firebase emulator, checks the database rules and drives a table plus three phones. Set `SHOTS=<folder>` to save screenshots.
+6. Look at a phone screenshot of every new screen. After pushing, confirm the "Refresh card data" run and the Pages deployment both finish green.
 
 ## 13. Known unknowns
 
