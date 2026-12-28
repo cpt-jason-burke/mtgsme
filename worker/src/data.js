@@ -2,6 +2,7 @@
 // tools/build_judge.py writes to docs/data/judge/ (served by GitHub Pages).
 // norm() and prefix() must match tools/build_judge.py exactly.
 
+export const FETCH_MS = 8000;          // longest wait for one card or rules file
 export const MAX_TOOL_TEXT = 6000;   // most characters one lookup hands to Claude
 export const MAX_PREFIX = 12;       // longest card-file prefix; keep in step with MAXLEN in tools/build_judge.py
 
@@ -21,6 +22,37 @@ function cap(text, note) {
 
 export class DataError extends Error {}
 
+// Edit distance, with a swap of two neighbouring letters counted as one change,
+// stopping early once it passes max. Names here are short, so this stays cheap.
+export function distance(a, b, max) {
+  if (Math.abs(a.length - b.length) > max) return max + 1;
+  let prev2 = null, prev = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const cur = [i];
+    let best = i;
+    for (let j = 1; j <= b.length; j++) {
+      let v = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      if (prev2 && i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) v = Math.min(v, prev2[j - 2] + 1);
+      cur.push(v);
+      if (v < best) best = v;
+    }
+    if (best > max) return max + 1;
+    prev2 = prev; prev = cur;
+  }
+  return prev[b.length];
+}
+
+// Up to 5 names from one file that the player probably meant: ones that start
+// with what they typed (or that it starts with) first, then near misspellings.
+export function closeNames(n, keys) {
+  const starts = keys.filter((k) => k.startsWith(n) || n.startsWith(k));
+  const max = Math.min(3, Math.max(1, Math.floor(n.length / 4)));
+  const typos = keys.filter((k) => !starts.includes(k))
+    .map((k) => [k, distance(n, k, max)]).filter(([, d]) => d <= max)
+    .sort((x, y) => x[1] - y[1] || (x[0] < y[0] ? -1 : 1)).map(([k]) => k);
+  return [...starts, ...typos].slice(0, 5);
+}
+
 // One cache per Worker instance. Files change at most once a day.
 const cache = new Map();   // url -> { v, until }
 const CACHE_MAX = 40;
@@ -31,6 +63,7 @@ export class Data {
     if (!/^https?:\/\/[^\s]+$/.test(baseURL || "")) throw new DataError("DATA_URL is not set");
     this.base = baseURL.replace(/\/+$/, "");
     this.fetcher = (...a) => fetcher(...a);   // a bare fetch must not be called as a method
+    this.until = Infinity;   // Date.now() time after which lookups give up (set by the judge loop)
   }
 
   // Returns the parsed file, or null when it doesn't exist.
@@ -42,9 +75,11 @@ export class Data {
       cache.delete(url); cache.set(url, hit);   // most recently used last
       return hit.v;
     }
+    const wait = Math.min(FETCH_MS, this.until - Date.now());
+    if (!(wait > 0)) throw new DataError("ran out of time for lookups");
     let res;
     try {
-      res = await this.fetcher(url, { cf: { cacheTtl: 3600, cacheEverything: true } });
+      res = await this.fetcher(url, { cf: { cacheTtl: 3600, cacheEverything: true }, signal: AbortSignal.timeout(wait) });
     } catch (e) {
       throw new DataError("could not reach the card data: " + e.message);
     }
@@ -69,7 +104,7 @@ export class Data {
       if (!f) return { hit: null, near: [] };
       if (f._split === true) continue;
       if (typeof f[n] === "string") return { hit: f[n], near: [] };
-      const near = Object.keys(f).filter((k) => k.startsWith(n) || n.startsWith(k)).slice(0, 5)
+      const near = closeNames(n, Object.keys(f).filter((k) => typeof f[k] === "string"))
         .map((k) => String(f[k]).split("\n", 1)[0].replace(/^## /, ""));
       return { hit: null, near };
     }
@@ -94,7 +129,7 @@ export class Data {
 
   missing(name, near) {
     return near.length ? `No card is named exactly "${name}". Close names: ${near.join("; ")}.`
-      : `No card named "${name}" was found. Check the spelling.`;
+      : `No card named "${name}" was found. Check the spelling, or ask the player for more of the name.`;
   }
 
   // ---- rules ----

@@ -12,7 +12,7 @@
 //
 // The answer is plain text, so a later voice step can read it aloud as is.
 
-import { verifyIdToken, AuthError, GOOGLE_JWKS } from "./auth.js";
+import { verifyIdToken, AuthError, KeysError, GOOGLE_JWKS } from "./auth.js";
 import { checkSeat, RoomError } from "./room.js";
 import { Data, DataError } from "./data.js";
 import { askJudge, JudgeError } from "./judge.js";
@@ -102,6 +102,7 @@ export default {
 };
 
 async function handle(request, env) {
+  const arrived = Date.now();
   const s = settings(env);
   const origin = request.headers.get("Origin") || "";
   const h = cors(origin, s);
@@ -119,8 +120,9 @@ async function handle(request, env) {
   if (!s.project || !s.dbURL || !env.DATA_URL || !env.LIMITS) return fail(503, "off", h);
 
   // ---- read the request ----
+  if (Number(request.headers.get("content-length")) > MAX_BODY) return fail(400, "bad_request", h);
   const raw = await request.text().catch(() => "");
-  if (!raw || raw.length > MAX_BODY) return fail(400, "bad_request", h);
+  if (!raw || new TextEncoder().encode(raw).length > MAX_BODY) return fail(400, "bad_request", h);
   let body;
   try { body = JSON.parse(raw); } catch { return fail(400, "bad_request", h); }
   if (!body || typeof body !== "object") return fail(400, "bad_request", h);
@@ -136,6 +138,7 @@ async function handle(request, env) {
     uid = await verifyIdToken(token, s.project, { jwksURL: s.jwksURL });
   } catch (e) {
     if (e instanceof AuthError) return fail(401, "signin", h);
+    if (e instanceof KeysError) { log("keys_error", { msg: e.message }); return fail(503, "busy", h); }
     throw e;
   }
   let seat;
@@ -172,7 +175,7 @@ async function handle(request, env) {
   const started = Date.now();
   try {
     const data = new Data(env.DATA_URL);
-    const out = await askJudge(env, data, question);
+    const out = await askJudge(env, data, question, { start: arrived });
     log("answered", { model: out.model, rounds: out.rounds, ms: Date.now() - started, refused: out.refused, ...out.usage });
     const answer = out.refused
       ? "I can't answer that one. Try asking it a different way."
@@ -183,11 +186,15 @@ async function handle(request, env) {
     // the daily counters keep it, so a fault can't run up the bill.
     const back = [items[0].k];
     if (!(e instanceof JudgeError && e.spent)) back.push(items[1].k, items[2].k);
-    await limits.refund(back).catch(() => {});
+    const gaveBack = await limits.refund(back).then(() => true, (err) => { log("refund_failed", { msg: String(err && err.message).slice(0, 200) }); return false; });
+    const leftNow = gaveBack ? r.left + 1 : r.left;
+    // "Wasn't counted" only when every count went back down.
+    const allBack = gaveBack && back.length === 3;
+    const say = (code) => allBack ? {} : { message: SAY[code].replace(" Your question wasn't counted.", "") };
     const kind = e instanceof JudgeError ? e.kind : e instanceof DataError ? "data" : "bug";
     log("ask_failed", { kind, spent: !!(e && e.spent), msg: String(e && e.message).slice(0, 300), ms: Date.now() - started });
-    if (kind === "config") return fail(503, "off", h, { left: r.left + 1 });
-    if (kind === "busy") return fail(503, "busy", h, { left: r.left + 1 });
-    return fail(502, "failed", h, { left: r.left + 1 });
+    if (kind === "config") return fail(503, "off", h, { left: leftNow });
+    if (kind === "busy") return fail(503, "busy", h, { left: leftNow, ...say("busy") });
+    return fail(502, "failed", h, { left: leftNow, ...say("failed") });
   }
 }

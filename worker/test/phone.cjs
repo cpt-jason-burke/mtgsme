@@ -91,7 +91,7 @@ async function until(fn, what, ms) {
     await until(async () => (await vis(p, "#judgebox")) === false, "box hidden again");
     await seat(p);
     await until(() => vis(p, "#judgebox"), "shown again");
-    eq(p.calls.filter((c) => c.path === "/left").length, 1, "left fetched once per room");
+    await until(() => p.calls.filter((c) => c.path === "/left").length === 2, "left asked again when the box shows again");
     await p.ctx.close();
   });
 
@@ -209,13 +209,58 @@ async function until(fn, what, ms) {
     await q.ctx.close();
   });
 
-  await t("a new room gets its own count", async () => {
-    const p = await phone();
+  await t("a slow count check doesn't undo the count after a question", async () => {
+    let release; const slow = new Promise((r) => { release = r; });
+    let lefts = 0;
+    const p = await phone({ judge: async (path) => {
+      if (path === "/left") { if (++lefts === 2) await slow; return { status: 200, json: { left: 5 } }; }
+      return { status: 200, json: { answer: "Yes.", left: 4 } };
+    } });
     await seat(p);
-    await until(() => p.calls.length === 1, "first left");
-    await p.evaluate(() => { localStorage.setItem("phone-remote-v1", JSON.stringify({ code: "GHJKLM" })); const i = document.getElementById("ideabox"); i.hidden = true; i.hidden = false; });
+    await until(() => txt(p, "#judgeleft").then((s) => s.includes("5 questions left")), "first count");
+    await p.evaluate(() => { const i = document.getElementById("ideabox"); i.hidden = true; i.hidden = false; });
+    await until(() => lefts === 2, "second count asked");
+    await p.fill("#judgetext", "Does trample go through deathtouch?");
+    await p.click("#judgesend");
+    await until(() => txt(p, "#judgeleft").then((s) => s.includes("4 questions left")), "count after the question");
+    release();
+    await new Promise((r) => setTimeout(r, 200));
+    const s2 = await txt(p, "#judgeleft");
+    if (!s2.includes("4 questions left")) throw new Error("older count came back: " + s2);
+    await p.ctx.close();
+  });
+  await t("a slow answer about the old game doesn't land on the new one", async () => {
+    let release; const slow = new Promise((r) => { release = r; });
+    const p = await phone({ judge: async (path, body) => {
+      if (body.room === "ABCDEF") { await slow; return { status: 200, json: { left: 0, full: "game" } }; }
+      return { status: 200, json: { left: 4 } };
+    } });
+    await seat(p);
+    await until(() => p.calls.length === 1, "old room asked");
+    await p.evaluate(() => { localStorage.setItem("phone-remote-v1", JSON.stringify({ code: "GHJKLM" })); const i = document.getElementById("ideabox"); i.hidden = true; });
+    await seat(p);
+    await until(() => txt(p, "#judgeleft").then((s) => s.includes("4 questions left")), "new room's count shown");
+    release();
+    await new Promise((r) => setTimeout(r, 200));
+    const s2 = await txt(p, "#judgeleft");
+    if (!s2.includes("4 questions left")) throw new Error("old game's count landed: " + s2);
+    await p.fill("#judgetext", "A question for the new game");
+    eq(await p.$eval("#judgesend", (b) => b.disabled), false, "Ask still on");
+    await p.ctx.close();
+  });
+  await t("a new room starts fresh, even if its count can't be read", async () => {
+    let n = 0;
+    const p = await phone({ judge: async (path) => { if (path === "/left") return ++n === 1 ? { status: 200, json: { left: 0, full: "game" } } : { status: 503, json: { error: "busy", message: "busy" } }; return { status: 200, json: { answer: "ok", left: 4 } }; } });
+    await seat(p);
+    await until(() => txt(p, "#judgeleft").then((s) => s.includes("used all your questions for this game")), "old game used up");
+    await p.evaluate(() => { localStorage.setItem("phone-remote-v1", JSON.stringify({ code: "GHJKLM" })); const i = document.getElementById("ideabox"); i.hidden = true; });
+    await seat(p);
     await until(() => p.calls.length === 2, "second left");
-    eq(p.calls[1].body.room, "GHJKLM"); await p.ctx.close();
+    eq(p.calls[1].body.room, "GHJKLM");
+    await until(() => txt(p, "#judgeleft").then((s) => !s.includes("used all")), "old count gone");
+    await p.fill("#judgetext", "A question for the new game");
+    eq(await p.$eval("#judgesend", (b) => b.disabled), false, "Ask on in the new game");
+    await p.ctx.close();
   });
 
   await t("no page errors", async () => { if (errors.length) throw new Error(errors.join(" | ")); });

@@ -7,9 +7,9 @@ import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 import Anthropic from "@anthropic-ai/sdk";
-import { Data, DataError, norm, prefix, MAX_TOOL_TEXT } from "../src/data.js";
-import { verifyIdToken, AuthError, _resetKeys } from "../src/auth.js";
-import { askJudge, JudgeError, MAX_ROUNDS, MAX_PER_ROUND, MAX_LOOKUPS, DEADLINE_MS } from "../src/judge.js";
+import { Data, DataError, norm, prefix, MAX_TOOL_TEXT, distance, closeNames } from "../src/data.js";
+import { verifyIdToken, AuthError, KeysError, _resetKeys } from "../src/auth.js";
+import { askJudge, JudgeError, MAX_ROUNDS, MAX_PER_ROUND, MAX_LOOKUPS, DEADLINE_MS, ANSWER_RESERVE_MS, usesFallbacks } from "../src/judge.js";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const repo = path.resolve(here, "../..");
@@ -219,10 +219,36 @@ await t("a signature that isn't base64 is a sign-in error, not a crash", async (
   const [hd, bd] = (await sign(good)).split(".");
   await assert.rejects(v(hd + "." + bd + ".$$not*base64$$"), AuthError);
 });
+await t("a token whose parts aren't objects is a sign-in error", async () => {
+  const b = (x) => Buffer.from(JSON.stringify(x)).toString("base64url");
+  for (const head of [null, 5, "x", []]) await assert.rejects(v(b(head) + "." + b({}) + ".x"), AuthError);
+  await assert.rejects(v(b({ alg: "RS256", kid: "k1" }) + "." + b(null) + ".x"), AuthError);
+});
 await t("key server down", async () => {
   _resetKeys();
-  await assert.rejects(v(await sign(good), { fetcher: async () => new Response("x", { status: 500 }) }), AuthError);
-  await assert.rejects(v(await sign(good), { fetcher: async () => { throw new Error("down"); } }), AuthError);
+  await assert.rejects(v(await sign(good), { fetcher: async () => new Response("x", { status: 500 }) }), KeysError);
+  await assert.rejects(v(await sign(good), { fetcher: async () => { throw new Error("down"); } }), KeysError);
+  _resetKeys();
+  await assert.rejects(v(await sign(good), { fetcher: async () => Response.json({ keys: [{ kty: "RSA", kid: "k1" }, null, 7] }) }), KeysError);
+});
+await t("old keys keep working through a short key-server outage", async () => {
+  _resetKeys();
+  const long = await sign({ ...good, exp: now + 40000 });
+  const n = { n: 0 };
+  const ok = async () => { n.n++; return new Response(JSON.stringify({ keys: [jwk] }), { headers: { "cache-control": "max-age=60" } }); };
+  const down = async () => { n.n++; throw new Error("down"); };
+  assert.equal(await v(long, { fetcher: ok }), "uidA1");
+  assert.equal(await v(long, { fetcher: down, now: now + 120 }), "uidA1", "expired cache, server down: old key used");
+  const before = n.n;
+  assert.equal(await v(long, { fetcher: down, now: now + 130 }), "uidA1");
+  assert.equal(n.n, before, "no second wait on a server that just failed");
+  await assert.rejects(v(long, { fetcher: down, now: now + 7 * 3600 }), KeysError, "too old to trust");
+  _resetKeys();
+});
+await t("a broken key in Google's list doesn't stop the good one", async () => {
+  _resetKeys();
+  const uid = await v(await sign(good), { fetcher: async () => Response.json({ keys: [{ kty: "RSA", kid: "k0" }, jwk] }) });
+  assert.equal(uid, "uidA1");
 });
 
 // ---------- the Claude loop ----------
@@ -286,6 +312,77 @@ await t("each call has no SDK retry and ends inside the deadline", async () => {
   assert.equal(c.calls[0].opts.timeout, DEADLINE_MS);
   assert.equal(c.calls[1].opts.timeout, DEADLINE_MS - 30_000);
   assert.ok(DEADLINE_MS <= 100_000, "well under the phone's 120 s wait");
+});
+await t("the deadline counts from when the phone's request arrived", async () => {
+  const c = fakeClient([{ stop_reason: "end_turn", content: [{ type: "text", text: "ok" }] }]);
+  await askJudge(env, data(), "q?", { client: c, now: () => 20_000, start: 0 });
+  assert.equal(c.calls[0].opts.timeout, DEADLINE_MS - 20_000);
+  await assert.rejects(askJudge(env, data(), "q?", { client: fakeClient([]), now: () => DEADLINE_MS - 1000, start: 0 }),
+    (e) => e instanceof JudgeError && e.spent === false);
+});
+await t("misspelled card names get close names back", async () => {
+  assert.equal(distance("solrign", "solring", 2), 1, "swapped letters count once");
+  assert.equal(distance("abc", "xyz", 1), 2);
+  assert.deepEqual(closeNames("lightn", ["lightningbolt", "lightform", "zap"]), ["lightningbolt"]);
+  const d = data();
+  for (const [typo, want] of [["Lightening Bolt", "Lightning Bolt"], ["Sol Rign", "Sol Ring"], ["Rhystic Stduy", "Rhystic Study"]]) {
+    const out = await d.lookupCard(typo);
+    assert.ok(out.includes("Close names:") && out.includes(want), typo + " -> " + out.slice(0, 200));
+  }
+  assert.match(await d.lookupCard("Bloo"), /more of the name/);
+});
+await t("server-side fallbacks only on models that take them", async () => {
+  for (const m of ["claude-opus-5-6", "claude-opus-5-5", "claude-opus-5", "claude-sonnet-5-6", "claude-fable-5-2"]) assert.ok(usesFallbacks(m), m);
+  for (const m of ["claude-sonnet-5", "claude-fable-5", "claude-haiku-5-5", "claude-opus-5-6-x"]) assert.ok(!usesFallbacks(m), m);
+  const c = fakeClient([{ stop_reason: "end_turn", content: [{ type: "text", text: "ok" }] }]);
+  await askJudge({ ...env, CLAUDE_MODEL: "claude-haiku-5-5" }, data(), "q?", { client: c });
+  assert.equal(c.calls[0].params.fallbacks, undefined);
+  assert.equal(c.calls[0].params.betas, undefined);
+});
+await t("a lookup that breaks after Claude was paid keeps the daily counts", async () => {
+  const d = data();
+  d.lookupCard = async () => { throw new TypeError("boom"); };
+  const c = fakeClient([{ stop_reason: "tool_use", content: [toolUse("t1", "lookup_card", { name: "Sol Ring" })] }]);
+  await assert.rejects(askJudge(env, d, "q?", { client: c }), (e) => e instanceof JudgeError && e.spent === true && e.kind === "failed");
+});
+// Node lets a lone AbortSignal.timeout() timer go without waiting, so keep the tests alive.
+const keepAlive = setInterval(() => {}, 1000);
+// A fetcher that never answers until its request is called off; index.json is missing.
+const hangFetcher = (counter = { n: 0 }) => (url, opts) => {
+  counter.n++;
+  if (url.endsWith("/index.json")) return Promise.resolve(new Response("nope", { status: 404 }));
+  return new Promise((_, rej) => opts.signal.addEventListener("abort", () => rej(new Error("timed out"))));
+};
+await t("lookups give up when the question's time is up", async () => {
+  const d = new Data("https://hang1.test/judge", hangFetcher());
+  d.until = Date.now() - 1;
+  await assert.rejects(d.lookupCard("Rhystic Study"), (e) => e instanceof DataError && /ran out of time/.test(e.message));
+  d.until = Date.now() + 300;
+  const t0 = Date.now();
+  await assert.rejects(d.lookupCard("Rhystic Study"), DataError);
+  assert.ok(Date.now() - t0 < 2000, "stopped at the time limit, took " + (Date.now() - t0));
+});
+await t("a slow lookup round still leaves time for the answer", async () => {
+  const d = new Data("https://hang2.test/judge", hangFetcher());
+  const c = fakeClient([
+    { stop_reason: "tool_use", content: [toolUse("t1", "lookup_card", { name: "Fire // Ice" }), toolUse("t2", "get_rule", { number: "702.19b" })] },
+    { stop_reason: "end_turn", content: [{ type: "text", text: "Answer from what I have." }] },
+  ]);
+  const t0 = Date.now();
+  // 1 second of lookup time is left once the answer's reserve is kept back.
+  const out = await askJudge(env, d, "q?", { client: c, start: 0, now: () => DEADLINE_MS - ANSWER_RESERVE_MS - 1000 + (Date.now() - t0) });
+  assert.ok(Date.now() - t0 < 4000, "lookups stopped in time, took " + (Date.now() - t0));
+  const results = c.calls[1].params.messages[2].content;
+  assert.ok(results.every((r) => r.is_error), "both lookups say they failed");
+  assert.equal(out.text, "Answer from what I have.");
+  assert.ok(c.calls[1].opts.timeout >= ANSWER_RESERVE_MS - 3000, "the answer still gets its time: " + c.calls[1].opts.timeout);
+});
+await t("a gateway timeout counts as maybe paid", async () => {
+  for (const st of [408, 504]) {
+    const err = Anthropic.APIError.generate(st, { type: "error", error: { type: "x", message: "m" } }, "m", new Headers());
+    await assert.rejects(askJudge(env, data(), "q?", { client: fakeClient([err]) }),
+      (e) => e instanceof JudgeError && e.kind === "failed" && e.spent === true, "status " + st);
+  }
 });
 await t("tool loop: stops after MAX_ROUNDS with tool_choice none", async () => {
   const script = [];
@@ -363,12 +460,15 @@ await t("API errors map to kinds and spent", async () => {
     [apiErr(Anthropic.BadRequestError, 400), "failed"],
     [apiErr(Anthropic.InternalServerError, 529), "busy"],
     [apiErr(Anthropic.InternalServerError, 500), "failed"],
-    [new Anthropic.APIConnectionTimeoutError({ message: "t" }), "failed"],
-    [new Error("weird"), "failed"],
   ];
   for (const [err, kind] of cases) {
     await assert.rejects(askJudge(env, data(), "q?", { client: fakeClient([err]) }),
       (e) => e instanceof JudgeError && e.kind === kind && e.spent === false, kind + " " + err.constructor.name);
+  }
+  // A timeout or lost connection may come after Claude did the work, so it counts as paid.
+  for (const err of [new Anthropic.APIConnectionTimeoutError({ message: "t" }), new Anthropic.APIConnectionError({ message: "c" }), new Error("weird")]) {
+    await assert.rejects(askJudge(env, data(), "q?", { client: fakeClient([err]) }),
+      (e) => e instanceof JudgeError && e.kind === "failed" && e.spent === true, err.constructor.name);
   }
   // An error after a paid round counts as spent.
   await assert.rejects(askJudge(env, data(), "q?", { client: fakeClient([

@@ -51,6 +51,11 @@ Edit `[vars]` in `wrangler.toml` (model, effort, limits, time zone) and merge to
 deploy workflow runs again on its own. `CLAUDE_MODEL` takes a Claude model id. Claude Opus 5.6
 (the default) needs the Claude account's 30-day data retention, which is the standard setting.
 
+## Known limits
+
+- Anyone who knows the site can make their own room and ask from it, because rooms and seats use anonymous sign-in. The most they can use is the table's daily total (`PER_DAY_TOTAL` in wrangler.toml), and the monthly spending limit in the Claude Console caps the bill. If this ever happens, lower the daily total or switch the helper off by emptying `DATA_URL`.
+- Card lookups match names closely but not loosely: a very short or very garbled name may come back as "not found", and the judge then asks for more of the name.
+
 ## Testing
 
 ```

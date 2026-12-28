@@ -73,7 +73,11 @@
     $("judgenote").hidden = false;
   };
 
+  // The helper counts a question the moment it's asked, so the count in the
+  // reply to the newest request is the true one, whichever reply lands last.
+  let sent = 0, applied = 0;
   async function call(path, body) {
+    const seq = ++sent;
     const c = await window.MTGRemote.connect();
     const user = c.F.getAuth().currentUser;
     if (!user) throw Object.assign(new Error("signin"), { say: "Your phone isn't signed in. Reload the page." });
@@ -96,21 +100,30 @@
       clearTimeout(timer);
     }
     const data = await res.json().catch(() => ({}));
-    if (typeof data.left === "number") left = data.left;
-    full = typeof data.full === "string" ? data.full : null;
+    if (room() === body.room && seq > applied) {   // never an earlier game's count, or an older reply's
+      applied = seq;
+      if (typeof data.left === "number") left = data.left;
+      full = typeof data.full === "string" ? data.full : null;
+    }
     if (!res.ok) throw Object.assign(new Error(data.error || "http " + res.status), { say: data.message || "The judge couldn't answer that one." });
     return data;
   }
 
+  // Asks the helper how many questions are left, each time the box shows
+  // (a new game can reuse a code, and a daily limit can lift). A new room
+  // starts from "don't know", never from the last game's count.
+  let checking = "";   // the room whose count is being asked for right now
   async function refreshLeft() {
     const code = room();
-    if (!code || leftFor === code) return;
-    leftFor = code;
+    if (!code || checking === code) return;
+    if (code !== leftFor) { left = null; full = null; leftFor = code; showLeft(); }
+    checking = code;
     try {
       await call("/left", { room: code });
-      if (full === "device" || full === "total") leftFor = "";   // a daily limit: look again next time the box shows
     } catch (e) {
-      leftFor = "";   // try again next time the box shows
+      if (room() === code) { left = null; full = null; }   // unknown: let the player try, the helper decides
+    } finally {
+      if (checking === code) checking = "";
     }
     showLeft();
   }

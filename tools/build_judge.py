@@ -136,15 +136,17 @@ try:
 except BaseException:
     shutil.rmtree(tmp, ignore_errors=True)
     raise
-if os.path.exists(out):
-    os.rename(out, old)
 try:
+    if os.path.exists(out):
+        os.rename(out, old)
     os.rename(tmp, out)
 except BaseException:
     if os.path.exists(old) and not os.path.exists(out):
         os.rename(old, out)   # put the previous files back
     shutil.rmtree(tmp, ignore_errors=True)
     raise
-shutil.rmtree(old, ignore_errors=True)
+finally:
+    if os.path.exists(out):
+        shutil.rmtree(old, ignore_errors=True)
 print(f"build_judge: {len(blocks)} cards ({len(entries)} names) in {ncards} files, "
       f"{len(sections)} rule sections, {len(headings)} headings")

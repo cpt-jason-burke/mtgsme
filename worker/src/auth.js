@@ -6,6 +6,9 @@ export const GOOGLE_JWKS =
   "https://www.googleapis.com/service_accounts/v1/jwk/securetoken@system.gserviceaccount.com";
 
 export class AuthError extends Error {}
+// Google's key list couldn't be read: not the phone's fault, so the helper says it's busy.
+export class KeysError extends Error {}
+const FETCH_MS = 5000;
 
 let keyCache = { url: "", until: 0, keys: new Map() };
 
@@ -19,7 +22,16 @@ function b64url(s) {
 }
 
 function part(s) {
-  try { return JSON.parse(new TextDecoder().decode(b64url(s))); } catch { throw new AuthError("unreadable token"); }
+  let v;
+  try { v = JSON.parse(new TextDecoder().decode(b64url(s))); } catch { throw new AuthError("unreadable token"); }
+  if (!v || typeof v !== "object" || Array.isArray(v)) throw new AuthError("unreadable token");
+  return v;
+}
+
+// While Google's key list can't be read, keys fetched in the last few hours are still used.
+const GRACE_S = 6 * 3600;
+function staleKey(kid, jwksURL, now) {
+  return keyCache.url === jwksURL && keyCache.until + GRACE_S >= now ? keyCache.keys.get(kid) : undefined;
 }
 
 async function keyFor(kid, jwksURL, fetcher, now) {
@@ -28,24 +40,46 @@ async function keyFor(kid, jwksURL, fetcher, now) {
     if (keyCache.url === jwksURL && keyCache.until >= now && keyCache.fetchedAt > now - 60) {
       throw new AuthError("unknown key");   // just fetched; don't refetch for every bad token
     }
-    let res;
-    try { res = await fetcher(jwksURL); } catch { throw new AuthError("could not fetch sign-in keys"); }
-    if (!res.ok) throw new AuthError("could not fetch sign-in keys");
-    const body = await res.json().catch(() => null);
-    if (!body || !Array.isArray(body.keys)) throw new AuthError("bad sign-in keys");
-    const keys = new Map();
-    for (const jwk of body.keys) {
-      if (jwk.kty !== "RSA" || typeof jwk.kid !== "string") continue;
-      const k = await crypto.subtle.importKey("jwk", { kty: "RSA", n: jwk.n, e: jwk.e, alg: "RS256", ext: true },
-        { name: "RSASSA-PKCS1-v1_5", hash: "SHA-256" }, false, ["verify"]);
-      keys.set(jwk.kid, k);
+    if (keyCache.failedURL === jwksURL && keyCache.failedAt > now - 60) {
+      // The key server failed a moment ago: don't make every request wait on it again.
+      const k = staleKey(kid, jwksURL, now);
+      if (k) return k;
+      throw new KeysError("sign-in keys unavailable");
     }
-    const age = Number((res.headers.get("cache-control") || "").match(/max-age=(\d+)/)?.[1] || 3600);
-    keyCache = { url: jwksURL, until: now + Math.min(Math.max(age, 60), 6 * 3600), keys, fetchedAt: now };
+    try {
+      keyCache = await fetchKeys(jwksURL, fetcher, now);
+    } catch (e) {
+      if (!(e instanceof KeysError)) throw e;
+      keyCache = { ...keyCache, failedURL: jwksURL, failedAt: now };
+      const k = staleKey(kid, jwksURL, now);
+      if (k) return k;
+      throw e;
+    }
   }
   const k = keyCache.keys.get(kid);
   if (!k) throw new AuthError("unknown key");
   return k;
+}
+
+async function fetchKeys(jwksURL, fetcher, now) {
+  {
+    let res;
+    try { res = await fetcher(jwksURL, { signal: AbortSignal.timeout(FETCH_MS) }); } catch { throw new KeysError("could not fetch sign-in keys"); }
+    if (!res.ok) throw new KeysError("could not fetch sign-in keys");
+    const body = await res.json().catch(() => null);
+    if (!body || !Array.isArray(body.keys)) throw new KeysError("bad sign-in keys");
+    const keys = new Map();
+    for (const jwk of body.keys) {
+      if (!jwk || jwk.kty !== "RSA" || typeof jwk.kid !== "string") continue;
+      try {
+        keys.set(jwk.kid, await crypto.subtle.importKey("jwk", { kty: "RSA", n: jwk.n, e: jwk.e, alg: "RS256", ext: true },
+          { name: "RSASSA-PKCS1-v1_5", hash: "SHA-256" }, false, ["verify"]));
+      } catch { /* a key that won't load is skipped; the others still work */ }
+    }
+    if (!keys.size) throw new KeysError("no usable sign-in keys");
+    const age = Number((res.headers.get("cache-control") || "").match(/max-age=(\d+)/)?.[1] || 3600);
+    return { url: jwksURL, until: now + Math.min(Math.max(age, 60), 6 * 3600), keys, fetchedAt: now };
+  }
 }
 
 export async function verifyIdToken(token, projectId, { jwksURL = GOOGLE_JWKS, fetcher = fetch, now = Date.now() / 1000 } = {}) {

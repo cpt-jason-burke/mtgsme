@@ -16,6 +16,8 @@ const judgeDir = path.resolve(here, "../../docs/data/judge");
 const ORIGIN = "https://app.test";
 const DAY = 86400000;
 let fails = 0, passes = 0;
+const stopAll = [];
+process.on("exit", () => { for (const k of stopAll) k(); });
 async function t(name, fn) {
   try { await fn(); passes++; } catch (e) { fails++; console.log("FAIL", name, "\n ", (e && e.stack) || e); }
 }
@@ -111,16 +113,19 @@ async function startWorker(vars) {
   };
   const args = ["wrangler", "dev", "--port", String(port), "--ip", "127.0.0.1", "--persist-to", persist, "--show-interactive-dev-session=false"];
   for (const [k, v] of Object.entries({ ...base, ...vars })) args.push("--var", `${k}:${v}`);
-  const p = spawn("npx", args, { cwd: workerDir, env: { ...process.env, WRANGLER_SEND_METRICS: "false", CI: "1" } });
+  // Its own process group, so stopping it also stops wrangler and workerd under npx.
+  const p = spawn("npx", args, { cwd: workerDir, detached: true, env: { ...process.env, WRANGLER_SEND_METRICS: "false", CI: "1" } });
+  const kill = () => { try { process.kill(-p.pid, "SIGTERM"); } catch { /* already gone */ } };
+  stopAll.push(kill);
   let out = "";
   p.stdout.on("data", (d) => { out += d; });
   p.stderr.on("data", (d) => { out += d; });
   const url = `http://127.0.0.1:${port}`;
   for (let i = 0; i < 120; i++) {
     await new Promise((r) => setTimeout(r, 500));
-    try { const r = await fetch(url + "/"); if (r.ok) return { url, stop: () => { p.kill("SIGTERM"); rmSync(persist, { recursive: true, force: true }); }, log: () => out }; } catch {}
+    try { const r = await fetch(url + "/"); if (r.ok) return { url, stop: () => { kill(); rmSync(persist, { recursive: true, force: true }); }, log: () => out }; } catch {}
   }
-  p.kill("SIGTERM");
+  kill();
   throw new Error("worker did not start:\n" + out);
 }
 

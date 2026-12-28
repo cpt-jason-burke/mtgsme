@@ -8,6 +8,7 @@ export const MAX_ROUNDS = 6;          // tool rounds before Claude must answer
 export const MAX_PER_ROUND = 8;       // lookups run from one reply
 export const MAX_LOOKUPS = 16;        // lookups in all, so one question stays inside the free plan's CPU time
 export const DEADLINE_MS = 90_000;    // whole question, all rounds together; under the phone's 120 s wait
+export const ANSWER_RESERVE_MS = 25_000;   // time kept back from lookups for Claude to write the answer
 
 export const SYSTEM = `You are the rules judge at a casual Magic: The Gathering table (mostly Commander games). Players type questions on their phones, mid-game, and read your answer on the phone.
 
@@ -82,13 +83,19 @@ async function runTool(data, block) {
   }
 }
 
-function usesFallbacks(model) {
-  // Server-side fallbacks exist for these models; Haiku has none.
-  return /^claude-(opus|sonnet|fable|mythos)-5/.test(model);
+// Models that take the server-side "fallbacks" setting (used when Claude declines a question).
+const FALLBACK_MODELS = new Set([
+  "claude-fable-5-2", "claude-mythos-5-2", "claude-fable-5-1",
+  "claude-opus-5-6", "claude-opus-5-5", "claude-opus-5",
+  "claude-sonnet-5-6", "claude-sonnet-5-5",
+]);
+export function usesFallbacks(model) {
+  return FALLBACK_MODELS.has(model);
 }
 
 // Returns { text, refused, model, rounds, usage }.
-export async function askJudge(env, data, question, { client, now = () => Date.now() } = {}) {
+// start: when the phone's request arrived, so the deadline covers the sign-in and seat checks too.
+export async function askJudge(env, data, question, { client, now = () => Date.now(), start = now() } = {}) {
   if (!env.ANTHROPIC_API_KEY && !client) throw new JudgeError("config", "ANTHROPIC_API_KEY is not set");
   const model = env.CLAUDE_MODEL || "claude-opus-5-6";
   const effort = env.CLAUDE_EFFORT || "medium";
@@ -101,7 +108,6 @@ export async function askJudge(env, data, question, { client, now = () => Date.n
   const system = SYSTEM + (index && index.effective
     ? `\n\nThe Comprehensive Rules you can look up took effect ${index.effective}.` : "");
   const messages = [{ role: "user", content: question }];
-  const start = now();
   const usage = { input: 0, output: 0, cacheRead: 0, cacheWrite: 0 };
   let spent = false, lookups = 0;
 
@@ -139,8 +145,13 @@ export async function askJudge(env, data, question, { client, now = () => Date.n
       if (e instanceof Anthropic.APIError && (e.status === 529 || e.status === 503)) {
         throw new JudgeError("busy", "Claude is overloaded", { spent });
       }
+      // A timeout or a dropped connection may come after Claude has done (and billed) the work.
+      if (e instanceof Anthropic.APIError && (e.status === 408 || e.status === 504)) {
+        throw new JudgeError("failed", "Claude call timed out: " + String(e.message).slice(0, 300), { spent: true });
+      }
+      if (e instanceof Anthropic.APIConnectionError) throw new JudgeError("failed", "Claude call failed: " + String(e.message).slice(0, 300), { spent: true });
       if (e instanceof Anthropic.APIError) throw new JudgeError("failed", "Claude call failed: " + String(e.message).slice(0, 300), { spent });
-      throw new JudgeError("failed", "Claude call failed: " + String(e && e.message).slice(0, 300), { spent });
+      throw new JudgeError("failed", "Claude call failed: " + String(e && e.message).slice(0, 300), { spent: true });
     }
     spent = true;
     const u = res.usage || {};
@@ -158,17 +169,22 @@ export async function askJudge(env, data, question, { client, now = () => Date.n
       const calls = content.filter((b) => b.type === "tool_use");
       if (!calls.length) throw new JudgeError("failed", "Claude asked for a tool but named none", { spent });
       messages.push({ role: "assistant", content });   // passed back unchanged
-      const results = [];
-      for (const [i, call] of calls.entries()) {
-        if (lookups >= MAX_LOOKUPS) {
-          results.push({ type: "tool_result", tool_use_id: call.id, content: "No more lookups for this question. Answer from what you have.", is_error: true });
-        } else if (i >= MAX_PER_ROUND) {
-          results.push({ type: "tool_result", tool_use_id: call.id, content: "Too many lookups at once; ask again.", is_error: true });
-        } else {
-          lookups++;
-          const r = await runTool(data, call);
-          results.push({ type: "tool_result", tool_use_id: call.id, content: r.text, ...(r.error ? { is_error: true } : {}) });
-        }
+      // The lookups run side by side and must finish in time to leave room for the answer;
+      // one that runs out of time tells Claude so, and the deadline check above ends the loop.
+      data.until = Date.now() + (DEADLINE_MS - (now() - start)) - ANSWER_RESERVE_MS;
+      let results;
+      try {
+      results = await Promise.all(calls.map(async (call, i) => {
+        const res = (content, error) => ({ type: "tool_result", tool_use_id: call.id, content, ...(error ? { is_error: true } : {}) });
+        if (i >= MAX_PER_ROUND) return res("Too many lookups at once; ask again.", true);
+        if (lookups >= MAX_LOOKUPS) return res("No more lookups for this question. Answer from what you have.", true);
+        lookups++;
+        const r = await runTool(data, call);
+        return res(r.text, r.error);
+      }));
+      } catch (e) {
+        // Claude has been paid for by now, so a fault here must keep the daily counts.
+        throw new JudgeError("failed", "a lookup broke: " + String(e && e.message).slice(0, 300), { spent: true });
       }
       messages.push({ role: "user", content: results });
       continue;

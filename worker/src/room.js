@@ -12,7 +12,7 @@ export class RoomError extends Error {
 async function read(dbURL, path, token, fetcher) {
   const url = `${dbURL.replace(/\/+$/, "")}/${path}.json?auth=${encodeURIComponent(token)}`;
   let res;
-  try { res = await fetcher(url); } catch { throw new RoomError("db", "could not reach the game database"); }
+  try { res = await fetcher(url, { signal: AbortSignal.timeout(5000) }); } catch { throw new RoomError("db", "could not reach the game database"); }
   if (res.status === 401 || res.status === 403) throw new RoomError("room_gone", "not in this game");
   if (!res.ok) throw new RoomError("db", "game database answered " + res.status);
   try { return await res.json(); } catch { throw new RoomError("db", "unreadable game data"); }
