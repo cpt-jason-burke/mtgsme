@@ -164,9 +164,15 @@ async function until(fn, what, ms) {
     await p1.click('[data-a="clock"]');
     await until(() => table.$eval("#gplay", (e) => e.textContent === "❚❚"), "clock running");
     await until(() => p1.$eval('[data-a="clock"]', (e) => e.textContent === "End my turn"), "end turn button");
+    await until(() => p2.$('[data-a="tsound"]'), "turn alert settings show once the clock is on");
+    eq(await p2.$eval('[data-a="tsound"]', (e) => e.textContent.includes("on")), true, "sound is on to start");
+    await p2.evaluate(() => { window.__vib = []; navigator.vibrate = (x) => { window.__vib.push(x); return true; }; });
     await p1.click('[data-a="clock"]');
     await until(() => table.$eval('.pinner[data-pid="1"]', (e) => e.classList.contains("active")), "player 2's turn");
     await until(() => p2.$eval(".clock", (e) => e.textContent.includes("Your turn")), "phone 2 sees its turn");
+    await until(() => p2.evaluate(() => document.body.classList.contains("yourturn")), "phone 2 flashes Your turn!");
+    eq(await p2.evaluate(() => window.__vib.length), 1, "and buzzes once");
+    eq(await p1.evaluate(() => document.body.classList.contains("yourturn")), false, "the player who passed gets no alert");
   });
   await t("Fat Finger Return on the phone takes the turn back", async () => {
     await until(() => p1.$('[data-a="undo"]'), "Fat Finger Return on phone 1");
@@ -177,6 +183,7 @@ async function until(fn, what, ms) {
     await p1.click('[data-a="undo"]');
     await until(() => table.$eval('.pinner[data-pid="0"]', (e) => e.classList.contains("active")), "player 1's turn again");
     await until(() => p1.$eval(".clock", (e) => e.textContent.includes("Your turn")), "phone 1 sees its turn again");
+    eq(await p1.evaluate(() => document.body.classList.contains("yourturn")), false, "no alert for taking your own turn back");
     await until(async () => !(await p1.$('[data-a="undo"]')), "Fat Finger Return gone from the phone");
     await until(async () => (await turns()) === before - 1, "the pass is out of the game log");
   });
