@@ -1,3 +1,31 @@
+## Combo 1020-2866-4659-7693
+Cards: Scrap Trawler + Myr Retriever + Armor Wars + Krark-Clan Ironworks
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 69 | Commander: legal
+Produces: Infinite colorless mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite storm count
+Start: Scrap Trawler (graveyard); Myr Retriever (battlefield); Armor Wars (battlefield); Krark-Clan Ironworks (battlefield)
+Prerequisites: Armor Wars' second chapter ability has resolved this turn.
+Steps: Activate Krark-Clan Ironworks by sacrificing Myr Retriever, adding {C}{C}.
+  When Myr Retriever dies, it triggers, returning Scrap Trawler from your graveyard to your hand.
+  Cast Scrap Trawler by paying its mana cost, which is reduced by Armor Wars.
+  Activate Krark-Clan Ironworks by sacrificing Scrap Trawler, adding {C}{C}.
+  When Scrap Trawler dies, it triggers, returning Myr Retriever from your graveyard to your hand.
+  Cast Myr Retriever by paying its mana cost, which is reduced by Armor Wars.
+  Repeat.
+
+## Combo 1020-2866-5231-6709
+Cards: Scrap Trawler + Myr Retriever + Ballad of the Black Flag + Thermopod
+Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite red mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite storm count
+Start: Scrap Trawler (graveyard); Myr Retriever (battlefield); Ballad of the Black Flag (graveyard); Thermopod (battlefield)
+Prerequisites: Ballad of the Black Flag's fourth chapter ability has triggered this turn
+Steps: Activate Thermopod by sacrificing Myr Retriever, adding {R}.
+  When Myr Retriever dies, it triggers, returning Scrap Trawler from your graveyard to your hand.
+  Cast Scrap Trawler by paying its mana cost, which is reduced by Ballad of the Black Flag.
+  Activate Thermopod by sacrificing Scrap Trawler, adding {R}.
+  When Scrap Trawler dies, it triggers, returning Myr Retriever from your graveyard to your hand.
+  Cast Myr Retriever by paying its mana cost, which is reduced by Ballad of the Black Flag.
+  Repeat.
+
 ## Combo 1020-2866-5231-7692
 Cards: Scrap Trawler + Myr Retriever + Shuri, Wakandan Inventor + Thermopod
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal
@@ -7631,6 +7659,42 @@ Steps: Activate Atog by sacrificing The One Ring, giving Atog +2/+2 until end of
   Cast The One Ring by paying {4}.
   The One Ring triggers, giving you protection from everything until your next turn.
   Repeat during each of your turns.
+
+## Combo 1329-3518-5880-7340
+Cards: Emry, Lurker of the Loch + Sewer-veillance Cam + Lion's Eye Diamond + Magmaw
+Color identity: UR | Bracket: 3+ (Powerful) | Popularity: 0 | Commander: legal
+Produces: Infinite colored mana; Infinite damage; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite storm count
+Start: Emry, Lurker of the Loch (battlefield); Sewer-veillance Cam (battlefield); Lion's Eye Diamond (graveyard); Magmaw (battlefield)
+Prerequisites: Emry doesn't have summoning sickness.
+Steps: Activate Emry by tapping it, allowing you to cast Lion's Eye Diamond from your graveyard this turn.
+  Cast Lion's Eye Diamond from your graveyard by paying {0}.
+  Activate Lion's Eye Diamond by discarding your hand and sacrificing it, adding {U}{U}{U}.
+  Activate Magmaw by paying {1} and sacrificing Sewer-veillance Cam
+  Sewer-veillance Cam triggers, untapping Emry.
+  Resolve the Magmaw ability, dealing 1 damage to any target
+  Activate Emry by tapping it, allowing you to cast Sewer-veillance Cam from your graveyard this turn.
+  Cast Sewer-veillance Cam from your graveyard by paying {U}.
+  When Sewer-veillance Cam enters, it triggers, untapping Emry.
+  Repeat.
+Notes: With the extra mana, you could instead forego sacrificing Lion's Eye Diamond and sacrifice Sewer-veillance Cam to its own ability to draw cards.
+
+## Combo 1329-3518-7340-7926
+Cards: Emry, Lurker of the Loch + Sewer-veillance Cam + Lion's Eye Diamond + Slag Strider
+Color identity: UR | Bracket: 3+ (Powerful) | Popularity: 0 | Commander: legal
+Produces: Infinite colored mana; Infinite damage; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite storm count
+Start: Emry, Lurker of the Loch (battlefield); Sewer-veillance Cam (battlefield); Lion's Eye Diamond (graveyard); Slag Strider (battlefield)
+Prerequisites: Emry doesn't have summoning sickness.
+Steps: Activate Emry by tapping it, allowing you to cast Lion's Eye Diamond from your graveyard this turn.
+  Cast Lion's Eye Diamond from your graveyard by paying {0}.
+  Activate Lion's Eye Diamond by discarding your hand and sacrificing it, adding {U}{U}{U}.
+  Activate Slag Strider by paying {1} and sacrificing Sewer-veillance Cam
+  Sewer-veillance Cam triggers, untapping Emry.
+  Resolve the Slag Strider ability, dealing 1 damage to any target
+  Activate Emry by tapping it, allowing you to cast Sewer-veillance Cam from your graveyard this turn.
+  Cast Sewer-veillance Cam from your graveyard by paying {U}.
+  When Sewer-veillance Cam enters, it triggers, untapping Emry.
+  Repeat.
+Notes: With the extra mana, you could instead forego sacrificing Lion's Eye Diamond and sacrifice Sewer-veillance Cam to its own ability to draw cards.
 
 ## Combo 1329-3750-5407-6447
 Cards: The Aetherspark + Brass Squire + Aggravated Assault + Emry, Lurker of the Loch
@@ -31052,64 +31116,3 @@ Steps: Draw a card.
   Activate Thermopod by sacrificing the Servo, adding {R}.
   When the Servo dies, Weatherlight Compleated triggers, putting a phyresis counter on it and causing you to draw a card.
   Repeat from step 2.
-
-## Combo 3398-5921-7025
-Cards: Avatar Roku, Firebender + Hellkite Charger + Mirror Room // Fractured Realm
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 4 | Commander: legal
-Produces: Infinite combat phases; Infinite red mana; Infinitely powerful creatures you control until end of turn
-Start: Avatar Roku, Firebender (battlefield); Hellkite Charger (battlefield); Mirror Room // Fractured Realm (battlefield)
-Prerequisites: An opponent cannot block and kill Hellkite Charger
-  Fractured Realm is unlocked.
-Steps: Declare Hellkite Charger as an attacker, triggering it and Avatar Roku twice.
-  Resolve both Avatar Roku triggers, adding twelve {R}.
-  Resolve the first Hellkite Charger trigger, choosing not to pay.
-  Resolve the second Hellkite Charger trigger, causing you to pay {5}{R}{R} to untap all attacking creatures and to get an additional combat phase after this one.
-  Repeat.
-
-## Combo 3398-5921-7121
-Cards: Hellkite Charger + Fire Nation Palace + Mirror Room // Fractured Realm
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 9 | Commander: legal | Mana needed: {1}{R}
-Produces: Infinite combat phases; Infinite red mana
-Start: Hellkite Charger (battlefield); Fire Nation Palace (battlefield); Mirror Room // Fractured Realm (battlefield)
-Prerequisites: An opponent cannot block and kill Hellkite Charger
-  Fractured Realm is unlocked.
-Steps: Activate Fire Nation Palace's second ability by paying {1}{R} and tapping it, giving Hellkite Charger firebending 4 until end of turn.
-  Declare Hellkite Charger as an attacker, triggering it and its firebending ability twice.
-  Resolve both Hellkite Charger firebending triggers, adding eight {R}.
-  Resolve the first Hellkite Charger trigger, choosing not to pay.
-  Resolve the second Hellkite Charger trigger, causing you to pay {5}{R}{R} to untap all attacking creatures and to get an additional combat phase after this one.
-  Repeat from step 2.
-
-## Combo 3439-4284--51
-Cards: Civilized Scholar // Homicidal Brute + Clone
-Color identity: UR | Bracket: 3-4+ (Spicy) | Popularity: 2 | Commander: legal
-Produces: Infinite self-mill; Near-infinite self-discard triggers
-Requires: Creature with dredge (graveyard)
-Start: Civilized Scholar // Homicidal Brute (hand, battlefield, command zone, exile, graveyard, library); Clone (battlefield: as a copy of Civilized Scholar)
-Prerequisites: Clone does not have summoning sickness.
-Steps: Activate Clone using Civilized Scholar's ability by tapping it.
-  Resolve that ability and choose to modify it with dredge, causing you to mill at least one card, return the creature card with dredge from your graveyard to your hand, then discard that same card, untap Clone and fail to transform it.
-  Repeat.
-
-## Combo 3446-3941-4331-4993
-Cards: Drafna, Founder of Lat-Nam + Manifold Key + Herald of Kozilek + Coveted Jewel
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 2 | Commander: legal
-Produces: Infinite card draw; Near-infinite artifact ETB; Near-infinite artifact LTB; Infinite draw triggers; Near-infinite storm count
-Start: Drafna, Founder of Lat-Nam (battlefield); Manifold Key (battlefield); Herald of Kozilek (battlefield); Coveted Jewel (battlefield)
-Steps: Activate Coveted Jewel by tapping it, adding {U}{U}{U}.
-  Activate Manifold Key by paying {1} and tapping it, untapping Coveted Jewel.
-  Activate Drafna's first ability by paying {1}{U}, returning Manifold Key from the battlefield to your hand.
-  Cast Manifold Key by paying {0}.
-  Repeat.
-
-## Combo 3446-4002-4331-4993
-Cards: Drafna, Founder of Lat-Nam + Manifold Key + Herald of Kozilek + Sceptre of Eternal Glory
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite storm count
-Start: Drafna, Founder of Lat-Nam (battlefield); Manifold Key (battlefield); Herald of Kozilek (battlefield); Sceptre of Eternal Glory (battlefield)
-Prerequisites: You control three or more lands that share a name.
-Steps: Activate Sceptre of Eternal Glory by tapping it, adding {U}{U}{U}.
-  Activate Manifold Key by paying {1} and tapping it, untapping Sceptre of Eternal Glory.
-  Activate Drafna's first ability by paying {1}{U}, returning Manifold Key from the battlefield to your hand.
-  Cast Manifold Key by paying {0}.
-  Repeat.

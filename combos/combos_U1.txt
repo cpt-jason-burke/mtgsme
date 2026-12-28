@@ -7136,16 +7136,6 @@ Steps: Activate Paradise Plume by tapping it, adding {U}.
   When Paradise Plume enters the battlefield, choose "blue".
   Repeat.
 
-## Combo 364-1987-2493-5116
-Cards: Ghostly Flicker + Arcane Melee + Archaeomancer + Gilded Lotus
-Color identity: U | Bracket: 1+ (Exhibition) | Popularity: 69 | Commander: legal
-Produces: Infinite colored mana; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count; Infinite landfall triggers
-Start: Ghostly Flicker (hand); Arcane Melee (battlefield); Archaeomancer (battlefield); Gilded Lotus (battlefield)
-Steps: Activate Gilded Lotus by tapping it, adding {U}{U}{U}.
-  Cast Ghostly Flicker by paying {U}, targeting Gilded Lotus and Archaeomancer, blinking them.
-  When Archaeomancer enters the battlefield, return Ghostly Flicker to you hand.
-  Repeat.
-
 ## Combo 364-1987-2556
 Cards: Ghostly Flicker + Mnemonic Wall + Arcane Melee
 Color identity: U | Bracket: 1+ (Exhibition) | Popularity: 60 | Commander: legal | Mana needed: {U}
@@ -16762,25 +16752,6 @@ Steps: Cast Snap by paying {1}{U}, targeting any applicable target.
   When the Fractal enters the battlefield, Intruder Alarm triggers, untapping all creatures.
   Resolve the copy of Snap, returning the targeted creature from the battlefield to its owner's hand, and untapping up to two lands.
   Repeat from step 4.
-
-## Combo 802-1846-2493
-Cards: High Tide + Archaeomancer + Snap
-Color identity: U | Bracket: 1+ (Exhibition) | Popularity: 17000 | Commander: legal | Mana needed: {U}
-Produces: Infinite creature ETB; Infinite creature LTB; Infinite storm count
-Start: High Tide (hand); Archaeomancer (hand); Snap (hand)
-Prerequisites: You control at least four untapped Islands.
-Steps: Cast High Tide by paying {U}, causing Islands to add an additional {U} this turn.
-  Activate two Islands by tapping them, adding {U}{U}{U}{U}.
-  Cast Archaeomancer by paying {2}{U}{U}.
-  Archaeomancer enters the battlefield, returning High Tide from your graveyard to your hand.
-  Activate an Island by tapping it, adding {U}{U}.
-  Cast High Tide by paying {U}, causing Islands to add an additional {U} this turn.
-  Activate an Island by tapping it, adding {U}{U}{U}.
-  Cast Snap by paying {1}{U}, returning Archaeomancer from the battlefield to your hand and untapping two Islands.
-  Activate two Islands by tapping them, adding six {U}.
-  Cast Archaeomancer by paying {2}{U}{U}.
-  Archaeomancer enters the battlefield, returning Snap from your graveyard to your hand.
-  Repeat from step 8.
 
 ## Combo 803-1224-2452
 Cards: Psychic Pickpocket + Rooftop Storm + Arcane Adaptation
@@ -31025,6 +30996,24 @@ Steps: Activate Coretapper's first ability by tapping it, putting a charge count
   Cast Coretapper by paying {2}.
   Repeat each turn.
 
+## Combo 1329-3518-4786-7340
+Cards: Emry, Lurker of the Loch + Sewer-veillance Cam + Lion's Eye Diamond + Claws of Gix
+Color identity: U | Bracket: 3+ (Powerful) | Popularity: 0 | Commander: legal
+Produces: Infinite colored mana; Infinite lifegain; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite storm count
+Start: Emry, Lurker of the Loch (battlefield); Sewer-veillance Cam (battlefield); Lion's Eye Diamond (graveyard); Claws of Gix (battlefield)
+Prerequisites: Emry doesn't have summoning sickness.
+Steps: Activate Emry by tapping it, allowing you to cast Lion's Eye Diamond from your graveyard this turn.
+  Cast Lion's Eye Diamond from your graveyard by paying {0}.
+  Activate Lion's Eye Diamond by discarding your hand and sacrificing it, adding {U}{U}{U}.
+  Activate Claws of Gix by paying {1} and sacrificing Sewer-veillance Cam
+  Sewer-veillance Cam triggers, untapping Emry.
+  Resolve the Claws of Gix ability, dealing 1 damage to any target
+  Activate Emry by tapping it, allowing you to cast Sewer-veillance Cam from your graveyard this turn.
+  Cast Sewer-veillance Cam from your graveyard by paying {U}.
+  When Sewer-veillance Cam enters, it triggers, untapping Emry.
+  Repeat.
+Notes: With the extra mana, you could instead forego sacrificing Lion's Eye Diamond and sacrifice Sewer-veillance Cam to its own ability to draw cards.
+
 ## Combo 1329-3525-4808
 Cards: Emry, Lurker of the Loch + Black Lotus + Pemmin's Aura
 Color identity: U | Bracket: none (not legal) | Popularity: 0 | Commander: not legal
@@ -33207,3 +33196,12 @@ Steps: Activate Sensei's Divining Top's second ability by tapping it, causing yo
   Activate Ashnod's Altar by sacrificing a Spirit, adding {C}{C}.
   Cast Sensei's Divining Top from the top of your library by paying {1}.
   Repeat.
+
+## Combo 1456-2146-5078
+Cards: Sensei's Divining Top + Cloud Key + One with the Multiverse
+Color identity: U | Bracket: 1+ (Exhibition) | Popularity: 590 | Commander: legal
+Produces: Infinite card draw; Infinite draw triggers; Near-infinite storm count
+Start: Sensei's Divining Top (battlefield); Cloud Key (battlefield: with "Artifact" chosen); One with the Multiverse (battlefield)
+Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
+  Cast Sensei's Divining Top from the top of your library by paying {0}.
+  Repeat

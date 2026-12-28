@@ -8491,6 +8491,25 @@ Steps: Activate your commander by paying {1} and sacrificing another creature or
   Activate Urza's first ability by tapping the Treasure, adding {U}.
   Repeat.
 
+## Combo 330-1329-3518-7340
+Cards: Emry, Lurker of the Loch + Sewer-veillance Cam + Lion's Eye Diamond + Street Urchin
+Color identity: UR | Bracket: 3+ (Powerful) | Popularity: 0 | Commander: legal
+Produces: Infinite colored mana; Infinite damage; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite storm count
+Start: Emry, Lurker of the Loch (battlefield); Sewer-veillance Cam (battlefield); Lion's Eye Diamond (graveyard); Street Urchin (battlefield)
+Prerequisites: You control your commander.
+  Emry doesn't have summoning sickness.
+Steps: Activate Emry by tapping it, allowing you to cast Lion's Eye Diamond from your graveyard this turn.
+  Cast Lion's Eye Diamond from your graveyard by paying {0}.
+  Activate Lion's Eye Diamond by discarding your hand and sacrificing it, adding {U}{U}{U}.
+  Activate your commander using the ability granted to it by Street Urchin by paying {1} and sacrificing Sewer-veillance Cam
+  Sewer-veillance Cam triggers, untapping Emry.
+  Resolve your commander's ability, dealing 1 damage to any target
+  Activate Emry by tapping it, allowing you to cast Sewer-veillance Cam from your graveyard this turn.
+  Cast Sewer-veillance Cam from your graveyard by paying {U}.
+  When Sewer-veillance Cam enters, it triggers, untapping Emry.
+  Repeat.
+Notes: With the extra mana, you could instead forego sacrificing Lion's Eye Diamond and sacrifice Sewer-veillance Cam to its own ability to draw cards.
+
 ## Combo 330-4231-4508
 Cards: Malcolm, Keen-Eyed Navigator + Street Urchin + Academy Manufactor
 Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 370 | Commander: legal | Mana needed: {1}
@@ -14799,6 +14818,24 @@ Steps: Cast Petals of Insight by discarding Voidwielder.
   Voidwielder enters the battlefield, returning itself from the battlefield to your hand.
   Cast Petals of Insight from exile by discarding Voidwielder.
   Repeat from step 2.
+
+## Combo 533-1329-3518-7340
+Cards: Emry, Lurker of the Loch + Sewer-veillance Cam + Lion's Eye Diamond + Makeshift Munitions
+Color identity: UR | Bracket: 3+ (Powerful) | Popularity: 0 | Commander: legal
+Produces: Infinite colored mana; Infinite damage; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite storm count
+Start: Emry, Lurker of the Loch (battlefield); Sewer-veillance Cam (battlefield); Lion's Eye Diamond (graveyard); Makeshift Munitions (battlefield)
+Prerequisites: Emry doesn't have summoning sickness.
+Steps: Activate Emry by tapping it, allowing you to cast Lion's Eye Diamond from your graveyard this turn.
+  Cast Lion's Eye Diamond from your graveyard by paying {0}.
+  Activate Lion's Eye Diamond by discarding your hand and sacrificing it, adding {U}{U}{U}.
+  Activate Makeshift Munitions by paying {1} and sacrificing Sewer-veillance Cam
+  Sewer-veillance Cam triggers, untapping Emry.
+  Resolve the Makeshift Munitions ability, dealing 1 damage to any target
+  Activate Emry by tapping it, allowing you to cast Sewer-veillance Cam from your graveyard this turn.
+  Cast Sewer-veillance Cam from your graveyard by paying {U}.
+  When Sewer-veillance Cam enters, it triggers, untapping Emry.
+  Repeat.
+Notes: With the extra mana, you could instead forego sacrificing Lion's Eye Diamond and sacrifice Sewer-veillance Cam to its own ability to draw cards.
 
 ## Combo 536-1061-2506
 Cards: Timestream Navigator + Molten Echoes + Riptide Laboratory
@@ -30493,32 +30530,4 @@ Steps: Activate Krark-Clan Ironworks by sacrificing Myr Retriever, adding {C}{C}
   Activate Krark-Clan Ironworks by sacrificing Scrap Trawler, adding {C}{C}.
   When Scrap Trawler dies, it triggers, returning Myr Retriever from your graveyard to your hand.
   Cast Myr Retriever by paying its mana cost, which is reduced by Enthusiastic Mechanaut.
-  Repeat.
-
-## Combo 1020-2866-4659-7693
-Cards: Scrap Trawler + Myr Retriever + Armor Wars + Krark-Clan Ironworks
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 69 | Commander: legal
-Produces: Infinite colorless mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite storm count
-Start: Scrap Trawler (graveyard); Myr Retriever (battlefield); Armor Wars (battlefield); Krark-Clan Ironworks (battlefield)
-Prerequisites: Armor Wars' second chapter ability has resolved this turn.
-Steps: Activate Krark-Clan Ironworks by sacrificing Myr Retriever, adding {C}{C}.
-  When Myr Retriever dies, it triggers, returning Scrap Trawler from your graveyard to your hand.
-  Cast Scrap Trawler by paying its mana cost, which is reduced by Armor Wars.
-  Activate Krark-Clan Ironworks by sacrificing Scrap Trawler, adding {C}{C}.
-  When Scrap Trawler dies, it triggers, returning Myr Retriever from your graveyard to your hand.
-  Cast Myr Retriever by paying its mana cost, which is reduced by Armor Wars.
-  Repeat.
-
-## Combo 1020-2866-5231-6709
-Cards: Scrap Trawler + Myr Retriever + Ballad of the Black Flag + Thermopod
-Color identity: UR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite red mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite storm count
-Start: Scrap Trawler (graveyard); Myr Retriever (battlefield); Ballad of the Black Flag (graveyard); Thermopod (battlefield)
-Prerequisites: Ballad of the Black Flag's fourth chapter ability has triggered this turn
-Steps: Activate Thermopod by sacrificing Myr Retriever, adding {R}.
-  When Myr Retriever dies, it triggers, returning Scrap Trawler from your graveyard to your hand.
-  Cast Scrap Trawler by paying its mana cost, which is reduced by Ballad of the Black Flag.
-  Activate Thermopod by sacrificing Scrap Trawler, adding {R}.
-  When Scrap Trawler dies, it triggers, returning Myr Retriever from your graveyard to your hand.
-  Cast Myr Retriever by paying its mana cost, which is reduced by Ballad of the Black Flag.
   Repeat.
