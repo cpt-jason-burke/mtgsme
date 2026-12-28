@@ -216,6 +216,9 @@ async function until(fn, what, ms) {
     await until(() => p1.$eval("#pnote", (e) => e.textContent.includes("✓")), "the phone says the table has the name");
   });
   await t("phone picks background art from a card search, and the table shows it", async () => {
+    const pr = (set, num, ill) => ({ name: "Solemn Simulacrum", set, set_name: set.toUpperCase() + " set", collector_number: num, released_at: "2020-01-01", illustration_id: ill,
+      image_uris: { art_crop: "data:image/gif;base64,R0lGODlhAQABAAAAACw=", small: "", normal: "" }, prices: {} });
+    await p1.route(/cards\/search/, (r) => r.fulfill({ json: { object: "list", has_more: false, data: [pr("m21", "1", "a"), pr("c21", "2", "a"), pr("sld", "3", "b")] } }));
     await p1.route(/cards\/autocomplete/, (r) => r.fulfill({ json: { object: "catalog", data: ["Sol Ring", "Solemn Simulacrum"] } }));
     await p1.bringToFront();
     await p1.click('[data-a="art"]');
@@ -226,6 +229,27 @@ async function until(fn, what, ms) {
     await until(() => p1.$eval(".me .bg", (e) => e.dataset.art === "Solemn Simulacrum"), "art on the phone");
     await until(() => p1.$eval("#pnote", (e) => e.textContent.includes("✓")), "the phone says the table has the background");
     await until(() => p2.$eval('.cmd span', () => true), "phone 2 still fine");
+  });
+  await t("phone picks an alternate art of that card", async () => {
+    await until(() => p1.$$eval(".artres .alt", (b) => b.length === 2), "two different arts (same picture printed twice shows once)");
+    await p1.click('[data-art-pick="Solemn Simulacrum@sld/3"]');
+    await until(() => table.$eval('.pinner[data-pid="0"] .pbg', (e) => e.dataset.art === "Solemn Simulacrum@sld/3"), "that art on the table");
+    await until(() => p1.$eval('[data-art-pick="Solemn Simulacrum@sld/3"]', (e) => e.classList.contains("on")), "marked as picked");
+    await p1.click("[data-art-close]");
+    await until(async () => !(await p1.$(".artpick")), "Done closes it");
+  });
+  await t("table's player menu shows the other arts too", async () => {
+    const pr = (set, num, ill) => ({ name: "Solemn Simulacrum", set, set_name: set.toUpperCase() + " set", collector_number: num, released_at: "2020-01-01", illustration_id: ill,
+      image_uris: { art_crop: "data:image/gif;base64,R0lGODlhAQABAAAAACw=", small: "", normal: "" }, prices: {} });
+    await table.route(/cards\/search/, (r) => r.fulfill({ json: { object: "list", has_more: false, data: [pr("m21", "1", "a"), pr("sld", "3", "b")] } }));
+    await table.$eval('[data-menu="0"]', (e) => e.click());
+    await until(() => table.$$eval("#partalt .gm-alt", (b) => b.length === 2), "two arts in the menu");
+    eq(await table.$eval('#partalt [data-setalt="Solemn Simulacrum@sld/3"]', (e) => e.classList.contains("on")), true, "the phone's pick is marked");
+    await table.$eval('#partalt [data-setalt="Solemn Simulacrum@m21/1"]', (e) => e.click());
+    await until(() => table.$eval('.pinner[data-pid="0"] .pbg', (e) => e.dataset.art === "Solemn Simulacrum@m21/1"), "new art on the table");
+    await until(() => p1.$eval(".me .bg", (e) => e.dataset.art === "Solemn Simulacrum@m21/1"), "and on the phone");
+    await table.$eval("#gmodal [data-x]", (e) => e.click());
+    await table.$eval('[data-g="phones"]', (e) => e.click());   // the phone window was open before; later tests use it
     await p1.click('[data-a="art"]');
     await p1.click("[data-art-clear]");
     await until(() => table.$eval('.pinner[data-pid="0"] .pbg', (e) => e.dataset.art === ""), "art cleared on the table");

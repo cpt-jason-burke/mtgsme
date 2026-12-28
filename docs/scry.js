@@ -85,7 +85,7 @@
     const u = c.image_uris || (c.card_faces && c.card_faces[0].image_uris) || null;
     return { img: u ? { art: u.art_crop, small: u.small, normal: u.normal, large: u.large || u.normal } : null, prices: c.prices || {}, finishes: c.finishes || [],
       set: c.set, setName: c.set_name, num: c.collector_number, date: c.released_at, rarity: c.rarity, promo: !!c.promo, frame: (c.frame_effects || []).join(" "), border: c.border_color,
-      year: c.frame, full: !!c.full_art, ptypes: c.promo_types || [] };
+      year: c.frame, full: !!c.full_art, ptypes: c.promo_types || [], ill: c.illustration_id || (c.card_faces && c.card_faces[0].illustration_id) || "" };
   };
   function psave() {
     try { const keys = Object.keys(pmem); if (keys.length > 4000) keys.slice(0, keys.length - 4000).forEach((k) => delete pmem[k]); localStorage.setItem("scry-print-v1", JSON.stringify({ day, m: pmem })); } catch (e) { /* ignore */ }
@@ -200,5 +200,47 @@
 
   function setEnabled(on) { state.enabled = on; try { localStorage.setItem("scry-enabled", on ? "1" : "0"); } catch (e) { /* ignore */ } }
 
-  root.Scry = { get, getPrint, printings, printingsMany, test, state, setEnabled };
+  // Play backgrounds: "Card Name" uses the card's usual art, and "Card Name@set/number" one printing's art.
+  const artName = (v) => { const s = String(v || ""), i = s.lastIndexOf("@"); return i > 0 ? s.slice(0, i) : s; };
+  function art(v, cb) {
+    const s = String(v || ""), i = s.lastIndexOf("@"), name = artName(s);
+    if (!name) return cb(null);
+    if (i < 0) return get(name, cb);
+    const k = s.slice(i + 1), j = k.indexOf("/");
+    if (j < 1) return get(name, cb);
+    getPrint(k.slice(0, j), k.slice(j + 1), (p) => (p && p.img ? cb(p.img) : get(name, cb)));
+  }
+  // The different pictures a card has been printed with, newest first: one printing for each illustration
+  // (Scryfall's unique=art), so even basic lands need only a page or two.
+  async function arts(name) {
+    if (!state.enabled) return [];
+    let url = API + "/cards/search?unique=art&order=released&dir=desc&q=" + encodeURIComponent('!"' + name + '" game:paper');
+    const seen = new Set(), out = [];
+    for (let page = 0; url && page < 2; page++) {
+      const res = await fetch(url, { headers: { Accept: "application/json" } });
+      if (res.status === 404) break;
+      if (!res.ok) { if (out.length) break; throw new Error("Scryfall answered " + res.status); }   // keep the first page's arts
+      const j = await res.json();
+      for (const p of j.data.map(slim)) {
+        if (!p.img || !p.img.art) continue;
+        const k = p.ill || p.set + "/" + p.num;
+        if (seen.has(k)) continue;
+        seen.add(k); out.push({ v: name + "@" + p.set + "/" + p.num, art: p.img.art, label: (p.setName || p.set.toUpperCase()) + (p.date ? " · " + p.date.slice(0, 4) : "") });
+      }
+      url = j.has_more ? j.next_page : null;
+      if (url) await new Promise((r) => setTimeout(r, 110));
+    }
+    return out;
+  }
+  // Which tile shows the art in use: the exact printing, or for a plain card name, the usual printing's picture.
+  function artIn(list, v, cb) {
+    const s = String(v || "");
+    if (s.includes("@")) return cb(list.find((a) => a.v === s) ? s : "");
+    get(s, (img) => {
+      if (!img || !img.art) return cb("");
+      const hit = list.find((a) => a.v === s + "@" + img.set + "/" + img.num) || list.find((a) => a.art === img.art);
+      cb(hit ? hit.v : "");
+    });
+  }
+  root.Scry = { get, getPrint, printings, printingsMany, test, state, setEnabled, art, arts, artIn, artName };
 })(self);

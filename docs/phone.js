@@ -151,7 +151,8 @@
       if (e.target.closest("[data-art-close]")) return closeArt();
       const b = e.target.closest("[data-art-pick], [data-art-clear]"); if (!b) return;
       const n = b.dataset.artPick || "";
-      closeArt();
+      // Picking a card keeps the box open on that card's other arts; Remove and Done close it.
+      if (n) { q.blur(); showArts(n, res); } else closeArt();
       const me = P(mySeat()); if (!me) return;
       if ((me.art || "") === n && !waits.art) { setNote(n ? "That's already your background." : "You have no background now.", 3000); return patchTop(); }
       expect("art", n, n ? "background" : "plain background");
@@ -159,6 +160,23 @@
     });
     q.addEventListener("keydown", (e) => { if (e.key === "Escape") closeArt(); });
     q.focus();
+  }
+  // The other arts of the picked card, as pictures to tap.
+  const artCache = new Map();
+  async function showArts(v, res) {
+    clearTimeout(artTimer);   // a search still waiting from the last keystroke would replace the arts
+    const seq = ++artSeq, name = Scry.artName(v);
+    if (!Scry.state.enabled) return closeArt();
+    const head = '<p class="artname">Pick an art for <b>' + esc(name) + "</b></p>";
+    const draw = (list) => Scry.artIn(list, v, (cur) => {
+      if (seq !== artSeq || !artBox) return;
+      res.innerHTML = head + (list.length > 1 ? '<div class="artgrid">' + list.slice(0, 60).map((a) => '<button class="alt' + (a.v === cur ? " on" : "") + '" data-art-pick="' + esc(a.v) + '" style="background-image:url(&quot;' + esc(a.art) + '&quot;)"><i>' + esc(a.label) + "</i></button>").join("") + "</div>"
+        : '<p class="mute small">This card has only one art.</p>');
+    });
+    if (artCache.has(name)) return draw(artCache.get(name));
+    res.innerHTML = head + '<p class="mute small">Finding other arts…</p>';
+    try { const list = await Scry.arts(name); artCache.set(name, list); draw(list); }
+    catch (e) { if (seq === artSeq && artBox) res.innerHTML = head + '<p class="err small">Couldn\'t load other arts. Your pick still counts.</p>'; }
   }
   async function searchArt(v, res) {
     const seq = ++artSeq;
@@ -178,7 +196,8 @@
   const lostHTML = (me, why) => me.ko ? '<div class="lost">Knocked out</div>' : why.length ? '<div class="lost">☠ ' + esc(why[0][0]) + " · rule " + esc(why[0][1]) + "</div>" : "";
   function hydrateArt() {
     const el = $("[data-art]"); if (!el || !el.dataset.art || !window.Scry) return;
-    Scry.get(el.dataset.art, (img) => { if (img) el.style.backgroundImage = 'url("' + img.art + '")'; });
+    const v = el.dataset.art;
+    Scry.art(v, (img) => { if (img && el.dataset.art === v) el.style.backgroundImage = 'url("' + img.art + '")'; });
   }
 
   // Running total of your last few taps, shown next to the life number until the table catches up.
