@@ -13,6 +13,8 @@
   const SAVE = "game-v1", PROFILES = "profiles-v1", OPTS = "play-opts-v1", IDEAS = "play-ideas-v1";
   // How far down the card art the panel shows, 0 (top) to 100 (bottom). Faces sit near the top of most art.
   const artY = (p) => (p && p.artY != null ? p.artY : 30);
+  // The same number moves a wide panel's art up or down and a tall panel's left or right; untouched, it stays centred across.
+  const artPos = (p) => (p && p.artY != null ? p.artY + "% " + p.artY + "%" : "center 30%");
   const { COLORS, COUNTERS } = window.MTGPlayShared;
   const REMOTE = "remote-room-v1";   // the phone-remote room code, so a reload keeps the same room
   const opts = Object.assign({ count: 4, life: 40, clock: true, limit: 0, random: false, haptics: true }, store.get(OPTS, {}));
@@ -269,7 +271,7 @@
     const tiles = opps.map((q) => [0, q.art2 ? 1 : -1].filter((s) => s >= 0).map((slot) =>
       '<button class="ctile2" data-cmd="' + p.id + ":" + q.id + ":" + slot + '" style="--pc:' + q.color + '" data-art="' + esc(slot ? q.art2 : q.art) + '"><b data-cv="' + p.id + ":" + q.id + ":" + slot + '">0</b><i>' + esc(shortName(q.name)) + "</i></button>").join("")).join("");
     return '<div class="pcell" data-rot="' + rot + '" style="' + pos + '"><div class="pinner" data-pid="' + p.id + '" style="--pc:' + p.color + '">' +
-      '<div class="pbg" data-art="' + esc(p.art) + '" style="background-position:center ' + artY(p) + '%"></div>' +
+      '<div class="pbg" data-art="' + esc(p.art) + '" style="background-position:' + artPos(p) + '"></div>' +
       '<div class="pzone plus" data-z="' + p.id + ':1"><span>+</span></div><div class="pzone minus" data-z="' + p.id + ':-1"><span>−</span></div>' +
       '<button class="pname" data-menu="' + p.id + '">' + esc(p.name) + "</button>" +
       '<div class="plife" data-life="' + p.id + '"></div><div class="pdelta" data-delta="' + p.id + '"></div>' +
@@ -618,12 +620,20 @@
   }
   // ---------- suggestion box ----------
   // Ideas players send from their phones. They're kept on this device until someone clears them.
+  // Returns false when it couldn't be kept here, so it stays in the database for the next try.
+  const ideaTimes = {};
   function gotIdea(v) {
     const list = store.get(IDEAS, []);
-    if (list.some((x) => x.t === v.t && x.text === v.text)) return;
+    if (list.some((x) => x.t === v.t && x.text === v.text)) return true;
+    // more than 5 a minute from one phone is dropped, so one phone can't flood the box
+    const now = Date.now(), times = (ideaTimes[v.uid] || []).filter((t) => t > now - 60000);
+    if (times.length >= 5) return true;
+    ideaTimes[v.uid] = times.concat(now);
     list.push({ who: v.who.slice(0, 30), text: v.text.slice(0, 500), t: v.t, seen: false });
     store.set(IDEAS, list.slice(-200));
+    const kept = store.get(IDEAS, []).some((x) => x.t === v.t && x.text === v.text);
     ideaBadge();
+    return kept;
   }
   function ideaBadge() {
     const b = $('#game [data-g="menu"]'); if (!b) return;
@@ -655,7 +665,7 @@
     });
   }
   function setArtY(pid) {
-    const el = $('#game .pinner[data-pid="' + pid + '"] .pbg'); if (el) el.style.backgroundPosition = "center " + artY(P(pid)) + "%";
+    const el = $('#game .pinner[data-pid="' + pid + '"] .pbg'); if (el) el.style.backgroundPosition = artPos(P(pid));
     const s = $("#pary"); if (s && +s.dataset.pid === pid) s.value = artY(P(pid));
   }
   // A quick ring around a player's panel when their phone changes their name or background, so the table sees it happen.
@@ -804,7 +814,7 @@
       if (a === "discard") { if (confirm("End this game? Its life totals and log will be cleared.")) { game = null; store.set(SAVE, null); stopRemote(); } }
       if (a === "start") {
         if (game && !confirm("Start a new game? The current one will be replaced.")) return;
-        const seats = game ? game.players.map((p) => ({ name: p.name, art: p.art, art2: p.art2, color: p.color })) : [];
+        const seats = game ? game.players.map((p) => ({ name: p.name, art: p.art, art2: p.art2, artY: p.artY, color: p.color })) : [];
         const deck = APP().deck();
         if (!seats.length && deck && deck.commanders && deck.commanders[0]) seats.push({ name: "Player 1", art: deck.commanders[0], art2: deck.commanders[1] || null });
         newGame({ ...opts, seats });

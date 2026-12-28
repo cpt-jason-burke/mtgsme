@@ -259,8 +259,8 @@ async function until(fn, what, ms) {
     await until(() => p1.$eval("#artpos", (e) => !e.hidden), "position slider shows once there's art");
     eq(await table.$eval('.pinner[data-pid="0"] .pbg', (e) => e.style.backgroundPosition), "center 30%", "starts near the top");
     await p1.$eval("#arty", (e) => { e.value = 80; e.dispatchEvent(new Event("input", { bubbles: true })); });
-    await until(() => table.$eval('.pinner[data-pid="0"] .pbg', (e) => e.style.backgroundPosition === "center 80%"), "table art moved to 80%");
-    await until(() => p1.$eval(".me .bg", (e) => e.style.backgroundPosition === "center 80%"), "phone art moved too");
+    await until(() => table.$eval('.pinner[data-pid="0"] .pbg', (e) => e.style.backgroundPosition === "80% 80%"), "table art moved to 80%");
+    await until(() => p1.$eval(".me .bg", (e) => e.style.backgroundPosition === "80% 80%"), "phone art moved too");
     await p1.waitForTimeout(500);
     eq(await p1.$eval("#arty", (e) => +e.value), 80, "slider stays where it was put");
     await p1.click("[data-art-close]");
@@ -279,8 +279,8 @@ async function until(fn, what, ms) {
     await until(() => table.$("#pary"), "position slider in the table menu");
     eq(await table.$eval("#pary", (e) => +e.value), 30, "a new art starts near the top again");
     await table.$eval("#pary", (e) => { e.value = 10; e.dispatchEvent(new Event("input", { bubbles: true })); });
-    eq(await table.$eval('.pinner[data-pid="0"] .pbg', (e) => e.style.backgroundPosition), "center 10%", "table slider moves the art");
-    await until(() => p1.$eval(".me .bg", (e) => e.style.backgroundPosition === "center 10%"), "and the phone follows");
+    eq(await table.$eval('.pinner[data-pid="0"] .pbg', (e) => e.style.backgroundPosition), "10% 10%", "table slider moves the art");
+    await until(() => p1.$eval(".me .bg", (e) => e.style.backgroundPosition === "10% 10%"), "and the phone follows");
     await table.$eval("#gmodal [data-x]", (e) => e.click());
     await table.$eval('[data-g="phones"]', (e) => e.click());   // the phone window was open before; later tests use it
     await p1.click('[data-a="art"]');

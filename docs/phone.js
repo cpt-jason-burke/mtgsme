@@ -97,7 +97,7 @@
     const c = me.c || {};
     const keepScroll = window.scrollY;
     app.innerHTML =
-      '<div class="me" style="--pc:' + me.color + '"><div class="bg" data-art="' + esc(waits.art ? waits.art.v : me.art) + '" style="background-position:center ' + yOf(me) + '%"></div>' +
+      '<div class="me" style="--pc:' + me.color + '"><div class="bg" data-art="' + esc(waits.art ? waits.art.v : me.art) + '" style="background-position:' + posCss(me) + '"></div>' +
         '<div class="top"><button class="name" data-a="rename">' + esc(waits.name ? waits.name.v : me.name) + ' ✎</button><span class="topr"><button class="artbtn" data-a="art">🖼 Background</button><span class="dot' + (online ? "" : " off") + '" title="' + (online ? "Connected" : "Reconnecting") + '"></span></span></div>' +
         '<div id="lost">' + lostHTML(me, why) + "</div>" +
         '<div class="liferow"><button class="lb" data-d="-1" aria-label="Lose 1 life. Hold to lose 10 at a time.">−</button><div class="life"><span id="life">' + esc(me.life) + '</span><span class="delta" id="delta"></span></div><button class="lb" data-d="1" aria-label="Gain 1 life. Hold to gain 10 at a time.">+</button></div>' +
@@ -197,8 +197,8 @@
     q.addEventListener("keydown", (e) => { if (e.key === "Escape") closeArt(); });
     const ys = artBox.querySelector("#arty");
     ys.addEventListener("input", () => {
-      yLocal = { v: +ys.value, seat: mySeat() };
-      posPreview(); const bg = $(".me .bg"); if (bg) bg.style.backgroundPosition = "center " + yLocal.v + "%";
+      yLocal = { v: +ys.value, seat: mySeat(), until: Date.now() + 5000 };
+      posPreview(); const bg = $(".me .bg"); if (bg) bg.style.backgroundPosition = yLocal.v + "% " + yLocal.v + "%";
       clearTimeout(ySend); ySend = setTimeout(() => send({ a: "art", k: "y", d: yLocal.v - 50 }), 250);
     });
     posSync(P(mySeat()));
@@ -207,23 +207,26 @@
   // Which part of the art shows: 0 is the top, 100 the bottom. The slider's value counts until the table has it.
   let yLocal = null, ySend = 0;
   function yOf(me) {
-    if (yLocal && yLocal.seat === mySeat()) { if (me && me.artY === yLocal.v) yLocal = null; else return yLocal.v; }
+    // after a few seconds the table's value counts again, so a change that never arrived doesn't stick
+    if (yLocal && (yLocal.seat !== mySeat() || Date.now() > yLocal.until || (me && me.artY === yLocal.v))) yLocal = null;
+    if (yLocal) return yLocal.v;
     return me && me.artY != null ? me.artY : 30;
   }
+  const posCss = (me) => (yLocal || (me && me.artY != null) ? yOf(me) + "% " + yOf(me) + "%" : "center 30%");
   function posSync(me) {
     const box = artBox && artBox.querySelector("#artpos"); if (!box) return;
     const art = waits.art ? waits.art.v : me && me.art || "";
     box.hidden = !art;
     if (!art) return;
     const ys = artBox.querySelector("#arty");
-    if (document.activeElement !== ys && !(yLocal && yLocal.seat === mySeat())) ys.value = yOf(me);
+    if (document.activeElement !== ys && !yLocal) ys.value = yOf(me);
     const prev = artBox.querySelector("#artprev");
     if (prev.dataset.art !== art) { prev.dataset.art = art; prev.style.backgroundImage = ""; if (window.Scry) Scry.art(art, (img) => { if (img && prev.dataset.art === art) prev.style.backgroundImage = 'url("' + img.art + '")'; }); }
     posPreview();
   }
   function posPreview() {
     const prev = artBox && artBox.querySelector("#artprev"), ys = artBox && artBox.querySelector("#arty");
-    if (prev && ys) prev.style.backgroundPosition = "center " + ys.value + "%";
+    if (prev && ys) prev.style.backgroundPosition = ys.value + "% " + ys.value + "%";
   }
   // The other arts of the picked card, as pictures to tap.
   const artCache = new Map();
@@ -297,7 +300,7 @@
     const nm = $(".me .name"); if (nm) nm.textContent = (waits.name ? waits.name.v : me.name) + " ✎";
     const bg = $(".me .bg"), art = waits.art ? waits.art.v : me.art || "";
     if (bg && bg.dataset.art !== art) { bg.dataset.art = art; bg.style.backgroundImage = ""; hydrateArt(); }
-    if (bg) bg.style.backgroundPosition = "center " + yOf(me) + "%";
+    if (bg) bg.style.backgroundPosition = posCss(me);
     posSync(me);
     const old = $("#pnote");
     if (note) { if (old) old.outerHTML = noteHTML(); else { const m = $("#pmsg") || $(".liferow"); m.insertAdjacentHTML("afterend", noteHTML()); } }
@@ -385,7 +388,7 @@
     $("#life").textContent = me.life;
     $("#lost").innerHTML = lostHTML(me, losses(me, players()));
     koFx(me);
-    const bg = $(".me .bg"); if (bg) bg.style.backgroundPosition = "center " + yOf(me) + "%";
+    const bg = $(".me .bg"); if (bg) bg.style.backgroundPosition = posCss(me);
     posSync(me);
     document.querySelectorAll("[data-cv]").forEach((el) => {
       const [from, slot] = el.dataset.cv.split(":").map(Number), v = cmdOf(me, from)[slot];
