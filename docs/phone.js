@@ -148,7 +148,10 @@
       ideaText.value = ""; store.set(ideaDraftKey, "");
       ideaMsg.className = "small ok"; ideaMsg.textContent = "✓ Sent. Thanks! It's waiting on the table.";
     } catch (e) {
-      ideaMsg.className = "small bad"; ideaMsg.textContent = "Your suggestion didn't send. Try again in a moment.";
+      ideaMsg.className = "small bad";
+      ideaMsg.textContent = /permission/i.test(String(e && (e.code || e.message)))
+        ? "Suggestions aren't switched on for this table yet. Whoever runs the table needs to update its Firebase rules. Your text is saved here."
+        : "Your suggestion didn't send. Check your connection and try again. Your text is saved here.";
     }
     ideaSend.dataset.busy = ""; ideaState();
   });
