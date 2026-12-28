@@ -219,7 +219,7 @@
     for (let page = 0; url && page < 2; page++) {
       const res = await fetch(url, { headers: { Accept: "application/json" } });
       if (res.status === 404) break;
-      if (!res.ok) throw new Error("Scryfall answered " + res.status);
+      if (!res.ok) { if (out.length) break; throw new Error("Scryfall answered " + res.status); }   // keep the first page's arts
       const j = await res.json();
       for (const p of j.data.map(slim)) {
         if (!p.img || !p.img.art) continue;
