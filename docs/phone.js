@@ -145,7 +145,8 @@
   // The whole game's time, counted forward here from the table's last starting point.
   function fmtTotal() {
     const c = (st() && st().clock) || {};
-    const ms = Math.max(0, (+c.tot || 0) + (c.since ? Math.max(0, Date.now() - c.since) : 0));
+    const now = window.MTGRemote ? window.MTGRemote.now() : Date.now();   // Firebase's clock, same as the table's
+    const ms = Math.max(0, (+c.tot || 0) + (c.since ? Math.max(0, now - c.since) : 0));
     const s = Math.floor(ms / 1000), h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), x = s % 60;
     return (h ? h + ":" + String(m).padStart(2, "0") : m) + ":" + String(x).padStart(2, "0");
   }

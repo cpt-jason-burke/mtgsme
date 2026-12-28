@@ -379,7 +379,7 @@
   // Phones count the total forward themselves from a starting point, so the table doesn't send it every second.
   // The point only moves when the clock starts, stops, or drifts (like after Fat Finger Return).
   function totalMark() {
-    const c = game.clock, now = Date.now(), actual = totalTime(), m = c.mark;
+    const c = game.clock, now = R() ? R().now() : Date.now(), actual = totalTime(), m = c.mark;
     const guess = m ? m.tot + (m.run ? now - m.at : 0) : -1;
     if (!m || m.run !== !!c.running || Math.abs(guess - actual) > 1500) c.mark = { tot: actual, at: now, run: !!c.running };
     return c.mark;

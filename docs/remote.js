@@ -30,6 +30,8 @@
   const joinURL = (code) => new URL("remote.html#" + code, location.href).href;
 
   // Loads Firebase and signs in anonymously once per page. The same anonymous id survives reloads on this device.
+  // Firebase's clock once connected, so the table and phones count time from the same clock.
+  let serverNow = () => Date.now();
   function connect() {
     if (conn) return conn;
     conn = (async () => {
@@ -49,7 +51,8 @@
       // Firebase's own clock, so a device whose clock is wrong still agrees with the server's timestamps.
       const skew = { ms: 0 };
       F.onValue(F.ref(db, ".info/serverTimeOffset"), (s) => { skew.ms = +s.val() || 0; });
-      return { F, db, uid: user.uid, online, now: () => Date.now() + skew.ms };
+      serverNow = () => Date.now() + skew.ms;
+      return { F, db, uid: user.uid, online, now: serverNow };
     })();
     conn.catch(() => { conn = null; });
     return conn;
@@ -264,5 +267,5 @@
     await c.F.remove(roomRef(c, code)).catch(() => {});   // the rules refuse unless this device made it
   }
 
-  window.MTGRemote = { available, connect, Host, Phone, normCode, joinURL, deleteRoom, CODE_RE };
+  window.MTGRemote = { available, connect, Host, Phone, normCode, joinURL, deleteRoom, CODE_RE, now: () => serverNow() };
 })();
