@@ -347,7 +347,9 @@
     });
   }
   // A background's card name, without the printing it picks ("Sol Ring@c21/263" reads "Sol Ring").
-  const artLabel = (v) => String(v || "").replace(/@[^@]*$/, "").split(",")[0];
+  // The full card name, and a short one for the banner ("Zimone, Infinite Analyst" shows as "Zimone").
+  const artFull = (v) => String(v || "").replace(/@[^@]*$/, "");
+  const artLabel = (v) => artFull(v).split(",")[0];
   // The name banner: the player's name, and their commander (and partner) under it when they've marked the art as theirs.
   const cmdLine = (p) => (p.isCmd && p.art ? artLabel(p.art) + (p.art2 ? " & " + artLabel(p.art2) : "") : "");
   const banner = (p) => '<span class="pn">' + esc(p.name) + "</span>" + (cmdLine(p) ? '<small class="pcn">' + esc(cmdLine(p)) + "</small>" : "");
@@ -357,7 +359,7 @@
     const b = el.querySelector(".pname"); if (b) b.innerHTML = banner(P(pid));
   }
   // A new background that's another card isn't the commander any more; another art of the same card still is.
-  function newArt(p, v) { if (artLabel(v) !== artLabel(p.art)) p.isCmd = false; p.art = v; p.artY = null; }
+  function newArt(p, v) { if (artFull(v) !== artFull(p.art)) p.isCmd = false; p.art = v; p.artY = null; }
   // Refresh numbers and highlights without rebuilding the panels (so a held finger is not interrupted).
   function update() {
     if (!open || !game) return;
@@ -535,11 +537,11 @@
       const profs = store.get(PROFILES, []);
       body += '<label class="gm-lbl">Name</label><input class="gm-in" id="pname" value="' + esc(p.name) + '" maxlength="40" autocomplete="off">' +
         '<label class="gm-lbl">Background art (any card)</label><input class="gm-in" id="part" placeholder="Search a card name" autocomplete="off" autocapitalize="none"><div id="partres" class="gm-res"></div>' +
-        (p.art && window.Scry && Scry.state.enabled ? '<label class="gm-lbl">Art versions of ' + esc(artLabel(p.art)) + '</label><div id="partalt" class="gm-alts"><p class="gm-note">Finding other arts…</p></div>' : "") +
+        (p.art && window.Scry && Scry.state.enabled ? '<label class="gm-lbl">Art versions of ' + esc(artFull(p.art)) + '</label><div id="partalt" class="gm-alts"><p class="gm-note">Finding other arts…</p></div>' : "") +
         (p.art ? '<label class="gm-lbl" for="pary">Picture position</label><input type="range" class="gm-range" id="pary" data-pid="' + p.id + '" min="0" max="100" step="5" value="' + artY(p) + '" aria-label="Move the picture up or down"><div class="gm-note">Slide to choose which part of the art shows.</div>' : "") +
         (cmd.length ? '<div class="gm-row">' + cmd.map((n) => '<button class="gm-chip" data-setart="' + esc(n) + '">Use ' + esc(n.split(",")[0]) + "</button>").join("") + "</div>" : "") +
         (p.art ? '<div class="gm-row"><button class="gm-chip' + (p.isCmd ? " on" : "") + '" data-iscmd>' + (p.isCmd ? "✓ This is my commander" : "Is this your commander?") + "</button></div>" : "") +
-        '<div class="gm-row"><button class="gm-chip" data-art2>Partner or second commander art' + (p.art2 ? ": " + esc(artLabel(p.art2)) : "") + "</button>" + (p.art2 ? '<button class="gm-chip" data-clear2>Remove</button>' : "") + "</div>" +
+        '<div class="gm-row"><button class="gm-chip" data-art2>Partner or second commander art' + (p.art2 ? ": " + esc(artFull(p.art2)) : "") + "</button>" + (p.art2 ? '<button class="gm-chip" data-clear2>Remove</button>' : "") + "</div>" +
         '<label class="gm-lbl">Color</label><div class="gm-row">' + COLORS.map((c) => '<button class="gm-sw' + (c === p.color ? " on" : "") + '" data-color="' + c + '" style="background:' + c + '"></button>').join("") + "</div>" +
         '<label class="gm-lbl">Profiles</label><div class="gm-row">' + profs.map((f, i) => '<button class="gm-chip" data-prof="' + i + '">' + esc(f.name) + "</button>").join("") + '<button class="gm-chip on" data-saveprof>Save as profile</button></div>' +
         '<div class="gm-row"><button class="gm-chip' + (p.ko ? " on" : "") + '" data-ko>' + (p.ko ? "Back in the game" : "Mark as knocked out") + "</button></div>";
