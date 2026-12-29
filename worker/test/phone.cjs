@@ -196,6 +196,123 @@ async function until(fn, what, ms) {
     await p.ctx.close();
   });
 
+  await t("a formatted answer shows bold, lists and a table, still as text only", async () => {
+    const answer = [
+      "**Ruling:** Yes, **6 damage** goes through (CR 702.19c).",
+      "I'm assuming no other effects.",
+      "",
+      "**Cards:**",
+      "- **Colossal Dreadmaw** {4}{G}{G}: \"Trample\"",
+      "  - Ruling (2020-01-01): <b onclick=window.hacked=1>x</b>",
+      "- **Llanowar Elves** {G}: \"Add {G}.\"",
+      "",
+      "  - Ruling (2021-02-02): It's a mana ability,",
+      "    so it doesn't use the stack.",
+      "",
+      "**Step by step:**",
+      "1. **Blockers are declared.** It's blocked (CR 509.1).",
+      "2. **Damage is assigned.** Lethal first,",
+      "   then the rest to the player.",
+      "",
+      "| Player | Life |",
+      "|---|---|",
+      "| **Ana** | 34 |",
+      "| Bo | - |",
+      "| <img src=x onerror=window.hacked=1> | 40 |",
+      "",
+      "**Confidence:** High. A lone ** stays as it is.",
+    ].join("\n");
+    const p = await phone({ judge: async (path) => path === "/left" ? { status: 200, json: { left: 2 } }
+      : { status: 200, json: { answer, left: 1 } } });
+    await seat(p);
+    await p.fill("#judgetext", "Does trample go through?");
+    await p.click("#judgesend");
+    await until(() => vis(p, "#judgeans"), "answer");
+    const shape = await p.evaluate(() => {
+      const a = document.querySelector("#judgeans");
+      return {
+        strong: [...a.querySelectorAll("strong")].map((e) => e.textContent),
+        ul: [...a.querySelectorAll(":scope > ul > li")].map((e) => e.firstChild && e.firstChild.textContent),
+        sub: [...a.querySelectorAll("ul ul li")].map((e) => e.textContent),
+        ol: [...a.querySelectorAll("ol > li")].map((e) => e.textContent),
+        th: [...a.querySelectorAll("th")].map((e) => e.textContent),
+        td: [...a.querySelectorAll("td")].map((e) => e.textContent),
+        p: [...a.querySelectorAll(":scope > p")].map((e) => e.textContent),
+        bad: !!window.hacked || !!a.querySelector("img, b, script"),
+      };
+    });
+    eq(shape.bad, false, "no html run");
+    for (const b of ["Ruling:", "6 damage", "Cards:", "Colossal Dreadmaw", "Step by step:", "Blockers are declared.", "Ana", "Confidence:"]) {
+      if (!shape.strong.includes(b)) throw new Error("bold missing: " + b + " in " + JSON.stringify(shape.strong));
+    }
+    eq(shape.ul.length, 2, "two card bullets");
+    eq(shape.sub.length, 2, "each ruling under its card, also after a blank line");
+    if (shape.sub[1] !== "Ruling (2021-02-02): It's a mana ability, so it doesn't use the stack.") throw new Error("wrapped ruling: " + shape.sub[1]);
+    if (!shape.sub[0].includes("<b onclick=window.hacked=1>x</b>")) throw new Error("sub: " + shape.sub[0]);
+    eq(shape.ol.length, 2, "two steps");
+    if (!shape.ol[1].includes("Lethal first, then the rest to the player.")) throw new Error("wrapped step: " + shape.ol[1]);
+    eq(JSON.stringify(shape.th), JSON.stringify(["Player", "Life"]), "table head");
+    eq(JSON.stringify(shape.td), JSON.stringify(["Ana", "34", "Bo", "-", "<img src=x onerror=window.hacked=1>", "40"]), "table cells");
+    if (!shape.p[0].startsWith("Ruling: Yes, 6 damage goes through") || !shape.p[0].includes("I'm assuming")) throw new Error("p: " + shape.p[0]);
+    if (!shape.p.some((x) => x.includes("A lone ** stays as it is."))) throw new Error("lone **: " + JSON.stringify(shape.p));
+    await p.ctx.close();
+  });
+
+  await t("two outcomes numbered from 1 stay two lists, and steps under a bullet nest", async () => {
+    const answer = [
+      "If Puzzle Box goes first:",
+      "1. Hand goes to the bottom.",
+      "2. Omen Machine exiles the top card.",
+      "",
+      "1. Omen Machine resolves first.",
+      "2. Then the hand goes to the bottom.",
+      "",
+      "- **Omen Machine**",
+      "  1. Exile the top card.",
+      "  2. Cast it or play it.",
+      "- **Teferi's Puzzle Box**",
+    ].join("\n");
+    const p = await phone({ judge: async (path) => path === "/left" ? { status: 200, json: { left: 2 } }
+      : { status: 200, json: { answer, left: 1 } } });
+    await seat(p);
+    await p.fill("#judgetext", "Two lines\nof question");
+    await p.click("#judgesend");
+    await until(() => vis(p, "#judgeans"), "answer");
+    const shape = await p.evaluate(() => {
+      const a = document.querySelector("#judgeans");
+      return {
+        ols: [...a.querySelectorAll(":scope > ol")].map((o) => o.children.length),
+        uls: [...a.querySelectorAll(":scope > ul")].map((u) => u.children.length),
+        nested: [...a.querySelectorAll("ul > li > ol > li")].map((e) => e.textContent),
+        q: a.querySelector(".q").textContent,
+      };
+    });
+    eq(JSON.stringify(shape.ols), "[2,2]", "two lists of two");
+    eq(JSON.stringify(shape.uls), "[2]", "one bullet list with both cards");
+    eq(JSON.stringify(shape.nested), JSON.stringify(["Exile the top card.", "Cast it or play it."]), "steps under the bullet");
+    eq(shape.q, "You asked: Two lines\nof question", "question keeps its line break");
+    await p.ctx.close();
+  });
+
+  await t("a list indented as a whole stays one flat list", async () => {
+    const answer = ["**Step by step:**", "  1. Cast X.", "  2. Trigger Y.", "  3. Check state.", "", "  I'm assuming nothing else."].join("\n");
+    const p = await phone({ judge: async (path) => path === "/left" ? { status: 200, json: { left: 2 } }
+      : { status: 200, json: { answer, left: 1 } } });
+    await seat(p);
+    await p.fill("#judgetext", "Steps?");
+    await p.click("#judgesend");
+    await until(() => vis(p, "#judgeans"), "answer");
+    const shape = await p.evaluate(() => {
+      const a = document.querySelector("#judgeans");
+      return { top: [...a.querySelectorAll(":scope > ol > li")].map((e) => e.textContent), nested: a.querySelectorAll("li ol, li ul").length,
+        p: [...a.querySelectorAll(":scope > p")].map((e) => e.textContent) };
+    });
+    eq(JSON.stringify(shape.top), JSON.stringify(["Cast X.", "Trigger Y.", "Check state."]), "three steps in a row");
+    eq(shape.nested, 0, "nothing nested");
+    if (!shape.p.some((x) => x.includes("I'm assuming nothing else."))) throw new Error("line after a blank isn't glued to the list: " + JSON.stringify(shape.p));
+    await p.ctx.close();
+  });
+
   await t("only one question goes out per tap", async () => {
     let n = 0;
     const p = await phone({ judge: async (path) => { if (path === "/ask") { n++; await new Promise((r) => setTimeout(r, 400)); } return { status: 200, json: { answer: "Yes.", left: 4 } }; } });

@@ -53,8 +53,6 @@ jobs:
             rm -rf cards_lean cards_with_rulings
             python3 tools/build_cards.py /tmp/mse cards_lean lean
             python3 tools/build_cards.py /tmp/mse cards_with_rulings
-            # the card and rules files the "Ask the judge" helper reads (docs/data/judge)
-            python3 tools/build_judge.py || echo "Judge data build failed; keeping the previous judge data."
             touch /tmp/cards-built
           else
             cp /tmp/rules_CR.prev rules_CR.txt
@@ -69,6 +67,11 @@ jobs:
           else
             python3 tools/build_combos.py || echo "Combo refresh failed; keeping the previous combos."
           fi
+
+      - name: Rebuild the judge's data
+        # The card, rules and combo files the "Ask the judge" helper reads (docs/data/judge).
+        # It runs after the cards and combos, and writes the same files when neither changed.
+        run: python3 tools/build_judge.py || echo "Judge data build failed; keeping the previous judge data."
 
       - name: Fetch news headlines
         run: python3 tools/fetch_news.py || echo "News fetch failed; keeping the previous headlines."

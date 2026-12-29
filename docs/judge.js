@@ -24,8 +24,12 @@
     "#judgebox{max-width:520px;margin:8px auto 0;padding-top:4px;border-top:1px solid var(--line)}" +
     "#judgebox textarea{width:100%;font:inherit;font-size:16px;color:inherit;background:#1c1b1b;border:1px solid var(--line2);border-radius:12px;padding:10px 12px;resize:vertical}" +
     "#judgemsg.bad{color:var(--bad)}" +
-    ".judgeans{margin:10px 0 4px;padding:12px 14px;border:1px solid var(--line2);border-left:3px solid var(--ember);border-radius:12px;background:#151414;white-space:pre-wrap;line-height:1.45}" +
-    ".judgeans .q{display:block;color:var(--mute);font-size:13px;margin-bottom:6px}";
+    ".judgeans{margin:10px 0 4px;padding:12px 14px;border:1px solid var(--line2);border-left:3px solid var(--ember);border-radius:12px;background:#151414;line-height:1.45;overflow-wrap:anywhere}" +
+    ".judgeans .q{display:block;color:var(--mute);font-size:13px;margin-bottom:6px;white-space:pre-wrap}" +
+    ".judgeans p{margin:0 0 8px}.judgeans ol,.judgeans ul{margin:0 0 8px;padding-left:22px}.judgeans li{margin:0 0 4px}" +
+    ".judgeans li ul{margin:4px 0 0}.judgeans .tw{overflow-x:auto;margin:0 0 8px}" +
+    ".judgeans table{border-collapse:collapse;font-size:14px}.judgeans th,.judgeans td{border:1px solid var(--line2);padding:4px 8px;text-align:left;vertical-align:top}" +
+    ".judgeans strong{color:#fff}";
   document.head.appendChild(css);
 
   const box = document.createElement("section");
@@ -63,12 +67,75 @@
       : "Ask a rules question about the cards in this game. You have " + left + (left === 1 ? " question" : " questions") + " left this game.";
     state();
   };
+  // The answer's light formatting (**bold**, numbered and "- " lists, small
+  // tables) drawn as page elements. Answer text only ever goes in as text,
+  // never as HTML, so nothing in it can run.
+  const el = (tag, parent) => { const e = document.createElement(tag); if (parent) parent.appendChild(e); return e; };
+  const inline = (parent, t) => {
+    const parts = String(t).replace(/^#+\s+/, "").split(/\*\*(.+?)\*\*/g);
+    parts.forEach((x, i) => { if (!x) return; if (i % 2) el("strong", parent).textContent = x; else parent.appendChild(document.createTextNode(x)); });
+  };
+  const cells = (line) => line.trim().replace(/^\|/, "").replace(/\|$/, "").split("|").map((c) => c.trim());
+  const render = (into, text) => {
+    const lines = String(text).replace(/\r/g, "").split("\n");
+    let para = null, list = null, kind = "", gap = false, base = 0;   // base: the indent of the list's own items
+    const end = () => { para = null; list = null; kind = ""; };
+    for (let i = 0; i < lines.length; i++) {
+      const line = lines[i];
+      if (!line.trim()) { para = null; gap = true; continue; }   // a list may go on after a blank line
+      const after = gap; gap = false;
+      if (/^\s*\|.*\|\s*$/.test(line)) {
+        end();
+        const rows = [];
+        while (i < lines.length && /^\s*\|.*\|\s*$/.test(lines[i])) rows.push(lines[i++]);
+        i--;
+        const sep = rows.length > 1 && /^\s*\|[\s:|-]+\|\s*$/.test(rows[1]);
+        const body = sep ? rows.filter((r, n) => n !== 1) : rows;   // only the line under the header is a separator
+        const table = el("table", el("div", into)); table.parentNode.className = "tw";
+        body.forEach((r, n) => { const tr = el("tr", table); cells(r).forEach((c) => inline(el(sep && n === 0 ? "th" : "td", tr), c)); });
+        continue;
+      }
+      const num = line.match(/^(\s*)(\d+)[.)]\s+(.*)$/), dot = line.match(/^(\s*)[-*\u2022]\s+(.*)$/);
+      const item = num || dot, text = num ? num[3] : dot && dot[2];
+      if (item && list && list.lastChild && item[1].length >= base + 2) {
+        // A bullet or step indented more than the list's items sits under the item above it.
+        const li = list.lastChild, tag = num ? "OL" : "UL";
+        let sub = li.lastChild && li.lastChild.nodeName === tag ? li.lastChild : null;
+        if (!sub) { sub = el(tag.toLowerCase(), li); if (num && +num[2] > 1) sub.start = +num[2]; }
+        inline(el("li", sub), text);
+        para = null;
+        continue;
+      }
+      if (item) {
+        const k = num ? "ol" : "ul";
+        // A list that starts again at 1 after a blank line is a new list (one outcome per order).
+        if (kind !== k || (num && after && +num[2] === 1)) {
+          list = el(k, into); kind = k; base = item[1].length;
+          if (num && +num[2] > 1) list.start = +num[2];
+        }
+        inline(el("li", list), text);
+        para = null;
+        continue;
+      }
+      if (list && !after && list.lastChild && line.length - line.trimStart().length > base) {
+        // A wrapped line of the item above, however deep it sits (never after a blank line).
+        let li = list.lastChild;
+        while (li.lastChild && /^(UL|OL)$/.test(li.lastChild.nodeName) && li.lastChild.lastChild) li = li.lastChild.lastChild;
+        li.appendChild(document.createTextNode(" "));
+        inline(li, line.trim());
+        continue;
+      }
+      list = null; kind = "";
+      if (para) el("br", para); else para = el("p", into);
+      inline(para, line);
+    }
+  };
   const showAnswer = (q, a) => {
     ans.textContent = "";
     const qs = document.createElement("span");
     qs.className = "q"; qs.textContent = "You asked: " + q;
     ans.appendChild(qs);
-    ans.appendChild(document.createTextNode(a));
+    render(ans, a);
     ans.hidden = false;
     $("judgenote").hidden = false;
   };

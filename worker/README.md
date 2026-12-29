@@ -19,8 +19,16 @@ The Claude key lives only here, as a Cloudflare secret. It is never in the websi
    - `PER_PLAYER_PER_DAY` questions for each phone each day (default 15),
    - `PER_DAY_TOTAL` questions for everyone each day (default 60).
    A day runs midnight to midnight in `TIME_ZONE`.
-5. Claude answers, looking up cards and rules with three tools (`lookup_card`, `get_rule`,
-   `search_rules`) that read the files in `docs/data/judge/` on the live site.
+5. Claude answers, looking up cards, rules and known combos with four tools (`lookup_card`,
+   `get_rule`, `search_rules`, `find_combos`) that read the files in `docs/data/judge/` on the
+   live site. The combo files (`k/`) hold each card's 40 most played combos from Commander
+   Spellbook's list, with deck counts rounded down to a power of ten so the files change little
+   from day to day. `tools/build_judge.py` writes them all, after the card and combo builds.
+
+Answers follow the layout of the table's earlier rules chats: **Ruling**, **Cards** (exact Oracle
+text), **Step by step** with rule numbers, **Combos/loops**, **Gotchas** and **Confidence**, kept
+to a phone screen. The phone (`docs/judge.js`) draws the bold, lists and small tables from the
+answer's text without ever treating it as HTML.
 
 Besides the rules, Claude reads two more things before it answers:
 

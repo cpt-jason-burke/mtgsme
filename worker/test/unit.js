@@ -423,6 +423,235 @@ await t("a broken key in Google's list doesn't stop the good one", async () => {
   assert.equal(uid, "uidA1");
 });
 
+// ---------- combos ----------
+const comboDb = JSON.parse(readFileSync(path.join(repo, "docs/data/combos.json"), "utf8"));
+await t("combos: one card lists its most played combos with the count", async () => {
+  const r = await data().findCombos(["Thassa's Oracle"]);
+  assert.match(r, /^Commander Spellbook's list of known combos \(as of \d{4}-\d{2}-\d{2}\)/);
+  assert.match(r, /isn't a rules check/);
+  const id = Object.keys(comboDb.cards).find((k) => comboDb.cards[k] === "Thassa's Oracle");
+  const total = comboDb.combos.filter((c) => c[0].split("--")[0].split("-").includes(id)).length;
+  assert.match(r, new RegExp(`^${total} combos with Thassa's Oracle\\. 8 of the most played, by rounded deck counts:$`, "m"));
+  const lines = r.split("\n").filter((l) => /^\d+\. /.test(l));
+  assert.equal(lines.length, 8);
+  for (const l of lines) assert.match(l, /Thassa's Oracle/);
+  for (const l of lines) assert.match(l, /Result: .+\. .*In (?:roughly [\d,]+\+|under 10|few or no) decks on EDHREC\. Spellbook combo [\d-]+\.$/);
+  assert.match(r, new RegExp(`\\(${total - 8} more not shown`));
+});
+await t("combos: rows match Commander Spellbook's list exactly", async () => {
+  const d = data();
+  const e = (await d.comboEntry(norm("Kiki-Jiki, Mirror Breaker"))).entry;
+  assert.equal(e[0], "Kiki-Jiki, Mirror Breaker");
+  const byId = new Map(comboDb.combos.map((c) => [c[0], c]));
+  for (const r of e[2]) {
+    const c = byId.get(r.id);
+    assert.ok(c, r.id);
+    const [ids, ...temps] = r.id.split("--");
+    assert.deepEqual(r.c, ids.split("-").map((i) => comboDb.cards[i]));
+    assert.deepEqual(r.r, c[1].map((f) => comboDb.features[f]).filter(Boolean));
+    assert.equal(r.n.length, temps.length);
+    const pop = c[2] || 0;
+    assert.equal(r.p, pop < 1 ? 0 : 10 ** (String(Math.floor(pop)).length - 1), "popularity rounded down to a power of ten");
+    assert.equal(r.b, c[3]);
+    const x = c[4] || {};
+    assert.deepEqual(r.k, (x.c || []).map((i) => comboDb.cards[i]));
+    assert.deepEqual(r.q, Object.entries(x.q || {}).map(([i, q]) => [comboDb.cards[i], q]));
+  }
+  // Most played first, by the rounded counts (so files change little day to day).
+  for (let i = 1; i < e[2].length; i++) assert.ok(e[2][i - 1].p >= e[2][i].p, "order at " + i);
+  // The kept 40 are the 40 most played by the exact counts, combos needing another piece included.
+  const kid = Object.keys(comboDb.cards).find((k) => comboDb.cards[k] === "Kiki-Jiki, Mirror Breaker");
+  const counts = comboDb.combos.filter((c) => c[0].split("--")[0].split("-").includes(kid)).map((c) => c[2] || 0).sort((a, b) => b - a);
+  const keptMin = Math.min(...e[2].map((r) => byId.get(r.id)[2] || 0));
+  assert.ok(keptMin >= counts[39], "nothing dropped is played more than something kept");
+});
+await t("combos: a famous combo needing a generic piece is kept and found", async () => {
+  const want = comboDb.combos.filter((c) => /--/.test(c[0]) && (c[2] || 0) >= 10000 && c[0].split("--")[0].split("-").length >= 2)
+    .sort((a, b) => b[2] - a[2])[0];
+  assert.ok(want, "the list has a well-played combo that needs another piece");
+  const pair = want[0].split("--")[0].split("-").slice(0, 2).map((i) => comboDb.cards[i]);
+  const r = await data().findCombos(pair);
+  assert.ok(r.includes("Spellbook combo " + want[0] + "."), r);
+});
+await t("combos: a double-faced card is found by either face, and counts once", async () => {
+  const name = Object.values(comboDb.cards).find((n) => / \/\/ /.test(n));
+  assert.ok(name);
+  const [front, back] = name.split(" // ");
+  for (const x of [name, front, back]) assert.match(await data().findCombos([x]), new RegExp("combos? with " + name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\."), x);
+  const both = await data().findCombos([front, name]);
+  assert.doesNotMatch(both, /listed combos? with .* \+ /, "the same card twice is one card");
+  assert.match(both, /^\d+ combos? with /m);
+});
+await t("combos: a face never hides a card that has that exact name", async () => {
+  // A double-faced card in the combo list whose face is also another card's own name.
+  const fullNames = new Set(Object.values(comboDb.cards));
+  const clash = Object.values(comboDb.cards).filter((n) => / \/\/ /.test(n))
+    .flatMap((n) => n.split(" // ").map((f) => [n, f]));
+  let checked = 0;
+  for (const [full, face] of clash) {
+    const card = await data().lookupCard(face);
+    // Only a card of its own with that name: not the double-faced card itself.
+    if (!card.startsWith("## " + face + "\n") || card.includes("Faces: " + full + " (")) continue;
+    const r = await data().findCombos([face]);
+    assert.doesNotMatch(r, new RegExp("combos? with " + full.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\."), face);
+    if (fullNames.has(face)) assert.match(r, new RegExp("combos? with " + face.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\."));
+    if (++checked >= 6) break;
+  }
+  assert.ok(checked >= 1, "the data has such a card to test");
+});
+await t("combos: the count of combos not shown is the card's whole count", async () => {
+  const e = (await data().comboEntry(norm("Kiki-Jiki, Mirror Breaker"))).entry;
+  const r = await data().findCombos(["Kiki-Jiki, Mirror Breaker"]);
+  assert.match(r, new RegExp(`^\\(${e[1] - 8} more not shown;`, "m"));
+});
+await t("combos: two cards give the combos that use both", async () => {
+  const r = await data().findCombos(["thassas oracle", "Demonic Consultation"]);
+  assert.match(r, /^\d+ listed combos? with Thassa's Oracle \+ Demonic Consultation, most played first:$/m);
+  const lines = r.split("\n").filter((l) => /^\d+\. /.test(l));
+  assert.ok(lines.length >= 1);
+  for (const l of lines) { assert.match(l, /Thassa's Oracle/); assert.match(l, /Demonic Consultation/); }
+  const dc = (await data().comboEntry(norm("Demonic Consultation"))).entry;
+  if (dc[1] <= 40) assert.doesNotMatch(r, /may list more/, "Demonic Consultation's whole list is in its file");
+  else assert.match(r, /may list more/);
+  const k = await data().findCombos(["Kiki-Jiki, Mirror Breaker", "Zealous Conscripts"]);
+  assert.match(k, /Kiki-Jiki, Mirror Breaker \+ Zealous Conscripts/);
+  assert.match(k, /Result: .*[Ii]nfinite/);
+});
+await t("combos: a card with none, and pairs with none together", async () => {
+  const d = data();
+  const r = await d.findCombos(["Grizzly Bears"]);
+  assert.match(r, /No combo with "Grizzly Bears" is listed/);
+  assert.doesNotMatch(r, /^\d+\. /m);
+  const r2 = await d.findCombos(["Grizzly Bears", "Sol Ring"]);
+  assert.match(r2, /No combo with "Grizzly Bears" is listed/);
+  assert.doesNotMatch(r2, /^\d+\. /m);
+  // Two cards with combos but none together (worked out from the list, which changes daily).
+  const idOf = (n) => Object.keys(comboDb.cards).find((k) => comboDb.cards[k] === n);
+  const [bi, sr] = [idOf("Blowfly Infestation"), idOf("Sol Ring")];
+  const together = comboDb.combos.some((c) => { const ids = c[0].split("--")[0].split("-"); return ids.includes(bi) && ids.includes(sr); });
+  const biTotal = comboDb.combos.filter((c) => c[0].split("--")[0].split("-").includes(bi)).length;
+  const r3 = await data().findCombos(["Blowfly Infestation", "Sol Ring"]);
+  if (together) assert.match(r3, /listed combos? with Blowfly Infestation \+ Sol Ring/);
+  else if (biTotal <= 40) assert.match(r3, /No listed combo uses Blowfly Infestation \+ Sol Ring together\./);
+  else assert.match(r3, /None of the most played combos use Blowfly Infestation \+ Sol Ring together/);
+  if (!together) {
+    assert.match(r3, /Sol Ring is in \d+ listed combos in all\./);
+    assert.match(r3, /Blowfly Infestation is in \d+ listed combos? in all\./);
+  }
+});
+await t("combos: when only the most played lists were checked, it says so", async () => {
+  const d = data();
+  const big = (await d.comboEntry(norm("Kiki-Jiki, Mirror Breaker"))).entry;
+  const big2 = (await d.comboEntry(norm("Sol Ring"))).entry;
+  assert.ok(big[1] > 40 && big2[1] > 40);
+  const r = await d.findCombos(["Kiki-Jiki, Mirror Breaker", "Sol Ring"]);
+  if (/^\d+\. /m.test(r)) assert.match(r, /Spellbook may list more/);
+  else assert.match(r, /None of the most played combos use Kiki-Jiki, Mirror Breaker \+ Sol Ring together\. Spellbook may still list a rarer one/);
+});
+await t("combos: bad input, repeats and too many cards", async () => {
+  const d = data();
+  assert.equal(await d.findCombos([]), "Give one to four card names.");
+  assert.equal(await d.findCombos(["", "  !! "]), "Give one to four card names.");
+  assert.equal(await d.findCombos(["a", "b", "c", "d", "e"]), "Ask about four cards at most at a time.");
+  const r = await d.findCombos(["Sol Ring", "sol ring", "SOL RING"]);
+  assert.match(r, /combos with Sol Ring\./, "repeats count once");
+});
+await t("combos: older data without the combo list says it can't check", async () => {
+  const idx = JSON.parse(readFileSync(path.join(judgeDir, "index.json"), "utf8"));
+  delete idx.combos; delete idx.ksplit;
+  const disk = diskFetcher();
+  const d = new Data("https://old-combos.test/judge", async (url) => /index\.json$/.test(url)
+    ? new Response(JSON.stringify(idx), { status: 200 }) : disk(url.replace("old-combos.test", "data.test")));
+  const r = await d.findCombos(["Sol Ring"]);
+  assert.match(r, /isn't available right now/);
+  assert.match(r, /Don't say there's no combo\./);
+});
+await t("combos: a lookup that fails or runs out never says no combo", async () => {
+  const disk = diskFetcher();
+  const d = new Data("https://down-combos.test/judge", async (url) => /\/k\//.test(url)
+    ? new Response("x", { status: 503 }) : disk(url.replace("down-combos.test", "data.test")));
+  const r = await d.findCombos(["Sol Ring", "Thassa's Oracle"]);
+  assert.match(r, /Couldn't check "Sol Ring" \(card data answered 503\)\. Don't say there's no combo\./);
+  assert.match(r, /Couldn't check "Thassa's Oracle"/);
+  assert.doesNotMatch(r, /No listed combo|No combo with/);
+  const late = new Data("https://late-combos.test/judge", (url) => disk(url.replace("late-combos.test", "data.test")));
+  late.until = Date.now() - 1;
+  const r2 = await late.findCombos(["Sol Ring"]);
+  assert.match(r2, /Couldn't check "Sol Ring" \(ran out of time for lookups\)/);
+  // A file that isn't in the expected shape is a lookup problem, not "no combo".
+  const bad = new Data("https://bad-combos.test/judge", async (url) => /\/k\//.test(url)
+    ? new Response(JSON.stringify({ solring: ["Sol Ring", 3, [{ id: "1", c: [9], r: [] }]], _s: [] }), { status: 200 })
+    : disk(url.replace("bad-combos.test", "data.test")));
+  const r3 = await bad.findCombos(["Sol Ring"]);
+  assert.match(r3, /Couldn't check "Sol Ring" \(combo data was not readable\)/);
+});
+await t("combos: without a readable index.json, a missing file isn't taken as no combo", async () => {
+  const disk = diskFetcher();
+  const d = new Data("https://noindex-combos.test/judge", async (url) => /index\.json$/.test(url)
+    ? new Response("x", { status: 500 }) : disk(url.replace("noindex-combos.test", "data.test")));
+  const r = await d.findCombos(["Grizzly Bears", "Sol Ring"]);
+  assert.match(r, /Couldn't check "Grizzly Bears" \(the data list couldn't be read\)\. Don't say there's no combo\./);
+  assert.doesNotMatch(r, /No listed combo|No combo with/);
+  const r2 = await d.findCombos(["Sol Ring"]);
+  assert.match(r2, /combos with Sol Ring\./, "files that are there still work");
+});
+await t("combos: when one card can't be checked, the other card's list still shows their combo", async () => {
+  // Which combo file each card's lookup reads.
+  const fileOf = async (name, host) => {
+    const seen = [];
+    await new Data(host, hostFetcher(host, seen)).findCombos([name]);
+    return seen.filter((f) => f.startsWith("k/")).pop();
+  };
+  const dc = await fileOf("Demonic Consultation", "https://half1.test/judge");
+  const th = await fileOf("Thassa's Oracle", "https://half2.test/judge");
+  assert.ok(dc && th && dc !== th, "the two cards are in different files");
+  const inner = hostFetcher("https://half.test/judge", []);
+  const d = new Data("https://half.test/judge", async (url) => url.endsWith("/" + dc) ? new Response("x", { status: 503 }) : inner(url));
+  const r = await d.findCombos(["Thassa's Oracle", "Demonic Consultation"]);
+  assert.match(r, /Couldn't check "Demonic Consultation"/);
+  assert.match(r, /^\d+\. .*Demonic Consultation/m, "the combo from Thassa's Oracle's list");
+  assert.match(r, /Not every card could be checked/);
+  assert.doesNotMatch(r, /No listed combo/);
+});
+await t("combos: a partial check with nothing shared says what it searched", async () => {
+  const idOf = (n) => Object.keys(comboDb.cards).find((k) => comboDb.cards[k] === n);
+  const fileOf = async (name, host) => {
+    const seen = [];
+    await new Data(host, hostFetcher(host, seen)).findCombos([name]);
+    return seen.filter((f) => f.startsWith("k/")).pop();
+  };
+  const sr = await fileOf("Sol Ring", "https://nohit1.test/judge");
+  const inner = hostFetcher("https://nohit.test/judge", []);
+  const d = new Data("https://nohit.test/judge", async (url) => url.endsWith("/" + sr) ? new Response("x", { status: 503 }) : inner(url));
+  const r = await d.findCombos(["Blowfly Infestation", "Sol Ring"]);
+  void idOf;
+  assert.match(r, /Couldn't check "Sol Ring"/);
+  if (!/^\d+\. /m.test(r)) assert.match(r, /No listed combo uses Blowfly Infestation \+ Sol Ring together: the whole combo list of Blowfly Infestation was checked|None of the most played combos of Blowfly Infestation include Sol Ring\. Sol Ring couldn't be checked/);
+  assert.doesNotMatch(r, /listed combos? with Blowfly Infestation,/, "the header names both cards");
+});
+await t("combos: a pair with many shared combos says how many aren't shown", async () => {
+  const r = await data().findCombos(["Kiki-Jiki, Mirror Breaker", "Zealous Conscripts"]);
+  const m = r.match(/^(\d+) listed combos? with/m);
+  assert.ok(m);
+  if (+m[1] > 8) assert.match(r, new RegExp(`^\\(${+m[1] - 8} more not shown\\.\\)$`, "m"));
+  else assert.doesNotMatch(r, /more not shown/);
+});
+await t("combos: data with no date still counts as having the combo list", async () => {
+  const idx = { ...realIndex, combos: "unknown date" };
+  const d = new Data("https://nodate.test/judge", hostFetcher("https://nodate.test/judge", [], idx));
+  const r = await d.findCombos(["Sol Ring"]);
+  assert.match(r, /^Commander Spellbook's list of known combos\. /);
+  assert.match(r, /combos with Sol Ring\./);
+});
+await t("combos: a two-card check fetches few files", async () => {
+  const n = { n: 0 };
+  const seen = [];
+  const d = new Data("https://fewfiles.test/judge", hostFetcher("https://fewfiles.test/judge", seen));
+  const r = await d.findCombos(["Kiki-Jiki, Mirror Breaker", "Zealous Conscripts"]);
+  assert.match(r, /Kiki-Jiki, Mirror Breaker \+ Zealous Conscripts/, "really looked them up");
+  assert.ok(seen.length >= 2 && seen.length <= 3, "fetched " + seen.join(" "));   // index.json and one file per card
+});
+
 // ---------- the Claude loop ----------
 function fakeClient(script) {
   const calls = [];
@@ -599,6 +828,27 @@ await t("tool loop: bad tool input becomes an error result", async () => {
   const res = c.calls[1].params.messages[2].content;
   assert.equal(res.length, 4);
   for (const r of res) assert.equal(r.is_error, true);
+});
+await t("tool loop: find_combos takes a list, or one name, and checks its input", async () => {
+  const c = fakeClient([
+    { stop_reason: "tool_use", content: [
+      toolUse("a", "find_combos", { cards: ["Thassa's Oracle", "Demonic Consultation"] }),
+      toolUse("b", "find_combos", { cards: "Sol Ring" }),
+      toolUse("c", "find_combos", { cards: [] }),
+      toolUse("d", "find_combos", { cards: ["a", "b", "c", "d", "e"] }),
+      toolUse("e", "find_combos", { cards: ["ok", 5] }),
+      toolUse("f", "find_combos", {}),
+    ] },
+    { stop_reason: "end_turn", content: [{ type: "text", text: "ok" }] },
+  ]);
+  await askJudge(env, data(), "q?", { client: c });
+  assert.ok(c.calls[0].params.tools.some((x) => x.name === "find_combos"));
+  const res = c.calls[1].params.messages[2].content;
+  assert.equal(res[0].is_error, undefined);
+  assert.match(res[0].content, /Thassa's Oracle \+ Demonic Consultation/);
+  assert.equal(res[1].is_error, undefined);
+  assert.match(res[1].content, /combos with Sol Ring/);
+  for (const r of res.slice(2)) { assert.equal(r.is_error, true); assert.match(r.content, /list of one to four card names/); }
 });
 await t("tool loop: data outage is told to Claude, not thrown", async () => {
   const bad = new Data("https://down3.test/judge", async () => new Response("x", { status: 503 }));

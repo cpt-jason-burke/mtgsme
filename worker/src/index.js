@@ -11,7 +11,8 @@
 //   left: the player's questions left this game; full: which limit is used up
 //   ("game", "device" for this phone today, "total" for everyone today) or null.
 //
-// The answer is plain text, so a later voice step can read it aloud as is.
+// The answer is text with light markup (**bold**, "- " bullets, numbered steps, small | tables)
+// that the phone draws. A later voice step would need to strip that markup before reading it aloud.
 
 import { verifyIdToken, AuthError, KeysError, GOOGLE_JWKS } from "./auth.js";
 import { checkSeat, readState, RoomError } from "./room.js";
