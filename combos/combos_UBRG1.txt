@@ -617,7 +617,7 @@ Steps: Activate Smoldering Crater's cycling ability by paying {0} and discarding
 
 ## Combo 65-717-808-864-2628
 Cards: Escape Protocol + Fluctuator + Bone Miser + Eternal Witness + Canyon Slough
-Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 33 | Commander: legal
+Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 34 | Commander: legal
 Produces: Infinite black mana; Infinite card draw; Infinite creature ETB; Infinite creature LTB
 Start: Escape Protocol (battlefield); Fluctuator (battlefield); Bone Miser (battlefield); Eternal Witness (battlefield); Canyon Slough (hand)
 Steps: Activate Canyon Slough's cycling ability by paying {0} and discarding it.
@@ -682,7 +682,7 @@ Steps: Activate Canyon Slough's cycling ability by paying {0} and discarding it.
 
 ## Combo 65-717-864-2628-4606
 Cards: Escape Protocol + Fluctuator + Bone Miser + Eternal Witness + Sheltered Thicket
-Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 33 | Commander: legal
+Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 34 | Commander: legal
 Produces: Infinite black mana; Infinite card draw; Infinite creature ETB; Infinite creature LTB
 Start: Escape Protocol (battlefield); Fluctuator (battlefield); Bone Miser (battlefield); Eternal Witness (battlefield); Sheltered Thicket (hand)
 Steps: Activate Sheltered Thicket's cycling ability by paying {0} and discarding it.
@@ -1854,6 +1854,31 @@ Steps: Activate Grimgrin twice by sacrificing a nontoken creature you control an
   Activate the Treasure by tapping and sacrificing it, adding {B}.
   Repeat.
 
+## Combo 222-323-5670-6248
+Cards: Slimefoot and Squee + Warren Soultrader + Falkenrath Noble + Phenomenon Investigators
+Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite creature tokens; Infinite lifegain; Infinite lifeloss; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Slimefoot and Squee (battlefield); Warren Soultrader (battlefield); Falkenrath Noble (battlefield); Phenomenon Investigators (battlefield: with "Believe" chosen)
+Prerequisites: You control another nontoken creature.
+  You control a Saproling.
+  Your life total is 2 or higher.
+Steps: Activate Warren Soultrader by paying 1 life and sacrificing Slimefoot and Squee.
+  When Slimefoot and Squee dies, Phenomenon Investigators and Falkenrath Noble triggers.
+  Resolve the Phenomenon Investigators trigger, creating a 2/2 Horror creature token
+  Resolve the Falkenrath Noble trigger, causing you to gain 1 life and target opponent to lose 1 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 1 through 5 once, sacrificing the other nontoken creature instead.
+  Activate Warren Soultrader by paying 1 life and sacrificing a creature token.
+  When the creature dies, Falkenrath Noble triggers, causing you to gain 1 life and target opponent to lose 1 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 7 through 9 for the other created creature token.
+  Activate four Treasures by tapping and sacrificing them, adding {1}{B}{R}{G}.
+  Activate Slimefoot and Squee by paying {1}{B}{R}{G} and sacrificing a Saproling.
+  When the Saproling dies, Falkenrath Noble triggers, causing you to gain 1 life and target opponent to lose 1 life
+  Resolve the Slimefoot and Squee ability, returning it and another creature from your graveyard to the battlefield.
+  When Slimefoot and Squee enters, it triggers, creating a 1/1 Saproling creature token.
+  Repeat.
+
 ## Combo 222-413-527-955
 Cards: Selvala, Heart of the Wilds + Slimefoot and Squee + Maelstrom Wanderer + Blasting Station
 Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {G}
@@ -2928,6 +2953,559 @@ Steps: Activate Selvala by paying {G} and tapping it, adding at least {1}{B}{R}{
   When Slimefoot and Squee enters the battlefield, it triggers, creating a 1/1 Saproling creature token.
   Repeat.
 
+## Combo 222-640-5670-6248
+Cards: Slimefoot and Squee + Warren Soultrader + Dross Harvester + Phenomenon Investigators
+Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite creature tokens; Infinite lifegain; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Slimefoot and Squee (battlefield); Warren Soultrader (battlefield); Dross Harvester (battlefield); Phenomenon Investigators (battlefield: with "Believe" chosen)
+Prerequisites: You control another nontoken creature.
+  You control a Saproling.
+  Your life total is 2 or higher.
+Steps: Activate Warren Soultrader by paying 1 life and sacrificing Slimefoot and Squee.
+  When Slimefoot and Squee dies, Phenomenon Investigators and Dross Harvester triggers.
+  Resolve the Phenomenon Investigators trigger, creating a 2/2 Horror creature token
+  Resolve the Dross Harvester trigger, causing you to gain 2 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 1 through 5 once, sacrificing the other nontoken creature instead.
+  Activate Warren Soultrader by paying 1 life and sacrificing a creature token.
+  When the creature dies, Dross Harvester triggers, causing you to gain 2 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 7 through 9 for the other created creature token.
+  Activate four Treasures by tapping and sacrificing them, adding {1}{B}{R}{G}.
+  Activate Slimefoot and Squee by paying {1}{B}{R}{G} and sacrificing a Saproling.
+  When the Saproling dies, Dross Harvester triggers, causing you to gain 2 life
+  Resolve the Slimefoot and Squee ability, returning it and another creature from your graveyard to the battlefield.
+  When Slimefoot and Squee enters, it triggers, creating a 1/1 Saproling creature token.
+  Repeat.
+
+## Combo 222-1385-5670-6248
+Cards: Slimefoot and Squee + Warren Soultrader + Zulaport Cutthroat + Phenomenon Investigators
+Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite creature tokens; Infinite lifegain; Infinite lifeloss; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Slimefoot and Squee (battlefield); Warren Soultrader (battlefield); Zulaport Cutthroat (battlefield); Phenomenon Investigators (battlefield: with "Believe" chosen)
+Prerequisites: You control another nontoken creature.
+  You control a Saproling.
+  Your life total is 2 or higher.
+Steps: Activate Warren Soultrader by paying 1 life and sacrificing Slimefoot and Squee.
+  When Slimefoot and Squee dies, Phenomenon Investigators and Zulaport Cutthroat triggers.
+  Resolve the Phenomenon Investigators trigger, creating a 2/2 Horror creature token
+  Resolve the Zulaport Cutthroat trigger, causing you to gain 1 life and each opponent to lose 1 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 1 through 5 once, sacrificing the other nontoken creature instead.
+  Activate Warren Soultrader by paying 1 life and sacrificing a creature token.
+  When the creature dies, Zulaport Cutthroat triggers, causing you to gain 1 life and each opponent to lose 1 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 7 through 9 for the other created creature token.
+  Activate four Treasures by tapping and sacrificing them, adding {1}{B}{R}{G}.
+  Activate Slimefoot and Squee by paying {1}{B}{R}{G} and sacrificing a Saproling.
+  When the Saproling dies, Zulaport Cutthroat triggers, causing you to gain 1 life and each opponent to lose 1 life
+  Resolve the Slimefoot and Squee ability, returning it and another creature from your graveyard to the battlefield.
+  When Slimefoot and Squee enters, it triggers, creating a 1/1 Saproling creature token.
+  Repeat.
+
+## Combo 222-1531-5670-6248
+Cards: Slimefoot and Squee + Warren Soultrader + Deathgreeter + Phenomenon Investigators
+Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite creature tokens; Infinite lifegain; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Slimefoot and Squee (battlefield); Warren Soultrader (battlefield); Deathgreeter (battlefield); Phenomenon Investigators (battlefield: with "Believe" chosen)
+Prerequisites: You control another nontoken creature.
+  You control a Saproling.
+  Your life total is 2 or higher.
+Steps: Activate Warren Soultrader by paying 1 life and sacrificing Slimefoot and Squee.
+  When Slimefoot and Squee dies, Phenomenon Investigators and Deathgreeter triggers.
+  Resolve the Phenomenon Investigators trigger, creating a 2/2 Horror creature token
+  Resolve the Deathgreeter trigger, causing you to gain 1 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 1 through 5 once, sacrificing the other nontoken creature instead.
+  Activate Warren Soultrader by paying 1 life and sacrificing a creature token.
+  When the creature dies, Deathgreeter triggers, causing you to gain 1 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 7 through 9 for the other created creature token.
+  Activate four Treasures by tapping and sacrificing them, adding {1}{B}{R}{G}.
+  Activate Slimefoot and Squee by paying {1}{B}{R}{G} and sacrificing a Saproling.
+  When the Saproling dies, Deathgreeter triggers, causing you to gain 1 life
+  Resolve the Slimefoot and Squee ability, returning it and another creature from your graveyard to the battlefield.
+  When Slimefoot and Squee enters, it triggers, creating a 1/1 Saproling creature token.
+  Repeat.
+
+## Combo 222-1829-5670-6248
+Cards: Slimefoot and Squee + Warren Soultrader + Vindictive Vampire + Phenomenon Investigators
+Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite creature tokens; Infinite damage; Infinite lifegain; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Slimefoot and Squee (battlefield); Warren Soultrader (battlefield); Vindictive Vampire (battlefield); Phenomenon Investigators (battlefield: with "Believe" chosen)
+Prerequisites: You control another nontoken creature.
+  You control a Saproling.
+  Your life total is 2 or higher.
+Steps: Activate Warren Soultrader by paying 1 life and sacrificing Slimefoot and Squee.
+  When Slimefoot and Squee dies, Phenomenon Investigators and Vindictive Vampire triggers.
+  Resolve the Phenomenon Investigators trigger, creating a 2/2 Horror creature token
+  Resolve the Vindictive Vampire trigger, causing you to gain 1 life and dealing 1 damage to each opponent
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 1 through 5 once, sacrificing the other nontoken creature instead.
+  Activate Warren Soultrader by paying 1 life and sacrificing a creature token.
+  When the creature dies, Vindictive Vampire triggers, causing you to gain 1 life and dealing 1 damage to each opponent
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 7 through 9 for the other created creature token.
+  Activate four Treasures by tapping and sacrificing them, adding {1}{B}{R}{G}.
+  Activate Slimefoot and Squee by paying {1}{B}{R}{G} and sacrificing a Saproling.
+  When the Saproling dies, Vindictive Vampire triggers, causing you to gain 1 life and dealing 1 damage to each opponent
+  Resolve the Slimefoot and Squee ability, returning it and another creature from your graveyard to the battlefield.
+  When Slimefoot and Squee enters, it triggers, creating a 1/1 Saproling creature token.
+  Repeat.
+
+## Combo 222-2842-5670-6248
+Cards: Slimefoot and Squee + Warren Soultrader + Blood Artist + Phenomenon Investigators
+Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite creature tokens; Infinite lifegain; Infinite lifeloss; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Slimefoot and Squee (battlefield); Warren Soultrader (battlefield); Blood Artist (battlefield); Phenomenon Investigators (battlefield: with "Believe" chosen)
+Prerequisites: You control another nontoken creature.
+  You control a Saproling.
+  Your life total is 2 or higher.
+Steps: Activate Warren Soultrader by paying 1 life and sacrificing Slimefoot and Squee.
+  When Slimefoot and Squee dies, Phenomenon Investigators and Blood Artist triggers.
+  Resolve the Phenomenon Investigators trigger, creating a 2/2 Horror creature token
+  Resolve the Blood Artist trigger, causing you to gain 1 life and target opponent to lose 1 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 1 through 5 once, sacrificing the other nontoken creature instead.
+  Activate Warren Soultrader by paying 1 life and sacrificing a creature token.
+  When the creature dies, Blood Artist triggers, causing you to gain 1 life and target opponent to lose 1 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 7 through 9 for the other created creature token.
+  Activate four Treasures by tapping and sacrificing them, adding {1}{B}{R}{G}.
+  Activate Slimefoot and Squee by paying {1}{B}{R}{G} and sacrificing a Saproling.
+  When the Saproling dies, Blood Artist triggers, causing you to gain 1 life and target opponent to lose 1 life
+  Resolve the Slimefoot and Squee ability, returning it and another creature from your graveyard to the battlefield.
+  When Slimefoot and Squee enters, it triggers, creating a 1/1 Saproling creature token.
+  Repeat.
+
+## Combo 222-3025-5670-6248
+Cards: Slimefoot and Squee + Warren Soultrader + Bastion of Remembrance + Phenomenon Investigators
+Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite creature tokens; Infinite lifegain; Infinite lifeloss; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Slimefoot and Squee (battlefield); Warren Soultrader (battlefield); Bastion of Remembrance (battlefield); Phenomenon Investigators (battlefield: with "Believe" chosen)
+Prerequisites: You control another nontoken creature.
+  You control a Saproling.
+  Your life total is 2 or higher.
+Steps: Activate Warren Soultrader by paying 1 life and sacrificing Slimefoot and Squee.
+  When Slimefoot and Squee dies, Phenomenon Investigators and Bastion of Remembrance triggers.
+  Resolve the Phenomenon Investigators trigger, creating a 2/2 Horror creature token
+  Resolve the Bastion of Remembrance trigger, causing you to gain 1 life and each opponent to lose 1 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 1 through 5 once, sacrificing the other nontoken creature instead.
+  Activate Warren Soultrader by paying 1 life and sacrificing a creature token.
+  When the creature dies, Bastion of Remembrance triggers, causing you to gain 1 life and each opponent to lose 1 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 7 through 9 for the other created creature token.
+  Activate four Treasures by tapping and sacrificing them, adding {1}{B}{R}{G}.
+  Activate Slimefoot and Squee by paying {1}{B}{R}{G} and sacrificing a Saproling.
+  When the Saproling dies, Bastion of Remembrance triggers, causing you to gain 1 life and each opponent to lose 1 life
+  Resolve the Slimefoot and Squee ability, returning it and another creature from your graveyard to the battlefield.
+  When Slimefoot and Squee enters, it triggers, creating a 1/1 Saproling creature token.
+  Repeat.
+
+## Combo 222-4446-5670-6248
+Cards: Slimefoot and Squee + Warren Soultrader + Relic Vial + Phenomenon Investigators
+Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite creature tokens; Infinite lifegain; Infinite lifeloss; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Slimefoot and Squee (battlefield); Warren Soultrader (battlefield); Relic Vial (battlefield); Phenomenon Investigators (battlefield: with "Believe" chosen)
+Prerequisites: You control another nontoken creature.
+  You control a Saproling.
+  Your life total is 2 or higher.
+  You control at least one Cleric
+Steps: Activate Warren Soultrader by paying 1 life and sacrificing Slimefoot and Squee.
+  When Slimefoot and Squee dies, Phenomenon Investigators and Relic Vial triggers.
+  Resolve the Phenomenon Investigators trigger, creating a 2/2 Horror creature token
+  Resolve the Relic Vial trigger, causing you to gain 1 life and each opponent to lose 1 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 1 through 5 once, sacrificing the other nontoken creature instead.
+  Activate Warren Soultrader by paying 1 life and sacrificing a creature token.
+  When the creature dies, Relic Vial triggers, causing you to gain 1 life and each opponent to lose 1 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 7 through 9 for the other created creature token.
+  Activate four Treasures by tapping and sacrificing them, adding {1}{B}{R}{G}.
+  Activate Slimefoot and Squee by paying {1}{B}{R}{G} and sacrificing a Saproling.
+  When the Saproling dies, Relic Vial triggers, causing you to gain 1 life and each opponent to lose 1 life
+  Resolve the Slimefoot and Squee ability, returning it and another creature from your graveyard to the battlefield.
+  When Slimefoot and Squee enters, it triggers, creating a 1/1 Saproling creature token.
+  Repeat.
+
+## Combo 222-4616-5670-6248
+Cards: Slimefoot and Squee + Warren Soultrader + Moldervine Reclamation + Phenomenon Investigators
+Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite creature tokens; Infinite lifegain; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Slimefoot and Squee (battlefield); Warren Soultrader (battlefield); Moldervine Reclamation (battlefield); Phenomenon Investigators (battlefield: with "Believe" chosen)
+Prerequisites: You control another nontoken creature.
+  You control a Saproling.
+  Your life total is 2 or higher.
+Steps: Activate Warren Soultrader by paying 1 life and sacrificing Slimefoot and Squee.
+  When Slimefoot and Squee dies, Phenomenon Investigators and Moldervine Reclamation triggers.
+  Resolve the Phenomenon Investigators trigger, creating a 2/2 Horror creature token
+  Resolve the Moldervine Reclamation trigger, causing you to gain 1 life and draw a card
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 1 through 5 once, sacrificing the other nontoken creature instead.
+  Activate Warren Soultrader by paying 1 life and sacrificing a creature token.
+  When the creature dies, Moldervine Reclamation triggers, causing you to gain 1 life and draw a card
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 7 through 9 for the other created creature token.
+  Activate four Treasures by tapping and sacrificing them, adding {1}{B}{R}{G}.
+  Activate Slimefoot and Squee by paying {1}{B}{R}{G} and sacrificing a Saproling.
+  When the Saproling dies, Moldervine Reclamation triggers, causing you to gain 1 life and draw a card
+  Resolve the Slimefoot and Squee ability, returning it and another creature from your graveyard to the battlefield.
+  When Slimefoot and Squee enters, it triggers, creating a 1/1 Saproling creature token.
+  Repeat.
+
+## Combo 222-4699-5670-6248
+Cards: Slimefoot and Squee + Warren Soultrader + Overgrowth Elemental + Phenomenon Investigators
+Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite creature tokens; Infinite lifegain; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Slimefoot and Squee (battlefield); Warren Soultrader (battlefield); Overgrowth Elemental (battlefield); Phenomenon Investigators (battlefield: with "Believe" chosen)
+Prerequisites: You control another nontoken creature.
+  You control a Saproling.
+  Your life total is 2 or higher.
+Steps: Activate Warren Soultrader by paying 1 life and sacrificing Slimefoot and Squee.
+  When Slimefoot and Squee dies, Phenomenon Investigators and Overgrowth Elemental triggers.
+  Resolve the Phenomenon Investigators trigger, creating a 2/2 Horror creature token
+  Resolve the Overgrowth Elemental trigger, causing you to gain 1 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 1 through 5 once, sacrificing the other nontoken creature instead.
+  Activate Warren Soultrader by paying 1 life and sacrificing a creature token.
+  When the creature dies, Overgrowth Elemental triggers, causing you to gain 1 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 7 through 9 for the other created creature token.
+  Activate four Treasures by tapping and sacrificing them, adding {1}{B}{R}{G}.
+  Activate Slimefoot and Squee by paying {1}{B}{R}{G} and sacrificing a Saproling.
+  When the Saproling dies, Overgrowth Elemental triggers, causing you to gain 1 life
+  Resolve the Slimefoot and Squee ability, returning it and another creature from your graveyard to the battlefield.
+  When Slimefoot and Squee enters, it triggers, creating a 1/1 Saproling creature token.
+  Repeat.
+
+## Combo 222-5670-5708-6248
+Cards: Slimefoot and Squee + Warren Soultrader + Vein Ripper + Phenomenon Investigators
+Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite creature tokens; Infinite lifegain; Infinite lifeloss; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Slimefoot and Squee (battlefield); Warren Soultrader (battlefield); Vein Ripper (battlefield); Phenomenon Investigators (battlefield: with "Believe" chosen)
+Prerequisites: You control another nontoken creature.
+  You control a Saproling.
+  Your life total is 2 or higher.
+Steps: Activate Warren Soultrader by paying 1 life and sacrificing Slimefoot and Squee.
+  When Slimefoot and Squee dies, Phenomenon Investigators and Vein Ripper triggers.
+  Resolve the Phenomenon Investigators trigger, creating a 2/2 Horror creature token
+  Resolve the Vein Ripper trigger, causing you to gain 2 life and target opponent to lose 2 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 1 through 5 once, sacrificing the other nontoken creature instead.
+  Activate Warren Soultrader by paying 1 life and sacrificing a creature token.
+  When the creature dies, Vein Ripper triggers, causing you to gain 2 life and target opponent to lose 2 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 7 through 9 for the other created creature token.
+  Activate four Treasures by tapping and sacrificing them, adding {1}{B}{R}{G}.
+  Activate Slimefoot and Squee by paying {1}{B}{R}{G} and sacrificing a Saproling.
+  When the Saproling dies, Vein Ripper triggers, causing you to gain 2 life and target opponent to lose 2 life
+  Resolve the Slimefoot and Squee ability, returning it and another creature from your graveyard to the battlefield.
+  When Slimefoot and Squee enters, it triggers, creating a 1/1 Saproling creature token.
+  Repeat.
+
+## Combo 222-5670-5931-6248
+Cards: Slimefoot and Squee + Warren Soultrader + Funeral Room // Awakening Hall + Phenomenon Investigators
+Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite creature tokens; Infinite lifegain; Infinite lifeloss; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Slimefoot and Squee (battlefield); Warren Soultrader (battlefield); Funeral Room // Awakening Hall (battlefield); Phenomenon Investigators (battlefield: with "Believe" chosen)
+Prerequisites: Funeral Room is unlocked.
+  You control another nontoken creature.
+  You control a Saproling.
+  Your life total is 2 or higher.
+Steps: Activate Warren Soultrader by paying 1 life and sacrificing Slimefoot and Squee.
+  When Slimefoot and Squee dies, Phenomenon Investigators and Funeral Room triggers.
+  Resolve the Phenomenon Investigators trigger, creating a 2/2 Horror creature token
+  Resolve the Funeral Room trigger, causing you to gain 1 life and each opponent to lose 1 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 1 through 5 once, sacrificing the other nontoken creature instead.
+  Activate Warren Soultrader by paying 1 life and sacrificing a creature token.
+  When the creature dies, Funeral Room triggers, causing you to gain 1 life and each opponent to lose 1 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 7 through 9 for the other created creature token.
+  Activate four Treasures by tapping and sacrificing them, adding {1}{B}{R}{G}.
+  Activate Slimefoot and Squee by paying {1}{B}{R}{G} and sacrificing a Saproling.
+  When the Saproling dies, Funeral Room triggers, causing you to gain 1 life and each opponent to lose 1 life
+  Resolve the Slimefoot and Squee ability, returning it and another creature from your graveyard to the battlefield.
+  When Slimefoot and Squee enters, it triggers, creating a 1/1 Saproling creature token.
+  Repeat.
+
+## Combo 222-5670-5933-6248
+Cards: Slimefoot and Squee + Warren Soultrader + Popular Egotist + Phenomenon Investigators
+Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite creature tokens; Infinite lifegain; Infinite lifeloss; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Slimefoot and Squee (battlefield); Warren Soultrader (battlefield); Popular Egotist (battlefield); Phenomenon Investigators (battlefield: with "Believe" chosen)
+Prerequisites: You control another nontoken creature.
+  You control a Saproling.
+  Your life total is 2 or higher.
+Steps: Activate Warren Soultrader by paying 1 life and sacrificing Slimefoot and Squee.
+  When Slimefoot and Squee dies, Phenomenon Investigators and Popular Egotist triggers.
+  Resolve the Phenomenon Investigators trigger, creating a 2/2 Horror creature token
+  Resolve the Popular Egotist trigger, causing you to gain 1 life and target opponent to lose 1 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 1 through 5 once, sacrificing the other nontoken creature instead.
+  Activate Warren Soultrader by paying 1 life and sacrificing a creature token.
+  When the creature dies, Popular Egotist triggers, causing you to gain 1 life and target opponent to lose 1 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 7 through 9 for the other created creature token.
+  Activate four Treasures by tapping and sacrificing them, adding {1}{B}{R}{G}.
+  Activate Slimefoot and Squee by paying {1}{B}{R}{G} and sacrificing a Saproling.
+  When the Saproling dies, Popular Egotist triggers, causing you to gain 1 life and target opponent to lose 1 life
+  Resolve the Slimefoot and Squee ability, returning it and another creature from your graveyard to the battlefield.
+  When Slimefoot and Squee enters, it triggers, creating a 1/1 Saproling creature token.
+  Repeat.
+
+## Combo 222-5670-6094-6248
+Cards: Slimefoot and Squee + Warren Soultrader + Vengeful Bloodwitch + Phenomenon Investigators
+Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite creature tokens; Infinite lifegain; Infinite lifeloss; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Slimefoot and Squee (battlefield); Warren Soultrader (battlefield); Vengeful Bloodwitch (battlefield); Phenomenon Investigators (battlefield: with "Believe" chosen)
+Prerequisites: You control another nontoken creature.
+  You control a Saproling.
+  Your life total is 2 or higher.
+Steps: Activate Warren Soultrader by paying 1 life and sacrificing Slimefoot and Squee.
+  When Slimefoot and Squee dies, Phenomenon Investigators and Vengeful Bloodwitch triggers.
+  Resolve the Phenomenon Investigators trigger, creating a 2/2 Horror creature token
+  Resolve the Vengeful Bloodwitch trigger, causing you to gain 1 life and target opponent to lose 1 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 1 through 5 once, sacrificing the other nontoken creature instead.
+  Activate Warren Soultrader by paying 1 life and sacrificing a creature token.
+  When the creature dies, Vengeful Bloodwitch triggers, causing you to gain 1 life and target opponent to lose 1 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 7 through 9 for the other created creature token.
+  Activate four Treasures by tapping and sacrificing them, adding {1}{B}{R}{G}.
+  Activate Slimefoot and Squee by paying {1}{B}{R}{G} and sacrificing a Saproling.
+  When the Saproling dies, Vengeful Bloodwitch triggers, causing you to gain 1 life and target opponent to lose 1 life
+  Resolve the Slimefoot and Squee ability, returning it and another creature from your graveyard to the battlefield.
+  When Slimefoot and Squee enters, it triggers, creating a 1/1 Saproling creature token.
+  Repeat.
+
+## Combo 222-5670-6248-6559
+Cards: Slimefoot and Squee + Warren Soultrader + Venerated Stormsinger + Phenomenon Investigators
+Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite creature tokens; Infinite lifegain; Infinite lifeloss; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Slimefoot and Squee (battlefield); Warren Soultrader (battlefield); Venerated Stormsinger (battlefield); Phenomenon Investigators (battlefield: with "Believe" chosen)
+Prerequisites: You control another nontoken creature.
+  You control a Saproling.
+  Your life total is 2 or higher.
+Steps: Activate Warren Soultrader by paying 1 life and sacrificing Slimefoot and Squee.
+  When Slimefoot and Squee dies, Phenomenon Investigators and Venerated Stormsinger triggers.
+  Resolve the Phenomenon Investigators trigger, creating a 2/2 Horror creature token
+  Resolve the Venerated Stormsinger trigger, causing you to gain 1 life and each opponent to lose 1 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 1 through 5 once, sacrificing the other nontoken creature instead.
+  Activate Warren Soultrader by paying 1 life and sacrificing a creature token.
+  When the creature dies, Venerated Stormsinger triggers, causing you to gain 1 life and each opponent to lose 1 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 7 through 9 for the other created creature token.
+  Activate four Treasures by tapping and sacrificing them, adding {1}{B}{R}{G}.
+  Activate Slimefoot and Squee by paying {1}{B}{R}{G} and sacrificing a Saproling.
+  When the Saproling dies, Venerated Stormsinger triggers, causing you to gain 1 life and each opponent to lose 1 life
+  Resolve the Slimefoot and Squee ability, returning it and another creature from your graveyard to the battlefield.
+  When Slimefoot and Squee enters, it triggers, creating a 1/1 Saproling creature token.
+  Repeat.
+
+## Combo 222-5670-6248-6578
+Cards: Slimefoot and Squee + Warren Soultrader + Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel + Phenomenon Investigators
+Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite creature tokens; Infinite lifegain; Infinite lifeloss; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Slimefoot and Squee (battlefield); Warren Soultrader (battlefield); Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel (battlefield); Phenomenon Investigators (battlefield: with "Believe" chosen)
+Prerequisites: You either have Sephiroth, Fabled SOLDIER on the battlefield or have the emblem granted by Sephiroth, One-Winged Angel.
+  You control another nontoken creature.
+  You control a Saproling.
+  Your life total is 2 or higher.
+Steps: Activate Warren Soultrader by paying 1 life and sacrificing Slimefoot and Squee.
+  When Slimefoot and Squee dies, Phenomenon Investigators and Sephiroth triggers.
+  Resolve the Phenomenon Investigators trigger, creating a 2/2 Horror creature token
+  Resolve the Sephiroth trigger, causing you to gain 1 life and target opponent to lose 1 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 1 through 5 once, sacrificing the other nontoken creature instead.
+  Activate Warren Soultrader by paying 1 life and sacrificing a creature token.
+  When the creature dies, Sephiroth triggers, causing you to gain 1 life and target opponent to lose 1 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 7 through 9 for the other created creature token.
+  Activate four Treasures by tapping and sacrificing them, adding {1}{B}{R}{G}.
+  Activate Slimefoot and Squee by paying {1}{B}{R}{G} and sacrificing a Saproling.
+  When the Saproling dies, Sephiroth triggers, causing you to gain 1 life and target opponent to lose 1 life
+  Resolve the Slimefoot and Squee ability, returning it and another creature from your graveyard to the battlefield.
+  When Slimefoot and Squee enters, it triggers, creating a 1/1 Saproling creature token.
+  Repeat.
+
+## Combo 222-5670-6248-6634
+Cards: Slimefoot and Squee + Warren Soultrader + Al Bhed Salvagers + Phenomenon Investigators
+Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite creature tokens; Infinite lifegain; Infinite lifeloss; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Slimefoot and Squee (battlefield); Warren Soultrader (battlefield); Al Bhed Salvagers (battlefield); Phenomenon Investigators (battlefield: with "Believe" chosen)
+Prerequisites: You control another nontoken creature.
+  You control a Saproling.
+  Your life total is 2 or higher.
+Steps: Activate Warren Soultrader by paying 1 life and sacrificing Slimefoot and Squee.
+  When Slimefoot and Squee dies, Phenomenon Investigators and Al Bhed Salvagers triggers.
+  Resolve the Phenomenon Investigators trigger, creating a 2/2 Horror creature token
+  Resolve the Al Bhed Salvagers trigger, causing you to gain 1 life and target opponent to lose 1 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 1 through 5 once, sacrificing the other nontoken creature instead.
+  Activate Warren Soultrader by paying 1 life and sacrificing a creature token.
+  When the creature dies, Al Bhed Salvagers triggers, causing you to gain 1 life and target opponent to lose 1 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 7 through 9 for the other created creature token.
+  Activate four Treasures by tapping and sacrificing them, adding {1}{B}{R}{G}.
+  Activate Slimefoot and Squee by paying {1}{B}{R}{G} and sacrificing a Saproling.
+  When the Saproling dies, Al Bhed Salvagers triggers, causing you to gain 1 life and target opponent to lose 1 life
+  Resolve the Slimefoot and Squee ability, returning it and another creature from your graveyard to the battlefield.
+  When Slimefoot and Squee enters, it triggers, creating a 1/1 Saproling creature token.
+  Repeat.
+
+## Combo 222-5670-6248-6794
+Cards: Slimefoot and Squee + Warren Soultrader + Susurian Voidborn + Phenomenon Investigators
+Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite creature tokens; Infinite lifegain; Infinite lifeloss; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Slimefoot and Squee (battlefield); Warren Soultrader (battlefield); Susurian Voidborn (battlefield); Phenomenon Investigators (battlefield: with "Believe" chosen)
+Prerequisites: You control another nontoken creature.
+  You control a Saproling.
+  Your life total is 2 or higher.
+Steps: Activate Warren Soultrader by paying 1 life and sacrificing Slimefoot and Squee.
+  When Slimefoot and Squee dies, Phenomenon Investigators and Susurian Voidborn triggers.
+  Resolve the Phenomenon Investigators trigger, creating a 2/2 Horror creature token
+  Resolve the Susurian Voidborn trigger, causing you to gain 1 life and target opponent to lose 1 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 1 through 5 once, sacrificing the other nontoken creature instead.
+  Activate Warren Soultrader by paying 1 life and sacrificing a creature token.
+  When the creature dies, Susurian Voidborn triggers, causing you to gain 1 life and target opponent to lose 1 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 7 through 9 for the other created creature token.
+  Activate four Treasures by tapping and sacrificing them, adding {1}{B}{R}{G}.
+  Activate Slimefoot and Squee by paying {1}{B}{R}{G} and sacrificing a Saproling.
+  When the Saproling dies, Susurian Voidborn triggers, causing you to gain 1 life and target opponent to lose 1 life
+  Resolve the Slimefoot and Squee ability, returning it and another creature from your graveyard to the battlefield.
+  When Slimefoot and Squee enters, it triggers, creating a 1/1 Saproling creature token.
+  Repeat.
+
+## Combo 222-5670-6248-7192
+Cards: Slimefoot and Squee + Warren Soultrader + Grave Venerations + Phenomenon Investigators
+Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite creature tokens; Infinite lifegain; Infinite lifeloss; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Slimefoot and Squee (battlefield); Warren Soultrader (battlefield); Grave Venerations (battlefield); Phenomenon Investigators (battlefield: with "Believe" chosen)
+Prerequisites: You control another nontoken creature.
+  You control a Saproling.
+  Your life total is 2 or higher.
+Steps: Activate Warren Soultrader by paying 1 life and sacrificing Slimefoot and Squee.
+  When Slimefoot and Squee dies, Phenomenon Investigators and Grave Venerations triggers.
+  Resolve the Phenomenon Investigators trigger, creating a 2/2 Horror creature token
+  Resolve the Grave Venerations trigger, causing you to gain 1 life and each opponent to lose 1 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 1 through 5 once, sacrificing the other nontoken creature instead.
+  Activate Warren Soultrader by paying 1 life and sacrificing a creature token.
+  When the creature dies, Grave Venerations triggers, causing you to gain 1 life and each opponent to lose 1 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 7 through 9 for the other created creature token.
+  Activate four Treasures by tapping and sacrificing them, adding {1}{B}{R}{G}.
+  Activate Slimefoot and Squee by paying {1}{B}{R}{G} and sacrificing a Saproling.
+  When the Saproling dies, Grave Venerations triggers, causing you to gain 1 life and each opponent to lose 1 life
+  Resolve the Slimefoot and Squee ability, returning it and another creature from your graveyard to the battlefield.
+  When Slimefoot and Squee enters, it triggers, creating a 1/1 Saproling creature token.
+  Repeat.
+
+## Combo 222-5670-6248-7286
+Cards: Slimefoot and Squee + Warren Soultrader + South Wind Avatar + Phenomenon Investigators
+Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite creature tokens; Infinite lifegain; Infinite lifeloss; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Slimefoot and Squee (battlefield); Warren Soultrader (battlefield); South Wind Avatar (battlefield); Phenomenon Investigators (battlefield: with "Believe" chosen)
+Prerequisites: You control another nontoken creature.
+  You control a Saproling.
+  Your life total is 2 or higher.
+Steps: Activate Warren Soultrader by paying 1 life and sacrificing Slimefoot and Squee.
+  When Slimefoot and Squee dies, Phenomenon Investigators and South Wind Avatar triggers.
+  Resolve the Phenomenon Investigators trigger, creating a 2/2 Horror creature token
+  Resolve the South Wind Avatar trigger, causing you to gain life. Its second ability then triggers, causing each opponent to lose 1 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 1 through 5 once, sacrificing the other nontoken creature instead.
+  Activate Warren Soultrader by paying 1 life and sacrificing a creature token.
+  When the creature dies, South Wind Avatar triggers, causing you to gain life. Its second ability then triggers, causing each opponent to lose 1 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 7 through 9 for the other created creature token.
+  Activate four Treasures by tapping and sacrificing them, adding {1}{B}{R}{G}.
+  Activate Slimefoot and Squee by paying {1}{B}{R}{G} and sacrificing a Saproling.
+  When the Saproling dies, South Wind Avatar triggers, causing you to gain life. Its second ability then triggers, causing each opponent to lose 1 life
+  Resolve the Slimefoot and Squee ability, returning it and another creature from your graveyard to the battlefield.
+  When Slimefoot and Squee enters, it triggers, creating a 1/1 Saproling creature token.
+  Repeat.
+
+## Combo 222-5670-6248-7452
+Cards: Slimefoot and Squee + Warren Soultrader + Cauldron of Essence + Phenomenon Investigators
+Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite creature tokens; Infinite lifegain; Infinite lifeloss; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Slimefoot and Squee (battlefield); Warren Soultrader (battlefield); Cauldron of Essence (battlefield); Phenomenon Investigators (battlefield: with "Believe" chosen)
+Prerequisites: You control another nontoken creature.
+  You control a Saproling.
+  Your life total is 2 or higher.
+Steps: Activate Warren Soultrader by paying 1 life and sacrificing Slimefoot and Squee.
+  When Slimefoot and Squee dies, Phenomenon Investigators and Cauldron of Essence triggers.
+  Resolve the Phenomenon Investigators trigger, creating a 2/2 Horror creature token
+  Resolve the Cauldron of Essence trigger, causing you to gain 1 life and each opponent to lose 1 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 1 through 5 once, sacrificing the other nontoken creature instead.
+  Activate Warren Soultrader by paying 1 life and sacrificing a creature token.
+  When the creature dies, Cauldron of Essence triggers, causing you to gain 1 life and each opponent to lose 1 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 7 through 9 for the other created creature token.
+  Activate four Treasures by tapping and sacrificing them, adding {1}{B}{R}{G}.
+  Activate Slimefoot and Squee by paying {1}{B}{R}{G} and sacrificing a Saproling.
+  When the Saproling dies, Cauldron of Essence triggers, causing you to gain 1 life and each opponent to lose 1 life
+  Resolve the Slimefoot and Squee ability, returning it and another creature from your graveyard to the battlefield.
+  When Slimefoot and Squee enters, it triggers, creating a 1/1 Saproling creature token.
+  Repeat.
+
+## Combo 222-5670-6248-7918
+Cards: Slimefoot and Squee + Warren Soultrader + Sifa Grent + Phenomenon Investigators
+Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite creature tokens; Infinite lifegain; Infinite lifeloss; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Slimefoot and Squee (battlefield); Warren Soultrader (battlefield); Sifa Grent (battlefield); Phenomenon Investigators (battlefield: with "Believe" chosen)
+Prerequisites: You control another nontoken creature.
+  You control a Saproling.
+  Your life total is 2 or higher.
+Steps: Activate Warren Soultrader by paying 1 life and sacrificing Slimefoot and Squee.
+  When Slimefoot and Squee dies, Phenomenon Investigators and Sifa Grent triggers.
+  Resolve the Phenomenon Investigators trigger, creating a 2/2 Horror creature token
+  Resolve the Sifa Grent trigger, causing you to gain 1 life and target opponent to lose 1 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 1 through 5 once, sacrificing the other nontoken creature instead.
+  Activate Warren Soultrader by paying 1 life and sacrificing a creature token.
+  When the creature dies, Sifa Grent triggers, causing you to gain 1 life and target opponent to lose 1 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 7 through 9 for the other created creature token.
+  Activate four Treasures by tapping and sacrificing them, adding {1}{B}{R}{G}.
+  Activate Slimefoot and Squee by paying {1}{B}{R}{G} and sacrificing a Saproling.
+  When the Saproling dies, Sifa Grent triggers, causing you to gain 1 life and target opponent to lose 1 life
+  Resolve the Slimefoot and Squee ability, returning it and another creature from your graveyard to the battlefield.
+  When Slimefoot and Squee enters, it triggers, creating a 1/1 Saproling creature token.
+  Repeat.
+
+## Combo 222-5670-6248-8292
+Cards: Slimefoot and Squee + Warren Soultrader + Massacre Girl, Most Wanted + Phenomenon Investigators
+Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Produces: Infinite creature tokens; Infinite damage; Infinite lifegain; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Slimefoot and Squee (battlefield); Warren Soultrader (battlefield); Massacre Girl, Most Wanted (battlefield); Phenomenon Investigators (battlefield: with "Believe" chosen)
+Prerequisites: You control another nontoken creature.
+  You control a Saproling.
+  Your life total is 2 or higher.
+Steps: Activate Warren Soultrader by paying 1 life and sacrificing Slimefoot and Squee.
+  When Slimefoot and Squee dies, Phenomenon Investigators and Massacre Girl triggers.
+  Resolve the Phenomenon Investigators trigger, creating a 2/2 Horror creature token
+  Resolve the Massacre Girl trigger, dealing 1 damage to target opponent and causing you to gain 1 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 1 through 5 once, sacrificing the other nontoken creature instead.
+  Activate Warren Soultrader by paying 1 life and sacrificing a creature token.
+  When the creature dies, Massacre Girl triggers, dealing 1 damage to target opponent and causing you to gain 1 life
+  Resolve the Warren Soultrader ability, creating a Treasure token.
+  Repeat steps 7 through 9 for the other created creature token.
+  Activate four Treasures by tapping and sacrificing them, adding {1}{B}{R}{G}.
+  Activate Slimefoot and Squee by paying {1}{B}{R}{G} and sacrificing a Saproling.
+  When the Saproling dies, Massacre Girl triggers, dealing 1 damage to target opponent and causing you to gain 1 life
+  Resolve the Slimefoot and Squee ability, returning it and another creature from your graveyard to the battlefield.
+  When Slimefoot and Squee enters, it triggers, creating a 1/1 Saproling creature token.
+  Repeat.
+
 ## Combo 224-225-1772-3257
 Cards: Zimone, Quandrix Prodigy + Retreat to Coralhelm + Stone-Seeder Hierophant + Rakdos Carnarium
 Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 13 | Commander: legal | Mana needed: {1}
@@ -3356,7 +3934,7 @@ Steps: Activate a land by tapping it, adding at least {1}.
 
 ## Combo 224-5967-6756
 Cards: Hearthhull, the Worldseed + Retreat to Coralhelm + Walk-In Closet // Forgotten Cellar
-Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 37 | Commander: legal
+Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 38 | Commander: legal
 Produces: Infinite card draw; Near-infinite lifeloss; Infinite draw triggers; Near-infinite landfall triggers
 Start: Hearthhull, the Worldseed (battlefield); Retreat to Coralhelm (battlefield); Walk-In Closet // Forgotten Cellar (battlefield: with Walk-in Closet unlocked)
 Prerequisites: You control a land that enters the battlefield untapped and that can tap to produce at least {1}.
@@ -4870,7 +5448,7 @@ Steps: Cast Bladewing by paying {3}{B}{B}{R}{R}.
 
 ## Combo 380-3362-5147
 Cards: Miirym, Sentinel Wyrm + Bladewing the Risen + Goblin Bombardment
-Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 26 | Commander: legal | Mana needed: {3}{B}{B}{R}{R}
+Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 25 | Commander: legal | Mana needed: {3}{B}{B}{R}{R}
 Produces: Infinite creature tokens; Infinite damage; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Return some creature cards from your graveyard to the battlefield
 Start: Miirym, Sentinel Wyrm (battlefield); Bladewing the Risen (hand); Goblin Bombardment (battlefield)
 Steps: Cast Bladewing by paying {3}{B}{B}{R}{R}.
@@ -29931,596 +30509,3 @@ Steps: Declare the creature with Breath of Fury attached and Maestros Diabolist 
   Breath of Fury triggers, causing you to sacrifice the creature it is attached to, then attach Breath of Fury to the creature token, then causing you to untap all creatures you control and to get an additional combat phase after this one.
   If the sacrificed creature was a Devil token, it triggers when it dies, dealing 1 damage to any target.
   Repeat each combat phase.
-
-## Combo 3259-5659-6965
-Cards: Disa the Restless + Breath of Fury + Frostcliff Siege
-Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite combat phases; Infinite mana creatures you control can produce; Infinite combat damage; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite untap of creatures you control
-Start: Disa the Restless (battlefield); Breath of Fury (battlefield); Frostcliff Siege (battlefield: with "Temur" chosen)
-Prerequisites: Breath of Fury attached to a creature you control.
-  An opponent cannot block creatures you control.
-Steps: Deal combat damage to an opponent using the creature that has Breath of Fury attached, triggering Breath of Fury and Disa the Restless's second ability.
-  Resolve the Disa the Restless trigger, creating a Tarmogoyf creature token.
-  Resolve the Breath of Fury trigger, causing you to sacrifice the creature it is attached to and attach it to the Tarmogoyf token, then causing untap all creatures you control and to get an additional combat phase after this one.
-  Repeat each combat phase.
-
-## Combo 3259-5722-6965
-Cards: Wasitora, Nekoru Queen + Breath of Fury + Frostcliff Siege
-Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite combat phases; Infinite mana creatures you control can produce; Infinite combat damage; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite untap of creatures you control
-Start: Wasitora, Nekoru Queen (battlefield); Breath of Fury (battlefield); Frostcliff Siege (battlefield: with "Temur" chosen)
-Prerequisites: An opponent controls no creatures.
-  Breath of Fury attached to a creature other than Wasitora.
-Steps: Deal combat damage to an opponent who controls no creatures using Wasitora and the creature that has Breath of Fury attached, triggering Breath of Fury and Wasitora.
-  Resolve the Wasitora trigger, creating a 3/3 Cat Dragon creature token.
-  Resolve the Breath of Fury trigger, causing you to sacrifice the creature it is attached to, then attach Breath of Fury to the Cat Dragon, then causing you to untap all creatures and to get an additional combat phase after this one.
-  Repeat each combat damage.
-
-## Combo 3277-4826-5531-5694-8110
-Cards: Lumra, Bellow of the Woods + Famished Worldsire + Eldrazi Confluence + Izzet Chronarch + Archelos, Lagoon Mystic
-Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite colorless mana; Infinite creature tokens; Infinite mana lands you control can produce; Infinite self-mill; Put all land cards from your library and graveyard onto the battlefield; Infinite blinking; Infinite blinking of nonland permanents; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count; Reduce the toughness of creatures opponents control to 0
-Start: Lumra, Bellow of the Woods (battlefield); Famished Worldsire (battlefield); Eldrazi Confluence (hand); Izzet Chronarch (battlefield); Archelos, Lagoon Mystic (battlefield: untapped)
-Prerequisites: Lands you control can tap to produce at least {2}{C}{C}.
-Steps: Activate any number of lands by tapping them, adding at least {2}{C}{C}.
-  Cast Eldrazi Confluence by paying {2}{C}{C}, selecting its second mode three times, blinking Lumra, Izzet Chronarch and Famished Worldsire.
-  As Famished Worldsire enters, choose to sacrifice at least the lands tapped for mana in step 1, causing Famished Worldsire to then enter with three +1/+1 counters for each land sacrificed.
-  When Lumra, Izzet Chronarch and Famished Worldsire enter, they each trigger.
-  Resolve the Lumra trigger, causing you to mill four cards and return all land cards from your graveyard to the battlefield untapped due to Archelos.
-  Resolve the Izzet Chronarch trigger, returning Eldrazi Confluence from your graveyard to your hand.
-  Resolve the Famished Worldsire trigger, causing you to look at some cards from the top of your library and put any land cards from among them onto the battlefield untapped due to Archelos.
-  Repeat.
-Notes: If you can generate infinite {C} once you have all the lands on the battlefield, you can forego blinking Lumra and Famished Worldsire, and instead elect to blink Izzet Chronarch and choose any two other modes from Eldrazi Confluence. This can allow you to blink other creatures, create infinite Eldrazi Spawn tokens and/or reduce any number of creatures' toughness to 0.
-
-## Combo 3277-5256-6490--88
-Cards: Kotis, Sibsig Champion + Altar of Dementia + Izzet Chronarch
-Color identity: UBRG | Bracket: 4+ (Ruthless) | Popularity: 0 | Commander: legal
-Produces: Near-infinite turns; Lock
-Requires: Extra Turn Spell - GY on Resolution (hand)
-Start: Kotis, Sibsig Champion (battlefield); Altar of Dementia (battlefield); Izzet Chronarch (battlefield)
-Prerequisites: You have enough mana available each turn to cast the extra turn spell and enough mana each extra turn to cast Izzet Chronarch.
-  You have not cast a spell using Kotis
-Steps: Cast the extra turn spell by paying its mana cost, causing you to take an extra turn after this one.
-  Move to your extra turn.
-  Activate Altar of Dementia by sacrificing Izzet Chronarch, causing you to mill cards equal to Izzet Chronarch's power.
-  Cast Izzet Chronarch from your graveyard by paying its mana cost and exiling three other cards from your graveyard, ensuring not to exile the extra turn spell.
-  When Izzet Chronarch enters the battlefield, it triggers, returning the extra turn spell from your graveyard to your hand.
-  Repeat.
-
-## Combo 3280-4881-6909
-Cards: Carnage, Crimson Chaos + Activated Sleeper + Croaking Counterpart
-Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{G}{U} plus {2}{B} if Activated Sleeper is in your hand
-Produces: Infinite creature ETB; Infinite creature LTB; Infinite death triggers
-Start: Carnage, Crimson Chaos (battlefield); Activated Sleeper (hand, graveyard); Croaking Counterpart (hand)
-Steps: Cast Croaking Counterpart by paying its mana cost, creating a token copy of Carnage.
-  Put the nontoken Carnage into your graveyard due to the legend rule.
-  When the Carnage token enters, it triggers, putting Activated Sleeper from your graveyard onto the battlefield, or another applicable card otherwise.
-  If Activated Sleeper was not returned in step 3, cast it by paying {2}{B}. Regardless, choose to have Activated Sleeper enter as a copy of Carnage.
-  Put Activated Sleeper into your graveyard due to the legend rule.
-  When Activated Sleeper enters, it triggers, returning itself from your graveyard to the battlefield as a copy of Carnage.
-  Repeat from step 5.
-
-## Combo 3297-4893-5226-8344
-Cards: Nog, Ambitious Cadet + Artificial Evolution + Lithatog + Training Grounds
-Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
-Produces: Infinitely large creature until end of turn; Infinite landfall triggers
-Start: Nog, Ambitious Cadet (battlefield); Artificial Evolution (hand); Lithatog (battlefield); Training Grounds (battlefield)
-Prerequisites: Nog is a Scout.
-Steps: Cast Artificial Evolution by paying {U}, changing each instance of "Officer" in Nog's text to "Scout."
-  Activate a land by tapping it, adding at least one mana.
-  Activate Nog's third ability by paying at most {1} through the reduction from Training Grounds, allowing you to play an additional land this turn.
-  Activate Lithatog by sacrificing the land, giving Lithatog +1/+1 until end of turn.
-  Replay the land from your graveyard through the permission granted by Nog.
-  Repeat from Step 2.
-
-## Combo 3297-4893-5411-8344
-Cards: Nog, Ambitious Cadet + Artificial Evolution + Need for Speed + Training Grounds
-Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
-Produces: Infinite landfall triggers
-Start: Nog, Ambitious Cadet (battlefield); Artificial Evolution (hand); Need for Speed (battlefield); Training Grounds (battlefield)
-Prerequisites: Nog is a Scout.
-Steps: Cast Artificial Evolution by paying {U}, changing each instance of "Officer" in Nog's text to "Scout."
-  Activate a land by tapping it, adding at least one mana.
-  Activate Nog's third ability by paying at most {1} through the reduction from Training Grounds, allowing you to play an additional land this turn.
-  Activate Need for Speed by sacrificing the land, giving a creature haste until end of turn.
-  Replay the land from your graveyard through the permission granted by Nog.
-  Repeat from Step 2.
-
-## Combo 3308-3946-6701
-Cards: Glacial Chasm + Song of Creation + Szarel, Genesis Shepherd
-Color identity: UBRG | Bracket: 3-4+ (Spicy) | Popularity: 4 | Commander: legal
-Produces: Prevent all damage that would be dealt to you; Lock
-Start: Glacial Chasm (battlefield); Song of Creation (battlefield); Szarel, Genesis Shepherd (battlefield)
-Prerequisites: You control another land.
-Steps: Play Glacial Chasm either from your hand or from your graveyard.
-  When Glacial Chasm enters the battlefield, its second ability triggers, causing you to sacrifice another land you control.
-  Play any land from your graveyard.
-  At the beginning of your next upkeep, Glacial Chasm's cumulative upkeep ability triggers, allowing you to choose not to pay the cost and sacrifice it instead.
-  Repeat.
-
-## Combo 3310-7176-7855
-Cards: The Great Goblin + War Elemental + Oko, Lorwyn Liege // Oko, Shadowmoor Scion
-Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite damage; Infinite +1/+1 counters on a creature
-Start: The Great Goblin (battlefield); War Elemental (battlefield); Oko, Lorwyn Liege // Oko, Shadowmoor Scion (battlefield)
-Prerequisites: You are able to put a counter on War Elemental.
-Steps: Activate Oko's first loyalty ability by putting two loyalty counters on it, causing War Elemental to gain all creature types
-  Put a counter on War Elemental.
-  The Great Goblin's first ability triggers, as War Elemental is a Goblin, Orc and Army due to Oko, dealing 2 damage to an opponent.
-  War Elemental triggers, putting a +1/+1 counter on it.
-  Repeat from step 2.
-
-## Combo 3311-4968-6822
-Cards: Lyla, Holographic Assistant + Snake Umbra + Deathbringer Thoctar
-Color identity: UBRG | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
-Produces: Near-infinite damage; Infinite card draw; Infinite draw triggers
-Start: Lyla, Holographic Assistant (battlefield); Snake Umbra (battlefield: attached to Deathbringer Thoctar); Deathbringer Thoctar (battlefield: with a +1/+1 counter on it)
-Steps: Activate Deathbringer Thoctar by removing a +1/+1 counter from it, dealing 1 damage to an opponent.
-  Deathbringer Thoctar triggers, causing you to draw a card.
-  Lyla triggers, putting a +1/+1 counter on Deathbringer Thoctar.
-  Repeat.
-
-## Combo 3322-4826-5702-5954
-Cards: Springheart Nantuko + Overlord of the Hauntwoods + Nikya of the Old Ways + Archelos, Lagoon Mystic
-Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite creature tokens; Infinite tapped Mountain tokens; Infinite tapped Island tokens; Infinite tapped Forest tokens; Infinite tapped copies of a specific land; Infinite tapped Plains tokens; Infinite tapped Swamp tokens; Infinite creature ETB; Infinite landfall triggers
-Start: Springheart Nantuko (battlefield); Overlord of the Hauntwoods (battlefield); Nikya of the Old Ways (battlefield); Archelos, Lagoon Mystic (battlefield: untapped)
-Prerequisites: Springheart Nantuko attached to Overlord of the Hauntwoods.
-  Overlord of the Hauntwoods does not have summoning sickness.
-Steps: Declare Overlord of the Hauntwoods as an attacker.
-  Overlord of the Hauntwoods triggers, creating an untapped Everywhere land token due to Archelos.
-  When the Everywhere token enters the battlefield, Springheart Nantuko triggers.
-  Holding priority, activate Everywhere by tapping it, adding {G}.
-  Nikya of the Old Ways triggers, adding {G}.
-  Resolve the Springheart Nantuko trigger, causing you to pay {1}{G} to create a token copy of Overlord of the Hauntwoods.
-  When the Overlord of the Hauntwoods token enters the battlefield, it triggers, creating a tapped Everywhere land token.
-  Repeat from step 3.
-
-## Combo 3330-5670-6792--5
-Cards: Warren Soultrader + Mm'menon, Uthros Exile + Leyline of Vitality
-Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite colored mana; Infinite Treasure tokens; Infinite artifact tokens; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
-Requires: Persist Creature (battlefield: without a -1/-1 counter on it)
-Start: Warren Soultrader (battlefield); Mm'menon, Uthros Exile (battlefield); Leyline of Vitality (battlefield)
-Prerequisites: Your life total is 2 or higher.
-Steps: Activate Warren Soultrader by paying 1 life and sacrificing the persist creature.
-  When the persist creature dies, its persist ability triggers, returning the persist creature from your graveyard to the battlefield with a -1/-1 counter on it.
-  When the persist creature enters, Leyline of Vitality triggers, causing you to gain 1 life.
-  Resolve the Warren Soultrader ability, creating a Treasure token.
-  When the Treasure enters, Mm'menon triggers, putting a +1/+1 counter on the persist creature.
-  Repeat.
-
-## Combo 3341-4377
-Cards: Charnelhoard Wurm + Walk the Aeons
-Color identity: UBRG | Bracket: 4+ (Ruthless) | Popularity: 7 | Commander: legal | Mana needed: {4}{U}{U} each turn
-Produces: Infinite turns; Lock
-Start: Charnelhoard Wurm (battlefield); Walk the Aeons (hand)
-Prerequisites: Charnelhoard Wurm does not have summoning sickness and cannot be blocked by an opponent.
-Steps: Cast Walk the Aeons by paying {4}{U}{U}, causing you to take an extra turn after this one.
-  Deal combat damage to an opponent using Charnelhoard Wurm.
-  Charnelhoard Wurm triggers, returning Walk the Aeons to your hand from your graveyard.
-  Repeat each turn.
-
-## Combo 3341-4872
-Cards: Charnelhoard Wurm + Time Warp
-Color identity: UBRG | Bracket: 4+ (Ruthless) | Popularity: 15 | Commander: legal | Mana needed: {3}{U}{U} each turn
-Produces: Infinite turns; Lock
-Start: Charnelhoard Wurm (battlefield); Time Warp (hand)
-Prerequisites: Charnelhoard Wurm does not have summoning sickness and cannot be blocked by an opponent.
-Steps: Cast Time Warp by paying {3}{U}{U}, causing you to take an extra turn after this one.
-  Deal combat damage to an opponent using Charnelhoard Wurm.
-  Charnelhoard Wurm triggers, returning Time Warp to your hand from your graveyard.
-  Repeat each turn.
-
-## Combo 3362-3388
-Cards: Bladewing the Risen + Moritte of the Frost
-Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 1200 | Commander: legal
-Produces: Infinite death triggers; Infinite creature ETB; Infinite creature LTB
-Start: Bladewing the Risen (battlefield); Moritte of the Frost (hand)
-Prerequisites: You have enough mana to cast Moritte of the Frost
-Steps: Cast Moritte of the Frost by paying its mana cost, choosing to have it enter the battlefield as a copy of Bladewing.
-  Put Bladewing into your graveyard due to the legend rule.
-  Moritte of the Frost's enter-the-battlefield ability triggers, returning Bladewing from your graveyard to the battlefield.
-  Put Bladewing into your graveyard due to the legend rule.
-  Bladewing's enter-the-battlefield ability triggers, returning it from your graveyard to the battlefield.
-  Repeat from step 4.
-
-## Combo 3362-4264
-Cards: Bladewing the Risen + Altered Ego
-Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 29 | Commander: legal
-Produces: Infinite creature LTB; Infinite creature ETB; Infinite death triggers
-Start: Bladewing the Risen (battlefield); Altered Ego (hand)
-Prerequisites: You have enough mana to cast Altered Ego
-Steps: Cast Altered Ego by paying its mana cost, choosing to have it enter the battlefield as a copy of Bladewing.
-  Put Bladewing into your graveyard due to the legend rule.
-  Altered Ego's enter-the-battlefield ability triggers, returning Bladewing from your graveyard to the battlefield.
-  Put Bladewing into your graveyard due to the legend rule.
-  Bladewing's enter-the-battlefield ability triggers, returning it from your graveyard to the battlefield.
-  Repeat from step 4.
-
-## Combo 3388-5147-6981
-Cards: Perigee Beckoner + Goblin Bombardment + Moritte of the Frost
-Color identity: UBRG | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
-Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Perigee Beckoner (hand); Goblin Bombardment (battlefield); Moritte of the Frost (battlefield)
-Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
-  When Perigee Beckoner enters, it triggers, targeting Moritte of the Frost.
-  Activate Goblin Bombardment by sacrificing Moritte of the Frost.
-  When Moritte of the Frost dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
-  When Moritte of the Frost enters, it triggers, targeting Perigee Beckoner.
-  Resolve the Goblin Bombardment ability, dealing 1 damage to its target.
-  Activate Goblin Bombardment by sacrificing Perigee Beckoner
-  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
-  When Perigee Beckoner enters, it triggers, targeting Moritte of the Frost.
-  Resolve the Goblin Bombardment ability, dealing 1 damage to its target.
-  Repeat from step 3.
-
-## Combo 3388-5231-6981
-Cards: Perigee Beckoner + Thermopod + Moritte of the Frost
-Color identity: UBRG | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
-Produces: Infinite red mana; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Perigee Beckoner (hand); Thermopod (battlefield); Moritte of the Frost (battlefield)
-Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
-  When Perigee Beckoner enters, it triggers, targeting Moritte of the Frost.
-  Activate Thermopod by sacrificing Moritte of the Frost, adding {R}.
-  When Moritte of the Frost dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
-  When Moritte of the Frost enters, it triggers, targeting Perigee Beckoner.
-  Activate Thermopod by sacrificing Perigee Beckoner, adding {R}
-  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
-  When Perigee Beckoner enters, it triggers, targeting Moritte of the Frost.
-  Repeat from step 3.
-
-## Combo 3388-6495--5
-Cards: Moritte of the Frost + Evereth, Viceroy of Plunder
-Color identity: UBRG | Bracket: 3-4+ (Spicy) | Popularity: 2 | Commander: legal
-Produces: Infinite damage; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
-Requires: Persist Creature (battlefield)
-Start: Moritte of the Frost (battlefield: as a copy of the creature with persist.); Evereth, Viceroy of Plunder (battlefield)
-Steps: Activate Evereth by sacrificing Moritte of the Frost.
-  When Moritte of the Frost dies, it triggers its persist ability, returning itself to the battlefield as a copy of the creature with persist with two +1/+1 counters and one -1/-1 counter on it.
-  Remove one +1/+1 counter and one -1/-1 counter from Moritte of the Frost as a state-based action.
-  Resolve the activated ability from step 1.
-  Repeat.
-Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so after putting a significant amount of +1/+1 counters on it to deal damage to each opponent using its second ability.
-
-## Combo 3388-6495-6981
-Cards: Perigee Beckoner + Evereth, Viceroy of Plunder + Moritte of the Frost
-Color identity: UBRG | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
-Produces: Infinite damage; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Perigee Beckoner (hand); Evereth, Viceroy of Plunder (battlefield); Moritte of the Frost (battlefield)
-Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
-  When Perigee Beckoner enters, it triggers, targeting Moritte of the Frost.
-  Activate Evereth by sacrificing Moritte of the Frost.
-  When Moritte of the Frost dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
-  When Moritte of the Frost enters, it triggers, targeting Perigee Beckoner.
-  Resolve the Evereth ability, putting a +1/+1 counter on them.
-  Activate Evereth by sacrificing Perigee Beckoner
-  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
-  When Perigee Beckoner enters, it triggers, targeting Moritte of the Frost.
-  Resolve the Evereth ability, putting a +1/+1 counter on them.
-  Repeat from step 3.
-Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so after putting a significant amount of +1/+1 counters on it to deal damage to each opponent using its second ability.
-
-## Combo 3388-6981-8250
-Cards: Perigee Beckoner + Scarland Thrinax + Moritte of the Frost
-Color identity: UBRG | Bracket: 2-3+ (Oddball) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
-Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Perigee Beckoner (hand); Scarland Thrinax (battlefield); Moritte of the Frost (battlefield)
-Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
-  When Perigee Beckoner enters, it triggers, targeting Moritte of the Frost.
-  Activate Scarland Thrinax by sacrificing Moritte of the Frost.
-  When Moritte of the Frost dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
-  When Moritte of the Frost enters, it triggers, targeting Perigee Beckoner.
-  Resolve Scarland Thrinax's ability, putting a +1/+1 counter on it.
-  Activate Scarland Thrinax by sacrificing Perigee Beckoner
-  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
-  When Perigee Beckoner enters, it triggers, targeting Moritte of the Frost.
-  Resolve Scarland Thrinax's ability, putting a +1/+1 counter on it.
-  Repeat from step 3.
-
-## Combo 3391-4871-5231-5752
-Cards: Brokkos, Apex of Forever + Korozda Guildmage + Pitiless Plunderer + Thermopod
-Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {2}{B}{G}
-Produces: Infinite colored mana; Infinite creature tokens; Infinite Treasure tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
-Start: Brokkos, Apex of Forever (battlefield); Korozda Guildmage (battlefield); Pitiless Plunderer (battlefield); Thermopod (battlefield)
-Steps: Activate Korozda Guildmage's second ability by paying {2}{B}{G} and sacrificing Brokkos.
-  When Brokkos dies, Pitiless Plunderer triggers, creating a Treasure token.
-  Resolve the Korozda Guildmage ability, creating six 1/1 Saproling creature tokens.
-  Activate Thermopod's second ability by sacrificing a Saproling, adding {R}.
-  When the Saproling dies, Pitiless Plunderer triggers, creating a Treasure token.
-  Repeat from step 4 three additional times.
-  Activate five Treasures by tapping and sacrificing them, adding {U/B}{B}{G}{G}{G}.
-  Cast Brokkos from your graveyard for its mutate ability by paying {2}{U/B}{G}{G}, putting it on top of a Saproling token.
-  Repeat.
-
-## Combo 3443-4091-7791
-Cards: Battlemage's Bracers + Deathbloom Ritualist + Aphetto Alchemist
-Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite colored mana; Infinite mana creatures you control can produce; Infinite untap of creatures you control
-Start: Battlemage's Bracers (battlefield: attached to Aphetto Alchemist); Deathbloom Ritualist (battlefield: without summoning sickness); Aphetto Alchemist (battlefield)
-Prerequisites: You have at least two creature cards in your graveyard.
-Steps: Activate Deathbloom Ritualist by tapping it, adding at least two mana of any color
-  Activate Aphetto Alchemist by tapping it, targeting Deathbloom Ritualist.
-  Battlemage's Bracers triggers, causing you to pay {1} to copy Aphetto Alchemist's ability, targeting Aphetto Alchemist.
-  Resolve both Aphetto Alchemist abilities, untapping it and Deathbloom Ritualist.
-  Repeat.
-
-## Combo 3443-4644-7791
-Cards: Battlemage's Bracers + Deathbloom Ritualist + Tidewater Minion
-Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite colored mana; Infinite mana creatures you control can produce; Infinite untap of creatures you control
-Start: Battlemage's Bracers (battlefield: attached to Tidewater Minion); Deathbloom Ritualist (battlefield: without summoning sickness); Tidewater Minion (battlefield)
-Prerequisites: You have at least two creature cards in your graveyard.
-Steps: Activate Deathbloom Ritualist by tapping it, adding at least two mana of any color
-  Activate Tidewater Minion by tapping it, targeting Deathbloom Ritualist.
-  Battlemage's Bracers triggers, causing you to pay {1} to copy Tidewater Minion's ability, targeting Tidewater Minion.
-  Resolve both Tidewater Minion abilities, untapping it and Deathbloom Ritualist.
-  Repeat.
-
-## Combo 3455-5466-5793
-Cards: Rakdos Joins Up + Vizier of Many Faces + Bello, Bard of the Brambles
-Color identity: UBRG | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
-Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite death triggers
-Start: Rakdos Joins Up (battlefield); Vizier of Many Faces (battlefield); Bello, Bard of the Brambles (battlefield)
-Prerequisites: You have enough mana to cast Vizier of Many Faces.
-Steps: Cast Vizier of Many Faces by paying its mana cost. Choose to have it enter the battlefield as a copy of Rakdos Joins Up, which is a creature due to Bello.
-  Put Vizier of Many Faces into your graveyard due to the legend rule.
-  Since Vizier of Many Faces was a creature due to Bello, its first ability and second ability trigger, along with Rakdos Joins Up's second ability.
-  Resolve Vizier of Many Faces's second trigger and Rakdos Joins Up's trigger, dealing damage to target opponent equal to twice Vizier of Many Faces's power before it died.
-  Resolve Vizier of Many Faces's first trigger, returning it from your graveyard to the battlefield with two +1/+1 counters on it as a copy of Rakdos Joins Up.
-  Repeat from step 2.
-
-## Combo 3455-6981-8250
-Cards: Perigee Beckoner + Scarland Thrinax + Vizier of Many Faces
-Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
-Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Perigee Beckoner (hand); Scarland Thrinax (battlefield); Vizier of Many Faces (battlefield)
-Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
-  When Perigee Beckoner enters, it triggers, targeting Vizier of Many Faces.
-  Activate Scarland Thrinax by sacrificing Vizier of Many Faces.
-  When Vizier of Many Faces dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
-  When Vizier of Many Faces enters, it triggers, targeting Perigee Beckoner.
-  Resolve Scarland Thrinax's ability, putting a +1/+1 counter on it.
-  Activate Scarland Thrinax by sacrificing Perigee Beckoner
-  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
-  When Perigee Beckoner enters, it triggers, targeting Vizier of Many Faces.
-  Resolve Scarland Thrinax's ability, putting a +1/+1 counter on it.
-  Repeat from step 3.
-
-## Combo 3490-4050-5572-6822
-Cards: Lyla, Holographic Assistant + Animation Module + Phyrexian Altar + Dragon Appeasement
-Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {1}
-Produces: Infinite card draw; Near-infinite +1/+1 counters on creatures you control; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Near-infinite creature ETB; Infinite draw triggers; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
-Start: Lyla, Holographic Assistant (battlefield); Animation Module (battlefield); Phyrexian Altar (battlefield); Dragon Appeasement (battlefield)
-Prerequisites: You have a way to draw a card.
-Steps: Draw a card.
-  Lyla triggers, putting a +1/+1 counter on a creature you control.
-  Animation Module triggers, causing you to pay {1} to create a 1/1 Servo artifact creature token.
-  Activate Phyrexian Altar by sacrificing the Servo, adding {1}.
-  When the Servo dies, Dragon Appeasement triggers, causing you to draw a card.
-  Repeat from step 2.
-
-## Combo 3490-4455-4779-7426
-Cards: Berta, Wise Extrapolator + Animation Module + Ghost Lantern // Bind Spirit + Krark-Clan Grunt
-Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinitely powerful creature until end of turn
-Start: Berta, Wise Extrapolator (battlefield); Animation Module (battlefield); Ghost Lantern // Bind Spirit (battlefield: attached to Berta); Krark-Clan Grunt (battlefield)
-Prerequisites: You control another artifact creature.
-  You have a way to put a +1/+1 counter on Berta.
-Steps: Activate Krark-Clan Grunt by sacrificing another artifact creature.
-  When the creature dies, Ghost Lantern triggers, putting a +1/+1 counter on Berta.
-  Berta and Animation Module trigger.
-  Resolve the Berta trigger, adding {1}.
-  Resolve the Animation Module trigger, causing you to pay {1} to create a 1/1 Servo artifact creature token.
-  Resolve the Krark-Clan Grunt ability.
-  Repeat
-
-## Combo 3490-4455-5147-7426
-Cards: Berta, Wise Extrapolator + Animation Module + Ghost Lantern // Bind Spirit + Goblin Bombardment
-Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite damage; Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Berta, Wise Extrapolator (battlefield); Animation Module (battlefield); Ghost Lantern // Bind Spirit (battlefield: attached to Berta); Goblin Bombardment (battlefield)
-Prerequisites: You control another creature.
-  You have a way to put a +1/+1 counter on Berta.
-Steps: Activate Goblin Bombardment by sacrificing another creature.
-  When the creature dies, Ghost Lantern triggers, putting a +1/+1 counter on Berta.
-  Berta and Animation Module trigger.
-  Resolve the Berta trigger, adding {1}.
-  Resolve the Animation Module trigger, causing you to pay {1} to create a 1/1 Servo artifact creature token.
-  Resolve the Goblin Bombardment ability.
-  Repeat
-
-## Combo 3490-4455-5226-7426
-Cards: Berta, Wise Extrapolator + Animation Module + Ghost Lantern // Bind Spirit + Lithatog
-Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite +1/+1 counters on a creature; Infinitely large creature until end of turn; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Berta, Wise Extrapolator (battlefield); Animation Module (battlefield); Ghost Lantern // Bind Spirit (battlefield: attached to Berta); Lithatog (battlefield)
-Prerequisites: You control another artifact creature.
-  You have a way to put a +1/+1 counter on Berta.
-Steps: Activate Lithatog by sacrificing another artifact creature.
-  When the creature dies, Ghost Lantern triggers, putting a +1/+1 counter on Berta.
-  Berta and Animation Module trigger.
-  Resolve the Berta trigger, adding {1}.
-  Resolve the Animation Module trigger, causing you to pay {1} to create a 1/1 Servo artifact creature token.
-  Resolve the Lithatog ability.
-  Repeat
-
-## Combo 3490-4455-5315-7426
-Cards: Berta, Wise Extrapolator + Animation Module + Ghost Lantern // Bind Spirit + Ravenous Intruder
-Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite +1/+1 counters on a creature; Infinitely large creature until end of turn; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Berta, Wise Extrapolator (battlefield); Animation Module (battlefield); Ghost Lantern // Bind Spirit (battlefield: attached to Berta); Ravenous Intruder (battlefield)
-Prerequisites: You control another artifact creature.
-  You have a way to put a +1/+1 counter on Berta.
-Steps: Activate Ravenous Intruder by sacrificing another artifact creature.
-  When the creature dies, Ghost Lantern triggers, putting a +1/+1 counter on Berta.
-  Berta and Animation Module trigger.
-  Resolve the Berta trigger, adding {1}.
-  Resolve the Animation Module trigger, causing you to pay {1} to create a 1/1 Servo artifact creature token.
-  Resolve the Ravenous Intruder ability.
-  Repeat
-
-## Combo 3490-4455-5330-7426
-Cards: Berta, Wise Extrapolator + Animation Module + Ghost Lantern // Bind Spirit + Atog
-Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite +1/+1 counters on a creature; Infinitely large creature until end of turn; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Berta, Wise Extrapolator (battlefield); Animation Module (battlefield); Ghost Lantern // Bind Spirit (battlefield: attached to Berta); Atog (battlefield)
-Prerequisites: You control another artifact creature.
-  You have a way to put a +1/+1 counter on Berta.
-Steps: Activate Atog by sacrificing another artifact creature.
-  When the creature dies, Ghost Lantern triggers, putting a +1/+1 counter on Berta.
-  Berta and Animation Module trigger.
-  Resolve the Berta trigger, adding {1}.
-  Resolve the Animation Module trigger, causing you to pay {1} to create a 1/1 Servo artifact creature token.
-  Resolve the Atog ability.
-  Repeat
-
-## Combo 3490-4616-5231-6822
-Cards: Lyla, Holographic Assistant + Animation Module + Thermopod + Moldervine Reclamation
-Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}
-Produces: Infinite card draw; Near-infinite lifegain; Near-infinite +1/+1 counters on creatures you control; Near-infinite lifegain triggers; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Near-infinite creature ETB; Infinite draw triggers; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
-Start: Lyla, Holographic Assistant (battlefield); Animation Module (battlefield); Thermopod (battlefield); Moldervine Reclamation (battlefield)
-Prerequisites: You have a way to draw a card.
-Steps: Draw a card.
-  Lyla triggers, putting a +1/+1 counter on a creature you control.
-  Animation Module triggers, causing you to pay {1} to create a 1/1 Servo artifact creature token.
-  Activate Thermopod by sacrificing the Servo, adding {R}.
-  When the Servo dies, Moldervine Reclamation triggers, causing you to draw a card and gain 1 life.
-  Repeat from step 2.
-
-## Combo 3490-4659-5572-6822
-Cards: Lyla, Holographic Assistant + Animation Module + Krark-Clan Ironworks + Dragon Appeasement
-Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}
-Produces: Infinite card draw; Near-infinite colorless mana; Near-infinite +1/+1 counters on creatures you control; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Near-infinite creature ETB; Infinite draw triggers; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
-Start: Lyla, Holographic Assistant (battlefield); Animation Module (battlefield); Krark-Clan Ironworks (battlefield); Dragon Appeasement (battlefield)
-Prerequisites: You have a way to draw a card.
-Steps: Draw a card.
-  Lyla triggers, putting a +1/+1 counter on a creature you control.
-  Animation Module triggers, causing you to pay {1} to create a 1/1 Servo artifact creature token.
-  Activate Krark-Clan Ironworks by sacrificing the Servo, adding {C}{C}.
-  When the Servo dies, Dragon Appeasement triggers, causing you to draw a card.
-  Repeat from step 2.
-
-## Combo 3490-5231-5572-6822
-Cards: Lyla, Holographic Assistant + Animation Module + Thermopod + Dragon Appeasement
-Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}
-Produces: Infinite card draw; Near-infinite +1/+1 counters on creatures you control; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Near-infinite creature ETB; Infinite draw triggers; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
-Start: Lyla, Holographic Assistant (battlefield); Animation Module (battlefield); Thermopod (battlefield); Dragon Appeasement (battlefield)
-Prerequisites: You have a way to draw a card.
-Steps: Draw a card.
-  Lyla triggers, putting a +1/+1 counter on a creature you control.
-  Animation Module triggers, causing you to pay {1} to create a 1/1 Servo artifact creature token.
-  Activate Thermopod by sacrificing the Servo, adding {R}.
-  When the Servo dies, Dragon Appeasement triggers, causing you to draw a card.
-  Repeat from step 2.
-
-## Combo 3490-5477-6965-7075
-Cards: Tale of Katara and Toph + Animation Module + Insidious Roots + Frostcliff Siege
-Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
-Produces: Infinite tapped creature tokens; Infinite artifact ETB; Infinite creature ETB
-Start: Tale of Katara and Toph (battlefield); Animation Module (battlefield); Insidious Roots (battlefield); Frostcliff Siege (battlefield: with "Temur" chosen)
-Prerequisites: You control a creature token that has not been tapped this turn.
-Steps: Activate a creature token by tapping it, adding {1}.
-  The creature's ability granted to it by Tale of Katara and Toph triggers, putting a +1/+1 counter on the creature.
-  Animation Module triggers, causing you to pay {1} to create a 1/1 Servo artifact creature token.
-  Repeat.
-
-## Combo 3490-5776-6965-7313
-Cards: Ygra, Eater of All + Animation Module + Ninja Pizza + Frostcliff Siege
-Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Ygra, Eater of All (battlefield); Animation Module (battlefield); Ninja Pizza (battlefield); Frostcliff Siege (battlefield: with "Temur" chosen)
-Prerequisites: You control another Food.
-Steps: Activate a Food by tapping and sacrificing it, adding {1}
-  Ygra triggers, putting two +1/+1 counters on it.
-  Animation Module triggers, causing you to pay {1} to create a 1/1 Servo artifact creature token. The Servo will be a Food due to Ygra.
-  Repeat.
-
-## Combo 3497-4484-4871-5147-5643
-Cards: Geralf, the Fleshwright + Pitiless Plunderer + Ebondeath, Dracolich + Goblin Bombardment + Ezzaroot Channeler
-Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {B}{B}
-Produces: Infinite damage; Infinite +1/+1 counters on a creature token; Infinite +1/+1 counters on a creature; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
-Start: Geralf, the Fleshwright (battlefield); Pitiless Plunderer (battlefield); Ebondeath, Dracolich (graveyard); Goblin Bombardment (battlefield); Ezzaroot Channeler (battlefield)
-Prerequisites: A creature not named Ebondeath, Dracolich has died this turn.
-  You've cast a spell this turn.
-  You've gained at least 2 life this turn.
-Steps: Cast Ebondeath from your graveyard by paying {B}{B}.
-  Geralf's first ability triggers, creating a 2/2 Zombie Rogue creature token.
-  When the Zombie Rogue enters the battlefield, Geralf's second ability triggers,  putting a number of +1/+1 counters on the Zombie Rogue equal to the number of other Zombies that entered the battlefield under your control.
-  When Ebondeath enters the battlefield, Geralf's second ability triggers, putting a number of +1/+1 counters on Ebondeath equal to the number of other Zombies that entered the battlefield under your control.
-  Activate Goblin Bombardment twice by sacrificing the Zombie Rogue and Ebondeath.
-  When the Zombie Rogue and Ebondeath die, Pitiless Plunderer triggers twice, creating two Treasure tokens.
-  Resolve both Goblin Bombardment abilities.
-  Activate the Treasures by tapping and sacrificing them, adding {B}{B}.
-  Repeat.
-Notes: This combo will steadily put more +1/+1 counters on Ebondeath and the Zombie Rogue token, eventually resulting in an infinite number of them.
-
-## Combo 3504-5466-5793
-Cards: Rakdos Joins Up + Mercurial Pretender + Bello, Bard of the Brambles
-Color identity: UBRG | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
-Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite death triggers
-Start: Rakdos Joins Up (battlefield); Mercurial Pretender (battlefield); Bello, Bard of the Brambles (battlefield)
-Prerequisites: You have enough mana to cast Mercurial Pretender.
-Steps: Cast Mercurial Pretender by paying its mana cost. Choose to have it enter the battlefield as a copy of Rakdos Joins Up, which is a creature due to Bello.
-  Put Mercurial Pretender into your graveyard due to the legend rule.
-  Since Mercurial Pretender was a creature due to Bello, its first ability and second ability trigger, along with Rakdos Joins Up's second ability.
-  Resolve Mercurial Pretender's second trigger and Rakdos Joins Up's trigger, dealing damage to target opponent equal to twice Mercurial Pretender's power before it died.
-  Resolve Mercurial Pretender's first trigger, returning it from your graveyard to the battlefield with two +1/+1 counters on it as a copy of Rakdos Joins Up.
-  Repeat from step 2.
-
-## Combo 3504-6981-8250
-Cards: Perigee Beckoner + Scarland Thrinax + Mercurial Pretender
-Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
-Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Perigee Beckoner (hand); Scarland Thrinax (battlefield); Mercurial Pretender (battlefield)
-Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
-  When Perigee Beckoner enters, it triggers, targeting Mercurial Pretender.
-  Activate Scarland Thrinax by sacrificing Mercurial Pretender.
-  When Mercurial Pretender dies, it triggers, returning itself from your graveyard to the battlefield tapped. Choose to have it enter as a copy of Perigee Beckoner.
-  When Mercurial Pretender enters, it triggers, targeting Perigee Beckoner.
-  Resolve Scarland Thrinax's ability, putting a +1/+1 counter on it.
-  Activate Scarland Thrinax by sacrificing Perigee Beckoner
-  When Perigee Beckoner dies, it triggers, returning it from your graveyard to the battlefield tapped.
-  When Perigee Beckoner enters, it triggers, targeting Mercurial Pretender.
-  Resolve Scarland Thrinax's ability, putting a +1/+1 counter on it.
-  Repeat from step 3.
-
-## Combo 3510-4875-6517
-Cards: Life and Limb + Dragonback Assault + Conspiracy
-Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Draw the game; Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
-Start: Life and Limb (battlefield); Dragonback Assault (battlefield); Conspiracy (battlefield)
-Prerequisites: You can cause a creature or land to enter under your control.
-  Saproling has been chosen with Conspiracy.
-Steps: Cause a creature or land to enter under your control.
-  The permanent that entered is a Saproling through Conspiracy and a Forest in addition to its other types due to Life and Limb, causing Dragonback Assault to trigger.
-  Resolve the Dragonback Assault trigger, creating a creature token.
-  Repeat steps 2-3. Unless you have a way to remove one of the pieces, this will cause an infinite mandatory loop and draw the game.
-
-## Combo 3510-4875-7374
-Cards: Life and Limb + The Lost and the Damned + Conspiracy
-Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Draw the game; Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
-Start: Life and Limb (battlefield); The Lost and the Damned (battlefield); Conspiracy (battlefield)
-Prerequisites: You can cause a creature or land to enter under your control from anywhere other than your hand.
-  If Conspiracy requires you to choose a type, Saproling was chosen.
-Steps: Cause a creature or land to enter under your control from anywhere other than your hand.
-  Each permanent that entered is a Saproling through Conspiracy and a Forest in addition to its other types due to Life and Limb, causing The Lost and the Damned to trigger that many times.
-  Resolve a The Lost and the Damned trigger, creating a 3/3 red Spawn creature token.
-  Repeat steps 2-3. Unless you have a way to remove one of the pieces, this will cause an infinite mandatory loop and draw the game.
-
-## Combo 3512-4826-5702-5954
-Cards: Springheart Nantuko + Overlord of the Hauntwoods + Mana Flare + Archelos, Lagoon Mystic
-Color identity: UBRG | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite creature tokens; Infinite tapped Mountain tokens; Infinite tapped Island tokens; Infinite tapped Forest tokens; Infinite tapped copies of a specific land; Infinite tapped Plains tokens; Infinite tapped Swamp tokens; Infinite creature ETB; Infinite landfall triggers
-Start: Springheart Nantuko (battlefield); Overlord of the Hauntwoods (battlefield); Mana Flare (battlefield); Archelos, Lagoon Mystic (battlefield: untapped)
-Prerequisites: Springheart Nantuko attached to Overlord of the Hauntwoods.
-  Overlord of the Hauntwoods does not have summoning sickness.
-Steps: Declare Overlord of the Hauntwoods as an attacker.
-  Overlord of the Hauntwoods triggers, creating an untapped Everywhere land token due to Archelos.
-  When the Everywhere token enters the battlefield, Springheart Nantuko triggers.
-  Holding priority, activate Everywhere by tapping it, adding {G}.
-  Mana Flare triggers, adding {G}.
-  Resolve the Springheart Nantuko trigger, causing you to pay {1}{G} to create a token copy of Overlord of the Hauntwoods.
-  When the Overlord of the Hauntwoods token enters the battlefield, it triggers, creating a tapped Everywhere land token.
-  Repeat from step 3.
