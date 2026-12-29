@@ -263,6 +263,22 @@ async function until(fn, what, ms) {
     for (let n = 0; n < 4 && (await active()) !== 1; n++) { const a = await active(); await table.$eval('[data-clock="' + a + '"]', (e) => e.click()); await table.waitForTimeout(150); }
     eq(await active(), 1, "player 2's turn again");
   });
+  await t("threat vote: phones pick the biggest threat and the table fills that player's meter", async () => {
+    await until(() => p1.$('[data-threat="1"]'), "phone 1 can vote for player 2");
+    eq(await table.$eval('[data-threat="1"]', (e) => e.classList.contains("on")), false, "no meter before a vote");
+    await p1.click('[data-threat="1"]');
+    await until(() => table.$eval('[data-threat="1"]', (e) => e.classList.contains("on") && e.textContent.includes("1 vote")), "table shows 1 vote on player 2");
+    await until(() => p1.$eval('[data-threat="1"]', (e) => e.classList.contains("on")), "phone 1 shows its vote");
+    eq(await p2.$('[data-threat="1"]'), null, "nobody votes for themselves");
+    await p2.click('[data-threat="0"]');
+    await until(() => table.$eval('[data-threat="0"]', (e) => e.classList.contains("on")), "player 1 gets a vote too");
+    await p1.click('[data-threat="1"]');
+    await until(() => table.$eval('[data-threat="1"]', (e) => !e.classList.contains("on")), "tapping again takes the vote back");
+    await table.$eval('[data-g="menu"]', (e) => e.click());
+    await table.$eval("[data-resetthreat]", (e) => e.click());
+    await until(() => table.$eval('[data-threat="0"]', (e) => !e.classList.contains("on")), "the table can clear every vote");
+    await until(() => p2.$eval('[data-threat="0"]', (e) => !e.classList.contains("on")), "and phones see that");
+  });
   await t("a long funny name fits on the table's name banner", async () => {
     const long = "Sir Reginald Fluffington the Unshuffled";
     p1._answer = long;

@@ -137,6 +137,18 @@
     const inner = $('.pinner[data-pid="' + pid + '"]');
     if (inner) { inner.classList.remove("dying"); void inner.offsetWidth; inner.classList.add("dying"); setTimeout(() => inner.classList.remove("dying"), 1800); }
   }
+  // Threat vote (a suggestion from the phones): each living player with a phone picks who they think is the
+  // biggest threat. game.threat maps voter id to target id. Votes from or for players who are out don't count.
+  function threatVotes() {
+    const out = {}, t = game.threat || {};
+    for (const [v, x] of Object.entries(t)) { const a = P(+v), b = P(+x); if (a && b && !a.ko && !b.ko && a.id !== b.id) out[b.id] = (out[b.id] || 0) + 1; }
+    return out;
+  }
+  function setThreat(pid, target) {
+    game.threat = game.threat || {};
+    if (target == null || game.threat[pid] === target) delete game.threat[pid]; else game.threat[pid] = target;
+    save(); update();
+  }
   // Takes back a death or a scoop.
   function revive(pid) {
     const p = P(pid); if (!p || !p.ko) return;
@@ -323,6 +335,7 @@
       '<button class="pname" data-menu="' + p.id + '">' + banner(p) + "</button>" +
       '<div class="plife" data-life="' + p.id + '"></div><div class="pdelta" data-delta="' + p.id + '"></div>' +
       '<div class="pbadges" data-badges="' + p.id + '"></div>' +
+      '<div class="pthreat" data-threat="' + p.id + '"><i></i><span></span></div>' +
       '<div class="ptiles">' + tiles + "</div>" +
       (game.clock.on ? '<button class="pclock" data-clock="' + p.id + '"><b data-ct="' + p.id + '">0:00</b><i data-cs="' + p.id + '"></i></button>' : "") +
       '<div class="pdead" aria-hidden="true">☠</div>' +
@@ -363,9 +376,11 @@
   // Refresh numbers and highlights without rebuilding the panels (so a held finger is not interrupted).
   function update() {
     if (!open || !game) return;
-    const c = game.clock;
+    const c = game.clock, votes = threatVotes(), voters = Math.max(1, living().length - 1);
     for (const p of game.players) {
       const life = $('[data-life="' + p.id + '"]'); if (life) life.textContent = p.life;
+      const th = $('[data-threat="' + p.id + '"]'), n = votes[p.id] || 0;
+      if (th) { th.classList.toggle("on", n > 0); th.style.setProperty("--th", Math.min(1, n / voters)); th.lastChild.textContent = "🎯 Threat " + n + (n === 1 ? " vote" : " votes"); }
       const inner = $('.pinner[data-pid="' + p.id + '"]');
       if (inner) {
         inner.classList.toggle("ko", p.ko);
@@ -619,6 +634,7 @@
       '<label class="gm-lbl">Chess clock</label><div class="gm-row"><button class="gm-chip' + (c.on ? " on" : "") + '" data-clockon>' + (c.on ? "On" : "Off") + "</button>" +
       [0, 1, 2, 3, 5].map((m) => '<button class="gm-chip' + (c.limit === m ? " on" : "") + '" data-limit="' + m + '">' + (m ? m + " min turns" : "No turn limit") + "</button>").join("") + "</div>" +
       '<div class="gm-row"><button class="gm-chip" data-resetclock>Reset all clocks</button></div>' +
+      '<label class="gm-lbl">Threat vote</label><div class="gm-row"><button class="gm-chip" data-resetthreat>Clear all threat votes</button></div>' +
       '<label class="gm-lbl">Life numbers</label><div class="gm-row">' + [["small", "Smaller"], ["big", "Big"]].map(([k, l]) => '<button class="gm-chip' + ((opts.lsize || "small") === k ? " on" : "") + '" data-lsize="' + k + '">' + l + "</button>").join("") + "</div>" +
       '<div class="gm-row">' + [["middle", "In the middle"], ["top", "Under the name"]].map(([k, l]) => '<button class="gm-chip' + ((opts.lpos || "middle") === k ? " on" : "") + '" data-lpos="' + k + '">' + l + "</button>").join("") + "</div>" +
       '<div class="gm-row">' + [["player", "Player's color"], ["white", "White"], ["gold", "Gold"]].map(([k, l]) => '<button class="gm-chip' + ((opts.lcolor || "player") === k ? " on" : "") + '" data-lcolor="' + k + '">' + l + "</button>").join("") + "</div>" +
@@ -636,6 +652,7 @@
       if (t.dataset.arrange !== undefined) { closeModal(); return setArranging(true); }
       if (t.dataset.clockon !== undefined) { c.on = !c.on; c.running = false; opts.clock = c.on; store.set(OPTS, opts); save(); closeModal(); return render(); }
       if (t.dataset.limit) { c.limit = +t.dataset.limit; c.warned = 0; opts.limit = c.limit; store.set(OPTS, opts); save(); return gameMenu(); }
+      if (t.dataset.resetthreat !== undefined) { game.threat = {}; save(); closeModal(); return; }
       if (t.dataset.resetclock !== undefined) { game.players.forEach((p) => (p.time = 0)); Object.assign(c, { turn: 1, turnUsed: 0, running: false, active: game.players[0].id, holder: game.players[0].id, warned: 0 }); save(); closeModal(); return; }
       if (t.dataset.ideas !== undefined) return ideasMenu();
       if (t.dataset.glow) { opts.glow = t.dataset.glow; store.set(OPTS, opts); setGlow(); return gameMenu(); }
@@ -702,6 +719,7 @@
     return {
       life: game.life, day: game.day || "",
       players: game.players.map((p) => ({ id: p.id, name: p.name, color: p.color, art: p.art || "", art2: p.art2 || "", artY: artY(p), isCmd: !!p.isCmd, life: p.life, c: p.c, cmd: p.cmd, ko: !!p.ko, scoop: !!(p.ko && p.scoop) })),
+      threat: Object.assign({}, game.threat || {}),
       clock: { on: !!c.on, active: c.active, holder: c.holder, running: !!c.running, turn: c.turn, undo: undoOpen() ? undoPass.by : -1, tot: Math.round(totalMark().tot), since: c.running ? totalMark().at : 0 },
     };
   }
@@ -718,6 +736,8 @@
       // the phone's always-there buttons; the phone asks "are you sure" first
       if (op.k === "die" || op.k === "scoop") return markDead(pid, op.k === "scoop");
       if (op.k === "revive") return revive(pid);
+      if (op.k === "threat") { const q = P(+op.from); return setThreat(pid, q && q.id !== pid ? q.id : null); }
+      if (op.k === "unthreat") return setThreat(pid, null);
       const def = COUNTERS.find((x) => x.k === op.k);
       if (def) changeCounter(pid, def.k, def.flag ? 1 : Math.sign(d));
     } else if (op.a === "clock" && game.clock.on) { if (op.k === "undo") fatFingerReturn(pid); else clockTap(pid); }

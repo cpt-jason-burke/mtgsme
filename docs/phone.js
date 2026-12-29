@@ -176,6 +176,7 @@
           ? '<button class="ct flag' + (v ? " on" : "") + '" data-ct="' + d.k + ':1"><span class="ic">' + d.icon + "</span>" + esc(d.label) + "</button>"
           : '<div class="ct' + (v ? " on" : "") + '"><span class="ic">' + d.icon + '</span><span class="l">' + esc(d.label) + '</span><button data-ct="' + d.k + ':-1" aria-label="Less">−</button><b data-ctv="' + d.k + '">' + v + '</b><button data-ct="' + d.k + ':1" aria-label="More">+</button></div>';
       }).join("") + "</div>" +
+      threatRow(me) +
       "<h2>Table</h2><div class=\"table\">" + players().map((q) => '<div class="tp' + (q.ko ? " ko" : "") + (q.id === me.id ? " mine" : "") + '" style="--pc:' + q.color + '"><span>' + esc(q.name) + "</span><b data-tl=\"" + q.id + "\">" + esc(q.life) + "</b></div>").join("") + "</div>" +
       '<div class="foot"><button class="link" data-a="seats">Switch player</button><button class="link" data-a="leave">Leave this game</button></div>';
     window.scrollTo(0, keepScroll);
@@ -383,6 +384,13 @@
       clearTimeout(dyingTimer); dyingTimer = setTimeout(() => { const b = $(".me"); if (b) b.classList.remove("dying"); }, left);
     }
   }
+  // Threat vote: tap who you think is the biggest threat; tap them again to take your vote back.
+  function threatRow(me) {
+    if (me.ko) return "";
+    const t = st().threat || {}, mine = t[me.id], opps = players().filter((q) => q.id !== me.id && !q.ko);
+    if (!opps.length) return "";
+    return "<h2>Biggest threat?</h2><div class=\"threat\">" + opps.map((q) => '<button class="thb' + (mine === q.id ? " on" : "") + '" data-threat="' + q.id + '" style="--pc:' + q.color + '">🎯 ' + esc(q.name) + "</button>").join("") + "</div>";
+  }
   const lostHTML = (me, why) => me.ko
     ? '<div class="lost">☠ You\'re out of the game</div>' + (me.scoop ? '<div class="scoopmsg">I scooped because im a biggity bitch</div>' : "") + '<button class="kob back" data-a="revive">↩ Back in the game</button>'
     : (why.length ? '<button class="lostbtn" data-a="dead">☠ I\'m dead<small>' + esc(why[0][0]) + " · rule " + esc(why[0][1]) + "</small></button>" : "") +
@@ -492,7 +500,7 @@
   let shape = "";
   function shapeKey() {
     const s = st(), me = mySeat();
-    return JSON.stringify([me, online, msg, note, picking, players().map((p) => [p.id, p.name, p.color, p.art, p.art2, !!p.isCmd]), room.seats || {}, s.clock || {}]);
+    return JSON.stringify([me, online, msg, note, picking, players().map((p) => [p.id, p.name, p.color, p.art, p.art2, !!p.isCmd]), room.seats || {}, s.clock || {}, s.threat || {}]);
   }
   const sameShape = () => shapeKey() === shape;
   function patch() {
@@ -576,6 +584,7 @@
     if (a === "join") return join($("#code").value);
     if (a === "clock") return send({ a: "clock" });
     if (a === "dead") { if (!confirm("Mark yourself as out of the game?")) return; haptic(); return send({ a: "counter", k: "ko" }); }
+    if (b.dataset.threat) { haptic(); return send({ a: "counter", k: "threat", from: +b.dataset.threat }); }
     if (a === "die") { if (!confirm("Mark yourself dead?")) return; haptic(); return send({ a: "counter", k: "die" }); }
     if (a === "scoop") { if (!confirm("Scoop and leave the game?")) return; haptic(); return send({ a: "counter", k: "scoop" }); }
     if (a === "revive") { if (!confirm("Come back into the game?")) return; haptic(); return send({ a: "counter", k: "revive" }); }
