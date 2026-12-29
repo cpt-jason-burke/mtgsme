@@ -149,6 +149,13 @@
     if (target == null || game.threat[pid] === target) delete game.threat[pid]; else game.threat[pid] = target;
     save(); update();
   }
+  // Whispers (a suggestion from the phones): a short note from one player's phone to another's. The table
+  // only passes them along and never shows the words; it keeps the last 30.
+  function addWhisper(pid, to, text) {
+    game.wseq = (game.wseq || 0) + 1;
+    game.whispers = (game.whispers || []).concat({ i: game.wseq, f: pid, to, n: text, t: Date.now() }).slice(-30);
+    save(); update();
+  }
   // Takes back a death or a scoop.
   function revive(pid) {
     const p = P(pid); if (!p || !p.ko) return;
@@ -720,6 +727,7 @@
       life: game.life, day: game.day || "",
       players: game.players.map((p) => ({ id: p.id, name: p.name, color: p.color, art: p.art || "", art2: p.art2 || "", artY: artY(p), isCmd: !!p.isCmd, life: p.life, c: p.c, cmd: p.cmd, ko: !!p.ko, scoop: !!(p.ko && p.scoop) })),
       threat: Object.assign({}, game.threat || {}),
+      whispers: (game.whispers || []).slice(-30),
       clock: { on: !!c.on, active: c.active, holder: c.holder, running: !!c.running, turn: c.turn, undo: undoOpen() ? undoPass.by : -1, tot: Math.round(totalMark().tot), since: c.running ? totalMark().at : 0 },
     };
   }
@@ -738,6 +746,11 @@
       if (op.k === "revive") return revive(pid);
       if (op.k === "threat") { const q = P(+op.from); return setThreat(pid, q && q.id !== pid ? q.id : null); }
       if (op.k === "unthreat") return setThreat(pid, null);
+      if (op.k === "whisper") {
+        const q = P(+op.from), n = Array.from(String(op.n || "").trim()).slice(0, 150).join("");
+        if (q && q.id !== pid && n) addWhisper(pid, q.id, n);
+        return;
+      }
       const def = COUNTERS.find((x) => x.k === op.k);
       if (def) changeCounter(pid, def.k, def.flag ? 1 : Math.sign(d));
     } else if (op.a === "clock" && game.clock.on) { if (op.k === "undo") fatFingerReturn(pid); else clockTap(pid); }
