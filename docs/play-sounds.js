@@ -25,6 +25,10 @@
     return c.resume().catch(() => {});
   }
   const ready = () => ctx && ctx.state === "running";
+  // Lets the device's audio go when Play closes or sounds are turned off.
+  function sleep() { if (ctx && ctx.state === "running") ctx.suspend().catch(() => {}); }
+  // After a sleep or a call, tries to start again; only works where the browser allows it without a tap.
+  function wake() { if (ctx && ctx.state !== "running" && ctx.state !== "closed") ctx.resume().catch(() => {}); }
 
   // ---------- building blocks ----------
   // A gain envelope: silent, up to peak in a, then down to nothing by the end.
@@ -150,14 +154,18 @@
   };
 
   // Plays a counter's sound. Returns false if sound isn't unlocked yet or the counter has none.
-  // force: a preview from the menu, which always plays.
-  function play(k, force) {
-    if (!SOUNDS[k] || !ready()) return false;
-    const now = Date.now();
-    if (!force && last[k] && now - last[k] < 400) return false;   // a held + repeats faster than the sound
-    last[k] = now;
-    try { SOUNDS[k](ctx.currentTime + 0.02); } catch (e) { return false; }
-    return true;
+  // force: a preview from the menu, which always plays. who: the player, so two players' gains both sound.
+  function play(k, force, who) {
+    if (!SOUNDS[k] || !ctx) return false;
+    const now = Date.now(), key = k + ":" + (who == null ? "" : who);
+    if (!force && last[key] && now - last[key] < 400) return false;   // a held + repeats faster than the sound
+    last[key] = now;
+    const go = () => { try { SOUNDS[k](ctx.currentTime + 0.02); } catch (e) { /* a sound that fails stays quiet */ } };
+    if (ready()) { go(); return true; }
+    // woken from a sleep: try to start again, and play only if that happens straight away, so sounds never pile up
+    if (ctx.state === "closed") return false;
+    ctx.resume().then(() => { if (Date.now() - now < 800 && ready()) go(); }).catch(() => {});
+    return false;
   }
-  window.MTGPlaySounds = { play, unlock, ready, has: (k) => !!SOUNDS[k] };
+  window.MTGPlaySounds = { play, unlock, ready, sleep, wake, has: (k) => !!SOUNDS[k] };
 })();
