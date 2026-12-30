@@ -5,7 +5,7 @@
  * Browsers only allow sound after someone has tapped the page, so the table unlocks it on the first tap. */
 (function () {
   "use strict";
-  let ctx = null, out = null;
+  let ctx = null, out = null, awake = false;   // awake: Play wants sound now (cleared by sleep)
   const last = {};   // counter -> when its sound last started, so a held + doesn't pile sounds up
 
   function ac() {
@@ -19,16 +19,19 @@
     return ctx;
   }
   // Called on every tap on the table page; the first one lets the browser play sound from then on.
+  // A restart that finishes after sleep() was called lets the audio go again.
+  const resume = () => ctx.resume().then(() => { if (!awake) ctx.suspend().catch(() => {}); });
   function unlock() {
     const c = ac(); if (!c) return Promise.resolve();
+    awake = true;
     if (c.state === "running") return Promise.resolve();
-    return c.resume().catch(() => {});
+    return resume().catch(() => {});
   }
   const ready = () => ctx && ctx.state === "running";
   // Lets the device's audio go when Play closes or sounds are turned off.
-  function sleep() { if (ctx && ctx.state === "running") ctx.suspend().catch(() => {}); }
+  function sleep() { awake = false; if (ctx && ctx.state === "running") ctx.suspend().catch(() => {}); }
   // After a sleep or a call, tries to start again; only works where the browser allows it without a tap.
-  function wake() { if (ctx && ctx.state !== "running" && ctx.state !== "closed") ctx.resume().catch(() => {}); }
+  function wake() { if (ctx && awake && ctx.state !== "running" && ctx.state !== "closed") resume().catch(() => {}); }
 
   // ---------- building blocks ----------
   // A gain envelope: silent, up to peak in a, then down to nothing by the end.
@@ -163,8 +166,8 @@
     const go = () => { try { SOUNDS[k](ctx.currentTime + 0.02); } catch (e) { /* a sound that fails stays quiet */ } };
     if (ready()) { go(); return true; }
     // woken from a sleep: try to start again, and play only if that happens straight away, so sounds never pile up
-    if (ctx.state === "closed") return false;
-    ctx.resume().then(() => { if (Date.now() - now < 800 && ready()) go(); }).catch(() => {});
+    if (ctx.state === "closed" || !awake) return false;
+    resume().then(() => { if (Date.now() - now < 800 && ready()) go(); }).catch(() => {});
     return false;
   }
   window.MTGPlaySounds = { play, unlock, ready, sleep, wake, has: (k) => !!SOUNDS[k] };
