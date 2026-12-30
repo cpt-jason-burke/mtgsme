@@ -68,4 +68,5 @@ When the user sends a link to a pull, sale or listing of a headliner card (`docs
 - **Start of every session:** list stale `claude/*` branches (merged, or no open PR and no commits for 14+ days) and offer to clean them up. Never touch `main` or branches that don't start with `claude/` without asking.
 - **Before ending a session:** check for leftover branches Jason owns here and say so in the final message.
 - `.github/workflows/branch-cleanup.yml` runs weekly. It is dry-run until the repo variable `CLEANUP_LIVE` is set to `true`.
+- **Play builds:** every change that goes live under `docs/` bumps `docs/version.js` (`n` = the PR number, `at` = the UTC time of the push), so ☰ → Version on the table and the line at the bottom of the phone remote show which push a device has.
 - Exception: the hand-kept data lists described above (events, announced sets, precon files, headliner finds) may be committed straight to `main`, as those sections say.

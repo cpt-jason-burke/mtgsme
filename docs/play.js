@@ -712,7 +712,12 @@
       '</section><section class="gm-sec"><label class="gm-lbl">Table sounds</label><div class="gm-row"><button class="gm-chip' + (opts.sounds !== false ? " on" : "") + '" data-snd>Sounds ' + (opts.sounds !== false ? "on" : "off") + "</button></div>" +
       (opts.sounds !== false ? '<div class="gm-row">' + COUNTERS.filter((d) => window.MTGPlaySounds && MTGPlaySounds.has(d.k)).map((d) => '<button class="gm-chip" data-hear="' + d.k + '">' + d.icon + " " + d.label + "</button>").join("") + "</div>" : "") +
       '<div class="gm-note">A counter plays its sound here when it goes up, from the table or a phone. Phones stay quiet.' + (opts.sounds !== false ? " Tap a counter above to hear it. Sound starts after the first tap on this screen, and a muted device stays silent." : "") + "</div>" +
-      '</section><section class="gm-sec"><label class="gm-lbl">Device</label><div class="gm-row"><button class="gm-chip' + (opts.haptics ? " on" : "") + '" data-hap>Haptic taps ' + (opts.haptics ? "on" : "off") + '</button></div><div class="gm-note">Haptics work on iPhone (iOS 18 or later). iPads have no haptic motor.</div></section>';
+      '</section><section class="gm-sec"><label class="gm-lbl">Device</label><div class="gm-row"><button class="gm-chip' + (opts.haptics ? " on" : "") + '" data-hap>Haptic taps ' + (opts.haptics ? "on" : "off") + '</button></div><div class="gm-note">Haptics work on iPhone (iOS 18 or later). iPads have no haptic motor.</div></section>' +
+      '<section class="gm-sec"><label class="gm-lbl">Version</label><div class="gm-note gm-ver">' + (window.MTG_VERSION ? MTG_VERSION.label() : "Unknown") + '</div><div class="gm-note" id="gvernew">Checking for a newer push…</div></section>';
+    if (window.MTG_VERSION) MTG_VERSION.check().then((l) => {
+      const el = document.getElementById("gvernew"); if (!el) return;
+      el.textContent = !l ? "Couldn't check for a newer push just now." : l.n > MTG_VERSION.n ? "Build " + l.n + " (pushed " + MTG_VERSION.when(l.at) + ") is out. Close the Magic tab and open it again." : "This is the newest push.";
+    });
     modal("Game", body, (e) => {
       const t = e.target.closest("button"); if (!t) return;
       const keep = () => game.players.map((p) => ({ name: p.name, art: p.art, art2: p.art2, artY: p.artY, isCmd: !!p.isCmd, color: p.color }));

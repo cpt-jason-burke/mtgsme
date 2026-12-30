@@ -408,6 +408,7 @@ body.ingame{overflow:hidden}
 .pflash{position:absolute;inset:0;border-radius:inherit;border:4px solid #fff;pointer-events:none;z-index:5;animation:pflash 1.2s ease-out forwards}
 /* Tilted panels, bold look: each panel reads as a lit slab standing up off the table. The tilt map
    projects all of this too, so rims, grid lines and the light sweep recede toward the far edge. */
+.gm-ver{font-weight:700;color:var(--text,#fff)}
 .pfx{display:none}
 #game[data-tlook="bold"] .pcell.tilted{background:radial-gradient(ellipse at 50% 50%,color-mix(in srgb,var(--pc) 38%,transparent),transparent 70%)}
 #game[data-tlook="bold"] .pinner.tilted .pfx{display:block;position:absolute;inset:0;z-index:0;pointer-events:none;border-radius:inherit;overflow:hidden}
@@ -783,6 +784,7 @@ a.spot{text-decoration:none;color:inherit}#chase:empty{display:none}
 <script src="timeline.js"></script>
 <script src="scry.js"></script>
 <script src="ring.js"></script>
+<script src="version.js"></script>
 <script src="play-shared.js"></script>
 <script src="firebase-config.js"></script>
 <script src="remote.js"></script>
