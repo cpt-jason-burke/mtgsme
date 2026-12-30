@@ -483,9 +483,11 @@ body.ingame{overflow:hidden}
 .ctile2 i{position:relative;font-style:normal;font-size:9px;opacity:.85;max-width:42px;overflow:hidden;white-space:nowrap}
 .ctile2.some{opacity:1}
 .ctile2.lethal{border-color:#ff5a4a;box-shadow:0 0 12px rgba(255,90,74,.7)}
-.pclock{position:absolute;right:10px;bottom:10px;z-index:2;background:rgba(0,0,0,.6);border:1px solid rgba(255,255,255,.2);color:#fff;font:inherit;border-radius:14px;padding:6px 12px;text-align:right;min-width:86px}
-.pclock b{display:block;font-size:20px;font-variant-numeric:tabular-nums}
-.pclock i{display:block;font-style:normal;font-size:11px;opacity:.8}
+/* the turn clock sits in the right end of the player's banner */
+.pclock{position:absolute;right:0;top:0;height:var(--bh);z-index:3;background:rgba(0,0,0,.35);border:0;border-left:1px solid rgba(255,255,255,.15);color:#fff;font:inherit;border-radius:0 18px 0 0;padding:0 10px;text-align:right;width:96px;display:flex;flex-direction:column;justify-content:center;align-items:flex-end;overflow:hidden}
+.pclock b{display:block;font-size:16px;line-height:1.1;font-variant-numeric:tabular-nums}
+.pclock i{display:block;font-style:normal;font-size:10px;line-height:1.2;opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.pinner.hasclock .pname{padding-left:100px;padding-right:100px}
 .pinner.active .pclock{background:var(--ember);border-color:var(--ember-hi);color:#160a03}
 .pinner.holder .pclock{background:#3d78d6;border-color:#6fa8ff}
 .pclock.warn{animation:pulse 1s infinite}
@@ -543,6 +545,16 @@ body.ingame{overflow:hidden}
 .pghost{position:fixed;z-index:40;transform:translate(-50%,-50%);pointer-events:none;background:var(--pc,#444);color:#fff;font-weight:700;padding:10px 16px;border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,.6);white-space:nowrap;max-width:60vw;overflow:hidden;text-overflow:ellipsis}
 .gbar button{position:relative}.gbadge{position:absolute;top:-6px;right:-6px;min-width:20px;height:20px;padding:0 5px;border-radius:10px;background:#ffd84d;color:#160a03;font:800 12px/20px system-ui,sans-serif;font-style:normal;text-align:center;box-shadow:0 0 0 2px #0d0c0c}
 .gm-range{width:100%;margin:6px 0 0;accent-color:var(--ember)}
+/* the Game menu: one card per setting, cards in columns, buttons in an even grid */
+.gm.gm-wide{width:min(980px,100%)}
+.gm-wide .gm-body{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;align-items:start}
+.gm-sec{background:#1a1919;border:1px solid var(--line);border-radius:14px;padding:12px;min-width:0}
+.gm-sec>.gm-lbl:first-child{margin-top:0;color:var(--ember-hi)}
+.gm-sub{display:block;color:var(--mute);font-size:11px;margin:10px 0 0}
+.gm-sec .gm-row{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:8px;margin-top:8px}
+.gm-sec .gm-row>.gm-lbl,.gm-sec .gm-row>span{grid-column:1/-1;margin:0}
+.gm-sec .gm-chip{text-align:center;border-radius:12px;padding:9px 8px;min-height:40px;display:flex;align-items:center;justify-content:center;line-height:1.2}
+.gm-sec .gm-note{font-size:12px;margin-top:8px}
 .gm-ideas{display:grid;gap:8px;max-height:50vh;overflow:auto}
 .gm-idea{border:1px solid var(--line2);border-radius:12px;padding:10px 12px;background:#1c1b1b;user-select:text;-webkit-user-select:text}
 .gm-idea.new{border-color:#ffd84d}.gm-idea .gm-share{float:right;margin:-2px 0 0 8px;padding:4px 10px;font-size:13px}.gm-idea span{color:var(--mute);font-size:12px;margin-left:8px}.gm-idea p{margin:4px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}
