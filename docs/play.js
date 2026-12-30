@@ -573,9 +573,9 @@
   }
 
   // ---------- in-game windows ----------
-  function modal(title, body, onClick) {
+  function modal(title, body, onClick, cls) {
     const m = $("#gmodal");
-    m.innerHTML = '<div class="gm-bg"><div class="gm"><div class="gm-top"><b>' + esc(title) + '</b><button data-x aria-label="Close">✕</button></div><div class="gm-body">' + body + "</div></div></div>";
+    m.innerHTML = '<div class="gm-bg"><div class="gm' + (cls ? " " + cls : "") + '"><div class="gm-top"><b>' + esc(title) + '</b><button data-x aria-label="Close">✕</button></div><div class="gm-body">' + body + "</div></div></div>";
     const bg = m.firstChild;
     bg.addEventListener("click", (e) => {
       if (e.target === bg || e.target.closest("[data-x]")) { m.innerHTML = ""; update(); return; }
@@ -686,26 +686,26 @@
   }
   function gameMenu() {
     const c = game.clock;
-    const body = '<label class="gm-lbl">New game</label><div class="gm-row">' + [2, 3, 4, 5, 6].map((n) => '<button class="gm-chip' + (n === game.players.length ? " on" : "") + '" data-n="' + n + '">' + n + " players</button>").join("") + "</div>" +
+    const body = '<section class="gm-sec"><label class="gm-lbl">New game</label><div class="gm-row">' + [2, 3, 4, 5, 6].map((n) => '<button class="gm-chip' + (n === game.players.length ? " on" : "") + '" data-n="' + n + '">' + n + " players</button>").join("") + "</div>" +
       '<div class="gm-row">' + [20, 25, 30, 40].map((l) => '<button class="gm-chip' + (l === game.life ? " on" : "") + '" data-life="' + l + '">' + l + " life</button>").join("") + "</div>" +
       '<div class="gm-row"><button class="gm-chip on" data-restart>Restart with the same players</button><button class="gm-chip" data-seat>Randomize seating</button><button class="gm-chip" data-arrange>Move players to match your table</button></div>' +
-      '<label class="gm-lbl">Chess clock</label><div class="gm-row"><button class="gm-chip' + (c.on ? " on" : "") + '" data-clockon>' + (c.on ? "On" : "Off") + "</button>" +
+      '</section><section class="gm-sec"><label class="gm-lbl">Chess clock</label><div class="gm-row"><button class="gm-chip' + (c.on ? " on" : "") + '" data-clockon>' + (c.on ? "On" : "Off") + "</button>" +
       [0, 1, 2, 3, 5].map((m) => '<button class="gm-chip' + (c.limit === m ? " on" : "") + '" data-limit="' + m + '">' + (m ? m + " min turns" : "No turn limit") + "</button>").join("") + "</div>" +
       '<div class="gm-row"><button class="gm-chip" data-resetclock>Reset all clocks</button></div>' +
-      '<label class="gm-lbl">Threat vote</label><div class="gm-row"><button class="gm-chip" data-resetthreat>Clear all threat votes</button></div>' +
-      '<label class="gm-lbl">Life numbers</label><div class="gm-row">' + [["small", "Smaller"], ["big", "Big"]].map(([k, l]) => '<button class="gm-chip' + ((opts.lsize || "small") === k ? " on" : "") + '" data-lsize="' + k + '">' + l + "</button>").join("") + "</div>" +
-      '<div class="gm-row">' + [["middle", "In the middle"], ["top", "Under the name"]].map(([k, l]) => '<button class="gm-chip' + ((opts.lpos || "middle") === k ? " on" : "") + '" data-lpos="' + k + '">' + l + "</button>").join("") + "</div>" +
-      '<div class="gm-row">' + [["player", "Player's color"], ["white", "White"], ["gold", "Gold"]].map(([k, l]) => '<button class="gm-chip' + ((opts.lcolor || "player") === k ? " on" : "") + '" data-lcolor="' + k + '">' + l + "</button>").join("") + "</div>" +
-      '<label class="gm-lbl">Screen</label><div class="gm-row">' + [["table", "Tablet on the table"], ["tv", "TV or casting"]].map(([k, l]) => '<button class="gm-chip' + ((opts.screen || "table") === k ? " on" : "") + '" data-screen="' + k + '">' + l + "</button>").join("") + '</div><div class="gm-note">Tablet turns each player\'s numbers to face their seat. TV keeps every player upright.</div>' +
-      (opts.screen !== "tv" ? '<label class="gm-lbl">Tilted panels</label><div class="gm-row"><button class="gm-chip' + (opts.tilt ? " on" : "") + '" data-tilt>Tilt ' + (opts.tilt ? "on" : "off") + "</button></div>" +
+      '</section><section class="gm-sec"><label class="gm-lbl">Threat vote</label><div class="gm-row"><button class="gm-chip" data-resetthreat>Clear all threat votes</button></div>' +
+      '</section><section class="gm-sec"><label class="gm-lbl">Life numbers</label><span class="gm-sub">Size</span><div class="gm-row">' + [["small", "Smaller"], ["big", "Big"]].map(([k, l]) => '<button class="gm-chip' + ((opts.lsize || "small") === k ? " on" : "") + '" data-lsize="' + k + '">' + l + "</button>").join("") + "</div>" +
+      '<span class="gm-sub">Where</span><div class="gm-row">' + [["middle", "In the middle"], ["top", "Under the name"]].map(([k, l]) => '<button class="gm-chip' + ((opts.lpos || "middle") === k ? " on" : "") + '" data-lpos="' + k + '">' + l + "</button>").join("") + "</div>" +
+      '<span class="gm-sub">Color</span><div class="gm-row">' + [["player", "Player's color"], ["white", "White"], ["gold", "Gold"]].map(([k, l]) => '<button class="gm-chip' + ((opts.lcolor || "player") === k ? " on" : "") + '" data-lcolor="' + k + '">' + l + "</button>").join("") + "</div>" +
+      '</section><section class="gm-sec"><label class="gm-lbl">Screen</label><div class="gm-row">' + [["table", "Tablet on the table"], ["tv", "TV or casting"]].map(([k, l]) => '<button class="gm-chip' + ((opts.screen || "table") === k ? " on" : "") + '" data-screen="' + k + '">' + l + "</button>").join("") + '</div><div class="gm-note">Tablet turns each player\'s numbers to face their seat. TV keeps every player upright.</div>' +
+      (opts.screen !== "tv" ? '</section><section class="gm-sec"><label class="gm-lbl">Tilted panels</label><div class="gm-row"><button class="gm-chip' + (opts.tilt ? " on" : "") + '" data-tilt>Tilt ' + (opts.tilt ? "on" : "off") + "</button></div>" +
         (opts.tilt ? '<label class="gm-lbl" for="gtilt">How strong</label><input type="range" class="gm-range" id="gtilt" min="10" max="40" step="5" value="' + (opts.tiltAmt == null ? 25 : opts.tiltAmt) + '" aria-label="How strong the tilt is">' : "") +
         '<div class="gm-note">Each panel is stretched away from its own player so it reads better from their seat at a low angle. Players farther from the tablet need a stronger tilt. Turn a panel or switch its tilt off in that player\'s menu.</div>' : "") +
-      '<label class="gm-lbl">Turn glow</label><div class="gm-row">' + GLOWS.map(([k, l, c]) => '<button class="gm-chip' + ((opts.glow || "ember") === k ? " on" : "") + '" data-glow="' + k + '">' + (c ? '<i class="gm-dot" style="background:' + c + '"></i>' : "") + l + "</button>").join("") + "</div>" +
-      '<label class="gm-lbl">Suggestion box</label><div class="gm-row"><button class="gm-chip" data-ideas>Read suggestions (' + store.get(IDEAS, []).length + ")</button></div>" +
-      '<label class="gm-lbl">Table sounds</label><div class="gm-row"><button class="gm-chip' + (opts.sounds !== false ? " on" : "") + '" data-snd>Sounds ' + (opts.sounds !== false ? "on" : "off") + "</button></div>" +
+      '</section><section class="gm-sec"><label class="gm-lbl">Turn glow</label><div class="gm-row">' + GLOWS.map(([k, l, c]) => '<button class="gm-chip' + ((opts.glow || "ember") === k ? " on" : "") + '" data-glow="' + k + '">' + (c ? '<i class="gm-dot" style="background:' + c + '"></i>' : "") + l + "</button>").join("") + "</div>" +
+      '</section><section class="gm-sec"><label class="gm-lbl">Suggestion box</label><div class="gm-row"><button class="gm-chip" data-ideas>Read suggestions (' + store.get(IDEAS, []).length + ")</button></div>" +
+      '</section><section class="gm-sec"><label class="gm-lbl">Table sounds</label><div class="gm-row"><button class="gm-chip' + (opts.sounds !== false ? " on" : "") + '" data-snd>Sounds ' + (opts.sounds !== false ? "on" : "off") + "</button></div>" +
       (opts.sounds !== false ? '<div class="gm-row">' + COUNTERS.filter((d) => window.MTGPlaySounds && MTGPlaySounds.has(d.k)).map((d) => '<button class="gm-chip" data-hear="' + d.k + '">' + d.icon + " " + d.label + "</button>").join("") + "</div>" : "") +
       '<div class="gm-note">A counter plays its sound here when it goes up, from the table or a phone. Phones stay quiet.' + (opts.sounds !== false ? " Tap a counter above to hear it. Sound starts after the first tap on this screen, and a muted device stays silent." : "") + "</div>" +
-      '<label class="gm-lbl">Device</label><div class="gm-row"><button class="gm-chip' + (opts.haptics ? " on" : "") + '" data-hap>Haptic taps ' + (opts.haptics ? "on" : "off") + '</button></div><div class="gm-note">Haptics work on iPhone (iOS 18 or later). iPads have no haptic motor.</div>';
+      '</section><section class="gm-sec"><label class="gm-lbl">Device</label><div class="gm-row"><button class="gm-chip' + (opts.haptics ? " on" : "") + '" data-hap>Haptic taps ' + (opts.haptics ? "on" : "off") + '</button></div><div class="gm-note">Haptics work on iPhone (iOS 18 or later). iPads have no haptic motor.</div></section>';
     modal("Game", body, (e) => {
       const t = e.target.closest("button"); if (!t) return;
       const keep = () => game.players.map((p) => ({ name: p.name, art: p.art, art2: p.art2, artY: p.artY, isCmd: !!p.isCmd, color: p.color }));
@@ -732,7 +732,7 @@
       if (t.dataset.hear) { if (window.MTGPlaySounds) MTGPlaySounds.unlock().then(() => MTGPlaySounds.play(t.dataset.hear, true)); return; }
       if (t.dataset.hap !== undefined) { opts.haptics = !opts.haptics; store.set(OPTS, opts); haptic(); return gameMenu(); }
       if (t.dataset.tilt !== undefined) { opts.tilt = !opts.tilt; store.set(OPTS, opts); sizePanels(); return gameMenu(); }
-    });
+    }, "gm-wide");
     const tr = $("#gtilt");
     if (tr) tr.addEventListener("input", () => { opts.tiltAmt = +tr.value; store.set(OPTS, opts); sizePanels(); });
   }
