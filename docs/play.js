@@ -134,6 +134,8 @@
   function stopTicking() { clearInterval(tickTimer); tickTimer = null; }
   function setRunning(on) { const c = game.clock; clockTick(); c.running = on; c.last = Date.now(); save(); update(); }
   const living = () => game.players.filter((p) => !p.ko);
+  // The clock is on but nobody has started the first turn yet.
+  const notStarted = () => { const c = game.clock; return c.on && !c.running && c.turn === 1 && !c.turnUsed && game.players.every((p) => !p.time); };
   // Marks a player out of the game, with a short death animation on their panel.
   const SCOOP_TEXT = "I scooped because im a biggity bitch";
   function markDead(pid, scoop) {
@@ -347,7 +349,7 @@
     const opps = game.players.filter((q) => q.id !== p.id);
     const tiles = opps.map((q) => [0, q.art2 ? 1 : -1].filter((s) => s >= 0).map((slot) =>
       '<button class="ctile2" data-cmd="' + p.id + ":" + q.id + ":" + slot + '" style="--pc:' + q.color + '" data-art="' + esc(slot ? q.art2 : q.art) + '"><b data-cv="' + p.id + ":" + q.id + ":" + slot + '">0</b><i>' + esc(shortName(q.name)) + "</i></button>").join("")).join("");
-    return '<div class="pcell" data-rot="' + rot + '" style="' + pos + '"><div class="pinner' + (cmdLine(p) ? " hascmd" : "") + '" data-pid="' + p.id + '" style="--pc:' + p.color + '">' +
+    return '<div class="pcell" data-rot="' + rot + '" style="' + pos + '"><div class="pinner' + (cmdLine(p) ? " hascmd" : "") + (game.clock.on ? " hasclock" : "") + '" data-pid="' + p.id + '" style="--pc:' + p.color + '">' +
       '<div class="pbg" data-art="' + esc(p.art) + '" style="background-position:' + artPos(p) + '"></div>' +
       '<div class="pzone plus" data-z="' + p.id + ':1"><span>+</span></div><div class="pzone minus" data-z="' + p.id + ':-1"><span>−</span></div>' +
       '<button class="pname" data-menu="' + p.id + '">' + banner(p) + "</button>" +
@@ -704,7 +706,12 @@
       if (t.dataset.d) return diceMenu("d" + t.dataset.d + ": <b>" + r(+t.dataset.d) + "</b>");
       if (t.dataset.custom !== undefined) { const n = parseInt(prompt("How many sides?", "100"), 10); if (n > 1) diceMenu("d" + n + ": <b>" + r(n) + "</b>"); return; }
       const alive = living();
-      if (t.dataset.rp !== undefined) return diceMenu("<b>" + esc(alive[r(alive.length) - 1].name) + "</b>");
+      if (t.dataset.rp !== undefined) {
+        const pick = alive[r(alive.length) - 1];
+        // Before the first turn starts, the random player goes first: the clock waits on their panel.
+        if (notStarted()) { const c = game.clock; c.active = c.holder = pick.id; save(); update(); return diceMenu("<b>" + esc(pick.name) + "</b> goes first. Tap their clock to start."); }
+        return diceMenu("<b>" + esc(pick.name) + "</b>");
+      }
       if (t.dataset.ro !== undefined) { const me = game.clock.on ? game.clock.active : null, pool = alive.filter((p) => p.id !== me); return diceMenu((me != null ? esc(P(me).name) + " targets " : "") + "<b>" + esc(pool[r(pool.length) - 1].name) + "</b>"); }
     });
   }
