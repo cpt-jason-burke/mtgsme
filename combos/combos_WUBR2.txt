@@ -1,68 +1,6 @@
-## Combo 4681-6495-6542-7747
-Cards: Sidisi, Regent of the Mire + Karmic Guide + Giant-Sized Flying Ant + Evereth, Viceroy of Plunder
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
-Produces: Infinite damage; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Sidisi, Regent of the Mire (battlefield: without summoning sickness); Karmic Guide (graveyard); Giant-Sized Flying Ant (battlefield); Evereth, Viceroy of Plunder (battlefield)
-Steps: Activate Sidisi by tapping it and sacrificing Giant-Sized Flying Ant, returning Karmic Guide from your graveyard to the battlefield.
-  When Karmic Guide enters the battlefield, it triggers, returning Giant-Sized Flying Ant from your graveyard to the battlefield.
-  When Giant-Sized Flying Ant enters the battlefield, it triggers, untapping Sidisi.
-  Activate Evereth by sacrificing Karmic Guide.
-  Repeat.
-Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so after putting a significant amount of +1/+1 counters on it to deal damage to each opponent using its second ability.
-
-## Combo 4691-4971-6035
-Cards: Vilis, Broker of Blood + Niv-Mizzet, the Firemind + Courageous Resolve
-Color identity: WUBR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
-Produces: Infinite card draw; Near-infinite damage; Infinite draw triggers
-Start: Vilis, Broker of Blood (battlefield); Niv-Mizzet, the Firemind (battlefield); Courageous Resolve (hand)
-Prerequisites: You have a way to draw a card.
-Steps: Draw a card.
-  When you draw a card, Niv-Mizzet triggers, dealing 1 damage to you.
-  Vilis triggers, causing you to draw a card.
-  Repeat from step 2 until you have 5 life.
-  In response to the next trigger, cast Courageous Resolve by paying {2}{W}, giving a creature you control protection from your opponents until end of turn, drawing a card, and preventing yourself from losing the game this turn.
-  Repeat steps 2 and 3 until your library is empty.
-
-## Combo 4691-4971-6036
-Cards: Vilis, Broker of Blood + Niv-Mizzet, the Firemind + The Book of Exalted Deeds
-Color identity: WUBR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {W}{W}{W}
-Produces: Infinite card draw; Near-infinite damage; Infinite draw triggers
-Start: Vilis, Broker of Blood (battlefield); Niv-Mizzet, the Firemind (battlefield); The Book of Exalted Deeds (battlefield)
-Prerequisites: You have a way to draw a card.
-  You control an Angel.
-Steps: Activate Book of Exalted Deeds by paying {W}{W}{W}, tapping it, and exiling it, giving an Angel you control an ability that prevents you from losing the game this turn.
-  Draw a card.
-  Niv-Mizzet triggers, dealing 1 damage to you.
-  Vilis triggers, causing you to draw a card.
-  Repeat from step 3 until your library is empty.
-
-## Combo 4691-4971-6124
-Cards: Vilis, Broker of Blood + Niv-Mizzet, the Firemind + Herald of Eternal Dawn
-Color identity: WUBR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
-Produces: Infinite card draw; Near-infinite damage; Infinite draw triggers
-Start: Vilis, Broker of Blood (battlefield); Niv-Mizzet, the Firemind (battlefield); Herald of Eternal Dawn (battlefield)
-Prerequisites: You have a way to draw a card.
-Steps: Draw a card.
-  Niv-Mizzet triggers, dealing 1 damage to you.
-  Vilis triggers, causing you to draw a card.
-  Repeat from step 2 until your library is empty, preventing a game loss with Herald of Eternal Dawn.
-
-## Combo 4694-4875-7827
-Cards: Conspiracy + Thorin, King of Durin's Folk + March of the Machines
-Color identity: WUBR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
-Produces: Draw the game; Infinite creature ETB; Infinite creature LTB; Infinite death triggers
-Start: Conspiracy (battlefield); Thorin, King of Durin's Folk (battlefield); March of the Machines (battlefield)
-Prerequisites: Conspiracy has "Dwarf" chosen.
-  You have a way to cause a creature to enter the battlefield under your control.
-Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Conspiracy. (Thorin can be used to perform this step.)
-  Thorin triggers, creating a Treasure token.
-  When the Treasure enters as a Dwarf due to Conspiracy and as a 0/0 artifact creature due to March of the Machines, Thorin triggers, creating a Treasure token, and the Treasure dies as a state-based action due to having zero or less toughness.
-  Repeat from step 3.
-Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
-
 ## Combo 4694-5686-5805-7306
 Cards: The Ooze + Shilgengar, Sire of Famine + March of the Machines + Gev, Scaled Scorch
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite creature tokens; Infinite artifact tokens; Infinite Blood tokens; Infinite Mutagen tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: The Ooze (battlefield); Shilgengar, Sire of Famine (battlefield); March of the Machines (battlefield); Gev, Scaled Scorch (battlefield)
 Prerequisites: At least one opponent has lost life this turn.
@@ -80,7 +18,7 @@ Steps: Activate Shilgengar by sacrificing a creature with a +1/+1 counter on it.
 
 ## Combo 4694-5805-7272-7306
 Cards: The Ooze + Reaper of Flight Moonsilver + March of the Machines + Gev, Scaled Scorch
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite creature tokens; Infinite artifact tokens; Infinitely large creature until end of turn; Infinite Mutagen tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: The Ooze (battlefield); Reaper of Flight Moonsilver (battlefield); March of the Machines (battlefield); Gev, Scaled Scorch (battlefield)
 Prerequisites: At least one opponent has lost life this turn.
@@ -94,7 +32,7 @@ Steps: Activate Reaper of Flight Moonsilver by sacrificing a creature with a +1/
 
 ## Combo 4785-4871-7072
 Cards: Joo Dee, One of Many + Pitiless Plunderer + Dynaheir, Invoker Adept
-Color identity: WUBR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {B}
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {B}
 Produces: Infinite surveil; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Joo Dee, One of Many (battlefield); Pitiless Plunderer (battlefield); Dynaheir, Invoker Adept (battlefield)
 Steps: Activate Joo Dee by paying {B} and tapping it, causing you to surveil 1 and then create a token copy of Joo Dee and sacrifice the tapped Joo Dee.
@@ -104,7 +42,7 @@ Steps: Activate Joo Dee by paying {B} and tapping it, causing you to surveil 1 a
 
 ## Combo 4853-4917-5056-6429
 Cards: Jan Jansen, Chaos Crafter + Razorlash Transmogrant + Dross Scorpion + Neurok Transmuter
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {U}
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {U}
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Jan Jansen, Chaos Crafter (battlefield); Razorlash Transmogrant (battlefield); Dross Scorpion (battlefield); Neurok Transmuter (battlefield)
 Prerequisites: An opponent controls four or more nonbasic lands.
@@ -118,7 +56,7 @@ Steps: Activate Neurok Transmuter by paying {U}, causing Jan Jansen to become an
 
 ## Combo 4853-4917-5517-6429
 Cards: Jan Jansen, Chaos Crafter + Razorlash Transmogrant + Dross Scorpion + The Flesh Is Weak
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Jan Jansen, Chaos Crafter (battlefield: with a +1/+1 counter on it); Razorlash Transmogrant (battlefield); Dross Scorpion (battlefield); The Flesh Is Weak (battlefield)
 Prerequisites: An opponent controls four or more nonbasic lands.
@@ -131,7 +69,7 @@ Steps: Activate Jan Jansen's first ability by tapping it and sacrificing Razorla
 
 ## Combo 4853-5686-6810
 Cards: Dross Scorpion + Detective's Satchel + Shilgengar, Sire of Famine
-Color identity: WUBR | Bracket: 2-3+ (Oddball) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite Blood tokens
 Start: Dross Scorpion (battlefield); Detective's Satchel (battlefield); Shilgengar, Sire of Famine (battlefield)
 Prerequisites: You've sacrificed an artifact this turn.
@@ -143,7 +81,7 @@ Steps: Activate Detective's Satchel by tapping it, creating a 1/1 Thopter artifa
 
 ## Combo 4865-5299-5466
 Cards: Rakdos Joins Up + Vesuvan Shapeshifter + Opalescence
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite damage; Infinite creature LTB; Infinite creature ETB; Infinite death triggers
 Start: Rakdos Joins Up (battlefield); Vesuvan Shapeshifter (battlefield); Opalescence (battlefield)
 Prerequisites: You have enough mana to cast Vesuvan Shapeshifter
@@ -156,7 +94,7 @@ Steps: Cast Vesuvan Shapeshifter by paying its mana cost. Choose to have it ente
 
 ## Combo 4875-4881-6909-7884
 Cards: Carnage, Crimson Chaos + Activated Sleeper + Conspiracy + Sygg's Command
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{W}{U} plus {2}{B} if Activated Sleeper is in your hand
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}{W}{U} plus {2}{B} if Activated Sleeper is in your hand
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite death triggers
 Start: Carnage, Crimson Chaos (battlefield); Activated Sleeper (hand, graveyard); Conspiracy (battlefield); Sygg's Command (hand)
 Prerequisites: Conspiracy has "Merfolk" chosen.
@@ -170,7 +108,7 @@ Steps: Cast Sygg's Command by paying its mana cost, creating a token copy of Car
 
 ## Combo 4875-5331-7082
 Cards: Sokka and Suki + Gemcutter Buccaneer + Conspiracy
-Color identity: WUBR | Bracket: 3-4+ (Spicy) | Popularity: 1 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 1 | Commander: legal
 Produces: Draw the game; Infinite creature tokens; Infinite tapped Treasure tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite creature ETB
 Start: Sokka and Suki (battlefield); Gemcutter Buccaneer (battlefield); Conspiracy (battlefield: with "Pirate" chosen)
 Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
@@ -183,7 +121,7 @@ Notes: The combo creates a mandatory infinite loop in step 3. This must be stopp
 
 ## Combo 4881-5396-6909-7884
 Cards: Carnage, Crimson Chaos + Activated Sleeper + Trickery Charm + Sygg's Command
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{W}{U}{U} plus {2}{B} if Activated Sleeper is in your hand
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}{W}{U}{U} plus {2}{B} if Activated Sleeper is in your hand
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite death triggers
 Start: Carnage, Crimson Chaos (battlefield); Activated Sleeper (hand, graveyard); Trickery Charm (hand); Sygg's Command (hand)
 Steps: Cast Trickery Charm by paying {U}, causing Carnage to become a Merfolk until end of turn
@@ -197,7 +135,7 @@ Steps: Cast Trickery Charm by paying {U}, causing Carnage to become a Merfolk un
 
 ## Combo 4881-5929-6909-7884
 Cards: Carnage, Crimson Chaos + Activated Sleeper + Leyline of Transformation + Sygg's Command
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{W}{U} plus {2}{B} if Activated Sleeper is in your hand
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}{W}{U} plus {2}{B} if Activated Sleeper is in your hand
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite death triggers
 Start: Carnage, Crimson Chaos (battlefield); Activated Sleeper (hand, graveyard); Leyline of Transformation (battlefield); Sygg's Command (hand)
 Prerequisites: Leyline of Transformation has "Merfolk" chosen.
@@ -211,7 +149,7 @@ Steps: Cast Sygg's Command by paying its mana cost, creating a token copy of Car
 
 ## Combo 4881-6909-7040-7884
 Cards: Carnage, Crimson Chaos + Activated Sleeper + Psychic Paper + Sygg's Command
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{W}{U} plus {2}{B} if Activated Sleeper is in your hand
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}{W}{U} plus {2}{B} if Activated Sleeper is in your hand
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite death triggers
 Start: Carnage, Crimson Chaos (battlefield); Activated Sleeper (hand, graveyard); Psychic Paper (battlefield); Sygg's Command (hand)
 Prerequisites: Psychic Paper is attached to Carnage and has "Merfolk" chosen
@@ -225,7 +163,7 @@ Steps: Cast Sygg's Command by paying its mana cost, creating a token copy of Car
 
 ## Combo 4881-6909-7223-7884
 Cards: Carnage, Crimson Chaos + Activated Sleeper + Stalactite Dagger + Sygg's Command
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{W}{U} plus {2}{B} if Activated Sleeper is in your hand
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}{W}{U} plus {2}{B} if Activated Sleeper is in your hand
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite death triggers
 Start: Carnage, Crimson Chaos (battlefield); Activated Sleeper (hand, graveyard); Stalactite Dagger (battlefield); Sygg's Command (hand)
 Prerequisites: Stalactite Dagger is attached to Carnage.
@@ -239,7 +177,7 @@ Steps: Cast Sygg's Command by paying its mana cost, creating a token copy of Car
 
 ## Combo 4890-5299-5466
 Cards: Rakdos Joins Up + Dack's Duplicate + Opalescence
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite damage; Infinite creature LTB; Infinite creature ETB; Infinite death triggers
 Start: Rakdos Joins Up (battlefield); Dack's Duplicate (battlefield); Opalescence (battlefield)
 Prerequisites: You have enough mana to cast Dack's Duplicate
@@ -252,7 +190,7 @@ Steps: Cast Dack's Duplicate by paying its mana cost. Choose to have it enter th
 
 ## Combo 4890-5686-6981
 Cards: Perigee Beckoner + Shilgengar, Sire of Famine + Dack's Duplicate
-Color identity: WUBR | Bracket: 2-3+ (Oddball) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
 Produces: Infinite artifact tokens; Infinite Blood tokens; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Perigee Beckoner (hand); Shilgengar, Sire of Famine (battlefield); Dack's Duplicate (battlefield)
 Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
@@ -269,7 +207,7 @@ Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
 
 ## Combo 4890-6981-7272
 Cards: Perigee Beckoner + Reaper of Flight Moonsilver + Dack's Duplicate
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}{B}
 Produces: Infinitely large creature until end of turn; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Perigee Beckoner (hand); Reaper of Flight Moonsilver (battlefield); Dack's Duplicate (battlefield)
 Prerequisites: You have at least four card types in your graveyard.
@@ -287,7 +225,7 @@ Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
 
 ## Combo 5014-5742-5743-6441
 Cards: Mary Read and Anne Bonny + Gilded Assault Cart + Putrid Imp + Elspeth, Storm Slayer
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite self-discard triggers
 Start: Mary Read and Anne Bonny (battlefield); Gilded Assault Cart (hand); Putrid Imp (battlefield); Elspeth, Storm Slayer (battlefield)
 Steps: Activate Putrid Imp by discarding Gilded Assault Cart.
@@ -298,7 +236,7 @@ Steps: Activate Putrid Imp by discarding Gilded Assault Cart.
 
 ## Combo 5014-5742-5743-6753
 Cards: Mary Read and Anne Bonny + Gilded Assault Cart + Putrid Imp + Exalted Sunborn
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite self-discard triggers
 Start: Mary Read and Anne Bonny (battlefield); Gilded Assault Cart (hand); Putrid Imp (battlefield); Exalted Sunborn (battlefield)
 Steps: Activate Putrid Imp by discarding Gilded Assault Cart.
@@ -309,7 +247,7 @@ Steps: Activate Putrid Imp by discarding Gilded Assault Cart.
 
 ## Combo 5014-5742-5743-7824
 Cards: Mary Read and Anne Bonny + Gilded Assault Cart + Putrid Imp + Bard, King of Dale
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite self-discard triggers
 Start: Mary Read and Anne Bonny (battlefield); Gilded Assault Cart (hand); Putrid Imp (battlefield); Bard, King of Dale (battlefield)
 Steps: Activate Putrid Imp by discarding Gilded Assault Cart.
@@ -320,7 +258,7 @@ Steps: Activate Putrid Imp by discarding Gilded Assault Cart.
 
 ## Combo 5043-5078-5231-5243
 Cards: Alela, Artful Provocateur + Sensei's Divining Top + Thermopod + The Reality Chip
-Color identity: WUBR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {1}
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Near-infinite creature ETB; Infinite draw triggers; Near-infinite storm count; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Start: Alela, Artful Provocateur (battlefield); Sensei's Divining Top (hand, library: on top of your library); Thermopod (battlefield); The Reality Chip (battlefield: attached to a creature you control)
 Steps: Cast Sensei's Divining Top either from your hand or from the top of your library by paying {1}.
@@ -331,7 +269,7 @@ Steps: Cast Sensei's Divining Top either from your hand or from the top of your 
 
 ## Combo 5043-5078-5231-5741
 Cards: Alela, Artful Provocateur + Sensei's Divining Top + Thermopod + Crystal Skull, Isu Spyglass
-Color identity: WUBR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {1}
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Near-infinite creature ETB; Infinite draw triggers; Near-infinite storm count; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Start: Alela, Artful Provocateur (battlefield); Sensei's Divining Top (hand, library: on top of your library); Thermopod (battlefield); Crystal Skull, Isu Spyglass (battlefield)
 Steps: Cast Sensei's Divining Top either from your hand or from the top of your library by paying {1}.
@@ -342,7 +280,7 @@ Steps: Cast Sensei's Divining Top either from your hand or from the top of your 
 
 ## Combo 5043-5078-5231-6650
 Cards: Alela, Artful Provocateur + Sensei's Divining Top + Thermopod + The Lunar Whale
-Color identity: WUBR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {1}
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Near-infinite creature ETB; Infinite draw triggers; Near-infinite storm count; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Start: Alela, Artful Provocateur (battlefield); Sensei's Divining Top (hand, library: on top of your library); Thermopod (battlefield); The Lunar Whale (battlefield)
 Prerequisites: The Lunar Whale has attacked this turn.
@@ -354,7 +292,7 @@ Steps: Cast Sensei's Divining Top either from your hand or from the top of your 
 
 ## Combo 5043-5078-5231-6766
 Cards: Alela, Artful Provocateur + Sensei's Divining Top + Thermopod + Mm'menon, the Right Hand
-Color identity: WUBR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {1}
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Near-infinite creature ETB; Infinite draw triggers; Near-infinite storm count; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Start: Alela, Artful Provocateur (battlefield); Sensei's Divining Top (hand, library: on top of your library); Thermopod (battlefield); Mm'menon, the Right Hand (battlefield)
 Steps: Cast Sensei's Divining Top either from your hand or from the top of your library by paying {1}.
@@ -365,7 +303,7 @@ Steps: Cast Sensei's Divining Top either from your hand or from the top of your 
 
 ## Combo 5043-5078-5231-6918
 Cards: Alela, Artful Provocateur + Sensei's Divining Top + Thermopod + Madame Web, Clairvoyant
-Color identity: WUBR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal | Mana needed: {1}
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Near-infinite creature ETB; Infinite draw triggers; Near-infinite storm count; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Start: Alela, Artful Provocateur (battlefield); Sensei's Divining Top (hand, library: on top of your library); Thermopod (battlefield); Madame Web, Clairvoyant (battlefield)
 Steps: Cast Sensei's Divining Top either from your hand or from the top of your library by paying {1}.
@@ -376,7 +314,7 @@ Steps: Cast Sensei's Divining Top either from your hand or from the top of your 
 
 ## Combo 5070-5670-6792--5
 Cards: Warren Soultrader + Mm'menon, Uthros Exile + Angelic Chorus
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite colored mana; Infinite Treasure tokens; Infinite lifegain; Infinite artifact tokens; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Requires: Persist Creature (battlefield: without a -1/-1 counter on it)
 Start: Warren Soultrader (battlefield); Mm'menon, Uthros Exile (battlefield); Angelic Chorus (battlefield)
@@ -391,7 +329,7 @@ Notes: This combo results in infinite lifegain if the creature has 2 or more tou
 
 ## Combo 5147-5570-6972
 Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Goblin Bombardment + Nardole, Resourceful Cyborg
-Color identity: WUBR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Goblin Bombardment (battlefield); Nardole, Resourceful Cyborg (battlefield: without a +1/+1 counter on it)
 Steps: Activate Goblin Bombardment by sacrificing Nardole
@@ -404,7 +342,7 @@ Notes: If Nardole starts with a +1/+1 counter on it, then you may start the comb
 
 ## Combo 5147-5663-6972
 Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Cayth, Famed Mechanist + Goblin Bombardment
-Color identity: WUBR | Bracket: 3-4+ (Spicy) | Popularity: 2 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 2 | Commander: legal
 Produces: Infinite damage; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Cayth, Famed Mechanist (battlefield: without a -1/-1 counter on it); Goblin Bombardment (battlefield)
 Steps: Activate Goblin Bombardment by sacrificing Cayth.
@@ -415,7 +353,7 @@ Steps: Activate Goblin Bombardment by sacrificing Cayth.
 
 ## Combo 5147-5879-6972
 Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Walking Archive + Goblin Bombardment
-Color identity: WUBR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Walking Archive (battlefield: without a -1/-1 counter on it); Goblin Bombardment (battlefield)
 Steps: Activate Goblin Bombardment by sacrificing Walking Archive.
@@ -425,7 +363,7 @@ Steps: Activate Goblin Bombardment by sacrificing Walking Archive.
 
 ## Combo 5147-6054-6888
 Cards: Traveling Plague + Gremlin Tamer + Goblin Bombardment
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {3}{B}{B}
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {3}{B}{B}
 Produces: Infinite damage; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Traveling Plague (hand); Gremlin Tamer (battlefield); Goblin Bombardment (battlefield)
 Prerequisites: You control another creature
@@ -439,7 +377,7 @@ Steps: Cast Traveling Plague by paying {3}{B}{B}, attaching it to another creatu
 
 ## Combo 5147-6103-6105
 Cards: Magister of Worth + Illusion of Choice + Goblin Bombardment
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal | Mana needed: {4}{W}{U}{B}
+Color identity: WUBR | Bracket: unknown | Popularity: 1 | Commander: legal | Mana needed: {4}{W}{U}{B}
 Produces: Infinite damage; Infinite recursion of creature cards in your graveyard; Infinite creature LTB; Infinite creature ETB
 Start: Magister of Worth (hand); Illusion of Choice (hand); Goblin Bombardment (battlefield)
 Steps: Cast Illusion of Choice by paying {U}, causing you to choose how players vote this turn and drawing a card.
@@ -452,7 +390,7 @@ Steps: Cast Illusion of Choice by paying {U}, causing you to choose how players 
 
 ## Combo 5147-6972-7228
 Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Academy Elite + Goblin Bombardment
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Academy Elite (battlefield: without a -1/-1 counter on it); Goblin Bombardment (battlefield)
 Prerequisites: There are at least two instant and/or sorcery cards in all graveyards.
@@ -463,7 +401,7 @@ Steps: Activate Goblin Bombardment by sacrificing Academy Elite.
 
 ## Combo 5147-6972-7936
 Cards: Dominion Saboteur + Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Goblin Bombardment
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Dominion Saboteur (battlefield: without a -1/-1 counter on it); Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Goblin Bombardment (battlefield)
 Prerequisites: You control a creature other than Dominion Saboteur that has a +1/+1 counter on it.
@@ -474,7 +412,7 @@ Steps: Activate Goblin Bombardment by sacrificing Dominion Saboteur.
 
 ## Combo 5231-5570-6972
 Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Thermopod + Nardole, Resourceful Cyborg
-Color identity: WUBR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite red mana; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Thermopod (battlefield); Nardole, Resourceful Cyborg (battlefield: without a +1/+1 counter on it)
 Steps: Activate Thermopod by sacrificing Nardole
@@ -486,7 +424,7 @@ Notes: If Nardole starts with a +1/+1 counter on it, then you may start the comb
 
 ## Combo 5231-5663-6972
 Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Cayth, Famed Mechanist + Thermopod
-Color identity: WUBR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite red mana; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Cayth, Famed Mechanist (battlefield: without a -1/-1 counter on it); Thermopod (battlefield)
 Steps: Activate Thermopod by sacrificing Cayth.
@@ -496,7 +434,7 @@ Steps: Activate Thermopod by sacrificing Cayth.
 
 ## Combo 5231-5879-6972
 Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Walking Archive + Thermopod
-Color identity: WUBR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite red mana; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Walking Archive (battlefield: without a -1/-1 counter on it); Thermopod (battlefield)
 Steps: Activate Thermopod by sacrificing Walking Archive.
@@ -505,7 +443,7 @@ Steps: Activate Thermopod by sacrificing Walking Archive.
 
 ## Combo 5231-6054-6888
 Cards: Traveling Plague + Gremlin Tamer + Thermopod
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {3}{B}{B}
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {3}{B}{B}
 Produces: Infinite red mana; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Traveling Plague (hand); Gremlin Tamer (battlefield); Thermopod (battlefield)
 Prerequisites: You control another creature
@@ -518,7 +456,7 @@ Steps: Cast Traveling Plague by paying {3}{B}{B}, attaching it to another creatu
 
 ## Combo 5231-6103-6105
 Cards: Magister of Worth + Illusion of Choice + Thermopod
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {4}{W}{U}{B}
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {4}{W}{U}{B}
 Produces: Infinite red mana; Infinite recursion of creature cards in your graveyard; Infinite creature LTB; Infinite creature ETB
 Start: Magister of Worth (hand); Illusion of Choice (hand); Thermopod (battlefield)
 Steps: Cast Illusion of Choice by paying {U}, causing you to choose how players vote this turn and drawing a card.
@@ -530,7 +468,7 @@ Steps: Cast Illusion of Choice by paying {U}, causing you to choose how players 
 
 ## Combo 5231-6972-7228
 Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Academy Elite + Thermopod
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite red mana; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Academy Elite (battlefield: without a -1/-1 counter on it); Thermopod (battlefield)
 Prerequisites: There are at least two instant and/or sorcery cards in all graveyards.
@@ -540,7 +478,7 @@ Steps: Activate Thermopod by sacrificing Academy Elite.
 
 ## Combo 5231-6972-7936
 Cards: Dominion Saboteur + Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Thermopod
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite red mana; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Dominion Saboteur (battlefield: without a -1/-1 counter on it); Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Thermopod (battlefield)
 Prerequisites: You control a creature other than Dominion Saboteur that has a +1/+1 counter on it.
@@ -550,7 +488,7 @@ Steps: Activate Thermopod by sacrificing Dominion Saboteur.
 
 ## Combo 5241-5299-5466
 Cards: Rakdos Joins Up + Sakashima's Student + Opalescence
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite damage; Infinite creature LTB; Infinite creature ETB; Infinite death triggers
 Start: Rakdos Joins Up (battlefield); Sakashima's Student (battlefield); Opalescence (battlefield)
 Prerequisites: You have enough mana to cast Sakashima's Student
@@ -563,7 +501,7 @@ Steps: Cast Sakashima's Student by paying its mana cost. Choose to have it enter
 
 ## Combo 5256-5663-6972
 Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Cayth, Famed Mechanist + Altar of Dementia
-Color identity: WUBR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite mill; Infinite self-mill; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Cayth, Famed Mechanist (battlefield: without a -1/-1 counter on it); Altar of Dementia (battlefield)
 Steps: Activate Altar of Dementia by sacrificing Cayth.
@@ -574,7 +512,7 @@ Steps: Activate Altar of Dementia by sacrificing Cayth.
 
 ## Combo 5263-5686-6243
 Cards: Optimus Prime, Hero // Optimus Prime, Autobot Leader + Valkyrie's Call + Shilgengar, Sire of Famine
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite artifact tokens; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite Blood tokens
 Start: Optimus Prime, Hero // Optimus Prime, Autobot Leader (battlefield); Valkyrie's Call (battlefield); Shilgengar, Sire of Famine (battlefield)
 Prerequisites: It is your turn.
@@ -587,7 +525,7 @@ Steps: Activate Shilgengar by sacrificing Optimus Prime, Hero.
 
 ## Combo 5263-6243-6797
 Cards: Optimus Prime, Hero // Optimus Prime, Autobot Leader + Valkyrie's Call + Phantom Train
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite +1/+1 counters on a creature; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Optimus Prime, Hero // Optimus Prime, Autobot Leader (battlefield); Valkyrie's Call (battlefield); Phantom Train (battlefield)
 Prerequisites: It is your turn.
@@ -600,7 +538,7 @@ Steps: Activate Phantom Train by sacrificing Optimus Prime, Hero.
 
 ## Combo 5263-6243-6798
 Cards: Optimus Prime, Hero // Optimus Prime, Autobot Leader + Valkyrie's Call + Umbral Collar Zealot
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite surveil; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Optimus Prime, Hero // Optimus Prime, Autobot Leader (battlefield); Valkyrie's Call (battlefield); Umbral Collar Zealot (battlefield)
 Prerequisites: It is your turn.
@@ -613,7 +551,7 @@ Steps: Activate Umbral Collar Zealot by sacrificing Optimus Prime, Hero.
 
 ## Combo 5299-5399-5466
 Cards: Rakdos Joins Up + Pirated Copy + Opalescence
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite damage; Infinite creature LTB; Infinite creature ETB; Infinite death triggers
 Start: Rakdos Joins Up (battlefield); Pirated Copy (battlefield); Opalescence (battlefield)
 Prerequisites: You have enough mana to cast Pirated Copy
@@ -626,7 +564,7 @@ Steps: Cast Pirated Copy by paying its mana cost. Choose to have it enter the ba
 
 ## Combo 5299-5400-5466
 Cards: Rakdos Joins Up + Synth Infiltrator + Opalescence
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite damage; Infinite creature LTB; Infinite creature ETB; Infinite death triggers
 Start: Rakdos Joins Up (battlefield); Synth Infiltrator (battlefield); Opalescence (battlefield)
 Prerequisites: You have enough mana to cast Synth Infiltrator
@@ -639,7 +577,7 @@ Steps: Cast Synth Infiltrator by paying its mana cost. Choose to have it enter t
 
 ## Combo 5299-5466-6472
 Cards: Rakdos Joins Up + Deceptive Frostkite + Opalescence
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite damage; Infinite creature LTB; Infinite creature ETB; Infinite death triggers
 Start: Rakdos Joins Up (battlefield); Deceptive Frostkite (battlefield); Opalescence (battlefield)
 Prerequisites: You have enough mana to cast Deceptive Frostkite
@@ -652,7 +590,7 @@ Steps: Cast Deceptive Frostkite by paying its mana cost. Choose to have it enter
 
 ## Combo 5299-5466-6558
 Cards: Rakdos Joins Up + Naga Fleshcrafter + Opalescence
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite damage; Infinite creature LTB; Infinite creature ETB; Infinite death triggers
 Start: Rakdos Joins Up (battlefield); Naga Fleshcrafter (battlefield); Opalescence (battlefield)
 Prerequisites: You have enough mana to cast Naga Fleshcrafter
@@ -665,7 +603,7 @@ Steps: Cast Naga Fleshcrafter by paying its mana cost. Choose to have it enter t
 
 ## Combo 5299-5466-7193
 Cards: Rakdos Joins Up + Omni-Changeling + Opalescence
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite death triggers
 Start: Rakdos Joins Up (battlefield); Omni-Changeling (battlefield); Opalescence (battlefield)
 Prerequisites: You have enough mana to cast Omni-Changeling
@@ -678,7 +616,7 @@ Steps: Cast Omni-Changeling by paying its mana cost. Choose to have it enter the
 
 ## Combo 5332-5670-6792--5
 Cards: Warren Soultrader + Mm'menon, Uthros Exile + Carmen, Cruel Skymarcher
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite colored mana; Infinite Treasure tokens; Infinite artifact tokens; Infinite lifegain triggers; Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Requires: Persist Creature (battlefield: without a -1/-1 counter on it)
 Start: Warren Soultrader (battlefield); Mm'menon, Uthros Exile (battlefield); Carmen, Cruel Skymarcher (battlefield)
@@ -693,7 +631,7 @@ Steps: Activate Warren Soultrader by paying 1 life and sacrificing the persist c
 
 ## Combo 5435-6574-8493
 Cards: Tinybones, Pocket Nuisance + Kefka, Court Mage // Kefka, Ruler of Ruin + Dream Trawler
-Color identity: WUBR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Near-infinite damage; Infinite looting; Near-infinite power for a creature until end of turn; Infinite draw triggers; Infinite self-discard triggers
 Start: Tinybones, Pocket Nuisance (battlefield); Kefka, Court Mage // Kefka, Ruler of Ruin (battlefield); Dream Trawler (battlefield)
 Prerequisites: You have a card in hand.
@@ -706,7 +644,7 @@ Steps: Activate Dream Trawler by discarding a card
 
 ## Combo 5436-5742-5743-6441
 Cards: Mary Read and Anne Bonny + Gilded Assault Cart + Witch-king of Angmar + Elspeth, Storm Slayer
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite self-discard triggers
 Start: Mary Read and Anne Bonny (battlefield); Gilded Assault Cart (hand); Witch-king of Angmar (battlefield); Elspeth, Storm Slayer (battlefield)
 Steps: Activate Witch-king of Angmar by discarding Gilded Assault Cart.
@@ -717,7 +655,7 @@ Steps: Activate Witch-king of Angmar by discarding Gilded Assault Cart.
 
 ## Combo 5436-5742-5743-6753
 Cards: Mary Read and Anne Bonny + Gilded Assault Cart + Witch-king of Angmar + Exalted Sunborn
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite self-discard triggers
 Start: Mary Read and Anne Bonny (battlefield); Gilded Assault Cart (hand); Witch-king of Angmar (battlefield); Exalted Sunborn (battlefield)
 Steps: Activate Witch-king of Angmar by discarding Gilded Assault Cart.
@@ -728,7 +666,7 @@ Steps: Activate Witch-king of Angmar by discarding Gilded Assault Cart.
 
 ## Combo 5436-5742-5743-7824
 Cards: Mary Read and Anne Bonny + Gilded Assault Cart + Witch-king of Angmar + Bard, King of Dale
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite self-discard triggers
 Start: Mary Read and Anne Bonny (battlefield); Gilded Assault Cart (hand); Witch-king of Angmar (battlefield); Bard, King of Dale (battlefield)
 Steps: Activate Witch-king of Angmar by discarding Gilded Assault Cart.
@@ -739,7 +677,7 @@ Steps: Activate Witch-king of Angmar by discarding Gilded Assault Cart.
 
 ## Combo 5471-6217
 Cards: Azor's Elocutors + Obeka, Splitter of Seconds
-Color identity: WUBR | Bracket: 3-4+ (Spicy) | Popularity: 100 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 100 | Commander: legal
 Produces: Win the game
 Start: Azor's Elocutors (battlefield); Obeka, Splitter of Seconds (battlefield)
 Prerequisites: Obeka has power greater than or equal to five minus the number of filibuster counters on Azor's Elocutors.
@@ -752,7 +690,7 @@ Steps: Deal combat damage to an opponent using Obeka.
 
 ## Combo 5570-6495-6972
 Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Evereth, Viceroy of Plunder + Nardole, Resourceful Cyborg
-Color identity: WUBR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite damage; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Evereth, Viceroy of Plunder (battlefield); Nardole, Resourceful Cyborg (battlefield)
 Steps: Activate Evereth by sacrificing Nardole
@@ -766,7 +704,7 @@ Notes: If Nardole starts with a +1/+1 counter on it, then you may start the comb
 
 ## Combo 5636-5742-5743-6441
 Cards: Mary Read and Anne Bonny + Gilded Assault Cart + Psychic Frog + Elspeth, Storm Slayer
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite +1/+1 counters on a creature; Infinite self-discard triggers
 Start: Mary Read and Anne Bonny (battlefield); Gilded Assault Cart (hand); Psychic Frog (battlefield); Elspeth, Storm Slayer (battlefield)
 Steps: Activate Psychic Frog by discarding Gilded Assault Cart.
@@ -777,7 +715,7 @@ Steps: Activate Psychic Frog by discarding Gilded Assault Cart.
 
 ## Combo 5636-5742-5743-6753
 Cards: Mary Read and Anne Bonny + Gilded Assault Cart + Psychic Frog + Exalted Sunborn
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite +1/+1 counters on a creature; Infinite self-discard triggers
 Start: Mary Read and Anne Bonny (battlefield); Gilded Assault Cart (hand); Psychic Frog (battlefield); Exalted Sunborn (battlefield)
 Steps: Activate Psychic Frog by discarding Gilded Assault Cart.
@@ -788,7 +726,7 @@ Steps: Activate Psychic Frog by discarding Gilded Assault Cart.
 
 ## Combo 5636-5742-5743-7824
 Cards: Mary Read and Anne Bonny + Gilded Assault Cart + Psychic Frog + Bard, King of Dale
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite +1/+1 counters on a creature; Infinite self-discard triggers
 Start: Mary Read and Anne Bonny (battlefield); Gilded Assault Cart (hand); Psychic Frog (battlefield); Bard, King of Dale (battlefield)
 Steps: Activate Psychic Frog by discarding Gilded Assault Cart.
@@ -799,7 +737,7 @@ Steps: Activate Psychic Frog by discarding Gilded Assault Cart.
 
 ## Combo 5663-5686--5
 Cards: Shilgengar, Sire of Famine + Cayth, Famed Mechanist
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 9 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 9 | Commander: legal
 Produces: Infinite artifact tokens; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite Blood tokens
 Requires: Persist Creature (battlefield)
 Start: Shilgengar, Sire of Famine (battlefield); Cayth, Famed Mechanist (battlefield)
@@ -812,7 +750,7 @@ Steps: Activate Shilgengar by sacrificing the persist creature.
 
 ## Combo 5663-5686-6972
 Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Cayth, Famed Mechanist + Shilgengar, Sire of Famine
-Color identity: WUBR | Bracket: 2-3+ (Oddball) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite artifact tokens; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite Blood tokens
 Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Cayth, Famed Mechanist (battlefield: without a -1/-1 counter on it); Shilgengar, Sire of Famine (battlefield)
 Steps: Activate Shilgengar by sacrificing Cayth.
@@ -823,7 +761,7 @@ Steps: Activate Shilgengar by sacrificing Cayth.
 
 ## Combo 5663-6495-6972
 Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Cayth, Famed Mechanist + Evereth, Viceroy of Plunder
-Color identity: WUBR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite damage; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Cayth, Famed Mechanist (battlefield: without a -1/-1 counter on it); Evereth, Viceroy of Plunder (battlefield)
 Steps: Activate Evereth by sacrificing Cayth.
@@ -835,7 +773,7 @@ Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so a
 
 ## Combo 5663-6797--5
 Cards: Phantom Train + Cayth, Famed Mechanist
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 10 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 10 | Commander: legal
 Produces: Infinite +1/+1 counters on a creature; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Requires: Persist Creature (battlefield)
 Start: Phantom Train (battlefield); Cayth, Famed Mechanist (battlefield)
@@ -848,7 +786,7 @@ Steps: Activate Phantom Train by sacrificing the persist creature.
 
 ## Combo 5663-6797-6972
 Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Cayth, Famed Mechanist + Phantom Train
-Color identity: WUBR | Bracket: 2-3+ (Oddball) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite +1/+1 counters on a creature; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Cayth, Famed Mechanist (battlefield: without a -1/-1 counter on it); Phantom Train (battlefield)
 Steps: Activate Phantom Train by sacrificing Cayth.
@@ -859,7 +797,7 @@ Steps: Activate Phantom Train by sacrificing Cayth.
 
 ## Combo 5663-6798-6972
 Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Cayth, Famed Mechanist + Umbral Collar Zealot
-Color identity: WUBR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite surveil; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Cayth, Famed Mechanist (battlefield: without a -1/-1 counter on it); Umbral Collar Zealot (battlefield)
 Steps: Activate Umbral Collar Zealot by sacrificing Cayth.
@@ -870,7 +808,7 @@ Steps: Activate Umbral Collar Zealot by sacrificing Cayth.
 
 ## Combo 5663-6972-8095
 Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Cayth, Famed Mechanist + Hammerhead, Maggia Boss
-Color identity: WUBR | Bracket: 2-3+ (Oddball) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Cayth, Famed Mechanist (battlefield: without a -1/-1 counter on it); Hammerhead, Maggia Boss (battlefield)
 Steps: Activate Hammerhead by sacrificing Cayth.
@@ -881,7 +819,7 @@ Steps: Activate Hammerhead by sacrificing Cayth.
 
 ## Combo 5670-5789-6792--5
 Cards: Warren Soultrader + Mm'menon, Uthros Exile + Lifecreed Duo
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite colored mana; Infinite Treasure tokens; Infinite artifact tokens; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Requires: Persist Creature (battlefield: without a -1/-1 counter on it)
 Start: Warren Soultrader (battlefield); Mm'menon, Uthros Exile (battlefield); Lifecreed Duo (battlefield)
@@ -895,7 +833,7 @@ Steps: Activate Warren Soultrader by paying 1 life and sacrificing the persist c
 
 ## Combo 5670-5870-6792--5
 Cards: Warren Soultrader + Mm'menon, Uthros Exile + Guide of Souls
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite colored mana; Infinite Treasure tokens; Infinite artifact tokens; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite energy counters
 Requires: Persist Creature (battlefield: without a -1/-1 counter on it)
 Start: Warren Soultrader (battlefield); Mm'menon, Uthros Exile (battlefield); Guide of Souls (battlefield)
@@ -909,7 +847,7 @@ Steps: Activate Warren Soultrader by paying 1 life and sacrificing the persist c
 
 ## Combo 5670-6097-6792--5
 Cards: Warren Soultrader + Mm'menon, Uthros Exile + Hinterland Sanctifier
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite colored mana; Infinite Treasure tokens; Infinite artifact tokens; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Requires: Persist Creature (battlefield: without a -1/-1 counter on it)
 Start: Warren Soultrader (battlefield); Mm'menon, Uthros Exile (battlefield); Hinterland Sanctifier (battlefield)
@@ -923,7 +861,7 @@ Steps: Activate Warren Soultrader by paying 1 life and sacrificing the persist c
 
 ## Combo 5670-6273-6792--5
 Cards: Warren Soultrader + Mm'menon, Uthros Exile + Embalmed Ascendant
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite colored mana; Infinite lifeloss; Infinite Treasure tokens; Infinite artifact tokens; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Requires: Persist Creature (battlefield: without a -1/-1 counter on it)
 Start: Warren Soultrader (battlefield); Mm'menon, Uthros Exile (battlefield); Embalmed Ascendant (battlefield)
@@ -939,7 +877,7 @@ Steps: Activate Warren Soultrader by paying 1 life and sacrificing the persist c
 
 ## Combo 5670-6458-6792--5
 Cards: Warren Soultrader + Mm'menon, Uthros Exile + Thunder of Unity
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite colored mana; Infinite lifeloss; Infinite Treasure tokens; Infinite artifact tokens; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Requires: Persist Creature (battlefield: without a -1/-1 counter on it)
 Start: Warren Soultrader (battlefield); Mm'menon, Uthros Exile (battlefield); Thunder of Unity (battlefield, graveyard)
@@ -954,7 +892,7 @@ Steps: Activate Warren Soultrader by paying 1 life and sacrificing the persist c
 
 ## Combo 5670-6719-6792--5
 Cards: Warren Soultrader + Mm'menon, Uthros Exile + Dazzling Angel
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite colored mana; Infinite Treasure tokens; Infinite artifact tokens; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Requires: Persist Creature (battlefield: without a -1/-1 counter on it)
 Start: Warren Soultrader (battlefield); Mm'menon, Uthros Exile (battlefield); Dazzling Angel (battlefield)
@@ -968,7 +906,7 @@ Steps: Activate Warren Soultrader by paying 1 life and sacrificing the persist c
 
 ## Combo 5670-6720-6792--5
 Cards: Warren Soultrader + Mm'menon, Uthros Exile + Case of the Uneaten Feast
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite colored mana; Infinite Treasure tokens; Infinite artifact tokens; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Requires: Persist Creature (battlefield: without a -1/-1 counter on it)
 Start: Warren Soultrader (battlefield); Mm'menon, Uthros Exile (battlefield); Case of the Uneaten Feast (battlefield)
@@ -982,7 +920,7 @@ Steps: Activate Warren Soultrader by paying 1 life and sacrificing the persist c
 
 ## Combo 5670-6752-6792--5
 Cards: Warren Soultrader + Mm'menon, Uthros Exile + Haliya, Guided by Light
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite colored mana; Infinite Treasure tokens; Infinite lifegain; Infinite artifact tokens; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Requires: Persist Creature (battlefield: without a -1/-1 counter on it)
 Start: Warren Soultrader (battlefield); Mm'menon, Uthros Exile (battlefield); Haliya, Guided by Light (battlefield)
@@ -998,7 +936,7 @@ Steps: Activate Warren Soultrader by paying 1 life and sacrificing the persist c
 
 ## Combo 5670-6772-6792--5
 Cards: Warren Soultrader + Mm'menon, Uthros Exile + Syr Vondam, Sunstar Exemplar
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 1 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 1 | Commander: legal
 Produces: Infinite Treasure tokens; Infinite colored mana; Infinite artifact tokens; Infinite +1/+1 counters on a creature; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Requires: Persist Creature (battlefield: without a -1/-1 counter on it)
 Start: Warren Soultrader (battlefield); Mm'menon, Uthros Exile (battlefield); Syr Vondam, Sunstar Exemplar (battlefield)
@@ -1013,7 +951,7 @@ Steps: Activate Warren Soultrader by paying 1 life and sacrificing the persist c
 
 ## Combo 5670-6792-6823--5
 Cards: Warren Soultrader + Mm'menon, Uthros Exile + Aunt May
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite colored mana; Infinite Treasure tokens; Infinite artifact tokens; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Requires: Persist Creature (battlefield: without a -1/-1 counter on it)
 Start: Warren Soultrader (battlefield); Mm'menon, Uthros Exile (battlefield); Aunt May (battlefield)
@@ -1027,7 +965,7 @@ Steps: Activate Warren Soultrader by paying 1 life and sacrificing the persist c
 
 ## Combo 5670-6792-7818--5
 Cards: Warren Soultrader + Mm'menon, Uthros Exile + Liliana the Faultless
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite Treasure tokens; Infinite colored mana; Infinite lifegain triggers; Infinite artifact tokens; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers
 Requires: Persist Creature (battlefield: without a -1/-1 counter on it)
 Start: Warren Soultrader (battlefield); Mm'menon, Uthros Exile (battlefield); Liliana the Faultless (battlefield)
@@ -1042,7 +980,7 @@ Steps: Activate Warren Soultrader by paying 1 life and sacrificing the persist c
 
 ## Combo 5686-5853-5929
 Cards: Wick, the Whorled Mind + Leyline of Transformation + Shilgengar, Sire of Famine
-Color identity: WUBR | Bracket: 2-3+ (Oddball) | Popularity: 1 | Commander: legal | Mana needed: {3}{B} plus enough mana to pay for commander tax, if applicable
+Color identity: WUBR | Bracket: unknown | Popularity: 1 | Commander: legal | Mana needed: {3}{B} plus enough mana to pay for commander tax, if applicable
 Produces: Infinite artifact tokens; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite Blood tokens
 Start: Wick, the Whorled Mind (hand, command zone); Leyline of Transformation (battlefield); Shilgengar, Sire of Famine (battlefield)
 Prerequisites: "Rat" chosen with Leyline of Transformation.
@@ -1056,7 +994,7 @@ Steps: Cast Wick either from your hand or from the command zone by paying {3}{B}
 
 ## Combo 5686-5972-6054
 Cards: Cass, Hand of Vengeance + Shilgengar, Sire of Famine + Gremlin Tamer
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite artifact tokens; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite Blood tokens
 Start: Cass, Hand of Vengeance (battlefield); Shilgengar, Sire of Famine (battlefield); Gremlin Tamer (battlefield)
 Prerequisites: You control an Aura that is attached to another creature you control.
@@ -1069,7 +1007,7 @@ Steps: Activate Shilgengar by sacrificing another creature that has an Aura atta
 
 ## Combo 5686-6213-7082
 Cards: Dan Lewis + Shilgengar, Sire of Famine + Sokka and Suki
-Color identity: WUBR | Bracket: 2-3+ (Oddball) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite artifact tokens; Infinite Blood tokens; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Dan Lewis (battlefield); Shilgengar, Sire of Famine (battlefield); Sokka and Suki (battlefield)
 Steps: Cause a noncreature artifact to enter the battlefield under your control, which will be an Equipment due to Dan Lewis if it isn't an Equipment already, causing Sokka and Suki to trigger.
@@ -1080,7 +1018,7 @@ Steps: Cause a noncreature artifact to enter the battlefield under your control,
 
 ## Combo 5686-6249-7920--5
 Cards: Olivia, Mobilized for War + Tresserhorn's Lord, Returned + Shilgengar, Sire of Famine
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite looting; Near-infinite artifact tokens; Infinite draw triggers; Infinite self-discard triggers; Near-infinite Blood tokens; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Requires: Persist Creature (battlefield)
 Start: Olivia, Mobilized for War (battlefield); Tresserhorn's Lord, Returned (battlefield); Shilgengar, Sire of Famine (battlefield)
@@ -1095,7 +1033,7 @@ Steps: Activate Shilgengar by sacrificing the persist creature.
 
 ## Combo 5718-8194-8195
 Cards: Dack Fayden, Helping Hand + Venser, Fervent Forger + Hidetsugu and Kairi
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 6 | Commander: legal | Mana needed: {6}{W}{W}{U}{U}{B}
+Color identity: WUBR | Bracket: unknown | Popularity: 6 | Commander: legal | Mana needed: {6}{W}{W}{U}{U}{B}
 Produces: Infinite creature tokens with haste; Infinite artifact tokens; Infinite copies of permanents opponents control; Infinite artifact ETB; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers
 Start: Dack Fayden, Helping Hand (hand); Venser, Fervent Forger (hand); Hidetsugu and Kairi (hand)
 Steps: Cast Hidetsugu and Kairi by paying {2}{U}{U}{B}.
@@ -1112,7 +1050,7 @@ Steps: Cast Hidetsugu and Kairi by paying {2}{U}{U}{B}.
 
 ## Combo 5742-5743-6441-7178
 Cards: Mary Read and Anne Bonny + Gilded Assault Cart + Iron-Shield Elf + Elspeth, Storm Slayer
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite self-discard triggers
 Start: Mary Read and Anne Bonny (battlefield); Gilded Assault Cart (hand); Iron-Shield Elf (battlefield); Elspeth, Storm Slayer (battlefield)
 Steps: Activate Iron-Shield Elf by discarding Gilded Assault Cart.
@@ -1123,7 +1061,7 @@ Steps: Activate Iron-Shield Elf by discarding Gilded Assault Cart.
 
 ## Combo 5742-5743-6441-8242
 Cards: Mary Read and Anne Bonny + Gilded Assault Cart + Songbird, Sonic Screamer + Elspeth, Storm Slayer
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite self-discard triggers
 Start: Mary Read and Anne Bonny (battlefield); Gilded Assault Cart (hand); Songbird, Sonic Screamer (battlefield); Elspeth, Storm Slayer (battlefield)
 Steps: Activate Songbird by discarding Gilded Assault Cart.
@@ -1134,7 +1072,7 @@ Steps: Activate Songbird by discarding Gilded Assault Cart.
 
 ## Combo 5742-5743-6753-7178
 Cards: Mary Read and Anne Bonny + Gilded Assault Cart + Iron-Shield Elf + Exalted Sunborn
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite self-discard triggers
 Start: Mary Read and Anne Bonny (battlefield); Gilded Assault Cart (hand); Iron-Shield Elf (battlefield); Exalted Sunborn (battlefield)
 Steps: Activate Iron-Shield Elf by discarding Gilded Assault Cart.
@@ -1145,7 +1083,7 @@ Steps: Activate Iron-Shield Elf by discarding Gilded Assault Cart.
 
 ## Combo 5742-5743-6753-8242
 Cards: Mary Read and Anne Bonny + Gilded Assault Cart + Songbird, Sonic Screamer + Exalted Sunborn
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite self-discard triggers
 Start: Mary Read and Anne Bonny (battlefield); Gilded Assault Cart (hand); Songbird, Sonic Screamer (battlefield); Exalted Sunborn (battlefield)
 Steps: Activate Songbird by discarding Gilded Assault Cart.
@@ -1156,7 +1094,7 @@ Steps: Activate Songbird by discarding Gilded Assault Cart.
 
 ## Combo 5742-5743-7178-7824
 Cards: Mary Read and Anne Bonny + Gilded Assault Cart + Iron-Shield Elf + Bard, King of Dale
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite self-discard triggers
 Start: Mary Read and Anne Bonny (battlefield); Gilded Assault Cart (hand); Iron-Shield Elf (battlefield); Bard, King of Dale (battlefield)
 Steps: Activate Iron-Shield Elf by discarding Gilded Assault Cart.
@@ -1167,7 +1105,7 @@ Steps: Activate Iron-Shield Elf by discarding Gilded Assault Cart.
 
 ## Combo 5742-5743-7824-8242
 Cards: Mary Read and Anne Bonny + Gilded Assault Cart + Songbird, Sonic Screamer + Bard, King of Dale
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite self-discard triggers
 Start: Mary Read and Anne Bonny (battlefield); Gilded Assault Cart (hand); Songbird, Sonic Screamer (battlefield); Bard, King of Dale (battlefield)
 Steps: Activate Songbird by discarding Gilded Assault Cart.
@@ -1178,7 +1116,7 @@ Steps: Activate Songbird by discarding Gilded Assault Cart.
 
 ## Combo 5747-6243-6495--123
 Cards: Valkyrie's Call + Simulacrum Synthesizer + Evereth, Viceroy of Plunder
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite tapped creature tokens; Infinite damage; Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Requires: Vehicle with MV >= 3 and a Crew Ability (hand)
 Start: Valkyrie's Call (battlefield); Simulacrum Synthesizer (battlefield); Evereth, Viceroy of Plunder (battlefield)
@@ -1196,7 +1134,7 @@ Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so a
 
 ## Combo 5879-6495-6972
 Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Walking Archive + Evereth, Viceroy of Plunder
-Color identity: WUBR | Bracket: 3-4+ (Spicy) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite damage; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Walking Archive (battlefield: without a -1/-1 counter on it); Evereth, Viceroy of Plunder (battlefield)
 Steps: Activate Evereth by sacrificing Walking Archive.
@@ -1207,7 +1145,7 @@ Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so a
 
 ## Combo 5972-6054-6495
 Cards: Cass, Hand of Vengeance + Evereth, Viceroy of Plunder + Gremlin Tamer
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite damage; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Cass, Hand of Vengeance (battlefield); Evereth, Viceroy of Plunder (battlefield); Gremlin Tamer (battlefield)
 Prerequisites: You control an Aura that is attached to another creature you control.
@@ -1221,7 +1159,7 @@ Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so a
 
 ## Combo 5972-6054-6798
 Cards: Cass, Hand of Vengeance + Umbral Collar Zealot + Gremlin Tamer
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite surveil; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Cass, Hand of Vengeance (battlefield); Umbral Collar Zealot (battlefield); Gremlin Tamer (battlefield)
 Prerequisites: You control an Aura that is attached to another creature you control.
@@ -1234,7 +1172,7 @@ Steps: Activate Umbral Collar Zealot by sacrificing another creature that has an
 
 ## Combo 5972-6054-8095
 Cards: Cass, Hand of Vengeance + Hammerhead, Maggia Boss + Gremlin Tamer
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Cass, Hand of Vengeance (battlefield); Hammerhead, Maggia Boss (battlefield); Gremlin Tamer (battlefield)
 Prerequisites: You control an Aura that is attached to another creature you control.
@@ -1247,7 +1185,7 @@ Steps: Activate Hammerhead by sacrificing another creature that has an Aura atta
 
 ## Combo 6054-6495-6888
 Cards: Traveling Plague + Gremlin Tamer + Evereth, Viceroy of Plunder
-Color identity: WUBR | Bracket: 2-3+ (Oddball) | Popularity: 0 | Commander: legal | Mana needed: {3}{B}{B}
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {3}{B}{B}
 Produces: Infinite damage; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Traveling Plague (hand); Gremlin Tamer (battlefield); Evereth, Viceroy of Plunder (battlefield)
 Prerequisites: You control another creature
@@ -1262,7 +1200,7 @@ Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so a
 
 ## Combo 6443-6527
 Cards: Sway of the Stars + Zurgo Stormrender
-Color identity: WUBR | Bracket: 4+ (Ruthless) | Popularity: 2 | Commander: legal | Mana needed: {8}{U}{U}
+Color identity: WUBR | Bracket: unknown | Popularity: 2 | Commander: legal | Mana needed: {8}{U}{U}
 Produces: Each opponent loses the game; Near-infinite lifeloss for all players; Shuffle all hands, graveyards and permanents on the battlefield into their owner's library
 Start: Sway of the Stars (hand); Zurgo Stormrender (battlefield)
 Prerequisites: You control at least seven creature tokens.
@@ -1272,7 +1210,7 @@ Steps: Cast Sway of the Stars by paying {8}{U}{U}, causing each player to shuffl
 
 ## Combo 6495-6972-7228
 Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Academy Elite + Evereth, Viceroy of Plunder
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite damage; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Academy Elite (battlefield: without a -1/-1 counter on it); Evereth, Viceroy of Plunder (battlefield)
 Prerequisites: There are at least X instant and/or sorcery cards in all graveyards.
@@ -1284,7 +1222,7 @@ Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so a
 
 ## Combo 6495-6972-7936
 Cards: Dominion Saboteur + Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Evereth, Viceroy of Plunder
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Infinite damage; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Dominion Saboteur (battlefield: without a -1/-1 counter on it); Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Evereth, Viceroy of Plunder (battlefield)
 Prerequisites: You control a creature other than Dominion Saboteur that has a +1/+1 counter on it.
@@ -1295,7 +1233,7 @@ Steps: Activate Evereth by sacrificing Dominion Saboteur.
 
 ## Combo 6574-7435-8493
 Cards: Tinybones, Pocket Nuisance + Kefka, Court Mage // Kefka, Ruler of Ruin + Hardened Academic
-Color identity: WUBR | Bracket: 3-4+ (Spicy) | Popularity: 1 | Commander: legal
+Color identity: WUBR | Bracket: unknown | Popularity: 1 | Commander: legal
 Produces: Near-infinite damage; Infinite looting; Infinite draw triggers; Infinite self-discard triggers
 Start: Tinybones, Pocket Nuisance (battlefield); Kefka, Court Mage // Kefka, Ruler of Ruin (battlefield); Hardened Academic (battlefield)
 Prerequisites: You have a card in hand.
@@ -1308,7 +1246,7 @@ Steps: Activate Hardened Academic by discarding a card
 
 ## Combo 7824-7839-7926
 Cards: Smaug the Impenetrable + Bard, King of Dale + Slag Strider
-Color identity: WUBR | Bracket: 1+ (Exhibition) | Popularity: 0 | Commander: legal | Mana needed: {1}
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}
 Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers
 Start: Smaug the Impenetrable (battlefield); Bard, King of Dale (battlefield); Slag Strider (battlefield)
 Prerequisites: You control another creature or artifact.
