@@ -471,34 +471,44 @@
     pend.t = setTimeout(() => { pend.v = 0; const e = $("#delta"); if (e) e.className = "delta"; }, 1600);
   }
   // A counter or commander damage tap shows on this phone straight away, before the table answers.
-  // The phone keeps showing what it asked for until the table shows the same number; if the table
-  // hasn't after 20 seconds, the phone goes back to the table's number and says so.
-  const ovr = {};   // "ct:poison" or "cmd:2:0" -> { v, seat, timer }
+  // The phone keeps showing what it asked for until the table reaches it. If the table's number moves
+  // outside the range from where it started to what was asked for, someone else changed it too, so the
+  // table's number wins. Taps that cancel out (on then off) show for a moment and need no answer.
+  // If the table hasn't answered after 20 seconds, the phone goes back to the table's number and says so.
+  const ovr = {};   // "ct:poison" or "cmd:2:0" -> { v, base, seat, timer }
+  function dropOvr(key) { const o = ovr[key]; if (o) { clearTimeout(o.timer); delete ovr[key]; } }
   function shown(key, real) {
     const o = ovr[key];
     if (!o) return real;
-    if (o.seat !== mySeat() || o.v === real) { clearTimeout(o.timer); delete ovr[key]; return real; }
+    if (o.seat !== mySeat()) { dropOvr(key); return real; }
+    if (o.v === o.base) return o.v;   // net zero: the table's in-between number would only flicker
+    if (real === o.v || real < Math.min(o.base, o.v) || real > Math.max(o.base, o.v)) { dropOvr(key); return real; }
     return o.v;
   }
-  function want(key, v) {
-    if (ovr[key]) clearTimeout(ovr[key].timer);
-    const o = ovr[key] = { v, seat: mySeat(), timer: 0 };
-    o.timer = setTimeout(() => {
+  function want(key, v, real) {
+    const old = ovr[key], base = old ? old.base : real;
+    if (old) clearTimeout(old.timer);
+    const o = ovr[key] = { v, base, seat: mySeat(), timer: 0 };
+    const redraw = () => { if (view === "game" && $("#life") && P(mySeat())) { patch(); patchTop(); } };
+    if (v === base) { o.timer = setTimeout(() => { if (ovr[key] === o) { delete ovr[key]; redraw(); } }, 1500); return; }
+    const check = () => {
       if (ovr[key] !== o) return;
+      // offline: the tap is still queued and goes through once the phone reconnects
+      if (!online) { o.timer = setTimeout(check, 3000); return; }
       delete ovr[key];
-      if (view !== "game" || !$("#life") || !P(mySeat())) return;
-      setNote("The table hasn't shown that change yet. Check that Play is open on the table.", 9000);
-      patch(); patchTop();
-    }, 20000);
+      if (view === "game" && $("#life") && P(mySeat())) setNote("The table hasn't shown that change yet. Check that Play is open on the table.", 9000);
+      redraw();
+    };
+    o.timer = setTimeout(check, 20000);
   }
-  const clearOvr = () => Object.keys(ovr).forEach((k) => { clearTimeout(ovr[k].timer); delete ovr[k]; });
+  const clearOvr = () => Object.keys(ovr).forEach(dropOvr);
   const ctShown = (c, k) => shown("ct:" + k, (COUNTERS.find((d) => d.k === k) || {}).flag ? (c[k] ? 1 : 0) : (c[k] || 0));
   const cmdShown = (me, from, slot) => shown("cmd:" + from + ":" + slot, cmdOf(me, from)[slot]);
   function ctTap(k, d) {
     const me = P(mySeat()), def = COUNTERS.find((x) => x.k === k);
     if (me && def) {
-      const now = ctShown(me.c || {}, k);
-      want("ct:" + k, def.flag ? (now ? 0 : 1) : Math.max(0, now + d * (def.step || 1)));
+      const c = me.c || {}, real = def.flag ? (c[k] ? 1 : 0) : (c[k] || 0), now = ctShown(c, k);
+      want("ct:" + k, def.flag ? (now ? 0 : 1) : Math.max(0, now + d * (def.step || 1)), real);
       if ($("#life")) patch();
     }
     return send({ a: "counter", k, d });
@@ -507,7 +517,7 @@
     const me = P(mySeat());
     if (me) {
       const now = cmdShown(me, from, slot);
-      if (now + d >= 0) { want("cmd:" + from + ":" + slot, now + d); bump(-d); if ($("#life")) patch(); }   // commander damage also costs life
+      if (now + d >= 0) { want("cmd:" + from + ":" + slot, now + d, cmdOf(me, from)[slot]); bump(-d); if ($("#life")) patch(); }   // commander damage also costs life
     }
     return send({ a: "cmd", from, slot, d });
   }
