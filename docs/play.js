@@ -59,7 +59,7 @@
     }));
     if (o.random) players = shuffle(players);
     game = { v: 1, life: o.life, players, day: "", log: [], mana: { W: 0, U: 0, B: 0, R: 0, G: 0, C: 0, storm: 0 }, started: Date.now(),
-      clock: { on: o.clock, limit: o.limit, active: players[0].id, holder: players[0].id, running: false, last: 0, turn: 1, turnUsed: 0, warned: 0 } };
+      clock: { on: o.clock, limit: o.limit, active: players[0].id, holder: players[0].id, running: false, last: 0, turn: 1, turnUsed: 0, warned: 0, first: players[0].id, started: false } };
     // phones keep their player: the player who was in position i of the old game is id i in the new one
     const map = {}; prev.forEach((id, i) => { if (i < o.count && o.seats && o.seats[i]) map[id] = i; });
     if (host && host.code) host.remapSeats(map);
@@ -132,10 +132,11 @@
   }
   function startTicking() { stopTicking(); tickTimer = setInterval(clockTick, 250); }
   function stopTicking() { clearInterval(tickTimer); tickTimer = null; }
-  function setRunning(on) { const c = game.clock; clockTick(); c.running = on; c.last = Date.now(); save(); update(); }
+  function setRunning(on) { const c = game.clock; clockTick(); c.running = on; if (on) c.started = true; c.last = Date.now(); save(); update(); }
   const living = () => game.players.filter((p) => !p.ko);
   // The clock is on but nobody has started the first turn yet.
-  const notStarted = () => { const c = game.clock; return c.on && !c.running && c.turn === 1 && !c.turnUsed && game.players.every((p) => !p.time); };
+  // Games saved before the started mark fall back to whether anyone has used clock time.
+  const notStarted = () => { const c = game.clock, began = c.started != null ? c.started : game.players.some((p) => p.time); return c.on && !c.running && c.turn === 1 && !began; };
   // Marks a player out of the game, with a short death animation on their panel.
   const SCOOP_TEXT = "I scooped because im a biggity bitch";
   function markDead(pid, scoop) {
@@ -248,9 +249,10 @@
     if (!alive.length) alive = living().map((p) => p.id);
     if (!alive.length) return;
     let i = order.indexOf(c.active);
+    const first = order.includes(c.first) ? c.first : order[0];
     for (let n = 0; n < order.length; n++) {
       i = (i + 1) % order.length;
-      if (i === 0) c.turn++;
+      if (order[i] === first) c.turn++;   // a new round starts when play comes back to whoever went first
       if (alive.includes(order[i])) break;
     }
     c.active = c.holder = order[i]; c.turnUsed = 0; c.warned = 0;
@@ -676,7 +678,7 @@
       if (t.dataset.clockon !== undefined) { c.on = !c.on; c.running = false; opts.clock = c.on; store.set(OPTS, opts); save(); closeModal(); return render(); }
       if (t.dataset.limit) { c.limit = +t.dataset.limit; c.warned = 0; opts.limit = c.limit; store.set(OPTS, opts); save(); return gameMenu(); }
       if (t.dataset.resetthreat !== undefined) { game.threat = {}; save(); closeModal(); return; }
-      if (t.dataset.resetclock !== undefined) { game.players.forEach((p) => (p.time = 0)); Object.assign(c, { turn: 1, turnUsed: 0, running: false, active: game.players[0].id, holder: game.players[0].id, warned: 0 }); save(); closeModal(); return; }
+      if (t.dataset.resetclock !== undefined) { game.players.forEach((p) => (p.time = 0)); Object.assign(c, { turn: 1, turnUsed: 0, running: false, active: game.players[0].id, holder: game.players[0].id, first: game.players[0].id, started: false, warned: 0 }); save(); closeModal(); return; }
       if (t.dataset.ideas !== undefined) return ideasMenu();
       if (t.dataset.glow) { opts.glow = t.dataset.glow; store.set(OPTS, opts); setGlow(); return gameMenu(); }
       if (t.dataset.lsize) { opts.lsize = t.dataset.lsize === "big" ? "big" : "small"; store.set(OPTS, opts); setGlow(); return gameMenu(); }
@@ -706,13 +708,16 @@
       if (t.dataset.d) return diceMenu("d" + t.dataset.d + ": <b>" + r(+t.dataset.d) + "</b>");
       if (t.dataset.custom !== undefined) { const n = parseInt(prompt("How many sides?", "100"), 10); if (n > 1) diceMenu("d" + n + ": <b>" + r(n) + "</b>"); return; }
       const alive = living();
+      if (!alive.length) return diceMenu("Nobody is left in the game");
       if (t.dataset.rp !== undefined) {
-        const pick = alive[r(alive.length) - 1];
+        // skip anyone the table already shows as having lost, as passing the turn does
+        const can = alive.filter((p) => !losses(p).length), pool = can.length ? can : alive;
+        const pick = pool[r(pool.length) - 1];
         // Before the first turn starts, the random player goes first: the clock waits on their panel.
-        if (notStarted()) { const c = game.clock; c.active = c.holder = pick.id; save(); update(); return diceMenu("<b>" + esc(pick.name) + "</b> goes first. Tap their clock to start."); }
+        if (notStarted()) { const c = game.clock; c.active = c.holder = c.first = pick.id; save(); update(); return diceMenu("<b>" + esc(pick.name) + "</b> goes first. Tap their clock to start."); }
         return diceMenu("<b>" + esc(pick.name) + "</b>");
       }
-      if (t.dataset.ro !== undefined) { const me = game.clock.on ? game.clock.active : null, pool = alive.filter((p) => p.id !== me); return diceMenu((me != null ? esc(P(me).name) + " targets " : "") + "<b>" + esc(pool[r(pool.length) - 1].name) + "</b>"); }
+      if (t.dataset.ro !== undefined) { const me = game.clock.on ? game.clock.active : null, pool = alive.filter((p) => p.id !== me); if (!pool.length) return diceMenu("No opponent is left"); return diceMenu((me != null ? esc(P(me).name) + " targets " : "") + "<b>" + esc(pool[r(pool.length) - 1].name) + "</b>"); }
     });
   }
 
