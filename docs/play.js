@@ -22,6 +22,11 @@
   let open = false, tickTimer = null, wake = null;
   let host = null;   // phone remotes (remote.js), once started
 
+  // ---------- sounds (play-sounds.js; the table only, never the phones) ----------
+  const sound = (k) => { if (opts.sounds !== false && window.MTGPlaySounds) MTGPlaySounds.play(k); };
+  // browsers allow sound only after a tap on the page; a finger counts once it lifts, so pointerup and click
+  ["pointerup", "click", "keydown"].forEach((t) => document.addEventListener(t, () => { if (opts.sounds !== false && window.MTGPlaySounds) MTGPlaySounds.unlock(); }, true));
+
   // ---------- haptics ----------
   // iPhone Safari (iOS 18+) gives a light tick when a switch is toggled; a hidden switch is toggled on each tap.
   // iPads have no haptic motor, so this does nothing there.
@@ -96,9 +101,11 @@
   }
   function changeCounter(pid, k, d) {
     const p = P(pid), def = COUNTERS.find((x) => x.k === k);
-    if (def.flag === "single") { const had = p.c[k]; game.players.forEach((q) => delete q.c[k]); if (!had) p.c[k] = 1; log({ pid, kind: "counter", k, d: 0, v: had ? 0 : 1 }); }
-    else if (def.flag === "each") { p.c[k] = p.c[k] ? 0 : 1; log({ pid, kind: "counter", k, d: 0, v: p.c[k] }); }
-    else { const v = Math.max(0, (p.c[k] || 0) + d * (def.step || 1)); if (v === (p.c[k] || 0)) return; p.c[k] = v; log({ pid, kind: "counter", k, d: d * (def.step || 1), v }); }
+    let gained = false;
+    if (def.flag === "single") { const had = p.c[k]; game.players.forEach((q) => delete q.c[k]); if (!had) p.c[k] = 1; gained = !had; log({ pid, kind: "counter", k, d: 0, v: had ? 0 : 1 }); }
+    else if (def.flag === "each") { p.c[k] = p.c[k] ? 0 : 1; gained = !!p.c[k]; log({ pid, kind: "counter", k, d: 0, v: p.c[k] }); }
+    else { const old = p.c[k] || 0, v = Math.max(0, old + d * (def.step || 1)); if (v === old) return; p.c[k] = v; gained = v > old; log({ pid, kind: "counter", k, d: d * (def.step || 1), v }); }
+    if (gained) sound(k);
     save(); update();
   }
   // Why a player may have lost, with the rule that says so.
@@ -648,6 +655,9 @@
       '<label class="gm-lbl">Screen</label><div class="gm-row">' + [["table", "Tablet on the table"], ["tv", "TV or casting"]].map(([k, l]) => '<button class="gm-chip' + ((opts.screen || "table") === k ? " on" : "") + '" data-screen="' + k + '">' + l + "</button>").join("") + '</div><div class="gm-note">Tablet turns each player\'s numbers to face their seat. TV keeps every player upright.</div>' +
       '<label class="gm-lbl">Turn glow</label><div class="gm-row">' + GLOWS.map(([k, l, c]) => '<button class="gm-chip' + ((opts.glow || "ember") === k ? " on" : "") + '" data-glow="' + k + '">' + (c ? '<i class="gm-dot" style="background:' + c + '"></i>' : "") + l + "</button>").join("") + "</div>" +
       '<label class="gm-lbl">Suggestion box</label><div class="gm-row"><button class="gm-chip" data-ideas>Read suggestions (' + store.get(IDEAS, []).length + ")</button></div>" +
+      '<label class="gm-lbl">Table sounds</label><div class="gm-row"><button class="gm-chip' + (opts.sounds !== false ? " on" : "") + '" data-snd>Sounds ' + (opts.sounds !== false ? "on" : "off") + "</button></div>" +
+      (opts.sounds !== false ? '<div class="gm-row">' + COUNTERS.filter((d) => window.MTGPlaySounds && MTGPlaySounds.has(d.k)).map((d) => '<button class="gm-chip" data-hear="' + d.k + '">' + d.icon + " " + d.label + "</button>").join("") + "</div>" : "") +
+      '<div class="gm-note">A counter plays its sound here when it goes up, from the table or a phone. Phones stay quiet. Tap a counter above to hear it. Sound starts after the first tap on this screen, and a muted device stays silent.</div>' +
       '<label class="gm-lbl">Device</label><div class="gm-row"><button class="gm-chip' + (opts.haptics ? " on" : "") + '" data-hap>Haptic taps ' + (opts.haptics ? "on" : "off") + '</button></div><div class="gm-note">Haptics work on iPhone (iOS 18 or later). iPads have no haptic motor.</div>';
     modal("Game", body, (e) => {
       const t = e.target.closest("button"); if (!t) return;
@@ -667,6 +677,8 @@
       if (t.dataset.lpos) { opts.lpos = t.dataset.lpos === "top" ? "top" : "middle"; store.set(OPTS, opts); setGlow(); return gameMenu(); }
       if (t.dataset.lcolor) { opts.lcolor = ["player", "white", "gold"].includes(t.dataset.lcolor) ? t.dataset.lcolor : "player"; store.set(OPTS, opts); setGlow(); return gameMenu(); }
       if (t.dataset.screen) { opts.screen = t.dataset.screen; store.set(OPTS, opts); render(); return gameMenu(); }
+      if (t.dataset.snd !== undefined) { opts.sounds = opts.sounds === false; store.set(OPTS, opts); if (opts.sounds && window.MTGPlaySounds) MTGPlaySounds.unlock(); return gameMenu(); }
+      if (t.dataset.hear) { if (window.MTGPlaySounds) MTGPlaySounds.unlock().then(() => MTGPlaySounds.play(t.dataset.hear, true)); return; }
       if (t.dataset.hap !== undefined) { opts.haptics = !opts.haptics; store.set(OPTS, opts); haptic(); return gameMenu(); }
     });
   }

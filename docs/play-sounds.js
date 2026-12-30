@@ -1,0 +1,163 @@
+/* MTGSME Play: themed sound effects for the table (host) screen only. Phones never load this file.
+ * Every sound is made on the spot with the Web Audio API, so there are no sound files to download.
+ * A counter's sound plays when it goes up, or when a flag (Monarch, Initiative, City's blessing) is gained,
+ * whether the tap came from the table or from a phone remote.
+ * Browsers only allow sound after someone has tapped the page, so the table unlocks it on the first tap. */
+(function () {
+  "use strict";
+  let ctx = null, out = null;
+  const last = {};   // counter -> when its sound last started, so a held + doesn't pile sounds up
+
+  function ac() {
+    if (ctx) return ctx;
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return null;
+    ctx = new AC();
+    const comp = ctx.createDynamicsCompressor();
+    out = ctx.createGain(); out.gain.value = 0.55;
+    out.connect(comp); comp.connect(ctx.destination);
+    return ctx;
+  }
+  // Called on every tap on the table page; the first one lets the browser play sound from then on.
+  function unlock() {
+    const c = ac(); if (!c) return Promise.resolve();
+    if (c.state === "running") return Promise.resolve();
+    return c.resume().catch(() => {});
+  }
+  const ready = () => ctx && ctx.state === "running";
+
+  // ---------- building blocks ----------
+  // A gain envelope: silent, up to peak in a, then down to nothing by the end.
+  function env(t0, a, dur, peak, to) {
+    const g = ctx.createGain();
+    g.gain.setValueAtTime(0.0001, t0);
+    g.gain.exponentialRampToValueAtTime(peak, t0 + a);
+    g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+    g.connect(to || out);
+    return g;
+  }
+  function osc(type, f, t0, dur, to) {
+    const o = ctx.createOscillator(); o.type = type; o.frequency.setValueAtTime(f, t0);
+    o.connect(to); o.start(t0); o.stop(t0 + dur + 0.05);
+    return o;
+  }
+  let noiseBuf = null;
+  function noise(t0, dur, to) {
+    if (!noiseBuf) {
+      noiseBuf = ctx.createBuffer(1, ctx.sampleRate, ctx.sampleRate);
+      const d = noiseBuf.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
+    }
+    const s = ctx.createBufferSource(); s.buffer = noiseBuf; s.loop = true;
+    s.connect(to); s.start(t0, Math.random() * 0.5); s.stop(t0 + dur + 0.05);
+    return s;
+  }
+  function filter(type, f, q, to) {
+    const b = ctx.createBiquadFilter(); b.type = type; b.frequency.value = f; if (q) b.Q.value = q;
+    b.connect(to || out);
+    return b;
+  }
+  const hz = (n) => 440 * Math.pow(2, (n - 69) / 12);   // MIDI note number to pitch
+
+  // A brass note: two slightly detuned saws through a filter that opens as the note speaks, with vibrato on long notes.
+  function brass(n, t0, dur, peak) {
+    const lp = ctx.createBiquadFilter(); lp.type = "lowpass"; lp.Q.value = 2;
+    lp.frequency.setValueAtTime(700, t0);
+    lp.frequency.linearRampToValueAtTime(3200, t0 + 0.06);
+    lp.frequency.linearRampToValueAtTime(2200, t0 + dur);
+    lp.connect(env(t0, 0.035, dur, peak || 0.22));
+    [-6, 6].forEach((cents) => {
+      const o = osc("sawtooth", hz(n), t0, dur, lp); o.detune.value = cents;
+      if (dur > 0.4) {
+        const v = ctx.createOscillator(), vg = ctx.createGain();
+        v.frequency.value = 5.5; vg.gain.value = 8; v.connect(vg); vg.connect(o.detune);
+        v.start(t0 + 0.2); v.stop(t0 + dur);
+      }
+    });
+  }
+  // A bell: a few inharmonic partials that ring out.
+  function bell(n, t0, dur, peak) {
+    [[1, 1], [2.76, 0.45], [5.4, 0.25], [8.93, 0.12]].forEach(([m, a]) => {
+      osc("sine", hz(n) * m, t0, dur / m, env(t0, 0.005, dur / m, (peak || 0.25) * a));
+    });
+  }
+
+  // ---------- the sounds ----------
+  const SOUNDS = {
+    // Monarch: a short royal trumpet fanfare
+    monarch(t) {
+      [[67, 0, 0.13], [67, 0.15, 0.13], [67, 0.3, 0.13], [72, 0.45, 0.75]].forEach(([n, at, d]) => brass(n, t + at, d));
+      [[64, 0.45, 0.75], [60, 0.45, 0.75]].forEach(([n, at, d]) => brass(n, t + at, d, 0.12));
+    },
+    // Initiative: two war drum hits, then a horn call into the dungeon
+    initiative(t) {
+      [0, 0.22].forEach((at) => {
+        const o = osc("sine", 110, t + at, 0.45, env(t + at, 0.005, 0.45, 0.6));
+        o.frequency.exponentialRampToValueAtTime(45, t + at + 0.4);
+        noise(t + at, 0.08, filter("lowpass", 900, 0, env(t + at, 0.002, 0.08, 0.25)));
+      });
+      brass(62, t + 0.5, 0.25); brass(69, t + 0.78, 0.6);
+    },
+    // City's blessing: church bells
+    blessing(t) { bell(76, t, 2.2); bell(83, t + 0.35, 2.4, 0.2); bell(88, t + 0.7, 2.6, 0.15); },
+    // Poison: a cauldron bubbling
+    poison(t) {
+      noise(t, 1.4, filter("lowpass", 220, 0, env(t, 0.2, 1.4, 0.18)));
+      for (let i = 0; i < 14; i++) {
+        const at = t + Math.random() * 1.2, f = 180 + Math.random() * 380, d = 0.05 + Math.random() * 0.07;
+        const o = osc("sine", f, at, d, env(at, 0.004, d, 0.18 + Math.random() * 0.15));
+        o.frequency.exponentialRampToValueAtTime(f * (2 + Math.random()), at + d);
+      }
+    },
+    // Rad: a Geiger counter ticking faster and faster
+    rad(t) {
+      let at = t;
+      for (let i = 0; i < 26 && at < t + 1.3; i++) {
+        noise(at, 0.004, filter("highpass", 2500, 0, env(at, 0.0005, 0.004, 0.7)));
+        at += Math.max(0.015, (0.16 - i * 0.006) * (0.4 + Math.random()));
+      }
+    },
+    // Energy: an electric zap
+    energy(t) {
+      [0, 0.13].forEach((at, i) => {
+        const o = osc("sawtooth", 90, t + at, 0.18, filter("bandpass", 1400, 0.8, env(t + at, 0.005, 0.18, 0.35 - i * 0.1)));
+        o.frequency.exponentialRampToValueAtTime(2600, t + at + 0.16);
+        noise(t + at, 0.1, filter("bandpass", 4000, 1.5, env(t + at, 0.002, 0.1, 0.25)));
+      });
+    },
+    // Experience: a rising magical sparkle
+    exp(t) {
+      [84, 88, 91, 96, 100].forEach((n, i) => {
+        osc("triangle", hz(n), t + i * 0.06, 0.5, env(t + i * 0.06, 0.005, 0.5, 0.18));
+        osc("sine", hz(n) * 2, t + i * 0.06 + 0.25, 0.4, env(t + i * 0.06 + 0.25, 0.005, 0.4, 0.05));   // a faint echo
+      });
+    },
+    // Treasure: coins, ka-ching
+    treasure(t) {
+      [[83, 0], [88, 0.09]].forEach(([n, at]) => {
+        osc("square", hz(n), t + at, 0.6, filter("highpass", 1500, 0, env(t + at, 0.002, 0.6, 0.12)));
+        osc("sine", hz(n) * 2.4, t + at, 0.35, env(t + at, 0.002, 0.35, 0.08));
+      });
+    },
+    // Commander tax: coins dropping into the toll box
+    tax(t) {
+      osc("sine", 140, t, 0.2, env(t, 0.004, 0.2, 0.3)).frequency.exponentialRampToValueAtTime(70, t + 0.18);
+      for (let i = 0; i < 5; i++) {
+        const at = t + 0.08 + i * (0.07 + Math.random() * 0.05), n = 90 - i * 2 + Math.round(Math.random() * 3);
+        osc("sine", hz(n), at, 0.18, env(at, 0.002, 0.18, 0.12));
+        osc("sine", hz(n) * 2.7, at, 0.1, env(at, 0.002, 0.1, 0.05));
+      }
+    },
+  };
+
+  // Plays a counter's sound. Returns false if sound isn't unlocked yet or the counter has none.
+  // force: a preview from the menu, which always plays.
+  function play(k, force) {
+    if (!SOUNDS[k] || !ready()) return false;
+    const now = Date.now();
+    if (!force && last[k] && now - last[k] < 400) return false;   // a held + repeats faster than the sound
+    last[k] = now;
+    try { SOUNDS[k](ctx.currentTime + 0.02); } catch (e) { return false; }
+    return true;
+  }
+  window.MTGPlaySounds = { play, unlock, ready, has: (k) => !!SOUNDS[k] };
+})();
