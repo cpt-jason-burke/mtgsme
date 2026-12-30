@@ -384,7 +384,7 @@
     if (opts.screen !== "tv") rot = turnRot(rot + seatView(seat).turn);
     return '<div class="pcell" data-rot="' + rot + '" data-seat="' + seat + '" style="--pc:' + p.color + ";" + pos + '"><div class="pinner' + (cmdLine(p) ? " hascmd" : "") + (game.clock.on ? " hasclock" : "") + '" data-pid="' + p.id + '" style="--pc:' + p.color + '">' +
       '<div class="pbg" data-art="' + esc(p.art) + '" style="background-position:' + artPos(p) + '"></div>' +
-      '<div class="pfx" aria-hidden="true"><i></i></div>' +
+      '<div class="pfx" aria-hidden="true"><i></i><b class="wt"></b><b class="wr"></b><b class="wb"></b><b class="wl"></b></div>' +
       '<div class="pzone plus" data-z="' + p.id + ':1"><span>+</span></div><div class="pzone minus" data-z="' + p.id + ':-1"><span>−</span></div>' +
       '<button class="pname" data-menu="' + p.id + '">' + banner(p) + "</button>" +
       '<div class="plife" data-life="' + p.id + '"></div><div class="pdelta" data-delta="' + p.id + '"></div>' +
@@ -687,6 +687,7 @@
     g.dataset.lcolor = opts.lcolor || "player";
     g.dataset.lpos = opts.lpos || "middle";
     g.dataset.tlook = opts.tlook === "plain" ? "plain" : "bold";
+    g.dataset.tvfx = opts.screen === "tv" && opts.tvfx !== false ? "on" : "off";
   }
   function gameMenu() {
     const c = game.clock;
@@ -701,6 +702,7 @@
       '<span class="gm-sub">Where</span><div class="gm-row">' + [["middle", "In the middle"], ["top", "Under the name"]].map(([k, l]) => '<button class="gm-chip' + ((opts.lpos || "middle") === k ? " on" : "") + '" data-lpos="' + k + '">' + l + "</button>").join("") + "</div>" +
       '<span class="gm-sub">Color</span><div class="gm-row">' + [["player", "Player's color"], ["white", "White"], ["gold", "Gold"]].map(([k, l]) => '<button class="gm-chip' + ((opts.lcolor || "player") === k ? " on" : "") + '" data-lcolor="' + k + '">' + l + "</button>").join("") + "</div>" +
       '</section><section class="gm-sec"><label class="gm-lbl">Screen</label><div class="gm-row">' + [["table", "Tablet on the table"], ["tv", "TV or casting"]].map(([k, l]) => '<button class="gm-chip' + ((opts.screen || "table") === k ? " on" : "") + '" data-screen="' + k + '">' + l + "</button>").join("") + '</div><div class="gm-note">Tablet turns each player\'s numbers to face their seat. TV keeps every player upright.</div>' +
+      (opts.screen === "tv" ? '<div class="gm-row"><button class="gm-chip' + (opts.tvfx !== false ? " on" : "") + '" data-tvfx>Portals ' + (opts.tvfx !== false ? "on" : "off") + "</button></div>" : "") +
       (opts.screen !== "tv" ? '</section><section class="gm-sec"><label class="gm-lbl">Tilted panels</label><div class="gm-row"><button class="gm-chip' + (opts.tilt ? " on" : "") + '" data-tilt>Tilt ' + (opts.tilt ? "on" : "off") + "</button></div>" +
         (opts.tilt ? '<div class="gm-row">' + [["bold", "Bold look"], ["plain", "Plain look"]].map(([k, l]) => '<button class="gm-chip' + ((opts.tlook === "plain" ? "plain" : "bold") === k ? " on" : "") + '" data-tlook="' + k + '">' + l + "</button>").join("") + "</div>" : "") +
         (opts.tilt ? '<label class="gm-lbl" for="gtilt">How strong</label><input type="range" class="gm-range" id="gtilt" min="10" max="40" step="5" value="' + (opts.tiltAmt == null ? 25 : opts.tiltAmt) + '" aria-label="How strong the tilt is">' : "") +
@@ -736,6 +738,7 @@
       }
       if (t.dataset.hear) { if (window.MTGPlaySounds) MTGPlaySounds.unlock().then(() => MTGPlaySounds.play(t.dataset.hear, true)); return; }
       if (t.dataset.hap !== undefined) { opts.haptics = !opts.haptics; store.set(OPTS, opts); haptic(); return gameMenu(); }
+      if (t.dataset.tvfx !== undefined) { opts.tvfx = opts.tvfx === false; store.set(OPTS, opts); setGlow(); return gameMenu(); }
       if (t.dataset.tlook) { opts.tlook = t.dataset.tlook === "plain" ? "plain" : "bold"; store.set(OPTS, opts); setGlow(); return gameMenu(); }
       if (t.dataset.tilt !== undefined) { opts.tilt = !opts.tilt; store.set(OPTS, opts); sizePanels(); return gameMenu(); }
     }, "gm-wide");

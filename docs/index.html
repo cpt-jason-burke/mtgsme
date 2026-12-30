@@ -429,6 +429,40 @@ body.ingame{overflow:hidden}
 #game[data-tlook="bold"] .pinner.tilted .pbadges span{box-shadow:0 3px 0 rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.18);border:1px solid color-mix(in srgb,var(--pc) 45%,transparent)}
 #game[data-tlook="bold"] .pinner.tilted .ctile2{box-shadow:0 4px 0 rgba(0,0,0,.55)}
 @media (prefers-reduced-motion:reduce){#game .pfx i{animation:none;display:none}}
+/* TV portals: on a TV everyone looks at the screen straight on, so each panel becomes a doorway into a room,
+   with the commander's art on its far wall. Walls are four drawn trapezoids; the life number hovers in front
+   and casts its shadow onto the art; motes of the player's color drift up through the room. */
+.pfx b{display:none}
+#game[data-tvfx="on"] .pinner{--dx:clamp(12px,8%,46px);--dt:calc(var(--bh) + var(--dx) * .7);--db:var(--dx);background:#050505}
+#game[data-tvfx="on"] .pbg{left:var(--dx);right:var(--dx);top:var(--dt);bottom:var(--db);border-radius:4px;box-shadow:0 0 0 1px color-mix(in srgb,var(--pc) 55%,#fff),0 0 26px color-mix(in srgb,var(--pc) 50%,transparent)}
+#game[data-tvfx="on"] .pbg::after{background:radial-gradient(ellipse at 50% 55%,transparent 30%,rgba(0,0,0,.6)),linear-gradient(180deg,rgba(0,0,0,.35),transparent 35%,rgba(0,0,0,.45))}
+#game[data-tvfx="on"] .pfx{display:block;position:absolute;inset:0;z-index:0;pointer-events:none;border-radius:inherit;overflow:hidden}
+#game[data-tvfx="on"] .pfx b{display:block;position:absolute;inset:0}
+#game[data-tvfx="on"] .pfx .wt{clip-path:polygon(0 var(--bh),100% var(--bh),calc(100% - var(--dx)) var(--dt),var(--dx) var(--dt));background:linear-gradient(180deg,#000,color-mix(in srgb,var(--pc) 22%,#000))}
+#game[data-tvfx="on"] .pfx .wb{clip-path:polygon(0 100%,100% 100%,calc(100% - var(--dx)) calc(100% - var(--db)),var(--dx) calc(100% - var(--db)));background:linear-gradient(0deg,color-mix(in srgb,var(--pc) 22%,#000),color-mix(in srgb,var(--pc) 55%,#000))}
+#game[data-tvfx="on"] .pfx .wl{clip-path:polygon(0 var(--bh),var(--dx) var(--dt),var(--dx) calc(100% - var(--db)),0 100%);background:linear-gradient(90deg,color-mix(in srgb,var(--pc) 12%,#000),color-mix(in srgb,var(--pc) 38%,#000))}
+#game[data-tvfx="on"] .pfx .wr{clip-path:polygon(100% var(--bh),100% 100%,calc(100% - var(--dx)) calc(100% - var(--db)),calc(100% - var(--dx)) var(--dt));background:linear-gradient(270deg,color-mix(in srgb,var(--pc) 12%,#000),color-mix(in srgb,var(--pc) 38%,#000))}
+/* the doorway's rim, in front of the room */
+#game[data-tvfx="on"] .pfx::before{content:"";position:absolute;inset:0;z-index:3;border-radius:inherit;box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--pc) 60%,#fff),inset 0 0 0 5px rgba(0,0,0,.55),inset 0 0 0 6px color-mix(in srgb,var(--pc) 35%,transparent)}
+/* motes: two layers of dots drifting up at different speeds, so they read at different depths */
+#game[data-tvfx="on"] .pfx i,#game[data-tvfx="on"] .pfx::after{content:"";position:absolute;left:var(--dx);right:var(--dx);top:0;height:200%;z-index:2;will-change:transform;
+  background-image:radial-gradient(circle,color-mix(in srgb,var(--pc) 60%,#fff) 0 1.4px,transparent 2.4px),radial-gradient(circle,rgba(255,255,255,.7) 0 1px,transparent 2px);
+  background-size:41px 57px,67px 83px;background-position:0 0,23px 31px;opacity:.55;animation:tvmotes 26s linear infinite}
+#game[data-tvfx="on"] .pfx::after{background-size:89px 107px,131px 149px;background-position:11px 7px,53px 71px;opacity:.85;animation-duration:15s}
+@keyframes tvmotes{from{transform:translateY(0)}to{transform:translateY(-50%)}}
+/* the life total hovers out in front of the doorway */
+#game[data-tvfx="on"] .plife{--x1:color-mix(in srgb,var(--pc) 55%,#000);--x2:color-mix(in srgb,var(--pc) 30%,#000);
+  text-shadow:0 1px 0 var(--x1),0 2px 0 var(--x1),0 3px 0 var(--x1),0 4px 0 var(--x2),0 5px 0 var(--x2),0 6px 0 var(--x2),0 20px 10px rgba(0,0,0,.55),0 34px 28px rgba(0,0,0,.55),0 0 36px color-mix(in srgb,var(--pc) 70%,transparent);
+  animation:tvhover 6s ease-in-out infinite}
+#game[data-tvfx="on"] .pcell:nth-child(2n) .plife{animation-delay:-2s}#game[data-tvfx="on"] .pcell:nth-child(3n) .plife{animation-delay:-4s}
+@keyframes tvhover{0%,100%{translate:0 0;scale:1}50%{translate:0 -7px;scale:1.04}}
+/* a life change bursts out toward the room */
+#game[data-tvfx="on"] .pdelta.on{animation:tvburst .9s cubic-bezier(.2,.8,.3,1)}
+@keyframes tvburst{0%{scale:.6;opacity:0}35%{scale:1.6;opacity:1}100%{scale:1;opacity:1}}
+#game[data-tvfx="on"]:not([data-glow=off]) .pinner.active .pfx .wb{background:linear-gradient(0deg,color-mix(in srgb,var(--g,var(--pc)) 35%,#000),color-mix(in srgb,var(--g,var(--pc)) 85%,#000))}
+#game[data-tvfx="on"]:not([data-glow=off]) .pinner.active .pbg{box-shadow:0 0 0 2px color-mix(in srgb,var(--g,var(--pc)) 75%,#fff),0 0 40px color-mix(in srgb,var(--g,var(--pc)) 70%,transparent)}
+#game[data-tvfx="on"] .pinner.ko .pfx::after{display:none}#game[data-tvfx="on"] .pinner.ko .plife{animation:none}
+@media (prefers-reduced-motion:reduce){#game[data-tvfx="on"] .pfx::after{display:none}#game[data-tvfx="on"] .pfx i,#game[data-tvfx="on"] .plife,#game[data-tvfx="on"] .pdelta.on{animation:none}}
 @keyframes pflash{from{opacity:1}to{opacity:0}}
 .pbg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,.15) 40%,rgba(0,0,0,.55))}
 .pinner.active{--g:var(--glow,color-mix(in srgb,var(--pc) 70%,#fff));box-shadow:inset 0 0 0 4px var(--g),0 0 34px color-mix(in srgb,var(--g) 60%,transparent)}
