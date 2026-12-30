@@ -167,11 +167,11 @@
       (online ? "" : '<p class="err center">Reconnecting… your taps will go through once you\'re back online.</p>') +
       clockRow(me) + alertRow() +
       (opps.length ? '<h2>Commander damage you took</h2><div class="cmds">' + opps.map((q) => [0, q.art2 ? 1 : -1].filter((s) => s >= 0).map((slot) => {
-        const v = cmdOf(me, q.id)[slot];
+        const v = cmdShown(me, q.id, slot);
         return '<div class="cmd' + (v >= 21 ? " lethal" : "") + '" style="--pc:' + q.color + '"><i></i><span>' + esc(q.name) + (slot ? " (partner)" : "") + '</span><button data-cmd="' + q.id + ":" + slot + ':-1" aria-label="Less">−</button><b data-cv="' + q.id + ":" + slot + '">' + v + '</b><button data-cmd="' + q.id + ":" + slot + ':1" aria-label="More">+</button></div>';
       }).join("")).join("") + '</div><p class="mute small">Commander damage also comes off your life. 21 from one commander loses the game (rule 903.10a).</p>' : "") +
       "<h2>Counters</h2><div class=\"cts\">" + COUNTERS.map((d) => {
-        const v = c[d.k] || 0;
+        const v = ctShown(c, d.k);
         return d.flag
           ? '<button class="ct flag' + (v ? " on" : "") + '" data-ct="' + d.k + ':1"><span class="ic">' + d.icon + "</span>" + esc(d.label) + "</button>"
           : '<div class="ct' + (v ? " on" : "") + '"><span class="ic">' + d.icon + '</span><span class="l">' + esc(d.label) + '</span><button data-ct="' + d.k + ':-1" aria-label="Less">−</button><b data-ctv="' + d.k + '">' + v + '</b><button data-ct="' + d.k + ':1" aria-label="More">+</button></div>';
@@ -470,6 +470,47 @@
     const el = $("#delta"); if (el) { el.textContent = (pend.v > 0 ? "+" : "") + pend.v; el.className = "delta on" + (pend.v < 0 ? " neg" : ""); }
     pend.t = setTimeout(() => { pend.v = 0; const e = $("#delta"); if (e) e.className = "delta"; }, 1600);
   }
+  // A counter or commander damage tap shows on this phone straight away, before the table answers.
+  // The phone keeps showing what it asked for until the table shows the same number; if the table
+  // hasn't after 20 seconds, the phone goes back to the table's number and says so.
+  const ovr = {};   // "ct:poison" or "cmd:2:0" -> { v, seat, timer }
+  function shown(key, real) {
+    const o = ovr[key];
+    if (!o) return real;
+    if (o.seat !== mySeat() || o.v === real) { clearTimeout(o.timer); delete ovr[key]; return real; }
+    return o.v;
+  }
+  function want(key, v) {
+    if (ovr[key]) clearTimeout(ovr[key].timer);
+    const o = ovr[key] = { v, seat: mySeat(), timer: 0 };
+    o.timer = setTimeout(() => {
+      if (ovr[key] !== o) return;
+      delete ovr[key];
+      if (view !== "game" || !$("#life") || !P(mySeat())) return;
+      setNote("The table hasn't shown that change yet. Check that Play is open on the table.", 9000);
+      patch(); patchTop();
+    }, 20000);
+  }
+  const clearOvr = () => Object.keys(ovr).forEach((k) => { clearTimeout(ovr[k].timer); delete ovr[k]; });
+  const ctShown = (c, k) => shown("ct:" + k, (COUNTERS.find((d) => d.k === k) || {}).flag ? (c[k] ? 1 : 0) : (c[k] || 0));
+  const cmdShown = (me, from, slot) => shown("cmd:" + from + ":" + slot, cmdOf(me, from)[slot]);
+  function ctTap(k, d) {
+    const me = P(mySeat()), def = COUNTERS.find((x) => x.k === k);
+    if (me && def) {
+      const now = ctShown(me.c || {}, k);
+      want("ct:" + k, def.flag ? (now ? 0 : 1) : Math.max(0, now + d * (def.step || 1)));
+      if ($("#life")) patch();
+    }
+    return send({ a: "counter", k, d });
+  }
+  function cmdTap(from, slot, d) {
+    const me = P(mySeat());
+    if (me) {
+      const now = cmdShown(me, from, slot);
+      if (now + d >= 0) { want("cmd:" + from + ":" + slot, now + d); bump(-d); if ($("#life")) patch(); }   // commander damage also costs life
+    }
+    return send({ a: "cmd", from, slot, d });
+  }
 
   // Shows a name or background change on this phone straight away, and says when the table has it.
   const anyWait = () => Object.keys(waits).length > 0;
@@ -493,6 +534,7 @@
     if (ms) setNote.t = setTimeout(() => { if (note === t) { note = ""; patchTop(); } }, ms);
   }
   function clearWaits() {
+    clearOvr();
     Object.keys(waits).forEach((k) => { clearTimeout(waits[k].timer); delete waits[k]; });
     clearTimeout(setNote.t); note = "";
   }
@@ -573,12 +615,12 @@
     const bg = $(".me .bg"); if (bg) bg.style.backgroundPosition = posCss(me);
     posSync(me);
     document.querySelectorAll("[data-cv]").forEach((el) => {
-      const [from, slot] = el.dataset.cv.split(":").map(Number), v = cmdOf(me, from)[slot];
+      const [from, slot] = el.dataset.cv.split(":").map(Number), v = cmdShown(me, from, slot);
       el.textContent = v; el.parentElement.classList.toggle("lethal", v >= 21);
     });
     const c = me.c || {};
-    document.querySelectorAll("[data-ctv]").forEach((el) => { const v = c[el.dataset.ctv] || 0; el.textContent = v; el.parentElement.classList.toggle("on", !!v); });
-    document.querySelectorAll(".ct.flag").forEach((el) => el.classList.toggle("on", !!c[el.dataset.ct.split(":")[0]]));
+    document.querySelectorAll("[data-ctv]").forEach((el) => { const v = ctShown(c, el.dataset.ctv); el.textContent = v; el.parentElement.classList.toggle("on", !!v); });
+    document.querySelectorAll(".ct.flag").forEach((el) => el.classList.toggle("on", !!ctShown(c, el.dataset.ct.split(":")[0])));
     document.querySelectorAll("[data-tl]").forEach((el) => { const q = P(+el.dataset.tl); if (q) { el.textContent = q.life; el.parentElement.classList.toggle("ko", !!q.ko); } });
   }
   function send(op) {
@@ -595,8 +637,8 @@
   let hold = null, swallow = null;   // one held finger at a time; a second finger's taps count as usual
   function step(b) {
     if (b.dataset.d) { const d = +b.dataset.d * 10; bump(d); return send({ a: "life", d }); }
-    if (b.dataset.cmd) { const [from, slot, d] = b.dataset.cmd.split(":").map(Number); return send({ a: "cmd", from, slot, d }); }
-    if (b.dataset.ct) { const [k, d] = b.dataset.ct.split(":"); return send({ a: "counter", k, d: +d }); }
+    if (b.dataset.cmd) { const [from, slot, d] = b.dataset.cmd.split(":").map(Number); return cmdTap(from, slot, d); }
+    if (b.dataset.ct) { const [k, d] = b.dataset.ct.split(":"); return ctTap(k, +d); }
   }
   function endHold(e) {
     if (!hold || (e && e.pointerId !== hold.id)) return;
@@ -632,8 +674,8 @@
     }
     const b = e.target.closest("button"); if (!b || b.disabled) return;
     if (b.dataset.d) { const d = +b.dataset.d; bump(d); return send({ a: "life", d }); }
-    if (b.dataset.cmd) { const [from, slot, d] = b.dataset.cmd.split(":").map(Number); return send({ a: "cmd", from, slot, d }); }
-    if (b.dataset.ct) { const [k, d] = b.dataset.ct.split(":"); return send({ a: "counter", k, d: +d }); }
+    if (b.dataset.cmd) { const [from, slot, d] = b.dataset.cmd.split(":").map(Number); return cmdTap(from, slot, d); }
+    if (b.dataset.ct) { const [k, d] = b.dataset.ct.split(":"); return ctTap(k, +d); }
     if (b.dataset.seat) {
       const pid = +b.dataset.seat, who = (players().find((q) => q.id === pid) || {}).name || "that player";
       const held = () => "Another phone or browser still has " + who + ". If that's you, open the table, tap 📱 at the top, tap Free next to " + who + ", then tap " + who + " here again.";
