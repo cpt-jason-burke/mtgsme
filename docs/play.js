@@ -716,7 +716,10 @@
       '<section class="gm-sec"><label class="gm-lbl">Version</label><div class="gm-note gm-ver">' + (window.MTG_VERSION ? MTG_VERSION.label() : "Unknown") + '</div><div class="gm-note" id="gvernew">Checking for a newer push…</div></section>';
     if (window.MTG_VERSION) MTG_VERSION.check().then((l) => {
       const el = document.getElementById("gvernew"); if (!el) return;
-      el.textContent = !l ? "Couldn't check for a newer push just now." : l.n > MTG_VERSION.n ? "Build " + l.n + " (pushed " + MTG_VERSION.when(l.at) + ") is out. Close the Magic tab and open it again." : "This is the newest push.";
+      if (!l) { el.textContent = "Couldn't check for a newer push just now."; return; }
+      if (!MTG_VERSION.newer(l)) { el.textContent = "This is the newest push."; return; }
+      el.innerHTML = "Build " + l.n + " (pushed " + esc(MTG_VERSION.when(l.at)) + ') is out. <button class="gm-chip on" data-vload>Load it</button>';
+      el.querySelector("[data-vload]").addEventListener("click", () => MTG_VERSION.reload(l));
     });
     modal("Game", body, (e) => {
       const t = e.target.closest("button"); if (!t) return;
