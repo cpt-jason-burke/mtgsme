@@ -338,16 +338,45 @@
   function sizePanels() {
     document.querySelectorAll("#game .pcell").forEach((cell) => {
       const inner = cell.firstElementChild, r = +cell.dataset.rot, w = cell.clientWidth, h = cell.clientHeight;
-      const side = Math.abs(r) === 90;
-      inner.style.width = (side ? h : w) + "px"; inner.style.height = (side ? w : h) + "px";
-      inner.style.transform = "translate(-50%,-50%) rotate(" + r + "deg)";
+      const side = Math.abs(r) === 90, ih = side ? w : h;
+      inner.style.width = (side ? h : w) + "px"; inner.style.height = ih + "px";
+      inner.style.transform = "translate(-50%,-50%) rotate(" + r + "deg)" + tiltMatrix(+cell.dataset.seat, ih);
     });
+  }
+  // Turning and tilting belong to a spot at the table, not to a player, so a player who moves
+  // seats gets the new spot's setting. Kept per screen layout (portrait or landscape, and how
+  // many players), since each layout puts the spots somewhere else. View only: phones don't see it.
+  const viewKey = () => (window.innerHeight >= window.innerWidth ? "p" : "l") + game.players.length;
+  function seatView(i) { const v = ((opts.seatView || {})[viewKey()] || [])[i] || {}; return { turn: +v.turn || 0, off: !!v.off }; }
+  function setSeatView(i, ch) {
+    const all = opts.seatView = opts.seatView || {}, list = all[viewKey()] = all[viewKey()] || [];
+    list[i] = { ...seatView(i), ...ch }; store.set(OPTS, opts);
+  }
+  // A spot's turn of its panel, in quarter turns, kept between -90 and 180.
+  const turnRot = (r) => { r = ((r % 360) + 360) % 360; return r > 180 ? r - 360 : r; };
+  // Tilted panels: a player looking across a flat tablet sees their panel squashed, its far end
+  // smallest. Each panel is drawn the other way round, narrow at the edge near its player and
+  // stretched toward the far edge, so from that player's seat it reads closer to upright.
+  // k is how wide the near edge is, as a share of the far edge. The map keeps the panel's four
+  // corners inside its own space, so taps still land on what the player sees.
+  function tiltK(seat) {
+    if (!(seat >= 0) || opts.screen === "tv" || !opts.tilt || seatView(seat).off) return 1;
+    const amt = Math.min(40, Math.max(10, opts.tiltAmt == null ? 25 : +opts.tiltAmt || 25));
+    return 1 - amt / 100;
+  }
+  function tiltMatrix(seat, h) {
+    const k = tiltK(seat);
+    if (k >= 1 || !(h > 0)) return "";
+    const g = (1 - k) / (1 + k), a = 1 - g, G = 2 * g / h, F = g * h / 2;
+    return " matrix3d(" + [a, 0, 0, 0, 0, 1, 0, G, 0, 0, 1, 0, 0, F, 0, 1].map((x) => +x.toFixed(6)).join(",") + ")";
   }
   function panel(p, rot, pos) {
     const opps = game.players.filter((q) => q.id !== p.id);
     const tiles = opps.map((q) => [0, q.art2 ? 1 : -1].filter((s) => s >= 0).map((slot) =>
       '<button class="ctile2" data-cmd="' + p.id + ":" + q.id + ":" + slot + '" style="--pc:' + q.color + '" data-art="' + esc(slot ? q.art2 : q.art) + '"><b data-cv="' + p.id + ":" + q.id + ":" + slot + '">0</b><i>' + esc(shortName(q.name)) + "</i></button>").join("")).join("");
-    return '<div class="pcell" data-rot="' + rot + '" style="' + pos + '"><div class="pinner' + (cmdLine(p) ? " hascmd" : "") + '" data-pid="' + p.id + '" style="--pc:' + p.color + '">' +
+    const seat = game.players.indexOf(p);
+    if (opts.screen !== "tv") rot = turnRot(rot + seatView(seat).turn);
+    return '<div class="pcell" data-rot="' + rot + '" data-seat="' + seat + '" style="' + pos + '"><div class="pinner' + (cmdLine(p) ? " hascmd" : "") + '" data-pid="' + p.id + '" style="--pc:' + p.color + '">' +
       '<div class="pbg" data-art="' + esc(p.art) + '" style="background-position:' + artPos(p) + '"></div>' +
       '<div class="pzone plus" data-z="' + p.id + ':1"><span>+</span></div><div class="pzone minus" data-z="' + p.id + ':-1"><span>−</span></div>' +
       '<button class="pname" data-menu="' + p.id + '">' + banner(p) + "</button>" +
@@ -562,7 +591,7 @@
 
   function playerMenu(pid, tab) {
     if (tab !== "player") pickingArt2 = false;
-    const p = P(pid), opps = game.players.filter((q) => q.id !== pid);
+    const p = P(pid), opps = game.players.filter((q) => q.id !== pid), sv = seatView(game.players.indexOf(p));
     const tabs = '<div class="gm-tabs">' + [["player", "Player"], ["counters", "Counters"], ["cmd", "Commander damage"]].map(([k, l]) => '<button data-tab="' + k + '" class="' + (k === tab ? "on" : "") + '">' + l + "</button>").join("") + "</div>";
     let body = tabs;
     if (tab === "player") {
@@ -577,6 +606,9 @@
         '<div class="gm-row"><button class="gm-chip" data-art2>Partner or second commander art' + (p.art2 ? ": " + esc(artFull(p.art2)) : "") + "</button>" + (p.art2 ? '<button class="gm-chip" data-clear2>Remove</button>' : "") + "</div>" +
         '<label class="gm-lbl">Color</label><div class="gm-row">' + COLORS.map((c) => '<button class="gm-sw' + (c === p.color ? " on" : "") + '" data-color="' + c + '" style="background:' + c + '"></button>').join("") + "</div>" +
         '<label class="gm-lbl">Profiles</label><div class="gm-row">' + profs.map((f, i) => '<button class="gm-chip" data-prof="' + i + '">' + esc(f.name) + "</button>").join("") + '<button class="gm-chip on" data-saveprof>Save as profile</button></div>' +
+        (opts.screen !== "tv" ? '<label class="gm-lbl">Panel direction</label><div class="gm-row"><button class="gm-chip" data-turn>↻ Turn this panel</button>' + (sv.turn ? '<button class="gm-chip" data-turn0>Back to its seat</button>' : "") +
+          (opts.tilt ? '<button class="gm-chip' + (sv.off ? "" : " on") + '" data-ptilt>Tilt ' + (sv.off ? "off" : "on") + " for this panel</button>" : "") +
+          '</div><div class="gm-note">Turn the panel a quarter at a time until its numbers face where ' + esc(p.name) + " sits. This setting stays with this spot on the table if players swap seats." + (opts.tilt ? " The tilt turns with it." : " Tilted panels are in ☰ → Tilted panels.") + "</div>" : "") +
         '<div class="gm-row"><button class="gm-chip' + (p.ko ? " on" : "") + '" data-ko>' + (p.ko ? "Back in the game" : "Mark as knocked out") + "</button></div>";
     } else if (tab === "counters") {
       body += '<div class="gm-grid">' + COUNTERS.map((d) => {
@@ -609,6 +641,10 @@
       if (t.dataset.prof) { const f = store.get(PROFILES, [])[+t.dataset.prof]; Object.assign(p, { name: f.name, art: f.art, art2: f.art2 || null, artY: f.artY != null ? f.artY : null, isCmd: !!f.isCmd, color: f.color || p.color }); save(); render(); return playerMenu(pid, "player"); }
       if (t.dataset.saveprof !== undefined) { const profs = store.get(PROFILES, []).filter((f) => f.name !== p.name); profs.push({ name: p.name, art: p.art, art2: p.art2, artY: p.artY, isCmd: !!p.isCmd, color: p.color }); store.set(PROFILES, profs.slice(-30)); return playerMenu(pid, "player"); }
       if (t.dataset.ko !== undefined) { if (!p.ko) markDead(pid); else revive(pid); return playerMenu(pid, "player"); }
+      const seat = game.players.indexOf(p);
+      if (t.dataset.turn !== undefined) { setSeatView(seat, { turn: (seatView(seat).turn + 90) % 360 }); render(); return playerMenu(pid, "player"); }
+      if (t.dataset.turn0 !== undefined) { setSeatView(seat, { turn: 0 }); render(); return playerMenu(pid, "player"); }
+      if (t.dataset.ptilt !== undefined) { setSeatView(seat, { off: !seatView(seat).off }); sizePanels(); return playerMenu(pid, "player"); }
     });
     hydrateArt(bg);
     const alts = $("#partalt");
@@ -657,6 +693,9 @@
       '<div class="gm-row">' + [["middle", "In the middle"], ["top", "Under the name"]].map(([k, l]) => '<button class="gm-chip' + ((opts.lpos || "middle") === k ? " on" : "") + '" data-lpos="' + k + '">' + l + "</button>").join("") + "</div>" +
       '<div class="gm-row">' + [["player", "Player's color"], ["white", "White"], ["gold", "Gold"]].map(([k, l]) => '<button class="gm-chip' + ((opts.lcolor || "player") === k ? " on" : "") + '" data-lcolor="' + k + '">' + l + "</button>").join("") + "</div>" +
       '<label class="gm-lbl">Screen</label><div class="gm-row">' + [["table", "Tablet on the table"], ["tv", "TV or casting"]].map(([k, l]) => '<button class="gm-chip' + ((opts.screen || "table") === k ? " on" : "") + '" data-screen="' + k + '">' + l + "</button>").join("") + '</div><div class="gm-note">Tablet turns each player\'s numbers to face their seat. TV keeps every player upright.</div>' +
+      (opts.screen !== "tv" ? '<label class="gm-lbl">Tilted panels</label><div class="gm-row"><button class="gm-chip' + (opts.tilt ? " on" : "") + '" data-tilt>Tilt ' + (opts.tilt ? "on" : "off") + "</button></div>" +
+        (opts.tilt ? '<label class="gm-lbl" for="gtilt">How strong</label><input type="range" class="gm-range" id="gtilt" min="10" max="40" step="5" value="' + (opts.tiltAmt == null ? 25 : opts.tiltAmt) + '" aria-label="How strong the tilt is">' : "") +
+        '<div class="gm-note">Each panel is stretched away from its own player so it reads better from their seat at a low angle. Players farther from the tablet need a stronger tilt. Turn a panel or switch its tilt off in that player\'s menu.</div>' : "") +
       '<label class="gm-lbl">Turn glow</label><div class="gm-row">' + GLOWS.map(([k, l, c]) => '<button class="gm-chip' + ((opts.glow || "ember") === k ? " on" : "") + '" data-glow="' + k + '">' + (c ? '<i class="gm-dot" style="background:' + c + '"></i>' : "") + l + "</button>").join("") + "</div>" +
       '<label class="gm-lbl">Suggestion box</label><div class="gm-row"><button class="gm-chip" data-ideas>Read suggestions (' + store.get(IDEAS, []).length + ")</button></div>" +
       '<label class="gm-lbl">Table sounds</label><div class="gm-row"><button class="gm-chip' + (opts.sounds !== false ? " on" : "") + '" data-snd>Sounds ' + (opts.sounds !== false ? "on" : "off") + "</button></div>" +
@@ -688,7 +727,10 @@
       }
       if (t.dataset.hear) { if (window.MTGPlaySounds) MTGPlaySounds.unlock().then(() => MTGPlaySounds.play(t.dataset.hear, true)); return; }
       if (t.dataset.hap !== undefined) { opts.haptics = !opts.haptics; store.set(OPTS, opts); haptic(); return gameMenu(); }
+      if (t.dataset.tilt !== undefined) { opts.tilt = !opts.tilt; store.set(OPTS, opts); sizePanels(); return gameMenu(); }
     });
+    const tr = $("#gtilt");
+    if (tr) tr.addEventListener("input", () => { opts.tiltAmt = +tr.value; store.set(OPTS, opts); sizePanels(); });
   }
 
   function diceMenu(result) {
