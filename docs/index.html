@@ -406,6 +406,29 @@ body.ingame{overflow:hidden}
 .pinner{position:absolute;left:50%;top:50%;overflow:hidden;border-radius:18px;background:color-mix(in srgb,var(--pc) 35%,#111)}
 .pbg{position:absolute;inset:0;background:center 30%/cover no-repeat}
 .pflash{position:absolute;inset:0;border-radius:inherit;border:4px solid #fff;pointer-events:none;z-index:5;animation:pflash 1.2s ease-out forwards}
+/* Tilted panels, bold look: each panel reads as a lit slab standing up off the table. The tilt map
+   projects all of this too, so rims, grid lines and the light sweep recede toward the far edge. */
+.pfx{display:none}
+#game[data-tlook="bold"] .pcell.tilted{background:radial-gradient(ellipse at 50% 50%,color-mix(in srgb,var(--pc) 38%,transparent),transparent 70%)}
+#game[data-tlook="bold"] .pinner.tilted .pfx{display:block;position:absolute;inset:0;z-index:0;pointer-events:none;border-radius:inherit;overflow:hidden}
+#game[data-tlook="bold"] .pinner.tilted .pfx::before{content:"";position:absolute;inset:0;border-radius:inherit;z-index:2;
+  box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--pc) 65%,#fff),inset 0 0 0 7px rgba(0,0,0,.35),inset 0 -22px 0 -6px color-mix(in srgb,var(--pc) 50%,#000),inset 0 -26px 26px -8px rgba(0,0,0,.65),inset 0 70px 70px -40px color-mix(in srgb,var(--pc) 55%,transparent)}
+#game[data-tlook="bold"] .pinner.tilted .pfx::after{content:"";position:absolute;inset:0;opacity:.9;
+  background:repeating-linear-gradient(0deg,rgba(255,255,255,.075) 0 1px,transparent 1px 30px),repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 1px,transparent 1px 30px);
+  -webkit-mask-image:linear-gradient(0deg,transparent 8%,#000 75%);mask-image:linear-gradient(0deg,transparent 8%,#000 75%)}
+#game[data-tlook="bold"] .pinner.tilted .pfx i{position:absolute;top:-20%;bottom:-20%;left:0;width:45%;z-index:1;transform:translateX(-170%) skewX(-14deg);will-change:transform;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.12) 40%,rgba(255,255,255,.3) 50%,rgba(255,255,255,.12) 60%,transparent);animation:psweep 8s ease-in-out infinite}
+@keyframes psweep{0%,62%{transform:translateX(-170%) skewX(-14deg)}100%{transform:translateX(320%) skewX(-14deg)}}
+#game .pinner.ko .pfx i{animation:none;display:none}
+/* block letters: a solid edge below each digit, so from a low seat the number reads thick and standing */
+#game[data-tlook="bold"] .pinner.tilted .plife{--x1:color-mix(in srgb,var(--pc) 55%,#000);--x2:color-mix(in srgb,var(--pc) 35%,#000);--x3:color-mix(in srgb,var(--pc) 18%,#000);
+  text-shadow:0 1px 0 var(--x1),0 2px 0 var(--x1),0 3px 0 var(--x1),0 4px 0 var(--x2),0 5px 0 var(--x2),0 6px 0 var(--x2),0 7px 0 var(--x3),0 8px 0 var(--x3),0 9px 0 var(--x3),0 12px 6px rgba(0,0,0,.7),0 22px 34px rgba(0,0,0,.8),0 -10px 40px color-mix(in srgb,var(--pc) 60%,transparent);
+  -webkit-text-stroke:1px rgba(0,0,0,.35)}
+#game[data-tlook="bold"] .pinner.tilted .pname{background:linear-gradient(180deg,color-mix(in srgb,var(--pc) 60%,#000),rgba(0,0,0,.55));border-bottom:2px solid color-mix(in srgb,var(--pc) 70%,#fff);letter-spacing:.03em;text-shadow:0 2px 0 rgba(0,0,0,.6),0 0 12px color-mix(in srgb,var(--pc) 60%,transparent)}
+#game[data-tlook="bold"] .pinner.tilted .pzone span{text-shadow:0 2px 0 rgba(0,0,0,.6),0 0 14px color-mix(in srgb,var(--pc) 70%,transparent);color:rgba(255,255,255,.8)}
+#game[data-tlook="bold"] .pinner.tilted .pbadges span{box-shadow:0 3px 0 rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.18);border:1px solid color-mix(in srgb,var(--pc) 45%,transparent)}
+#game[data-tlook="bold"] .pinner.tilted .ctile2{box-shadow:0 4px 0 rgba(0,0,0,.55)}
+@media (prefers-reduced-motion:reduce){#game .pfx i{animation:none;display:none}}
 @keyframes pflash{from{opacity:1}to{opacity:0}}
 .pbg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,.15) 40%,rgba(0,0,0,.55))}
 .pinner.active{--g:var(--glow,color-mix(in srgb,var(--pc) 70%,#fff));box-shadow:inset 0 0 0 4px var(--g),0 0 34px color-mix(in srgb,var(--g) 60%,transparent)}
