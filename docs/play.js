@@ -54,7 +54,7 @@
     const seats = (o.seats || []).slice(0, o.count);
     const prev = game ? game.players.map((p) => p.id) : [];   // seats are passed in the current players' order
     let players = Array.from({ length: o.count }, (_, i) => ({
-      id: i, name: (seats[i] && seats[i].name) || "Player " + (i + 1), art: (seats[i] && seats[i].art) || null, art2: (seats[i] && seats[i].art2) || null, artY: seats[i] && seats[i].artY != null ? seats[i].artY : null, isCmd: !!(seats[i] && seats[i].isCmd),
+      id: i, name: (seats[i] && seats[i].name) || "Player " + (i + 1), art: (seats[i] && seats[i].art) || null, art2: (seats[i] && seats[i].art2) || null, artY: seats[i] && seats[i].artY != null ? seats[i].artY : null, isCmd: !!(seats[i] && seats[i].isCmd), turn: (seats[i] && seats[i].turn) || 0, tiltOff: !!(seats[i] && seats[i].tiltOff),
       color: (seats[i] && seats[i].color) || COLORS[i % COLORS.length], life: o.life, c: {}, cmd: {}, ko: false, time: 0,
     }));
     if (o.random) players = shuffle(players);
@@ -338,15 +338,34 @@
   function sizePanels() {
     document.querySelectorAll("#game .pcell").forEach((cell) => {
       const inner = cell.firstElementChild, r = +cell.dataset.rot, w = cell.clientWidth, h = cell.clientHeight;
-      const side = Math.abs(r) === 90;
-      inner.style.width = (side ? h : w) + "px"; inner.style.height = (side ? w : h) + "px";
-      inner.style.transform = "translate(-50%,-50%) rotate(" + r + "deg)";
+      const side = Math.abs(r) === 90, ih = side ? w : h;
+      inner.style.width = (side ? h : w) + "px"; inner.style.height = ih + "px";
+      inner.style.transform = "translate(-50%,-50%) rotate(" + r + "deg)" + tiltMatrix(P(+inner.dataset.pid), ih);
     });
+  }
+  // A player's own turn of their panel, in quarter turns, kept between -90 and 180.
+  const turnRot = (r) => { r = ((r % 360) + 360) % 360; return r > 180 ? r - 360 : r; };
+  // Tilted panels: a player looking across a flat tablet sees their panel squashed, its far end
+  // smallest. Each panel is drawn the other way round, narrow at the edge near its player and
+  // stretched toward the far edge, so from that player's seat it reads closer to upright.
+  // k is how wide the near edge is, as a share of the far edge. The map keeps the panel's four
+  // corners inside its own space, so taps still land on what the player sees.
+  function tiltK(p) {
+    if (!p || opts.screen === "tv" || !opts.tilt || p.tiltOff) return 1;
+    const amt = Math.min(50, Math.max(10, opts.tiltAmt == null ? 30 : +opts.tiltAmt || 30));
+    return 1 - amt / 100;
+  }
+  function tiltMatrix(p, h) {
+    const k = tiltK(p);
+    if (k >= 1 || !(h > 0)) return "";
+    const g = (1 - k) / (1 + k), a = 1 - g, G = 2 * g / h, F = g * h / 2;
+    return " matrix3d(" + [a, 0, 0, 0, 0, 1, 0, G, 0, 0, 1, 0, 0, F, 0, 1].map((x) => +x.toFixed(6)).join(",") + ")";
   }
   function panel(p, rot, pos) {
     const opps = game.players.filter((q) => q.id !== p.id);
     const tiles = opps.map((q) => [0, q.art2 ? 1 : -1].filter((s) => s >= 0).map((slot) =>
       '<button class="ctile2" data-cmd="' + p.id + ":" + q.id + ":" + slot + '" style="--pc:' + q.color + '" data-art="' + esc(slot ? q.art2 : q.art) + '"><b data-cv="' + p.id + ":" + q.id + ":" + slot + '">0</b><i>' + esc(shortName(q.name)) + "</i></button>").join("")).join("");
+    if (opts.screen !== "tv") rot = turnRot(rot + (p.turn || 0));
     return '<div class="pcell" data-rot="' + rot + '" style="' + pos + '"><div class="pinner' + (cmdLine(p) ? " hascmd" : "") + '" data-pid="' + p.id + '" style="--pc:' + p.color + '">' +
       '<div class="pbg" data-art="' + esc(p.art) + '" style="background-position:' + artPos(p) + '"></div>' +
       '<div class="pzone plus" data-z="' + p.id + ':1"><span>+</span></div><div class="pzone minus" data-z="' + p.id + ':-1"><span>−</span></div>' +
@@ -577,6 +596,9 @@
         '<div class="gm-row"><button class="gm-chip" data-art2>Partner or second commander art' + (p.art2 ? ": " + esc(artFull(p.art2)) : "") + "</button>" + (p.art2 ? '<button class="gm-chip" data-clear2>Remove</button>' : "") + "</div>" +
         '<label class="gm-lbl">Color</label><div class="gm-row">' + COLORS.map((c) => '<button class="gm-sw' + (c === p.color ? " on" : "") + '" data-color="' + c + '" style="background:' + c + '"></button>').join("") + "</div>" +
         '<label class="gm-lbl">Profiles</label><div class="gm-row">' + profs.map((f, i) => '<button class="gm-chip" data-prof="' + i + '">' + esc(f.name) + "</button>").join("") + '<button class="gm-chip on" data-saveprof>Save as profile</button></div>' +
+        (opts.screen !== "tv" ? '<label class="gm-lbl">Panel direction</label><div class="gm-row"><button class="gm-chip" data-turn>↻ Turn this panel</button>' + (p.turn ? '<button class="gm-chip" data-turn0>Back to its seat</button>' : "") +
+          (opts.tilt ? '<button class="gm-chip' + (p.tiltOff ? "" : " on") + '" data-ptilt>Tilt ' + (p.tiltOff ? "off" : "on") + " for this panel</button>" : "") +
+          '</div><div class="gm-note">Turn the panel a quarter at a time until its numbers face where ' + esc(p.name) + " sits." + (opts.tilt ? " The tilt turns with it." : " Tilted panels are in ☰ → Tilted panels.") + "</div>" : "") +
         '<div class="gm-row"><button class="gm-chip' + (p.ko ? " on" : "") + '" data-ko>' + (p.ko ? "Back in the game" : "Mark as knocked out") + "</button></div>";
     } else if (tab === "counters") {
       body += '<div class="gm-grid">' + COUNTERS.map((d) => {
@@ -609,6 +631,9 @@
       if (t.dataset.prof) { const f = store.get(PROFILES, [])[+t.dataset.prof]; Object.assign(p, { name: f.name, art: f.art, art2: f.art2 || null, artY: f.artY != null ? f.artY : null, isCmd: !!f.isCmd, color: f.color || p.color }); save(); render(); return playerMenu(pid, "player"); }
       if (t.dataset.saveprof !== undefined) { const profs = store.get(PROFILES, []).filter((f) => f.name !== p.name); profs.push({ name: p.name, art: p.art, art2: p.art2, artY: p.artY, isCmd: !!p.isCmd, color: p.color }); store.set(PROFILES, profs.slice(-30)); return playerMenu(pid, "player"); }
       if (t.dataset.ko !== undefined) { if (!p.ko) markDead(pid); else revive(pid); return playerMenu(pid, "player"); }
+      if (t.dataset.turn !== undefined) { p.turn = ((p.turn || 0) + 90) % 360; save(); render(); return playerMenu(pid, "player"); }
+      if (t.dataset.turn0 !== undefined) { p.turn = 0; save(); render(); return playerMenu(pid, "player"); }
+      if (t.dataset.ptilt !== undefined) { p.tiltOff = !p.tiltOff; save(); sizePanels(); return playerMenu(pid, "player"); }
     });
     hydrateArt(bg);
     const alts = $("#partalt");
@@ -657,6 +682,9 @@
       '<div class="gm-row">' + [["middle", "In the middle"], ["top", "Under the name"]].map(([k, l]) => '<button class="gm-chip' + ((opts.lpos || "middle") === k ? " on" : "") + '" data-lpos="' + k + '">' + l + "</button>").join("") + "</div>" +
       '<div class="gm-row">' + [["player", "Player's color"], ["white", "White"], ["gold", "Gold"]].map(([k, l]) => '<button class="gm-chip' + ((opts.lcolor || "player") === k ? " on" : "") + '" data-lcolor="' + k + '">' + l + "</button>").join("") + "</div>" +
       '<label class="gm-lbl">Screen</label><div class="gm-row">' + [["table", "Tablet on the table"], ["tv", "TV or casting"]].map(([k, l]) => '<button class="gm-chip' + ((opts.screen || "table") === k ? " on" : "") + '" data-screen="' + k + '">' + l + "</button>").join("") + '</div><div class="gm-note">Tablet turns each player\'s numbers to face their seat. TV keeps every player upright.</div>' +
+      (opts.screen !== "tv" ? '<label class="gm-lbl">Tilted panels</label><div class="gm-row"><button class="gm-chip' + (opts.tilt ? " on" : "") + '" data-tilt>Tilt ' + (opts.tilt ? "on" : "off") + "</button></div>" +
+        (opts.tilt ? '<label class="gm-lbl" for="gtilt">How strong</label><input type="range" class="gm-range" id="gtilt" min="10" max="50" step="5" value="' + (opts.tiltAmt == null ? 30 : opts.tiltAmt) + '" aria-label="How strong the tilt is">' : "") +
+        '<div class="gm-note">Each panel is stretched away from its own player so it reads better from their seat at a low angle. Players farther from the tablet need a stronger tilt. Turn a panel or switch its tilt off in that player\'s menu.</div>' : "") +
       '<label class="gm-lbl">Turn glow</label><div class="gm-row">' + GLOWS.map(([k, l, c]) => '<button class="gm-chip' + ((opts.glow || "ember") === k ? " on" : "") + '" data-glow="' + k + '">' + (c ? '<i class="gm-dot" style="background:' + c + '"></i>' : "") + l + "</button>").join("") + "</div>" +
       '<label class="gm-lbl">Suggestion box</label><div class="gm-row"><button class="gm-chip" data-ideas>Read suggestions (' + store.get(IDEAS, []).length + ")</button></div>" +
       '<label class="gm-lbl">Table sounds</label><div class="gm-row"><button class="gm-chip' + (opts.sounds !== false ? " on" : "") + '" data-snd>Sounds ' + (opts.sounds !== false ? "on" : "off") + "</button></div>" +
@@ -665,7 +693,7 @@
       '<label class="gm-lbl">Device</label><div class="gm-row"><button class="gm-chip' + (opts.haptics ? " on" : "") + '" data-hap>Haptic taps ' + (opts.haptics ? "on" : "off") + '</button></div><div class="gm-note">Haptics work on iPhone (iOS 18 or later). iPads have no haptic motor.</div>';
     modal("Game", body, (e) => {
       const t = e.target.closest("button"); if (!t) return;
-      const keep = () => game.players.map((p) => ({ name: p.name, art: p.art, art2: p.art2, artY: p.artY, isCmd: !!p.isCmd, color: p.color }));
+      const keep = () => game.players.map((p) => ({ name: p.name, art: p.art, art2: p.art2, artY: p.artY, isCmd: !!p.isCmd, color: p.color, turn: p.turn || 0, tiltOff: !!p.tiltOff }));
       if (t.dataset.n) { if (!confirm("Start a new " + t.dataset.n + "-player game?")) return; opts.count = +t.dataset.n; store.set(OPTS, opts); newGame({ ...opts, life: game.life, seats: keep() }); closeModal(); return render(); }
       if (t.dataset.life) { if (!confirm("Start a new game at " + t.dataset.life + " life?")) return; opts.life = +t.dataset.life; store.set(OPTS, opts); newGame({ ...opts, count: game.players.length, seats: keep() }); closeModal(); return render(); }
       if (t.dataset.restart !== undefined) { if (!confirm("Reset life, counters and clocks?")) return; newGame({ ...opts, count: game.players.length, life: game.life, clock: c.on, limit: c.limit, seats: keep() }); closeModal(); return render(); }
@@ -688,7 +716,10 @@
       }
       if (t.dataset.hear) { if (window.MTGPlaySounds) MTGPlaySounds.unlock().then(() => MTGPlaySounds.play(t.dataset.hear, true)); return; }
       if (t.dataset.hap !== undefined) { opts.haptics = !opts.haptics; store.set(OPTS, opts); haptic(); return gameMenu(); }
+      if (t.dataset.tilt !== undefined) { opts.tilt = !opts.tilt; store.set(OPTS, opts); sizePanels(); return gameMenu(); }
     });
+    const tr = $("#gtilt");
+    if (tr) tr.addEventListener("input", () => { opts.tiltAmt = +tr.value; store.set(OPTS, opts); sizePanels(); });
   }
 
   function diceMenu(result) {
@@ -1019,7 +1050,7 @@
       if (a === "discard") { if (confirm("End this game? Its life totals and log will be cleared.")) { game = null; store.set(SAVE, null); stopRemote(); } }
       if (a === "start") {
         if (game && !confirm("Start a new game? The current one will be replaced.")) return;
-        const seats = game ? game.players.map((p) => ({ name: p.name, art: p.art, art2: p.art2, artY: p.artY, isCmd: !!p.isCmd, color: p.color })) : [];
+        const seats = game ? game.players.map((p) => ({ name: p.name, art: p.art, art2: p.art2, artY: p.artY, isCmd: !!p.isCmd, color: p.color, turn: p.turn || 0, tiltOff: !!p.tiltOff })) : [];
         const deck = APP().deck();
         if (!seats.length && deck && deck.commanders && deck.commanders[0]) seats.push({ name: "Player 1", art: deck.commanders[0], art2: deck.commanders[1] || null, isCmd: true });
         newGame({ ...opts, seats });
