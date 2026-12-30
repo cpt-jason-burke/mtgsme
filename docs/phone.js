@@ -177,12 +177,14 @@
           : '<div class="ct' + (v ? " on" : "") + '"><span class="ic">' + d.icon + '</span><span class="l">' + esc(d.label) + '</span><button data-ct="' + d.k + ':-1" aria-label="Less">−</button><b data-ctv="' + d.k + '">' + v + '</b><button data-ct="' + d.k + ':1" aria-label="More">+</button></div>';
       }).join("") + "</div>" +
       threatRow(me) +
+      whisperRow(me) +
       "<h2>Table</h2><div class=\"table\">" + players().map((q) => '<div class="tp' + (q.ko ? " ko" : "") + (q.id === me.id ? " mine" : "") + '" style="--pc:' + q.color + '"><span>' + esc(q.name) + "</span><b data-tl=\"" + q.id + "\">" + esc(q.life) + "</b></div>").join("") + "</div>" +
       '<div class="foot"><button class="link" data-a="seats">Switch player</button><button class="link" data-a="leave">Leave this game</button></div>';
     window.scrollTo(0, keepScroll);
     shape = shapeKey();
     hydrateArt();
     koFx(me);
+    whisperFx(me);
     posSync(me);
     ideaBox.hidden = false;
   }
@@ -391,6 +393,66 @@
     if (!opps.length) return "";
     return "<h2>Biggest threat?</h2><div class=\"threat\">" + opps.map((q) => '<button class="thb' + (mine === q.id ? " on" : "") + '" data-threat="' + q.id + '" style="--pc:' + q.color + '">🎯 ' + esc(q.name) + "</button>").join("") + "</div>";
   }
+  // ---------- whispers ----------
+  // A short note to one other player that shows only on their phone. The table passes it along.
+  const WSEEN = "phone-whisper-seen-v1";   // { code, i }: the newest whisper this phone has alerted on
+  let wBox = null, wTo = null, wFresh = new Set(), wFreshTimer = 0;
+  const myWhispers = (me) => (st().whispers || []).filter((w) => w && (w.to === me.id || w.f === me.id));
+  function whisperRow(me) {
+    const list = myWhispers(me).slice(-8).reverse();
+    const nm = (id) => esc((P(id) || {}).name || "a player");
+    return "<h2>Whispers</h2>" +
+      '<button class="wsend" data-a="whisper">🤫 Send a whisper</button>' +
+      (list.length ? '<div class="wlist">' + list.map((w) => w.to === me.id
+        ? '<div class="wmsg in' + (wFresh.has(w.i) ? " new" : "") + '" data-wi="' + w.i + '" style="--pc:' + ((P(w.f) || {}).color || "#888") + '"><b>From ' + nm(w.f) + "</b>" + esc(w.n) + "</div>"
+        : '<div class="wmsg out"><b>To ' + nm(w.to) + "</b>" + esc(w.n) + "</div>").join("") + "</div>"
+      : '<p class="mute small">Only the player you pick sees your whisper.</p>');
+  }
+  // Called after each redraw: a whisper that's new to this phone gets the turn sound or a buzz, and a highlight.
+  function whisperFx(me) {
+    const code = phone && phone.code; if (!code) return;
+    const got = myWhispers(me).filter((w) => w.to === me.id), top = got.reduce((m, w) => Math.max(m, w.i || 0), 0);
+    const seen = store.get(WSEEN, null);
+    if (!seen || seen.code !== code || top < seen.i) { store.set(WSEEN, { code, i: top }); return; }   // a new game or first look: no alert for old ones
+    const fresh = got.filter((w) => w.i > seen.i);
+    if (!fresh.length) return;
+    store.set(WSEEN, { code, i: top });
+    fresh.forEach((w) => wFresh.add(w.i));
+    if (alertOpts.sound) chime();
+    if (alertOpts.buzz && canBuzz) { try { navigator.vibrate([60, 60, 60]); } catch (e) { /* not allowed */ } }
+    haptic();
+    clearTimeout(wFreshTimer);
+    wFreshTimer = setTimeout(() => { wFresh.clear(); document.querySelectorAll(".wmsg.new").forEach((el) => el.classList.remove("new")); }, 20000);
+    fresh.forEach((w) => { const el = document.querySelector('.wmsg[data-wi="' + w.i + '"]'); if (el) el.classList.add("new"); });
+  }
+  function closeWhisper() { if (wBox) wBox.remove(); wBox = null; wTo = null; }
+  function openWhisper() {
+    const me = P(mySeat()); if (!me) return;
+    closeWhisper();
+    const opps = players().filter((q) => q.id !== me.id);
+    if (!opps.length) return;
+    if (opps.length === 1) wTo = opps[0].id;
+    wBox = document.createElement("div");
+    wBox.className = "artpick";
+    wBox.innerHTML = '<div class="artcard" role="dialog" aria-label="Send a whisper"><label>Whisper to</label>' +
+      '<div class="threat wpick">' + opps.map((q) => '<button class="thb' + (wTo === q.id ? " on" : "") + '" data-wto="' + q.id + '" style="--pc:' + q.color + '">' + esc(q.name) + "</button>").join("") + "</div>" +
+      '<textarea id="wtext" maxlength="150" rows="3" placeholder="Only they will see this"></textarea>' +
+      '<div class="artfoot"><button data-wclose>Cancel</button><button data-wgo>Send</button></div></div>';
+    document.body.appendChild(wBox);
+    const ta = wBox.querySelector("#wtext");
+    wBox.addEventListener("click", (e) => {
+      if (e.target.closest("[data-wclose]")) return closeWhisper();
+      const pick = e.target.closest("[data-wto]");
+      if (pick) { wTo = +pick.dataset.wto; wBox.querySelectorAll("[data-wto]").forEach((b) => b.classList.toggle("on", +b.dataset.wto === wTo)); return; }
+      if (e.target.closest("[data-wgo]")) {
+        const n = cut(ta.value.trim(), 150), q = P(wTo);
+        if (!q) { wBox.querySelector("label").textContent = "Pick who gets it"; return; }
+        if (!n) { ta.focus(); return; }
+        haptic(); send({ a: "counter", k: "whisper", from: q.id, n }); closeWhisper();
+      }
+    });
+    if (wTo != null) ta.focus();
+  }
   const lostHTML = (me, why) => me.ko
     ? '<div class="lost">☠ You\'re out of the game</div>' + (me.scoop ? '<div class="scoopmsg">I scooped because im a biggity bitch</div>' : "") + '<button class="kob back" data-a="revive">↩ Back in the game</button>'
     : (why.length ? '<button class="lostbtn" data-a="dead">☠ I\'m dead<small>' + esc(why[0][0]) + " · rule " + esc(why[0][1]) + "</small></button>" : "") +
@@ -500,7 +562,7 @@
   let shape = "";
   function shapeKey() {
     const s = st(), me = mySeat();
-    return JSON.stringify([me, online, msg, note, picking, players().map((p) => [p.id, p.name, p.color, p.art, p.art2, !!p.isCmd]), room.seats || {}, s.clock || {}, s.threat || {}]);
+    return JSON.stringify([me, online, msg, note, picking, players().map((p) => [p.id, p.name, p.color, p.art, p.art2, !!p.isCmd]), room.seats || {}, s.clock || {}, s.threat || {}, P(me) ? myWhispers(P(me)).map((w) => w.i) : []]);
   }
   const sameShape = () => shapeKey() === shape;
   function patch() {
@@ -594,6 +656,7 @@
     if (a === "seats") { picking = true; msg = ""; return render(); }
     if (a === "back") { picking = false; msg = ""; return render(); }
     if (a === "art") return openArt();
+    if (a === "whisper") return openWhisper();
     if (a === "rename") {
       const me = P(mySeat()); if (!me) return;
       const n = prompt("Your name", me.name);

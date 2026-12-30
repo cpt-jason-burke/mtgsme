@@ -263,6 +263,17 @@ async function until(fn, what, ms) {
     for (let n = 0; n < 4 && (await active()) !== 1; n++) { const a = await active(); await table.$eval('[data-clock="' + a + '"]', (e) => e.click()); await table.waitForTimeout(150); }
     eq(await active(), 1, "player 2's turn again");
   });
+  await t("whispers: a note goes only to the phone it was sent to", async () => {
+    await until(() => p1.$('[data-a="whisper"]'), "phone 1 has a whisper button");
+    await p1.click('[data-a="whisper"]');
+    await p1.click('[data-wto="1"]');
+    await p1.fill("#wtext", "Swing at the blue player, not me");
+    await p1.click("[data-wgo]");
+    await until(() => p2.$eval(".wlist", (e) => e.textContent.includes("Swing at the blue player")), "phone 2 gets the whisper");
+    await until(() => p2.$(".wmsg.in.new"), "and it's highlighted as new");
+    await until(() => p1.$eval(".wlist", (e) => e.textContent.includes("To ")), "phone 1 sees what it sent");
+    eq(await table.evaluate(() => document.getElementById("game").textContent.includes("Swing at the blue player")), false, "the table never shows the words");
+  });
   await t("threat vote: phones pick the biggest threat and the table fills that player's meter", async () => {
     await until(() => p1.$('[data-threat="1"]'), "phone 1 can vote for player 2");
     eq(await table.$eval('[data-threat="1"]', (e) => e.classList.contains("on")), false, "no meter before a vote");
