@@ -152,10 +152,10 @@
     if (inner) { inner.classList.remove("dying"); void inner.offsetWidth; inner.classList.add("dying"); setTimeout(() => inner.classList.remove("dying"), 1800); }
   }
   // Threat vote (a suggestion from the phones): each living player with a phone picks who they think is the
-  // biggest threat. game.threat maps voter id to target id. Votes from or for players who are out don't count.
+  // biggest threat. game.threat maps voter id to target id. A player may vote for themselves. Votes from or for players who are out don't count.
   function threatVotes() {
     const out = {}, t = game.threat || {};
-    for (const [v, x] of Object.entries(t)) { const a = P(+v), b = P(+x); if (a && b && !a.ko && !b.ko && a.id !== b.id) out[b.id] = (out[b.id] || 0) + 1; }
+    for (const [v, x] of Object.entries(t)) { const a = P(+v), b = P(+x); if (a && b && !a.ko && !b.ko) out[b.id] = (out[b.id] || 0) + 1; }
     return out;
   }
   function setThreat(pid, target) {
@@ -403,7 +403,8 @@
     const seat = game.players.indexOf(p);
     if (opts.screen !== "tv") rot = turnRot(rot + seatView(seat).turn);
     return '<div class="pcell" data-rot="' + rot + '" data-seat="' + seat + '" style="--pc:' + p.color + ";" + pos + '"><div class="pinner' + (cmdLine(p) ? " hascmd" : "") + (game.clock.on ? " hasclock" : "") + '" data-pid="' + p.id + '" style="--pc:' + p.color + '">' +
-      '<div class="pbg" data-art="' + esc(p.art) + '" style="background-position:' + artPos(p) + '"></div>' +
+      // with a partner, the background splits on a slant: the first commander on the left, the partner on the right
+      '<div class="pbg' + (p.art2 ? " split" : "") + '" data-art="' + esc(p.art) + '" style="background-position:' + artPos(p) + '">' + (p.art2 ? '<div class="pbg2" data-art="' + esc(p.art2) + '"></div><i class="pseam"></i>' : "") + "</div>" +
       '<div class="pfx" aria-hidden="true"><i></i><b class="wt"></b><b class="wr"></b><b class="wb"></b><b class="wl"></b></div>' +
       '<div class="pzone plus" data-z="' + p.id + ':1"><span>+</span></div><div class="pzone minus" data-z="' + p.id + ':-1"><span>−</span></div>' +
       '<button class="pname" data-menu="' + p.id + '">' + banner(p) + "</button>" +
@@ -459,7 +460,7 @@
   // Refresh numbers and highlights without rebuilding the panels (so a held finger is not interrupted).
   function update() {
     if (!open || !game) return;
-    const c = game.clock, votes = threatVotes(), voters = Math.max(1, living().length - 1);
+    const c = game.clock, votes = threatVotes(), voters = Math.max(1, living().length);
     for (const p of game.players) {
       const life = $('[data-life="' + p.id + '"]'); if (life) life.textContent = p.life;
       const th = $('[data-threat="' + p.id + '"]'), n = votes[p.id] || 0;
@@ -870,7 +871,7 @@
       // the phone's always-there buttons; the phone asks "are you sure" first
       if (op.k === "die" || op.k === "scoop") return markDead(pid, op.k === "scoop");
       if (op.k === "revive") return revive(pid);
-      if (op.k === "threat") { const q = P(+op.from); return setThreat(pid, q && q.id !== pid ? q.id : null); }
+      if (op.k === "threat") { const q = P(+op.from); return setThreat(pid, q && !q.ko ? q.id : null); }
       if (op.k === "unthreat") return setThreat(pid, null);
       if (op.k === "whisper") {
         const n = Array.from(String(op.n || "").trim()).slice(0, 150).join("");
