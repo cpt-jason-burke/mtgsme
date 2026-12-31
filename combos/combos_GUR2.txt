@@ -20666,6 +20666,28 @@ Steps: Activate any number of other lands by tapping them, adding at least {4}{C
   The Lumra token's enters-the-battlefield ability triggers, causing you to mill four cards and return all land cards from your graveyard to the battlefield untapped due to Warp Speed.
   Repeat.
 
+## Combo 5412-5531-5702-8300
+Cards: Lumra, Bellow of the Woods + Springheart Nantuko + Dal R'El, Augment Orphan + Coastal Hornclaw
+Color identity: GUR | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}{G}
+Produces: Infinite colored mana; Infinite creature tokens; Infinite mana lands you control can produce; Infinite self-mill; Infinite untap of lands you control; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Put all lands from your library and graveyard onto the battlefield tapped
+Start: Lumra, Bellow of the Woods (battlefield); Springheart Nantuko (battlefield: attached to Lumra); Dal R'El, Augment Orphan (battlefield); Coastal Hornclaw (battlefield)
+Prerequisites: You have at least two lands between the battlefield and your graveyard.
+  You have a land card in hand.
+  You are able to play a land this turn.
+Steps: Play any land.
+  When the land enters the battlefield, Springheart Nantuko triggers.
+  Holding priority, activate Coastal Hornclaw by sacrificing a land.
+  Repeat step 3 until you control no lands.
+  Resolve the Springheart Nantuko trigger, causing you to pay {1}{G} to create a token copy of Lumra.
+  Put the token Lumra into your graveyard due to the legend rule.
+  The Lumra token's enter-the-battlefield ability triggers, causing you to mill four cards and returning all lands from your graveyard to the battlefield tapped.
+  When the lands enter the battlefield, Springheart Nantuko and Dal R'El trigger that many times.
+  Resolve a Dal R'El trigger, adding your choice of {R} or {G}. Repeat if necessary until you have {1}{G} unspent.
+  Resolve any remaining Dal R'El triggers, adding your choice of {R} or {G} for each.
+  Resolve all but one Springheart Nantuko trigger, choosing not to pay and creating that many 1/1 Insect creature tokens.
+  Repeat from step 3 as desired.
+  Once you have chosen to break the loop by not paying for the last Springheart Nantuko trigger, resolve any remaining Coastal Hornclaw abilities.
+
 ## Combo 5434-5696-5702
 Cards: Jyoti, Moag Ancient + Springheart Nantuko + Yarus, Roar of the Old Gods
 Color identity: GUR | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}{G}

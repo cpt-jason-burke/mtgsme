@@ -1,3 +1,31 @@
+## Combo 4529-5256-6481
+Cards: Colossal Grave-Reaver + Altar of Dementia + God-Eternal Bontu
+Color identity: BG | Bracket: unknown | Popularity: 120 | Commander: legal
+Produces: Infinite self-mill; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Colossal Grave-Reaver (battlefield); Altar of Dementia (battlefield); God-Eternal Bontu (battlefield)
+Steps: Activate Altar of Dementia by sacrificing God-Eternal Bontu.
+  When God-Eternal Bontu dies, it triggers, putting itself into your library third from the top.
+  Resolve the Altar of Dementia ability, causing you to mill cards equal to God-Eternal Bontu's power, ultimately milling God-Eternal Bontu.
+  Colossal Grave-Reaver's second ability triggers, putting God-Eternal Bontu from your graveyard onto the battlefield.
+  Repeat.
+
+## Combo 4556-5256-7084
+Cards: Beifong's Bounty Hunters + Altar of Dementia + Blight Mound
+Color identity: BG | Bracket: unknown | Popularity: 31 | Commander: legal
+Produces: Infinite lifegain; Infinite mill; Infinite self-mill; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
+Start: Beifong's Bounty Hunters (battlefield); Altar of Dementia (battlefield); Blight Mound (battlefield)
+Prerequisites: You control a land.
+  You control another nonland creature.
+Steps: Activate Altar of Dementia by sacrificing another nonland creature.
+  When the creature dies, Beifong's Bounty Hunters triggers, earthbending a land you control.
+  Resolve the Altar of Dementia ability.
+  Activate Altar of Dementia by sacrificing the earthbent land.
+  When the land dies, Blight Mound and Beifong's Bounty Hunters trigger.
+  Resolve the Beifong's Bounty Hunters trigger, returning the land from your graveyard to the battlefield.
+  Resolve the Blight Mound trigger, creating a creature token.
+  Resolve the Altar of Dementia ability.
+  Repeat.
+
 ## Combo 4556-6797-7084
 Cards: Beifong's Bounty Hunters + Phantom Train + Blight Mound
 Color identity: BG | Bracket: unknown | Popularity: 13 | Commander: legal
@@ -2368,7 +2396,7 @@ Steps: Activate Altar of Dementia by sacrificing any other creature.
   Because the creature is a Food due to Ygra, when it dies, Camellia and Ygra trigger.
   Resolve the Ygra trigger, putting two +1/+1 counters on it.
   Resolve the Camellia trigger, creating a 1/1 Squirrel creature token.
-  Resolve the Altar of Dementia ability, dealing damage equal to its power to any target.
+  Resolve the Altar of Dementia ability, causing the targeted player to mill cards equal to the sacrificed creature's power.
   Repeat.
 
 ## Combo 5256-6112-7084

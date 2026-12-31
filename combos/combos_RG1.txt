@@ -21544,6 +21544,28 @@ Steps: Cast Mana Crypt by paying its mana cost.
   Evolution Witness triggers, returning Mana Crypt from your graveyard to your hand.
   Repeat
 
+## Combo 1315-5531-5702-8300
+Cards: Lumra, Bellow of the Woods + Springheart Nantuko + Dal R'El, Augment Orphan + Zuran Orb
+Color identity: RG | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}{G}
+Produces: Infinite colored mana; Infinite creature tokens; Infinite lifegain; Infinite mana lands you control can produce; Infinite self-mill; Infinite lifegain triggers; Infinite untap of lands you control; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Put all lands from your library and graveyard onto the battlefield tapped
+Start: Lumra, Bellow of the Woods (battlefield); Springheart Nantuko (battlefield: attached to Lumra); Dal R'El, Augment Orphan (battlefield); Zuran Orb (battlefield)
+Prerequisites: You have at least two lands between the battlefield and your graveyard.
+  You have a land card in hand.
+  You are able to play a land this turn.
+Steps: Play any land.
+  When the land enters the battlefield, Springheart Nantuko triggers.
+  Holding priority, activate Zuran Orb by sacrificing a land.
+  Repeat step 3 until you control no lands.
+  Resolve the Springheart Nantuko trigger, causing you to pay {1}{G} to create a token copy of Lumra.
+  Put the token Lumra into your graveyard due to the legend rule.
+  The Lumra token's enter-the-battlefield ability triggers, causing you to mill four cards and returning all lands from your graveyard to the battlefield tapped.
+  When the lands enter the battlefield, Springheart Nantuko and Dal R'El trigger that many times.
+  Resolve a Dal R'El trigger, adding your choice of {R} or {G}. Repeat if necessary until you have {1}{G} unspent.
+  Resolve any remaining Dal R'El triggers, adding your choice of {R} or {G} for each.
+  Resolve all but one Springheart Nantuko trigger, choosing not to pay and creating that many 1/1 Insect creature tokens.
+  Repeat from step 3 as desired.
+  Once you have chosen to break the loop by not paying for the last Springheart Nantuko trigger, resolve any remaining Zuran Orb abilities.
+
 ## Combo 1322-1368-1563-6321
 Cards: Underworld Breach + Malevolent Rumble + Jaheira, Friend of the Forest + Concordant Crossroads
 Color identity: RG | Bracket: unknown | Popularity: 2 | Commander: legal | Mana needed: {1}{G}
@@ -31446,32 +31468,6 @@ Cards: Trusty Boomerang + Mana Echoes + Thousand-Year Elixir + Chishiro, the Sha
 Color identity: RG | Bracket: unknown | Popularity: 1 | Commander: legal | Mana needed: {4} at most
 Produces: Infinite colorless mana; Infinite tapped creature tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite storm count
 Start: Trusty Boomerang (hand); Mana Echoes (battlefield); Thousand-Year Elixir (battlefield); Chishiro, the Shattered Blade (battlefield)
-Steps: Cast Trusty Boomerang by paying {1}.
-  When Trusty Boomerang enters, Chishiro's triggers, creating a 2/2 Spirit creature token.
-  When the Spirit enters, Mana Echoes triggers, adding {C} for each Spirit you control.
-  Activate Trusty Boomerang's equip ability by paying {1}, attaching it to the Spirit token.
-  Activate the Spirit by paying {1} and tapping it, tapping a creature and returning Trusty Boomerang from the battlefield to your hand.
-  Repeat.
-Notes: The cost can be reduced if you control more Spirits.
-
-## Combo 1765-2440-5434-7109
-Cards: Trusty Boomerang + Mana Echoes + Yarus, Roar of the Old Gods + Chishiro, the Shattered Blade
-Color identity: RG | Bracket: unknown | Popularity: 1 | Commander: legal | Mana needed: {2} at most
-Produces: Infinite colorless mana; Infinite tapped creature tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite storm count
-Start: Trusty Boomerang (hand); Mana Echoes (battlefield); Yarus, Roar of the Old Gods (battlefield); Chishiro, the Shattered Blade (battlefield)
-Steps: Cast Trusty Boomerang by paying {1}.
-  When Trusty Boomerang enters, Chishiro's triggers, creating a 2/2 Rebel creature token.
-  When the Rebel enters, Mana Echoes triggers, adding {C} for each Rebel you control.
-  Activate Trusty Boomerang's equip ability by paying {1}, attaching it to the Rebel token.
-  Activate the Rebel by paying {1} and tapping it, tapping a creature and returning Trusty Boomerang from the battlefield to your hand.
-  Repeat.
-Notes: The cost can be reduced by {1} if you control another Rebel.
-
-## Combo 1765-2440-6633-7109
-Cards: Trusty Boomerang + Mana Echoes + The Fire Crystal + Chishiro, the Shattered Blade
-Color identity: RG | Bracket: unknown | Popularity: 1 | Commander: legal | Mana needed: {4} at most
-Produces: Infinite colorless mana; Infinite tapped creature tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite storm count
-Start: Trusty Boomerang (hand); Mana Echoes (battlefield); The Fire Crystal (battlefield); Chishiro, the Shattered Blade (battlefield)
 Steps: Cast Trusty Boomerang by paying {1}.
   When Trusty Boomerang enters, Chishiro's triggers, creating a 2/2 Spirit creature token.
   When the Spirit enters, Mana Echoes triggers, adding {C} for each Spirit you control.

@@ -11504,6 +11504,25 @@ Steps: Activate Squandered Resources by sacrificing a land, adding one mana of a
   When Chthonian Nightmare enters the battlefield, it triggers, causing you to get {E}{E}{E}.
   Repeat.
 
+## Combo 2167-5531-5702
+Cards: Lumra, Bellow of the Woods + Springheart Nantuko + Squandered Resources
+Color identity: BG | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}{G}
+Produces: Infinite colored mana; Infinite creature tokens; Infinite mana lands you control can produce; Infinite self-mill; Infinite untap of lands you control; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Put all lands from your library and graveyard onto the battlefield tapped
+Start: Lumra, Bellow of the Woods (battlefield); Springheart Nantuko (battlefield: attached to Lumra); Squandered Resources (battlefield)
+Prerequisites: You have at least two lands between the battlefield and your graveyard.
+  You have a land card in hand.
+  You are able to play a land this turn.
+Steps: Play any land.
+  When the land enters the battlefield, Springheart Nantuko triggers.
+  Holding priority, activate Squandered Resources by sacrificing a land, adding one mana of any type that land could produce.
+  Repeat step 3 until you control no lands.
+  Resolve the Springheart Nantuko trigger, causing you to pay {1}{G} to create a token copy of Lumra.
+  Put the token Lumra into your graveyard due to the legend rule.
+  The Lumra token's enter-the-battlefield ability triggers, causing you to mill four cards and returning all lands from your graveyard to the battlefield tapped.
+  When the lands enter the battlefield, Springheart Nantuko triggers that many times.
+  Resolve all but one Springheart Nantuko trigger, choosing not to pay and creating that many 1/1 Insect creature tokens.
+  Repeat from step 3 as desired.
+
 ## Combo 2167-5626-5702-5721
 Cards: Squandered Resources + Aftermath Analyst + Chthonian Nightmare + Springheart Nantuko
 Color identity: BG | Bracket: unknown | Popularity: 490 | Commander: legal
@@ -32355,32 +32374,4 @@ Prerequisites: Gemstone Array has at least one charge counter.
 Steps: Activate Pestilence by paying {B}, dealing 1 damage to each creature and each player.
   Urban Daggertooth triggers, putting a +1/+1 counter on Urban Daggertooth and a charge counter on Gemstone Array.
   Activate Gemstone Array's second ability by removing a charge counter from it, adding {B}.
-  Repeat.
-
-## Combo 4529-5256-6481
-Cards: Colossal Grave-Reaver + Altar of Dementia + God-Eternal Bontu
-Color identity: BG | Bracket: unknown | Popularity: 120 | Commander: legal
-Produces: Infinite self-mill; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Colossal Grave-Reaver (battlefield); Altar of Dementia (battlefield); God-Eternal Bontu (battlefield)
-Steps: Activate Altar of Dementia by sacrificing God-Eternal Bontu.
-  When God-Eternal Bontu dies, it triggers, putting itself into your library third from the top.
-  Resolve the Altar of Dementia ability, causing you to mill cards equal to God-Eternal Bontu's power, ultimately milling God-Eternal Bontu.
-  Colossal Grave-Reaver's second ability triggers, putting God-Eternal Bontu from your graveyard onto the battlefield.
-  Repeat.
-
-## Combo 4556-5256-7084
-Cards: Beifong's Bounty Hunters + Altar of Dementia + Blight Mound
-Color identity: BG | Bracket: unknown | Popularity: 31 | Commander: legal
-Produces: Infinite lifegain; Infinite mill; Infinite self-mill; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Beifong's Bounty Hunters (battlefield); Altar of Dementia (battlefield); Blight Mound (battlefield)
-Prerequisites: You control a land.
-  You control another nonland creature.
-Steps: Activate Altar of Dementia by sacrificing another nonland creature.
-  When the creature dies, Beifong's Bounty Hunters triggers, earthbending a land you control.
-  Resolve the Altar of Dementia ability.
-  Activate Altar of Dementia by sacrificing the earthbent land.
-  When the land dies, Blight Mound and Beifong's Bounty Hunters trigger.
-  Resolve the Beifong's Bounty Hunters trigger, returning the land from your graveyard to the battlefield.
-  Resolve the Blight Mound trigger, creating a creature token.
-  Resolve the Altar of Dementia ability.
   Repeat.

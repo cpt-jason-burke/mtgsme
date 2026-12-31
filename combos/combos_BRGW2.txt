@@ -27874,6 +27874,28 @@ Steps: Cast the artifact by paying {0}.
   Resolve the Overgrown Estate ability
   Repeat.
 
+## Combo 4693-5531-5702-8300
+Cards: Lumra, Bellow of the Woods + Springheart Nantuko + Dal R'El, Augment Orphan + Overgrown Estate
+Color identity: BRGW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}{G}
+Produces: Infinite colored mana; Infinite creature tokens; Infinite lifegain; Infinite mana lands you control can produce; Infinite self-mill; Infinite lifegain triggers; Infinite untap of lands you control; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Put all lands from your library and graveyard onto the battlefield tapped
+Start: Lumra, Bellow of the Woods (battlefield); Springheart Nantuko (battlefield: attached to Lumra); Dal R'El, Augment Orphan (battlefield); Overgrown Estate (battlefield)
+Prerequisites: You have at least two lands between the battlefield and your graveyard.
+  You have a land card in hand.
+  You are able to play a land this turn.
+Steps: Play any land.
+  When the land enters the battlefield, Springheart Nantuko triggers.
+  Holding priority, activate Overgrown Estate by sacrificing a land.
+  Repeat step 3 until you control no lands.
+  Resolve the Springheart Nantuko trigger, causing you to pay {1}{G} to create a token copy of Lumra.
+  Put the token Lumra into your graveyard due to the legend rule.
+  The Lumra token's enter-the-battlefield ability triggers, causing you to mill four cards and returning all lands from your graveyard to the battlefield tapped.
+  When the lands enter the battlefield, Springheart Nantuko and Dal R'El trigger that many times.
+  Resolve a Dal R'El trigger, adding your choice of {R} or {G}. Repeat if necessary until you have {1}{G} unspent.
+  Resolve any remaining Dal R'El triggers, adding your choice of {R} or {G} for each.
+  Resolve all but one Springheart Nantuko trigger, choosing not to pay and creating that many 1/1 Insect creature tokens.
+  Repeat from step 3 as desired.
+  Once you have chosen to break the loop by not paying for the last Springheart Nantuko trigger, resolve any remaining Overgrown Estate abilities.
+
 ## Combo 4693-5621-6871-7115--44
 Cards: Toph, the First Metalbender + Toph, Hardheaded Teacher + Arid Archway + Overgrown Estate
 Color identity: BRGW | Bracket: unknown | Popularity: 0 | Commander: legal
@@ -29324,26 +29346,3 @@ Steps: Activate Goblin Bombardment by sacrificing the other Mutant.
   Resolve the Goblin Bombardment ability.
   Repeat.
 Notes: The chosen Mutant must have toughness 2 or greater.
-
-## Combo 5147-6972-7804
-Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Captain Kathryn Janeway + Goblin Bombardment
-Color identity: BRGW | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Captain Kathryn Janeway (battlefield: without a -1/-1 counter on it); Goblin Bombardment (battlefield)
-Prerequisites: The top card of your library is a nonland card.
-Steps: Activate Goblin Bombardment by sacrificing Captain Kathryn Janeway.
-  When Captain Kathryn Janeway dies, its persist ability triggers, returning it from your graveyard to the battlefield with a -1/-1 counter on it.
-  When Captain Kathryn Janeway enters, it triggers, revealing the top card of your library, putting the card back on top of your library, and then putting a +1/+1 counter on Captain Kathryn Janeway.
-  Resolve the Goblin Bombardment ability.
-  Repeat.
-
-## Combo 5147-6972-7933
-Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Cold-Blooded Crew + Goblin Bombardment
-Color identity: BRGW | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Cold-Blooded Crew (battlefield: without a -1/-1 counter on it); Goblin Bombardment (battlefield)
-Steps: Activate Goblin Bombardment by sacrificing Cold-Blooded Crew.
-  When Cold-Blooded Crew dies, its persist ability triggers, returning it from your graveyard to the battlefield with a -1/-1 counter on it.
-  When Cold-Blooded Crew enters, it triggers, putting a +1/+1 counter on it.
-  Resolve the Goblin Bombardment ability.
-  Repeat.

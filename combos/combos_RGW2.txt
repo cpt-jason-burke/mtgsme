@@ -1,3 +1,16 @@
+## Combo 1753-3259-7917--185
+Cards: Breath of Fury + Seluma, Light of Aysen + Samut, Voice of Dissent
+Color identity: RGW | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
+Requires: 2x Angel Creature (battlefield, graveyard)
+Start: Breath of Fury (battlefield: attached to the other Angel on the battlefield); Seluma, Light of Aysen (battlefield); Samut, Voice of Dissent (battlefield)
+Prerequisites: An opponent cannot block creatures you control.
+Steps: Deal combat damage using the creature that has Breath of Fury attached and Seluma, triggering both Breath of Fury and Seluma.
+  Resolve the Seluma trigger, returning an Angel from your graveyard to the battlefield.
+  Resolve the Breath of Fury trigger, causing you to sacrifice the creature it is attached to, then attach Breath of Fury to the Angel returned in step 2, then causing you to untap all creatures you control and to get an additional combat phase after this one.
+  Repeat each combat phase.
+Notes: One of the two additional Angels must be on the battlefield with the other in your graveyard. If both chosen Angels have haste, then Samut can be omitted.
+
 ## Combo 1753-3259-8139
 Cards: Breath of Fury + Scepter of Celebration + Samut, Voice of Dissent
 Color identity: RGW | Bracket: unknown | Popularity: 0 | Commander: legal
@@ -21498,6 +21511,28 @@ Steps: Cast Firdoch Core by paying {3}.
   Resolve the Need for Speed ability.
   Repeat from step 3.
 
+## Combo 5413-5531-5702-8300
+Cards: Lumra, Bellow of the Woods + Springheart Nantuko + Dal R'El, Augment Orphan + Trenching Steed
+Color identity: RGW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}{G}
+Produces: Infinite colored mana; Infinite creature tokens; Infinite mana lands you control can produce; Infinite self-mill; Infinite untap of lands you control; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Put all lands from your library and graveyard onto the battlefield tapped
+Start: Lumra, Bellow of the Woods (battlefield); Springheart Nantuko (battlefield: attached to Lumra); Dal R'El, Augment Orphan (battlefield); Trenching Steed (battlefield)
+Prerequisites: You have at least two lands between the battlefield and your graveyard.
+  You have a land card in hand.
+  You are able to play a land this turn.
+Steps: Play any land.
+  When the land enters the battlefield, Springheart Nantuko triggers.
+  Holding priority, activate Trenching Steed by sacrificing a land.
+  Repeat step 3 until you control no lands.
+  Resolve the Springheart Nantuko trigger, causing you to pay {1}{G} to create a token copy of Lumra.
+  Put the token Lumra into your graveyard due to the legend rule.
+  The Lumra token's enter-the-battlefield ability triggers, causing you to mill four cards and returning all lands from your graveyard to the battlefield tapped.
+  When the lands enter the battlefield, Springheart Nantuko and Dal R'El trigger that many times.
+  Resolve a Dal R'El trigger, adding your choice of {R} or {G}. Repeat if necessary until you have {1}{G} unspent.
+  Resolve any remaining Dal R'El triggers, adding your choice of {R} or {G} for each.
+  Resolve all but one Springheart Nantuko trigger, choosing not to pay and creating that many 1/1 Insect creature tokens.
+  Repeat from step 3 as desired.
+  Once you have chosen to break the loop by not paying for the last Springheart Nantuko trigger, resolve any remaining Trenching Steed abilities.
+
 ## Combo 5413-5621-6871-7115--44
 Cards: Toph, the First Metalbender + Toph, Hardheaded Teacher + Arid Archway + Trenching Steed
 Color identity: RGW | Bracket: unknown | Popularity: 0 | Commander: legal
@@ -21578,6 +21613,28 @@ Steps: Cast Firdoch Core by paying {3}.
   When Firdoch Core enters, Haru triggers, earthbending Firdoch Core, as it's a land due to Toph.
   Resolve the Trenching Steed ability.
   Repeat from step 3.
+
+## Combo 5414-5531-5702-8300
+Cards: Lumra, Bellow of the Woods + Springheart Nantuko + Dal R'El, Augment Orphan + Troubled Healer
+Color identity: RGW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}{G}
+Produces: Infinite colored mana; Infinite creature tokens; Infinite mana lands you control can produce; Infinite self-mill; Infinite untap of lands you control; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Put all lands from your library and graveyard onto the battlefield tapped
+Start: Lumra, Bellow of the Woods (battlefield); Springheart Nantuko (battlefield: attached to Lumra); Dal R'El, Augment Orphan (battlefield); Troubled Healer (battlefield)
+Prerequisites: You have at least two lands between the battlefield and your graveyard.
+  You have a land card in hand.
+  You are able to play a land this turn.
+Steps: Play any land.
+  When the land enters the battlefield, Springheart Nantuko triggers.
+  Holding priority, activate Troubled Healer by sacrificing a land.
+  Repeat step 3 until you control no lands.
+  Resolve the Springheart Nantuko trigger, causing you to pay {1}{G} to create a token copy of Lumra.
+  Put the token Lumra into your graveyard due to the legend rule.
+  The Lumra token's enter-the-battlefield ability triggers, causing you to mill four cards and returning all lands from your graveyard to the battlefield tapped.
+  When the lands enter the battlefield, Springheart Nantuko and Dal R'El trigger that many times.
+  Resolve a Dal R'El trigger, adding your choice of {R} or {G}. Repeat if necessary until you have {1}{G} unspent.
+  Resolve any remaining Dal R'El triggers, adding your choice of {R} or {G} for each.
+  Resolve all but one Springheart Nantuko trigger, choosing not to pay and creating that many 1/1 Insect creature tokens.
+  Repeat from step 3 as desired.
+  Once you have chosen to break the loop by not paying for the last Springheart Nantuko trigger, resolve any remaining Troubled Healer abilities.
 
 ## Combo 5414-5621-6871-7115--44
 Cards: Toph, the First Metalbender + Toph, Hardheaded Teacher + Arid Archway + Troubled Healer
