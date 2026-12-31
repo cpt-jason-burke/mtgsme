@@ -271,8 +271,27 @@ async function until(fn, what, ms) {
     await p1.click("[data-wgo]");
     await until(() => p2.$eval(".wlist", (e) => e.textContent.includes("Swing at the blue player")), "phone 2 gets the whisper");
     await until(() => p2.$(".wmsg.in.new"), "and it's highlighted as new");
-    await until(() => p1.$eval(".wlist", (e) => e.textContent.includes("To ")), "phone 1 sees what it sent");
+    await until(() => p1.$eval(".wlist", (e) => e.textContent.includes("Swing at the blue player")), "phone 1 sees what it sent");
     eq(await table.evaluate(() => document.getElementById("game").textContent.includes("Swing at the blue player")), false, "the table never shows the words");
+    await until(() => p2.$eval('#wtotal', (e) => !e.hidden && e.textContent === "1"), "phone 2 shows 1 unread whisper");
+    await p2.click('details[data-wf="0"] summary');
+    await until(() => p2.$eval('#wtotal', (e) => e.hidden), "opening the folder clears the badge");
+    await until(() => p2.$eval('details[data-wf="0"]', (e) => e.open), "and the folder stays open");
+  });
+  await t("group whispers: one note to several players lands in a shared folder", async () => {
+    await p1.click('[data-a="whisper"]');
+    await p1.click('[data-wto="1"]');
+    await p1.click('[data-wto="2"]');
+    await p1.fill("#wtext", "Both of you, hit the dragon");
+    await p1.click("[data-wgo]");
+    await until(() => p2.$eval('details[data-wf="0,2"]', (e) => e.textContent.includes("Both of you, hit the dragon")), "phone 2 gets it in the group folder");
+    await until(() => p1.$eval('details[data-wf="1,2"]', (e) => e.querySelectorAll(".wmsg.out").length === 1), "phone 1 sees it once");
+    await until(async () => (await table.evaluate(() => (JSON.parse(localStorage.getItem("game-v1")).whispers || []).filter((w) => w.g).length)) === 2, "the table keeps one entry for each player it went to");
+  });
+  await t("reactions: a boo from a phone shows on the table", async () => {
+    await p2.click('[data-react="boo"]');
+    await until(() => table.$('.pinner[data-pid="1"] .preact'), "a boo shows on player 2's panel");
+    eq(await p2.$eval('[data-react="fart"]', (e) => e.disabled), true, "the buttons rest for a few seconds");
   });
   await t("threat vote: phones pick the biggest threat and the table fills that player's meter", async () => {
     await until(() => p1.$('[data-threat="1"]'), "phone 1 can vote for player 2");

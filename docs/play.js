@@ -163,12 +163,32 @@
     if (target == null || game.threat[pid] === target) delete game.threat[pid]; else game.threat[pid] = target;
     save(); update();
   }
-  // Whispers (a suggestion from the phones): a short note from one player's phone to another's. The table
-  // only passes them along and never shows the words; it keeps the last 30.
-  function addWhisper(pid, to, text) {
-    game.wseq = (game.wseq || 0) + 1;
-    game.whispers = (game.whispers || []).concat({ i: game.wseq, f: pid, to, n: text, t: Date.now() }).slice(-30);
+  // Whispers (a suggestion from the phones): a short note from one player's phone to one or more others'. The table
+  // only passes them along and never shows the words; it keeps the last 150. A group whisper is one entry per
+  // player it goes to, sharing a group number (g) and the list of everyone it went to (all).
+  const WKEEP = 150;
+  function addWhisper(pid, tos, text) {
+    const t = Date.now(), list = game.whispers || [];
+    let g = 0;
+    if (tos.length > 1) { game.wgseq = (game.wgseq || 0) + 1; g = game.wgseq; }
+    tos.forEach((to) => {
+      game.wseq = (game.wseq || 0) + 1;
+      list.push(g ? { i: game.wseq, f: pid, to, n: text, t, g, all: tos.slice() } : { i: game.wseq, f: pid, to, n: text, t });
+    });
+    game.whispers = list.slice(-WKEEP);
     save(); update();
+  }
+  // Reactions from the phones (a boo or a fart for a move someone doesn't like): a sound and an emoji on the
+  // table, at most once every 3 seconds per player so nobody can drown the table out.
+  const REACT = { fart: "💨", boo: "👎" }, reactAt = {};
+  function react(pid, r) {
+    if (!REACT[r] || !P(pid)) return;
+    const now = Date.now(); if (reactAt[pid] && now - reactAt[pid] < 3000) return;
+    reactAt[pid] = now;
+    sound(r, pid);
+    const el = $('#game .pinner[data-pid="' + pid + '"]'); if (!el) return;
+    const f = document.createElement("div"); f.className = "preact"; f.textContent = REACT[r];
+    el.appendChild(f); setTimeout(() => f.remove(), 1800);
   }
   // Takes back a death or a scoop.
   function revive(pid) {
@@ -719,7 +739,8 @@
       '</section><section class="gm-sec"><label class="gm-lbl">Turn glow</label><div class="gm-row">' + GLOWS.map(([k, l, c]) => '<button class="gm-chip' + ((opts.glow || "ember") === k ? " on" : "") + '" data-glow="' + k + '">' + (c ? '<i class="gm-dot" style="background:' + c + '"></i>' : "") + l + "</button>").join("") + "</div>" +
       '</section><section class="gm-sec"><label class="gm-lbl">Suggestion box</label><div class="gm-row"><button class="gm-chip" data-ideas>Read suggestions (' + store.get(IDEAS, []).length + ")</button></div>" +
       '</section><section class="gm-sec"><label class="gm-lbl">Table sounds</label><div class="gm-row"><button class="gm-chip' + (opts.sounds !== false ? " on" : "") + '" data-snd>Sounds ' + (opts.sounds !== false ? "on" : "off") + "</button></div>" +
-      (opts.sounds !== false ? '<div class="gm-row">' + COUNTERS.filter((d) => window.MTGPlaySounds && MTGPlaySounds.has(d.k)).map((d) => '<button class="gm-chip" data-hear="' + d.k + '">' + d.icon + " " + d.label + "</button>").join("") + "</div>" : "") +
+      (opts.sounds !== false ? '<div class="gm-row">' + COUNTERS.filter((d) => window.MTGPlaySounds && MTGPlaySounds.has(d.k)).map((d) => '<button class="gm-chip" data-hear="' + d.k + '">' + d.icon + " " + d.label + "</button>").join("") +
+        '<button class="gm-chip" data-hear="boo">👎 Boo</button><button class="gm-chip" data-hear="fart">💨 Fart</button>' + "</div>" : "") +
       '<div class="gm-note">A counter plays its sound here when it goes up, from the table or a phone. Phones stay quiet.' + (opts.sounds !== false ? " Tap a counter above to hear it. Sound starts after the first tap on this screen, and a muted device stays silent." : "") + "</div>" +
       '</section><section class="gm-sec"><label class="gm-lbl">Device</label><div class="gm-row"><button class="gm-chip' + (opts.haptics ? " on" : "") + '" data-hap>Haptic taps ' + (opts.haptics ? "on" : "off") + '</button></div><div class="gm-note">Haptics work on iPhone (iOS 18 or later). iPads have no haptic motor.</div></section>' +
       '<section class="gm-sec"><label class="gm-lbl">Version</label><div class="gm-note gm-ver">' + (window.MTG_VERSION ? MTG_VERSION.label() : "Unknown") + '</div><div class="gm-note" id="gvernew">Checking for a newer push…</div></section>';
@@ -832,7 +853,7 @@
       life: game.life, day: game.day || "",
       players: game.players.map((p) => ({ id: p.id, name: p.name, color: p.color, art: p.art || "", art2: p.art2 || "", artY: artY(p), isCmd: !!p.isCmd, ci: cmdColors(p), life: p.life, c: p.c, cmd: p.cmd, ko: !!p.ko, scoop: !!(p.ko && p.scoop) })),
       threat: Object.assign({}, game.threat || {}),
-      whispers: (game.whispers || []).slice(-30),
+      whispers: (game.whispers || []).slice(-WKEEP),
       clock: { on: !!c.on, active: c.active, holder: c.holder, running: !!c.running, turn: c.turn, undo: undoOpen() ? undoPass.by : -1, tot: Math.round(totalMark().tot), since: c.running ? totalMark().at : 0 },
     };
   }
@@ -852,10 +873,14 @@
       if (op.k === "threat") { const q = P(+op.from); return setThreat(pid, q && q.id !== pid ? q.id : null); }
       if (op.k === "unthreat") return setThreat(pid, null);
       if (op.k === "whisper") {
-        const q = P(+op.from), n = Array.from(String(op.n || "").trim()).slice(0, 150).join("");
-        if (q && q.id !== pid && n) addWhisper(pid, q.id, n);
+        const n = Array.from(String(op.n || "").trim()).slice(0, 150).join("");
+        // a group whisper lists everyone it goes to in s ("0,2,3"), since the database takes no other fields
+        const ids = (/^[0-5](,[0-5]){0,5}$/.test(String(op.s || "")) ? String(op.s).split(",") : [op.from]).map(Number);
+        const tos = [...new Set(ids)].filter((id) => id !== pid && P(id));
+        if (tos.length && n) addWhisper(pid, tos, n);
         return;
       }
+      if (op.k === "boo" || op.k === "fart") return react(pid, op.k);
       const def = COUNTERS.find((x) => x.k === op.k);
       if (def) changeCounter(pid, def.k, def.flag ? 1 : Math.sign(d));
     } else if (op.a === "clock" && game.clock.on) { if (op.k === "undo") fatFingerReturn(pid); else clockTap(pid); }
