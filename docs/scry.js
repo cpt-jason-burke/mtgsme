@@ -4,7 +4,7 @@
 (function (root) {
   "use strict";
   const API = "https://api.scryfall.com";
-  const KEY = "scry-img-v3";
+  const KEY = "scry-img-v4";
   let mem = {};
   try { mem = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { mem = {}; }
   const waiting = new Map();      // name -> [callbacks]
@@ -26,7 +26,7 @@
     if (!u) return null;
     // the default printing's set, number and price, for deck totals when a list names no printing
     const pr = card.prices || {}, usd = pr.usd || pr.usd_foil || pr.usd_etched;
-    return { art: u.art_crop, small: u.small, normal: u.normal, large: u.large || u.normal, set: card.set, num: card.collector_number, usd: usd ? +usd : null };
+    return { art: u.art_crop, small: u.small, normal: u.normal, large: u.large || u.normal, set: card.set, num: card.collector_number, usd: usd ? +usd : null, ci: (card.color_identity || []).join("") };
   }
 
   async function flush() {
