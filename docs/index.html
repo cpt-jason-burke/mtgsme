@@ -406,16 +406,17 @@ body.ingame{overflow:hidden}
 .pinner{position:absolute;left:50%;top:50%;overflow:hidden;border-radius:18px;background:color-mix(in srgb,var(--pc) 35%,#111)}
 .pbg{position:absolute;inset:0;background:center 30%/cover no-repeat}
 .pbg2{position:absolute;inset:0;background:75% 30%/cover no-repeat;clip-path:polygon(56% 0,100% 0,100% 100%,44% 100%)}
-/* 3D art, on the table and the TV: the picture is redrawn as two layers. The far one is a little blurred and moves slowly; the near
-   one is the middle of the art, where the creature usually is, sharper and moving more. Moving at different speeds
+/* 3D art, on the table and the TV: the picture is redrawn as two layers. The far one is a little darker and moves slowly; the near
+   one is the middle of the art, where the creature usually is, brighter and moving more. Moving at different speeds
    reads as depth, like a phone's photo depth effect. The layers take the picture from their parent, so a new
    background or picture position shows in them at once. */
 .pdep{display:none}
 #game[data-depth="on"] .pbg,#game[data-depth="on"] .pbg2{overflow:hidden;background-size:0 0}
 #game[data-depth="on"] .pdep{display:block;position:absolute;inset:-8%;background-image:inherit;background-position:inherit;background-repeat:no-repeat;background-size:cover;pointer-events:none;will-change:transform}
 #game[data-depth="on"] .pbg2 .pdep{background-position:75% 30%}
-#game[data-depth="on"] .pdep.far{filter:blur(2.5px) brightness(.78) saturate(.9);animation:dfar 16s ease-in-out infinite alternate}
-#game[data-depth="on"] .pdep.near{filter:contrast(1.08) saturate(1.12) brightness(1.05);-webkit-mask-image:radial-gradient(ellipse 42% 52% at 50% 46%,#000 50%,rgba(0,0,0,.6) 70%,transparent 100%);mask-image:radial-gradient(ellipse 42% 52% at 50% 46%,#000 50%,rgba(0,0,0,.6) 70%,transparent 100%);animation:dnear 16s ease-in-out infinite alternate}
+#game[data-depth="on"] .pdep.far::after{content:"";position:absolute;inset:0;background:rgba(8,4,16,.32)}
+#game[data-depth="on"] .pdep.far{animation:dfar 16s ease-in-out infinite alternate}
+#game[data-depth="on"] .pdep.near{-webkit-mask-image:radial-gradient(ellipse 42% 52% at 50% 46%,#000 50%,rgba(0,0,0,.6) 70%,transparent 100%);mask-image:radial-gradient(ellipse 42% 52% at 50% 46%,#000 50%,rgba(0,0,0,.6) 70%,transparent 100%);animation:dnear 16s ease-in-out infinite alternate}
 @keyframes dfar{0%{transform:scale(1.04) translate(1.2%,.6%)}50%{transform:scale(1.06) translate(-.4%,-.8%)}100%{transform:scale(1.05) translate(-1.2%,.4%)}}
 @keyframes dnear{0%{transform:scale(1.1) translate(-2.6%,-1.2%)}50%{transform:scale(1.13) translate(.8%,1.5%)}100%{transform:scale(1.11) translate(2.6%,-.7%)}}
 #game[data-depth="on"] .pcell:nth-child(2n) .pdep{animation-delay:-5s}#game[data-depth="on"] .pcell:nth-child(3n) .pdep{animation-delay:-9s}
