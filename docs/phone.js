@@ -178,7 +178,7 @@
       names.forEach((n, i) => Scry.get(n, (img) => {
         got[i] = img && typeof img.ci === "string" ? img.ci : null;
         if (got.filter((x) => x !== undefined).length < names.length || el.dataset.ocmd !== key) return;
-        if (got[0] === null) return;
+        if (got.includes(null)) return;
         const ci = got.filter((x) => typeof x === "string").join("");
         el.innerHTML = pipsHTML(ci); el.setAttribute("aria-label", pipSaid(ci));
       }));
