@@ -159,7 +159,7 @@
     if (!list.length) return "";
     return '<h2>Opponents\' commanders</h2><div class="cmds">' + list.map((q) => {
       const names = [q.art, q.art2].filter(Boolean).map(cmdName).join(" & ");
-      const ci = typeof q.ci === "string" ? q.ci : null;
+      const ci = typeof q.ci === "string" ? q.ci.replace(/[^WUBRG]/g, "") : null;
       const pips = ci === null ? "" : ci === "" ? '<em class="pip pc" title="Colorless">C</em>'
         : ci.split("").map((x) => '<em class="pip p' + x.toLowerCase() + '" title="' + PIP[x] + '">' + x + "</em>").join("");
       const said = ci === null ? "" : ci === "" ? "Colorless" : ci.split("").map((x) => PIP[x]).join(", ");
