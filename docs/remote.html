@@ -123,6 +123,8 @@ body.yourturn::before{content:"";position:fixed;inset:0;z-index:59;pointer-event
 .tp span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .tp.mine{border-color:var(--ember-hi);border-left-color:var(--pc)}.tp.ko{opacity:.4}
 .foot{display:flex;justify-content:space-between;margin-top:14px}
+.vtag{text-align:center;margin:18px 0 calc(10px + env(safe-area-inset-bottom))}
+.vload{font:inherit;font-weight:700;color:#160a03;background:var(--ember,#ff8c3c);border:0;border-radius:999px;padding:4px 12px;margin-left:4px}
 </style>
 </head>
 <body>
@@ -134,10 +136,12 @@ body.yourturn::before{content:"";position:fixed;inset:0;z-index:59;pointer-event
   <div class="idearow"><span id="ideacount" class="mute small">0 / 500</span><button id="ideasend" class="ideasend" disabled>Send</button></div>
   <p id="ideamsg" class="small" role="status"></p>
 </section>
-<script src="play-shared.js"></script>
-<script src="firebase-config.js"></script>
-<script src="remote.js"></script>
-<script src="scry.js"></script>
-<script src="phone.js"></script>
+<p id="vtag" class="mute small vtag"></p>
+<script src="version.js?v=39"></script>
+<script src="play-shared.js?v=39"></script>
+<script src="firebase-config.js?v=39"></script>
+<script src="remote.js?v=39"></script>
+<script src="scry.js?v=39"></script>
+<script src="phone.js?v=39"></script>
 </body>
 </html>
