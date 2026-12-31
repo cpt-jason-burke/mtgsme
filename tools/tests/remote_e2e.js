@@ -299,7 +299,7 @@ async function until(fn, what, ms) {
     await p1.click('[data-threat="1"]');
     await until(() => table.$eval('[data-threat="1"]', (e) => e.classList.contains("on") && e.textContent.includes("1 vote")), "table shows 1 vote on player 2");
     await until(() => p1.$eval('[data-threat="1"]', (e) => e.classList.contains("on")), "phone 1 shows its vote");
-    eq(await p2.$('[data-threat="1"]'), null, "nobody votes for themselves");
+    await until(() => p2.$('[data-threat="1"]'), "phone 2 can vote for itself");
     await p2.click('[data-threat="0"]');
     await until(() => table.$eval('[data-threat="0"]', (e) => e.classList.contains("on")), "player 1 gets a vote too");
     await p1.click('[data-threat="1"]');
@@ -367,10 +367,12 @@ async function until(fn, what, ms) {
     await p1.click('[data-art-pick="Sol Ring"]');
     await until(() => table.$eval('.pinner[data-pid="0"] .pcn', (e) => e.textContent === "Solemn Simulacrum & Sol Ring").catch(() => false), "both commanders in the banner");
     await until(() => table.$('[data-cmd="1:0:1"]'), "the partner gets its own commander damage tile");
-    eq(await table.$eval('.pinner[data-pid="0"] .pbg', (e) => e.dataset.art), "Solemn Simulacrum@sld/3", "the partner doesn't change the background");
+    eq(await table.$eval('.pinner[data-pid="0"] .pbg', (e) => e.dataset.art), "Solemn Simulacrum@sld/3", "the first commander keeps its half of the background");
+    eq(await table.$eval('.pinner[data-pid="0"] .pbg2', (e) => e.dataset.art), "Sol Ring", "the partner gets the other half");
     await until(() => p1.$eval("#pnote", (e) => e.textContent.includes("✓")), "the phone says the table has the partner");
     await p1.click("[data-partner-clear]");
     await until(async () => !(await table.$('[data-cmd="1:0:1"]')), "partner removed");
+    eq(await table.$('.pinner[data-pid="0"] .pbg2'), null, "and the background is whole again");
     await p1.click("#iscmd");
     await until(async () => !(await table.$('.pinner[data-pid="0"] .pcn')), "commander line gone when unticked");
     await p1.click("[data-art-close]");

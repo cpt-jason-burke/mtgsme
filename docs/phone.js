@@ -424,12 +424,12 @@
       clearTimeout(dyingTimer); dyingTimer = setTimeout(() => { const b = $(".me"); if (b) b.classList.remove("dying"); }, left);
     }
   }
-  // Threat vote: tap who you think is the biggest threat; tap them again to take your vote back.
+  // Threat vote: tap who you think is the biggest threat, yourself included; tap them again to take your vote back.
   function threatRow(me) {
     if (me.ko) return "";
-    const t = st().threat || {}, mine = t[me.id], opps = players().filter((q) => q.id !== me.id && !q.ko);
-    if (!opps.length) return "";
-    return "<h2>Biggest threat?</h2><div class=\"threat\">" + opps.map((q) => '<button class="thb' + (mine === q.id ? " on" : "") + '" data-threat="' + q.id + '" style="--pc:' + q.color + '">🎯 ' + esc(q.name) + "</button>").join("") + "</div>";
+    const t = st().threat || {}, mine = t[me.id], opps = players().filter((q) => !q.ko);
+    if (opps.length < 2) return "";
+    return "<h2>Biggest threat?</h2><div class=\"threat\">" + opps.map((q) => '<button class="thb' + (mine === q.id ? " on" : "") + '" data-threat="' + q.id + '" style="--pc:' + q.color + '">🎯 ' + (q.id === me.id ? "Me" : esc(q.name)) + "</button>").join("") + "</div>";
   }
   // ---------- whispers ----------
   // A short note to one other player that shows only on their phone. The table passes it along.
