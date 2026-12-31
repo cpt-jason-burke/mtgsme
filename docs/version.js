@@ -21,7 +21,7 @@
     return last;
   };
   // reopen this page at a new address, so the browser can't hand back its cached copy
-  V.reload = function (l) { location.replace(location.pathname + "?v=" + (l ? l.n : V.n) + "-" + Date.now() + location.hash); };
+  V.reload = function (l) { const u = new URL(location.href); u.searchParams.set("v", (l ? l.n : V.n) + "-" + Date.now()); location.replace(u.href); };
   window.MTG_VERSION = V;
   function fill() {
     const el = document.getElementById("vtag"); if (!el) return;
