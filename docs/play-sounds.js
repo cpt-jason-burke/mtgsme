@@ -154,6 +154,30 @@
         osc("sine", hz(n) * 2.7, at, 0.1, env(at, 0.002, 0.1, 0.05));
       }
     },
+    // Reactions from the phones. A fart: a low buzzy tone that wobbles and sputters out.
+    fart(t) {
+      const d = 0.75 + Math.random() * 0.3, lp = filter("lowpass", 520, 4, env(t, 0.02, d, 0.5));
+      const am = ctx.createGain(); am.gain.value = 0.6; am.connect(lp);
+      const flap = ctx.createOscillator(), fg = ctx.createGain();   // the flapping
+      flap.frequency.setValueAtTime(22, t); flap.frequency.linearRampToValueAtTime(11, t + d);
+      fg.gain.value = 0.45; flap.connect(fg); fg.connect(am.gain); flap.start(t); flap.stop(t + d + 0.05);
+      const o = osc("sawtooth", 95, t, d, am);
+      o.frequency.setValueAtTime(95, t); o.frequency.linearRampToValueAtTime(120, t + d * 0.3); o.frequency.exponentialRampToValueAtTime(58, t + d);
+      noise(t, d, filter("bandpass", 300, 1.2, env(t, 0.02, d, 0.22)));
+    },
+    // A boo: a small crowd going "booo", sliding down.
+    boo(t) {
+      const d = 1.5;
+      [[52, -14], [55, 9], [57, -6], [59, 12], [62, 0]].forEach(([n, cents], i) => {
+        const at = t + i * 0.04, v = env(at, 0.12, d, 0.11);
+        const f1 = filter("bandpass", 380, 4, v), f2 = filter("bandpass", 820, 6, v);   // an "oo" sound
+        [f1, f2].forEach((f) => {
+          const o = osc("sawtooth", hz(n), at, d, f); o.detune.value = cents;
+          o.frequency.setValueAtTime(hz(n), at + 0.35); o.frequency.exponentialRampToValueAtTime(hz(n) * 0.8, at + d);
+        });
+      });
+      noise(t, d, filter("bandpass", 600, 0.8, env(t, 0.2, d, 0.05)));
+    },
   };
 
   // Plays a counter's sound. Returns false if sound isn't unlocked yet or the counter has none.

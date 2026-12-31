@@ -214,7 +214,7 @@
           : '<div class="ct' + (v ? " on" : "") + '"><span class="ic">' + d.icon + '</span><span class="l">' + esc(d.label) + '</span><button data-ct="' + d.k + ':-1" aria-label="Less">−</button><b data-ctv="' + d.k + '">' + v + '</b><button data-ct="' + d.k + ':1" aria-label="More">+</button></div>';
       }).join("") + "</div>" +
       threatRow(me) +
-      whisperRow(me) +
+      whisperRow(me) + reactRow() +
       "<h2>Table</h2><div class=\"table\">" + players().map((q) => '<div class="tp' + (q.ko ? " ko" : "") + (q.id === me.id ? " mine" : "") + '" style="--pc:' + q.color + '"><span>' + esc(q.name) + "</span><b data-tl=\"" + q.id + "\">" + esc(q.life) + "</b></div>").join("") + "</div>" +
       '<div class="foot"><button class="link" data-a="seats">Switch player</button><button class="link" data-a="leave">Leave this game</button></div>';
     window.scrollTo(0, keepScroll);
@@ -222,6 +222,7 @@
     hydrateArt(); hydrateOppCmds();
     koFx(me);
     whisperFx(me);
+    wOpen.forEach((k) => { if (document.querySelector('[data-wf="' + k + '"]')) markRead(k); });   // an open folder's new whispers are seen
     posSync(me);
     ideaBox.hidden = false;
   }
@@ -433,18 +434,74 @@
   // ---------- whispers ----------
   // A short note to one other player that shows only on their phone. The table passes it along.
   const WSEEN = "phone-whisper-seen-v1";   // { code, i }: the newest whisper this phone has alerted on
-  let wBox = null, wTo = null, wFresh = new Set(), wFreshTimer = 0;
+  const WREAD = "phone-whisper-read-v1";   // { code, base, m: { folder: newest whisper read } }: what the badges count from
+  const WPAGE = 25;   // whispers per page in a folder
+  let wBox = null, wTo = new Set(), wFresh = new Set(), wFreshTimer = 0;
+  const wOpen = new Set(), wPage = {};   // which folders are open, and which page each one shows
   const myWhispers = (me) => (st().whispers || []).filter((w) => w && (w.to === me.id || w.f === me.id));
-  function whisperRow(me) {
-    const list = myWhispers(me).slice(-8).reverse();
-    const nm = (id) => esc((P(id) || {}).name || "a player");
-    return "<h2>Whispers</h2>" +
-      '<button class="wsend" data-a="whisper">🤫 Send a whisper</button>' +
-      (list.length ? '<div class="wlist">' + list.map((w) => w.to === me.id
-        ? '<div class="wmsg in' + (wFresh.has(w.i) ? " new" : "") + '" data-wi="' + w.i + '" style="--pc:' + ((P(w.f) || {}).color || "#888") + '"><b>From ' + nm(w.f) + "</b>" + esc(w.n) + "</div>"
-        : '<div class="wmsg out"><b>To ' + nm(w.to) + "</b>" + esc(w.n) + "</div>").join("") + "</div>"
-      : '<p class="mute small">Only the player you pick sees your whisper.</p>');
+  // The players a whisper is with, as seen from this phone: the one other player, or for a group whisper everyone
+  // else in it. Whispers with the same players share a folder.
+  const wWith = (w, me) => {
+    if (Array.isArray(w.all) && w.all.length > 1) return [...new Set(w.all.concat(w.f))].filter((id) => id !== me.id).sort((a, b) => a - b);
+    return [w.to === me.id ? w.f : w.to];
+  };
+  function wFolders(me) {
+    const seenG = new Set(), map = new Map();
+    for (const w of myWhispers(me)) {
+      if (w.f === me.id && w.g) { if (seenG.has(w.g)) continue; seenG.add(w.g); }   // a group whisper you sent shows once
+      const ids = wWith(w, me), key = ids.join(",");
+      if (!map.has(key)) map.set(key, { key, ids, list: [] });
+      map.get(key).list.push(w);
+    }
+    return [...map.values()].map((f) => Object.assign(f, { list: f.list.sort((a, b) => b.i - a.i) })).sort((a, b) => b.list[0].i - a.list[0].i);
   }
+  function wRead() {
+    const code = phone && phone.code, r = store.get(WREAD, null);
+    if (r && r.code === code) return r;
+    const top = (st().whispers || []).reduce((m, w) => Math.max(m, (w && w.i) || 0), 0);   // a new game or first look: old whispers count as read
+    const fresh = { code, base: top, m: {} }; store.set(WREAD, fresh); return fresh;
+  }
+  const unread = (f, me, r) => f.list.filter((w) => w.to === me.id && w.i > Math.max(r.base, r.m[f.key] || 0)).length;
+  function markRead(key) {
+    const me = P(mySeat()); if (!me) return;
+    const f = wFolders(me).find((x) => x.key === key); if (!f) return;
+    const r = wRead(); r.m[key] = Math.max(r.m[key] || 0, f.list[0].i); store.set(WREAD, r);
+    paintBadges(me);
+  }
+  const badge = (n, cls) => '<span class="wbadge' + (cls ? " " + cls : "") + '"' + (n ? "" : " hidden") + ">" + (n > 99 ? "99+" : n) + "</span>";
+  // Updates the counts in place, so opening a folder doesn't redraw the page.
+  function paintBadges(me) {
+    const r = wRead(); let total = 0;
+    for (const f of wFolders(me)) {
+      const n = unread(f, me, r); total += n;
+      const el = document.querySelector('[data-wf="' + f.key + '"] .wbadge'); if (el) { el.textContent = n > 99 ? "99+" : n; el.hidden = !n; }
+    }
+    const t = document.querySelector("#wtotal"); if (t) { t.textContent = total > 99 ? "99+" : total; t.hidden = !total; }
+  }
+  function whisperRow(me) {
+    const nm = (id) => esc((P(id) || {}).name || "a player");
+    const folders = wFolders(me), r = wRead();
+    const total = folders.reduce((s, f) => s + unread(f, me, r), 0);
+    return '<h2 class="wh">Whispers ' + badge(total, "tot").replace("<span", '<span id="wtotal"') + "</h2>" +
+      '<button class="wsend" data-a="whisper">🤫 Send a whisper</button>' +
+      (folders.length ? '<div class="wlist">' + folders.map((f) => {
+        const pages = Math.ceil(f.list.length / WPAGE), pg = Math.min(wPage[f.key] || 0, pages - 1);
+        const shown = f.list.slice(pg * WPAGE, (pg + 1) * WPAGE), group = f.ids.length > 1;
+        const name = (group ? "👥 " : "") + f.ids.map(nm).join(" & ");
+        return '<details class="wfold" data-wf="' + f.key + '"' + (wOpen.has(f.key) ? " open" : "") + ' style="--pc:' + (group ? "#a98bff" : (P(f.ids[0]) || {}).color || "#888") + '">' +
+          '<summary><span class="wname">' + name + '</span><span class="wcount">' + f.list.length + "</span>" + badge(unread(f, me, r)) + "</summary>" +
+          '<div class="wbody">' + shown.map((w) => w.to === me.id
+            ? '<div class="wmsg in' + (wFresh.has(w.i) ? " new" : "") + '" data-wi="' + w.i + '" style="--pc:' + ((P(w.f) || {}).color || "#888") + '"><b>' + (group ? "From " + nm(w.f) : "From them") + "</b>" + esc(w.n) + "</div>"
+            : '<div class="wmsg out"><b>' + (group ? "You, to everyone here" : "You") + "</b>" + esc(w.n) + "</div>").join("") +
+          (pages > 1 ? '<div class="wpager"><button data-wpg="' + f.key + ':-1"' + (pg ? "" : " disabled") + '>‹ Newer</button><span>Page ' + (pg + 1) + " of " + pages + '</span><button data-wpg="' + f.key + ':1"' + (pg < pages - 1 ? "" : " disabled") + ">Older ›</button></div>" : "") +
+          "</div></details>";
+      }).join("") + "</div>"
+      : '<p class="mute small">Only the players you pick see your whisper.</p>');
+  }
+  // ---------- reactions ----------
+  // A boo or a fart for a move you don't like. It plays on the table, not on the phones.
+  let reactUntil = 0;
+  const reactRow = () => { const off = Date.now() < reactUntil ? " disabled" : ""; return '<h2>React</h2><div class="reacts"><button class="rbtn" data-react="boo"' + off + '>👎 Boo</button><button class="rbtn" data-react="fart"' + off + ">💨 Fart</button></div><p class=\"mute small\">Plays on the table.</p>"; };
   // Called after each redraw: a whisper that's new to this phone gets the turn sound or a buzz, and a highlight.
   function whisperFx(me) {
     const code = phone && phone.code; if (!code) return;
@@ -462,33 +519,38 @@
     wFreshTimer = setTimeout(() => { wFresh.clear(); document.querySelectorAll(".wmsg.new").forEach((el) => el.classList.remove("new")); }, 20000);
     fresh.forEach((w) => { const el = document.querySelector('.wmsg[data-wi="' + w.i + '"]'); if (el) el.classList.add("new"); });
   }
-  function closeWhisper() { if (wBox) wBox.remove(); wBox = null; wTo = null; }
+  function closeWhisper() { if (wBox) wBox.remove(); wBox = null; wTo = new Set(); }
   function openWhisper() {
     const me = P(mySeat()); if (!me) return;
     closeWhisper();
     const opps = players().filter((q) => q.id !== me.id);
     if (!opps.length) return;
-    if (opps.length === 1) wTo = opps[0].id;
+    if (opps.length === 1) wTo = new Set([opps[0].id]);
     wBox = document.createElement("div");
     wBox.className = "artpick";
-    wBox.innerHTML = '<div class="artcard" role="dialog" aria-label="Send a whisper"><label>Whisper to</label>' +
-      '<div class="threat wpick">' + opps.map((q) => '<button class="thb' + (wTo === q.id ? " on" : "") + '" data-wto="' + q.id + '" style="--pc:' + q.color + '">' + esc(q.name) + "</button>").join("") + "</div>" +
+    wBox.innerHTML = '<div class="artcard" role="dialog" aria-label="Send a whisper"><label>Whisper to' + (opps.length > 1 ? " (pick one or more)" : "") + "</label>" +
+      '<div class="threat wpick">' + opps.map((q) => '<button class="thb' + (wTo.has(q.id) ? " on" : "") + '" data-wto="' + q.id + '" aria-pressed="' + wTo.has(q.id) + '" style="--pc:' + q.color + '">' + esc(q.name) + "</button>").join("") +
+      (opps.length > 2 ? '<button class="thb wall" data-wall>👥 Everyone</button>' : "") + "</div>" +
       '<textarea id="wtext" maxlength="150" rows="3" placeholder="Only they will see this"></textarea>' +
       '<div class="artfoot"><button data-wclose>Cancel</button><button data-wgo>Send</button></div></div>';
     document.body.appendChild(wBox);
     const ta = wBox.querySelector("#wtext");
     wBox.addEventListener("click", (e) => {
       if (e.target.closest("[data-wclose]")) return closeWhisper();
+      const paint = () => wBox.querySelectorAll("[data-wto]").forEach((b) => { const on = wTo.has(+b.dataset.wto); b.classList.toggle("on", on); b.setAttribute("aria-pressed", on); });
       const pick = e.target.closest("[data-wto]");
-      if (pick) { wTo = +pick.dataset.wto; wBox.querySelectorAll("[data-wto]").forEach((b) => b.classList.toggle("on", +b.dataset.wto === wTo)); return; }
+      if (pick) { const id = +pick.dataset.wto; if (wTo.has(id)) wTo.delete(id); else wTo.add(id); return paint(); }
+      if (e.target.closest("[data-wall]")) { const all = wTo.size === opps.length; wTo = new Set(all ? [] : opps.map((q) => q.id)); return paint(); }
       if (e.target.closest("[data-wgo]")) {
-        const n = cut(ta.value.trim(), 150), q = P(wTo);
-        if (!q) { wBox.querySelector("label").textContent = "Pick who gets it"; return; }
+        const n = cut(ta.value.trim(), 150), ids = [...wTo].filter((id) => P(id) && id !== me.id);
+        if (!ids.length) { wBox.querySelector("label").textContent = "Pick who gets it"; return; }
         if (!n) { ta.focus(); return; }
-        haptic(); send({ a: "counter", k: "whisper", from: q.id, n }); closeWhisper();
+        haptic();
+        send(ids.length === 1 ? { a: "counter", k: "whisper", from: ids[0], n } : { a: "counter", k: "whisper", from: ids[0], s: ids.join(","), n });
+        closeWhisper();
       }
     });
-    if (wTo != null) ta.focus();
+    if (wTo.size) ta.focus();
   }
   const lostHTML = (me, why) => me.ko
     ? '<div class="lost">☠ You\'re out of the game</div>' + (me.scoop ? '<div class="scoopmsg">I scooped because im a biggity bitch</div>' : "") + '<button class="kob back" data-a="revive">↩ Back in the game</button>'
@@ -712,6 +774,12 @@
   });
   ["pointerup", "pointercancel"].forEach((t) => document.addEventListener(t, endHold));
   document.addEventListener("visibilitychange", () => endHold());
+  // A whisper folder opening or closing: remember it across redraws, and opening it reads its whispers.
+  app.addEventListener("toggle", (e) => {
+    const d = e.target; if (!d.matches || !d.matches("details[data-wf]")) return;
+    const k = d.dataset.wf;
+    if (d.open) { wOpen.add(k); markRead(k); } else wOpen.delete(k);
+  }, true);
   app.addEventListener("contextmenu", (e) => { if (e.target.closest("button")) e.preventDefault(); });
 
   app.addEventListener("click", async (e) => {
@@ -746,6 +814,16 @@
     if (a === "back") { picking = false; msg = ""; return render(); }
     if (a === "art") return openArt();
     if (a === "whisper") return openWhisper();
+    if (b.dataset.wpg) {
+      const i = b.dataset.wpg.lastIndexOf(":"), key = b.dataset.wpg.slice(0, i);
+      wPage[key] = Math.max(0, (wPage[key] || 0) + +b.dataset.wpg.slice(i + 1)); haptic(); return render();
+    }
+    if (b.dataset.react) {
+      const now = Date.now(); if (now < reactUntil) return;
+      reactUntil = now + 3000; haptic(); send({ a: "counter", k: b.dataset.react });
+      document.querySelectorAll("[data-react]").forEach((x) => { x.disabled = true; setTimeout(() => { x.disabled = false; }, 3000); });
+      return;
+    }
     if (a === "rename") {
       const me = P(mySeat()); if (!me) return;
       const n = prompt("Your name", me.name);
