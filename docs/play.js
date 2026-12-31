@@ -419,6 +419,14 @@
   const artLabel = (v) => artFull(v).split(",")[0];
   // The name banner: the player's name, and their commander (and partner) under it when they've marked the art as theirs.
   const cmdLine = (p) => (p.isCmd && p.art ? artLabel(p.art) + (p.art2 ? " & " + artLabel(p.art2) : "") : "");
+  // The commander's color identity in WUBRG order, from the card list ("" is colorless, null if unknown or not marked).
+  function cmdColors(p) {
+    if (!p.isCmd || !p.art || !APP() || !APP().card) return null;
+    const cards = [p.art, p.art2].filter(Boolean).map((v) => APP().card(artFull(v)));
+    if (!cards[0]) return null;
+    const ci = cards.filter(Boolean).map((c) => c.ci || "").join("");
+    return "WUBRG".split("").filter((x) => ci.includes(x)).join("");
+  }
   const banner = (p) => '<span class="pn">' + esc(p.name) + "</span>" + (cmdLine(p) ? '<small class="pcn">' + esc(cmdLine(p)) + "</small>" : "");
   function setBanner(pid) {
     const el = $('#game .pinner[data-pid="' + pid + '"]'); if (!el) return;
@@ -821,7 +829,7 @@
     const c = game.clock;
     return {
       life: game.life, day: game.day || "",
-      players: game.players.map((p) => ({ id: p.id, name: p.name, color: p.color, art: p.art || "", art2: p.art2 || "", artY: artY(p), isCmd: !!p.isCmd, life: p.life, c: p.c, cmd: p.cmd, ko: !!p.ko, scoop: !!(p.ko && p.scoop) })),
+      players: game.players.map((p) => ({ id: p.id, name: p.name, color: p.color, art: p.art || "", art2: p.art2 || "", artY: artY(p), isCmd: !!p.isCmd, ci: cmdColors(p), life: p.life, c: p.c, cmd: p.cmd, ko: !!p.ko, scoop: !!(p.ko && p.scoop) })),
       threat: Object.assign({}, game.threat || {}),
       whispers: (game.whispers || []).slice(-30),
       clock: { on: !!c.on, active: c.active, holder: c.holder, running: !!c.running, turn: c.turn, undo: undoOpen() ? undoPass.by : -1, tot: Math.round(totalMark().tot), since: c.running ? totalMark().at : 0 },
