@@ -10271,6 +10271,18 @@ Steps: Activate Phyrexian Altar by sacrificing Oathsworn Vampire, adding {B}.
   Cast Oathsworn Vampire from your graveyard by paying {B}.
   Repeat.
 
+## Combo 489-4050-6115
+Cards: Ozox, the Clattering King + Phyrexian Altar + Nylea, Keen-Eyed
+Color identity: BG | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
+Start: Ozox, the Clattering King (battlefield); Phyrexian Altar (battlefield); Nylea, Keen-Eyed (battlefield)
+Steps: Activate Phyrexian Altar by sacrificing Ozox, adding {1}.
+  When Ozox dies, it triggers, creating a legendary 2/1 Jumblebones creature token.
+  Activate Phyrexian Altar by sacrificing Jumblebones, adding {B}.
+  When Jumblebones dies, it triggers, returning Ozox from your graveyard to your hand.
+  Cast Ozox by paying {1}{B} due to Nylea
+  Repeat.
+
 ## Combo 495-500-2557-4688-4751
 Cards: Verdurous Gearhulk + Saw in Half + Epic Struggle + Nested Shambler + Parallel Lives
 Color identity: BG | Bracket: unknown | Popularity: 1 | Commander: legal | Mana needed: {2}{B}
@@ -31890,19 +31902,3 @@ Steps: Cast Phyrexian Dreadnought by paying {1}.
   Resolve the Phyrexian Dreadnought trigger, causing you to sacrifice it.
   Activate Chainer by paying 9 life due to K'rrik, returning Phyrexian Dreadnought from your graveyard to the battlefield.
   Repeat from step 2.
-
-## Combo 1496-2530-2577-6518
-Cards: Gravecrawler + The Sibsig Ceremony + Carnival of Souls + Verdant Sun's Avatar
-Color identity: BG | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {B}
-Produces: Infinite lifegain; Infinite creature tokens; Infinite black mana; Infinite lifegain triggers; Infinite creature LTB; Infinite creature ETB; Infinite death triggers
-Start: Gravecrawler (hand, graveyard); The Sibsig Ceremony (battlefield); Carnival of Souls (battlefield); Verdant Sun's Avatar (battlefield)
-Prerequisites: You control another Zombie if Gravecrawler is in your graveyard.
-Steps: Cast Gravecrawler either from your hand or graveyard by paying {B}.
-  When Gravecrawler enters the battlefield, Verdant Sun's Avatar, Carnival of Souls and The Sibsig Ceremony trigger.
-  Resolve the Verdant Sun's Avatar trigger, causing you to gain 1 life.
-  Resolve the Carnival of Souls trigger, causing you to lose 1 life and add {B}.
-  Resolve the Sibsig Ceremony trigger, destroying Gravecrawler and creating a 2/2 Zombie Druid creature token.
-  When the Zombie Druid enters the battlefield, Verdant Sun's Avatar and Carnival of Souls trigger.
-  Resolve the Verdant Sun's Avatar trigger, causing you to gain 1 life.
-  Resolve the Carnival of Souls trigger, causing you to lose 1 life and add {B}.
-  Repeat.

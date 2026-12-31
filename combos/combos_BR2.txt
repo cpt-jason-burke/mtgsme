@@ -22797,6 +22797,18 @@ Steps: Activate Phyrexian Altar by sacrificing the creature with persist, adding
   The +1/+1 and -1/-1 counters on that creature are removed as a state-based action.
   Repeat.
 
+## Combo 4050-6115-6121
+Cards: Ozox, the Clattering King + Phyrexian Altar + Thunderscape Familiar
+Color identity: BR | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
+Start: Ozox, the Clattering King (battlefield); Phyrexian Altar (battlefield); Thunderscape Familiar (battlefield)
+Steps: Activate Phyrexian Altar by sacrificing Ozox, adding {1}.
+  When Ozox dies, it triggers, creating a legendary 2/1 Jumblebones creature token.
+  Activate Phyrexian Altar by sacrificing Jumblebones, adding {B}.
+  When Jumblebones dies, it triggers, returning Ozox from your graveyard to your hand.
+  Cast Ozox by paying {1}{B} due to Thunderscape Familiar
+  Repeat.
+
 ## Combo 4050-6247-6249--5
 Cards: Olivia, Mobilized for War + High-Society Hunter + Phyrexian Altar
 Color identity: BR | Bracket: unknown | Popularity: 40 | Commander: legal

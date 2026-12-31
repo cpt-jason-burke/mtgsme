@@ -1,3 +1,43 @@
+## Combo 1020-2866-3446-4659
+Cards: Scrap Trawler + Myr Retriever + Herald of Kozilek + Krark-Clan Ironworks
+Color identity: UR | Bracket: unknown | Popularity: 140 | Commander: legal
+Produces: Infinite colorless mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite storm count
+Start: Scrap Trawler (graveyard); Myr Retriever (battlefield); Herald of Kozilek (battlefield); Krark-Clan Ironworks (battlefield)
+Steps: Activate Krark-Clan Ironworks by sacrificing Myr Retriever, adding {C}{C}.
+  When Myr Retriever dies, it triggers, returning Scrap Trawler from your graveyard to your hand.
+  Cast Scrap Trawler by paying its mana cost, which is reduced by Herald of Kozilek.
+  Activate Krark-Clan Ironworks by sacrificing Scrap Trawler, adding {C}{C}.
+  When Scrap Trawler dies, it triggers, returning Myr Retriever from your graveyard to your hand.
+  Cast Myr Retriever by paying its mana cost, which is reduced by Herald of Kozilek.
+  Repeat.
+
+## Combo 1020-2866-4050-7693
+Cards: Scrap Trawler + Myr Retriever + Armor Wars + Phyrexian Altar
+Color identity: UR | Bracket: unknown | Popularity: 2 | Commander: legal
+Produces: Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite storm count
+Start: Scrap Trawler (graveyard); Myr Retriever (battlefield); Armor Wars (battlefield); Phyrexian Altar (battlefield)
+Prerequisites: Armor Wars' second chapter ability has resolved this turn.
+Steps: Activate Phyrexian Altar by sacrificing Myr Retriever, adding {C}{C}.
+  When Myr Retriever dies, it triggers, returning Scrap Trawler from your graveyard to your hand.
+  Cast Scrap Trawler by paying its mana cost, which is reduced by Armor Wars.
+  Activate Phyrexian Altar by sacrificing Scrap Trawler, adding {1}.
+  When Scrap Trawler dies, it triggers, returning Myr Retriever from your graveyard to your hand.
+  Cast Myr Retriever by paying its mana cost, which is reduced by Armor Wars.
+  Repeat.
+
+## Combo 1020-2866-4659-4908
+Cards: Scrap Trawler + Myr Retriever + Enthusiastic Mechanaut + Krark-Clan Ironworks
+Color identity: UR | Bracket: unknown | Popularity: 4700 | Commander: legal
+Produces: Infinite colorless mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite storm count
+Start: Scrap Trawler (graveyard); Myr Retriever (battlefield); Enthusiastic Mechanaut (battlefield); Krark-Clan Ironworks (battlefield)
+Steps: Activate Krark-Clan Ironworks by sacrificing Myr Retriever, adding {C}{C}.
+  When Myr Retriever dies, it triggers, returning Scrap Trawler from your graveyard to your hand.
+  Cast Scrap Trawler by paying its mana cost, which is reduced by Enthusiastic Mechanaut.
+  Activate Krark-Clan Ironworks by sacrificing Scrap Trawler, adding {C}{C}.
+  When Scrap Trawler dies, it triggers, returning Myr Retriever from your graveyard to your hand.
+  Cast Myr Retriever by paying its mana cost, which is reduced by Enthusiastic Mechanaut.
+  Repeat.
+
 ## Combo 1020-2866-4659-7693
 Cards: Scrap Trawler + Myr Retriever + Armor Wars + Krark-Clan Ironworks
 Color identity: UR | Bracket: unknown | Popularity: 73 | Commander: legal
@@ -12000,6 +12040,19 @@ Steps: Activate Kragma Butcher using Ioreth of the Healing House's ability by ta
   Kragma Butcher triggers, giving it +2/+0 until end of turn.
   Repeat.
 
+## Combo 1432-4747-8551
+Cards: Fleet Captain Christopher Pike + Ioreth of the Healing House + Alena, Kessig Trapper
+Color identity: UR | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite mana creatures you control can produce; Infinite red mana; Infinite untap of creatures you control
+Start: Fleet Captain Christopher Pike (battlefield); Ioreth of the Healing House (battlefield); Alena, Kessig Trapper (battlefield)
+Prerequisites: Fleet Captain Christopher Pike, Ioreth of the Healing House and Alena do not have summoning sickness.
+  You had a creature with power 2 or greater enter the battlefield this turn.
+Steps: Activate Alena by tapping it, adding an amount of {R} equal to the greatest power among creatures you control that entered the battlefield this turn
+  Activate Fleet Captain Christopher Pike's first ability by paying {1} and tapping it, untapping Alena and Ioreth of the Healing House.
+  Activate Ioreth of the Healing House by tapping it, untapping Fleet Captain Christopher Pike
+  Repeat
+Notes: Once you have infinite mana, you can infinitely untap another creature instead of Alena
+
 ## Combo 1432-5475-7786
 Cards: Hawkeye's Bow + Ioreth of the Healing House + Forensic Researcher
 Color identity: UR | Bracket: unknown | Popularity: 180 | Commander: legal
@@ -12012,6 +12065,33 @@ Steps: Activate Ioreth of the Healing House by tapping it, targeting Forensic Re
   If Forensic Researcher has Hawkeye's Bow attached to it, Hawkeye's Bow triggers, dealing 1 damage to each opponent.
   Resolve the Forensic Researcher ability, untapping Ioreth of the Healing House.
   Repeat.
+
+## Combo 1432-6274-8551
+Cards: Fleet Captain Christopher Pike + Ioreth of the Healing House + Endrider Catalyzer
+Color identity: UR | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite mana creatures you control can produce; Infinite red mana; Infinite untap of creatures you control
+Start: Fleet Captain Christopher Pike (battlefield); Ioreth of the Healing House (battlefield); Endrider Catalyzer (battlefield)
+Prerequisites: Fleet Captain Christopher Pike, Ioreth of the Healing House and Endrider Catalyzer do not have summoning sickness.
+  You have max speed.
+Steps: Activate Endrider Catalyzer by tapping it, adding {R}{R}
+  Activate Fleet Captain Christopher Pike's first ability by paying {1} and tapping it, untapping Endrider Catalyzer and Ioreth of the Healing House.
+  Activate Ioreth of the Healing House by tapping it, untapping Fleet Captain Christopher Pike
+  Repeat
+Notes: Once you have infinite mana, you can infinitely untap another creature instead of Endrider Catalyzer
+
+## Combo 1432-6410-8551
+Cards: Fleet Captain Christopher Pike + Ioreth of the Healing House + Howlsquad Heavy
+Color identity: UR | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite mana creatures you control can produce; Infinite red mana; Infinite untap of creatures you control
+Start: Fleet Captain Christopher Pike (battlefield); Ioreth of the Healing House (battlefield); Howlsquad Heavy (battlefield)
+Prerequisites: Fleet Captain Christopher Pike, Ioreth of the Healing House and Howlsquad Heavy do not have summoning sickness.
+  You control at least two Goblins.
+  You have max speed.
+Steps: Activate Howlsquad Heavy by tapping it, adding {R} for each Goblin you control
+  Activate Fleet Captain Christopher Pike's first ability by paying {1} and tapping it, untapping Howlsquad Heavy and Ioreth of the Healing House.
+  Activate Ioreth of the Healing House by tapping it, untapping Fleet Captain Christopher Pike
+  Repeat
+Notes: Once you have infinite mana, you can infinitely untap another creature instead of Howlsquad Heavy
 
 ## Combo 1432-6645
 Cards: Gogo, Mysterious Mime + Ioreth of the Healing House
@@ -16570,6 +16650,19 @@ Steps: Activate Kragma Butcher using Vizier of Tumbling Sands's ability by tappi
   Kragma Butcher triggers, giving it +2/+0 until end of turn.
   Repeat.
 
+## Combo 1719-4747-8551
+Cards: Fleet Captain Christopher Pike + Vizier of Tumbling Sands + Alena, Kessig Trapper
+Color identity: UR | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite mana creatures you control can produce; Infinite red mana; Infinite untap of creatures you control
+Start: Fleet Captain Christopher Pike (battlefield); Vizier of Tumbling Sands (battlefield); Alena, Kessig Trapper (battlefield)
+Prerequisites: Fleet Captain Christopher Pike, Vizier of Tumbling Sands and Alena do not have summoning sickness.
+  You had a creature with power 2 or greater enter the battlefield this turn.
+Steps: Activate Alena by tapping it, adding an amount of {R} equal to the greatest power among creatures you control that entered the battlefield this turn
+  Activate Fleet Captain Christopher Pike's first ability by paying {1} and tapping it, untapping Alena and Vizier of Tumbling Sands.
+  Activate Vizier of Tumbling Sands by tapping it, untapping Fleet Captain Christopher Pike
+  Repeat
+Notes: Once you have infinite mana, you can infinitely untap another creature instead of Alena
+
 ## Combo 1719-5475-7786
 Cards: Hawkeye's Bow + Vizier of Tumbling Sands + Forensic Researcher
 Color identity: UR | Bracket: unknown | Popularity: 180 | Commander: legal
@@ -16582,6 +16675,33 @@ Steps: Activate Vizier of Tumbling Sands by tapping it, targeting Forensic Resea
   If Forensic Researcher has Hawkeye's Bow attached to it, Hawkeye's Bow triggers, dealing 1 damage to each opponent.
   Resolve the Forensic Researcher ability, untapping Vizier of Tumbling Sands.
   Repeat.
+
+## Combo 1719-6274-8551
+Cards: Fleet Captain Christopher Pike + Vizier of Tumbling Sands + Endrider Catalyzer
+Color identity: UR | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite mana creatures you control can produce; Infinite red mana; Infinite untap of creatures you control
+Start: Fleet Captain Christopher Pike (battlefield); Vizier of Tumbling Sands (battlefield); Endrider Catalyzer (battlefield)
+Prerequisites: Fleet Captain Christopher Pike, Vizier of Tumbling Sands and Endrider Catalyzer do not have summoning sickness.
+  You have max speed.
+Steps: Activate Endrider Catalyzer by tapping it, adding {R}{R}
+  Activate Fleet Captain Christopher Pike's first ability by paying {1} and tapping it, untapping Endrider Catalyzer and Vizier of Tumbling Sands.
+  Activate Vizier of Tumbling Sands by tapping it, untapping Fleet Captain Christopher Pike
+  Repeat
+Notes: Once you have infinite mana, you can infinitely untap another creature instead of Endrider Catalyzer
+
+## Combo 1719-6410-8551
+Cards: Fleet Captain Christopher Pike + Vizier of Tumbling Sands + Howlsquad Heavy
+Color identity: UR | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite mana creatures you control can produce; Infinite red mana; Infinite untap of creatures you control
+Start: Fleet Captain Christopher Pike (battlefield); Vizier of Tumbling Sands (battlefield); Howlsquad Heavy (battlefield)
+Prerequisites: Fleet Captain Christopher Pike, Vizier of Tumbling Sands and Howlsquad Heavy do not have summoning sickness.
+  You control at least two Goblins.
+  You have max speed.
+Steps: Activate Howlsquad Heavy by tapping it, adding {R} for each Goblin you control
+  Activate Fleet Captain Christopher Pike's first ability by paying {1} and tapping it, untapping Howlsquad Heavy and Vizier of Tumbling Sands.
+  Activate Vizier of Tumbling Sands by tapping it, untapping Fleet Captain Christopher Pike
+  Repeat
+Notes: Once you have infinite mana, you can infinitely untap another creature instead of Howlsquad Heavy
 
 ## Combo 1719-7014-7786
 Cards: Hawkeye's Bow + Vizier of Tumbling Sands + North Pole Patrol
@@ -23302,6 +23422,19 @@ Steps: Activate Kragma Butcher using Kelpie Guide's ability by tapping it, untap
   Kragma Butcher triggers, giving it +2/+0 until end of turn.
   Repeat.
 
+## Combo 2085-4747-8551
+Cards: Fleet Captain Christopher Pike + Kelpie Guide + Alena, Kessig Trapper
+Color identity: UR | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite mana creatures you control can produce; Infinite red mana; Infinite untap of creatures you control
+Start: Fleet Captain Christopher Pike (battlefield); Kelpie Guide (battlefield); Alena, Kessig Trapper (battlefield)
+Prerequisites: Fleet Captain Christopher Pike, Kelpie Guide and Alena do not have summoning sickness.
+  You had a creature with power 2 or greater enter the battlefield this turn.
+Steps: Activate Alena by tapping it, adding an amount of {R} equal to the greatest power among creatures you control that entered the battlefield this turn
+  Activate Fleet Captain Christopher Pike's first ability by paying {1} and tapping it, untapping Alena and Kelpie Guide.
+  Activate Kelpie Guide by tapping it, untapping Fleet Captain Christopher Pike
+  Repeat
+Notes: Once you have infinite mana, you can infinitely untap another creature instead of Alena
+
 ## Combo 2085-5475-7786
 Cards: Hawkeye's Bow + Kelpie Guide + Forensic Researcher
 Color identity: UR | Bracket: unknown | Popularity: 180 | Commander: legal
@@ -23314,6 +23447,33 @@ Steps: Activate Kelpie Guide by tapping it, targeting Forensic Researcher.
   If Forensic Researcher has Hawkeye's Bow attached to it, Hawkeye's Bow triggers, dealing 1 damage to each opponent.
   Resolve the Forensic Researcher ability, untapping Kelpie Guide.
   Repeat.
+
+## Combo 2085-6274-8551
+Cards: Fleet Captain Christopher Pike + Kelpie Guide + Endrider Catalyzer
+Color identity: UR | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite mana creatures you control can produce; Infinite red mana; Infinite untap of creatures you control
+Start: Fleet Captain Christopher Pike (battlefield); Kelpie Guide (battlefield); Endrider Catalyzer (battlefield)
+Prerequisites: Fleet Captain Christopher Pike, Kelpie Guide and Endrider Catalyzer do not have summoning sickness.
+  You have max speed.
+Steps: Activate Endrider Catalyzer by tapping it, adding {R}{R}
+  Activate Fleet Captain Christopher Pike's first ability by paying {1} and tapping it, untapping Endrider Catalyzer and Kelpie Guide.
+  Activate Kelpie Guide by tapping it, untapping Fleet Captain Christopher Pike
+  Repeat
+Notes: Once you have infinite mana, you can infinitely untap another creature instead of Endrider Catalyzer
+
+## Combo 2085-6410-8551
+Cards: Fleet Captain Christopher Pike + Kelpie Guide + Howlsquad Heavy
+Color identity: UR | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite mana creatures you control can produce; Infinite red mana; Infinite untap of creatures you control
+Start: Fleet Captain Christopher Pike (battlefield); Kelpie Guide (battlefield); Howlsquad Heavy (battlefield)
+Prerequisites: Fleet Captain Christopher Pike, Kelpie Guide and Howlsquad Heavy do not have summoning sickness.
+  You control at least two Goblins.
+  You have max speed.
+Steps: Activate Howlsquad Heavy by tapping it, adding {R} for each Goblin you control
+  Activate Fleet Captain Christopher Pike's first ability by paying {1} and tapping it, untapping Howlsquad Heavy and Kelpie Guide.
+  Activate Kelpie Guide by tapping it, untapping Fleet Captain Christopher Pike
+  Repeat
+Notes: Once you have infinite mana, you can infinitely untap another creature instead of Howlsquad Heavy
 
 ## Combo 2085-7014-7786
 Cards: Hawkeye's Bow + Kelpie Guide + North Pole Patrol
@@ -29678,6 +29838,19 @@ Steps: Activate Kragma Butcher using Clever Conjurer's ability by tapping it, un
   Kragma Butcher triggers, giving it +2/+0 until end of turn.
   Repeat.
 
+## Combo 2872-4747-8551
+Cards: Fleet Captain Christopher Pike + Clever Conjurer + Alena, Kessig Trapper
+Color identity: UR | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite mana creatures you control can produce; Infinite red mana; Infinite untap of creatures you control
+Start: Fleet Captain Christopher Pike (battlefield); Clever Conjurer (battlefield); Alena, Kessig Trapper (battlefield)
+Prerequisites: Fleet Captain Christopher Pike, Clever Conjurer and Alena do not have summoning sickness.
+  You had a creature with power 2 or greater enter the battlefield this turn.
+Steps: Activate Alena by tapping it, adding an amount of {R} equal to the greatest power among creatures you control that entered the battlefield this turn
+  Activate Fleet Captain Christopher Pike's first ability by paying {1} and tapping it, untapping Alena and Clever Conjurer.
+  Activate Clever Conjurer by tapping it, untapping Fleet Captain Christopher Pike
+  Repeat
+Notes: Once you have infinite mana, you can infinitely untap another creature instead of Alena
+
 ## Combo 2872-5475-7786
 Cards: Hawkeye's Bow + Clever Conjurer + Forensic Researcher
 Color identity: UR | Bracket: unknown | Popularity: 66 | Commander: legal
@@ -29690,6 +29863,33 @@ Steps: Activate Clever Conjurer by tapping it, targeting Forensic Researcher.
   If Forensic Researcher has Hawkeye's Bow attached to it, Hawkeye's Bow triggers, dealing 1 damage to each opponent.
   Resolve the Forensic Researcher ability, untapping Clever Conjurer.
   Repeat.
+
+## Combo 2872-6274-8551
+Cards: Fleet Captain Christopher Pike + Clever Conjurer + Endrider Catalyzer
+Color identity: UR | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite mana creatures you control can produce; Infinite red mana; Infinite untap of creatures you control
+Start: Fleet Captain Christopher Pike (battlefield); Clever Conjurer (battlefield); Endrider Catalyzer (battlefield)
+Prerequisites: Fleet Captain Christopher Pike, Clever Conjurer and Endrider Catalyzer do not have summoning sickness.
+  You have max speed.
+Steps: Activate Endrider Catalyzer by tapping it, adding {R}{R}
+  Activate Fleet Captain Christopher Pike's first ability by paying {1} and tapping it, untapping Endrider Catalyzer and Clever Conjurer.
+  Activate Clever Conjurer by tapping it, untapping Fleet Captain Christopher Pike
+  Repeat
+Notes: Once you have infinite mana, you can infinitely untap another creature instead of Endrider Catalyzer
+
+## Combo 2872-6410-8551
+Cards: Fleet Captain Christopher Pike + Clever Conjurer + Howlsquad Heavy
+Color identity: UR | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite mana creatures you control can produce; Infinite red mana; Infinite untap of creatures you control
+Start: Fleet Captain Christopher Pike (battlefield); Clever Conjurer (battlefield); Howlsquad Heavy (battlefield)
+Prerequisites: Fleet Captain Christopher Pike, Clever Conjurer and Howlsquad Heavy do not have summoning sickness.
+  You control at least two Goblins.
+  You have max speed.
+Steps: Activate Howlsquad Heavy by tapping it, adding {R} for each Goblin you control
+  Activate Fleet Captain Christopher Pike's first ability by paying {1} and tapping it, untapping Howlsquad Heavy and Clever Conjurer.
+  Activate Clever Conjurer by tapping it, untapping Fleet Captain Christopher Pike
+  Repeat
+Notes: Once you have infinite mana, you can infinitely untap another creature instead of Howlsquad Heavy
 
 ## Combo 2872-7014-7786
 Cards: Hawkeye's Bow + Clever Conjurer + North Pole Patrol
@@ -31231,152 +31431,3 @@ Steps: At the beginning of your combat phase, Council of Reeds triggers, creatin
   Deal combat damage using the creature that has Breath of Fury attached. Breath of Fury triggers, causing you to sacrifice the creature it is attached to, then attach Breath of Fury to the creature token, then causing you to untap all creatures you control and to get an additional combat phase after this one. 
   Repeat each combat phase.
 Notes: If you start the combo with multiple Council of Reeds, you'll create a token for each of them. This'll result in you creating more tokens each loop for infinite tokens.
-
-## Combo 3259-4885-7208
-Cards: Breath of Fury + Pestered Wellguard + Tuktuk Rubblefort
-Color identity: UR | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
-Start: Breath of Fury (battlefield: attached to another creature you control that doesn't have summoning sickness ); Pestered Wellguard (battlefield: without summoning sickness); Tuktuk Rubblefort (battlefield)
-Prerequisites: An opponent cannot block creatures you control.
-Steps: Declare Pestered Wellguard and the creature with Breath of Fury attached as attackers. Pestered Wellguard triggers, creating a 1/1 Faerie creature token.
-  Deal combat damage using the creature that has Breath of Fury attached. 
-  Breath of Fury triggers, causing you to sacrifice the creature it is attached to, then attach Breath of Fury to the Faerie token, then causing you to untap all creatures you control and to get an additional combat phase after this one. 
-  Repeat each combat phase.
-
-## Combo 3259-4885-7291
-Cards: Breath of Fury + Donatello, Gadget Master + Tuktuk Rubblefort
-Color identity: UR | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
-Start: Breath of Fury (battlefield: attached to a creature you control except Donatello); Donatello, Gadget Master (battlefield); Tuktuk Rubblefort (battlefield)
-Prerequisites: An opponent cannot block creatures you control.
-  You control an artifact creature.
-Steps: Deal combat damage to an opponent using Donatello and the creature that has Breath of Fury attached, triggering Donatello and Breath of Fury.
-  Resolve the Donatello trigger, creating a token copy of the artifact creature.
-  Resolve the Breath of Fury trigger, causing you to sacrifice the creature it is attached to, then attach Breath of Fury to the artifact creature token, then causing you to untap all creatures you control and to get an additional combat phase after this one. 
-  Repeat each combat phase
-
-## Combo 3259-4885-7752
-Cards: Breath of Fury + Tuktuk Rubblefort + Council of Reeds
-Color identity: UR | Bracket: unknown | Popularity: 2 | Commander: legal
-Produces: Infinite combat damage; Infinite combat phases; Infinite creature tokens with haste; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
-Start: Breath of Fury (battlefield: attached to any other creature you control); Tuktuk Rubblefort (battlefield); Council of Reeds (battlefield)
-Prerequisites: You've cast a noncreature spell this turn.
-  An opponent cannot block creatures you control.
-Steps: At the beginning of your combat phase, Council of Reeds triggers, creating a creature token.
-  Deal combat damage using the creature that has Breath of Fury attached. Breath of Fury triggers, causing you to sacrifice the creature it is attached to, then attach Breath of Fury to the creature token, then causing you to untap all creatures you control and to get an additional combat phase after this one. 
-  Repeat each combat phase.
-Notes: If you start the combo with multiple Council of Reeds, you'll create a token for each of them. This'll result in you creating more tokens each loop for infinite tokens.
-
-## Combo 3259-5295-7291
-Cards: Breath of Fury + Donatello, Gadget Master + Thousand-Year Elixir
-Color identity: UR | Bracket: unknown | Popularity: 1 | Commander: legal
-Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
-Start: Breath of Fury (battlefield: attached to a creature you control except Donatello ); Donatello, Gadget Master (battlefield); Thousand-Year Elixir (battlefield)
-Prerequisites: An opponent cannot block creatures you control.
-  You control an artifact creature.
-Steps: Deal combat damage to an opponent using Donatello and the creature that has Breath of Fury attached, triggering Donatello and Breath of Fury.
-  Resolve the Donatello trigger, creating a token copy of the artifact creature.
-  Resolve the Breath of Fury trigger, causing you to sacrifice the creature it is attached to, then attach Breath of Fury to the artifact creature token, then causing you to untap all creatures you control and to get an additional combat phase after this one. 
-  Repeat each combat phase
-
-## Combo 3259-5359-6965
-Cards: Breath of Fury + Frostcliff Siege + Threefold Thunderhulk
-Color identity: UR | Bracket: unknown | Popularity: 1 | Commander: legal
-Produces: Infinite combat phases; Infinite creature tokens with haste; Infinite mana creatures you control can produce; Infinite combat damage; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite untap of creatures you control
-Start: Breath of Fury (battlefield: attached to another creature you control ); Frostcliff Siege (battlefield: with "Temur" chosen); Threefold Thunderhulk (battlefield)
-Prerequisites: An opponent cannot block creatures you control.
-Steps: Declare the creature with Breath of Fury attached and Threefold Thunderhulk as attackers.
-  Threefold Thunderhulk triggers, creating a creature token.
-  Deal combat damage using the creature that has Breath of Fury attached. 
-  Breath of Fury triggers, causing you to sacrifice the creature it is attached to, then attach Breath of Fury to the creature token, then causing you to untap all creatures you control and to get an additional combat phase after this one.
-  Repeat each combat phase.
-
-## Combo 3259-5404--7
-Cards: Shaun, Father of Synths + Breath of Fury
-Color identity: UR | Bracket: unknown | Popularity: 220 | Commander: legal
-Produces: Infinite combat phases; Infinite mana creatures you control can produce; Infinite combat damage; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite untap of creatures you control
-Requires: Legendary Creature with Haste (battlefield)
-Start: Shaun, Father of Synths (battlefield); Breath of Fury (battlefield)
-Prerequisites: An opponent cannot block creatures you control.
-  Breath of Fury attached to any other creature you control that does not have summoning sickness.
-Steps: Declare the legendary creature with haste and the creature with Breath of Fury attached as attackers.
-  Shaun's first ability triggers, creating a tapped and attacking token of the legendary creature with haste that isn't legendary.
-  Deal combat damage using the creature that has Breath of Fury attached. 
-  Breath of Fury triggers, causing you to sacrifice the creature it is attached to, then attach Breath of Fury to the token copy of the legendary creature with haste, then causing you to untap all creatures you control and to get an additional combat phase after this one.
-  Repeat each combat phase.
-
-## Combo 3259-5768-6965
-Cards: Breath of Fury + Origin of the Hidden Ones + Frostcliff Siege
-Color identity: UR | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite combat phases; Infinite mana creatures you control can produce; Infinite combat damage; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite untap of creatures you control
-Start: Breath of Fury (battlefield); Origin of the Hidden Ones (battlefield); Frostcliff Siege (battlefield: with "Temur" chosen)
-Prerequisites: Origin of the Hidden Ones has exactly two lore counters on it.
-  You control at least one Assassin that does not have summoning sickness.
-  An opponent cannot block creatures you control.
-Steps: At the beginning of your precombat main phase, Origin of the Hidden Ones triggers, putting a lore counter on it.
-  Origin of the Hidden Ones' third chapter ability triggers, causing you to create an Assassin token whenever an Assassin attacks this turn and sacrifice Origin of the Hidden Ones.
-  Declare the creature with Breath of Fury attached, and at least one Assassin if the creature with Breath of Fury attached isn't an Assassin, as attackers.
-  Origin of the Hidden Ones triggers, creating a 1/1 Assassin creature token that's tapped and attacking.
-  Deal combat damage using the creature that has Breath of Fury attached. 
-  Breath of Fury triggers, causing you to sacrifice the creature it is attached to, then attach Breath of Fury to the Assassin token, then causing you to untap all creatures you control and to get an additional combat phase after this one. 
-  Repeat from step 3 each combat phase.
-
-## Combo 3259-6096-6965
-Cards: Breath of Fury + Frostcliff Siege + General Kreat, the Boltbringer
-Color identity: UR | Bracket: unknown | Popularity: 15 | Commander: legal
-Produces: Infinite damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite combat damage; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite untap of creatures you control
-Start: Breath of Fury (battlefield: attached to another creature you control); Frostcliff Siege (battlefield: with "Temur" chosen); General Kreat, the Boltbringer (battlefield)
-Prerequisites: An opponent cannot block creatures you control.
-Steps: Declare the creature with Breath of Fury attached and General Kreat as attackers.
-  General Kreat triggers, creating a creature token.
-  When the creature token enters, General Kreat triggers, dealing 1 damage to each opponent.
-  Deal combat damage using the creature that has Breath of Fury attached. 
-  Breath of Fury triggers, causing you to sacrifice the creature it is attached to, then attach Breath of Fury to the creature token, then causing you to untap all creatures you control and to get an additional combat phase after this one.
-  Repeat each combat phase.
-Notes: After the first loop, General Kreat doesn't have to attack, since the Goblin token attacking will trigger it.
-
-## Combo 3259-6633-7208
-Cards: Breath of Fury + Pestered Wellguard + The Fire Crystal
-Color identity: UR | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
-Start: Breath of Fury (battlefield: attached to another creature you control that doesn't have summoning sickness ); Pestered Wellguard (battlefield: without summoning sickness); The Fire Crystal (battlefield)
-Prerequisites: An opponent cannot block creatures you control.
-Steps: Declare Pestered Wellguard and the creature with Breath of Fury attached as attackers. Pestered Wellguard triggers, creating a 1/1 Faerie creature token.
-  Deal combat damage using the creature that has Breath of Fury attached. 
-  Breath of Fury triggers, causing you to sacrifice the creature it is attached to, then attach Breath of Fury to the Faerie token, then causing you to untap all creatures you control and to get an additional combat phase after this one. 
-  Repeat each combat phase.
-
-## Combo 3259-6633-7291
-Cards: Breath of Fury + Donatello, Gadget Master + The Fire Crystal
-Color identity: UR | Bracket: unknown | Popularity: 2 | Commander: legal
-Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
-Start: Breath of Fury (battlefield: attached to a creature you control except Donatello ); Donatello, Gadget Master (battlefield); The Fire Crystal (battlefield)
-Prerequisites: An opponent cannot block creatures you control.
-  You control an artifact creature.
-Steps: Deal combat damage to an opponent using Donatello and the creature that has Breath of Fury attached, triggering Donatello and Breath of Fury.
-  Resolve the Donatello trigger, creating a token copy of the artifact creature.
-  Resolve the Breath of Fury trigger, causing you to sacrifice the creature it is attached to, then attach Breath of Fury to the artifact creature token, then causing you to untap all creatures you control and to get an additional combat phase after this one. 
-  Repeat each combat phase
-
-## Combo 3259-6633-7752
-Cards: Breath of Fury + The Fire Crystal + Council of Reeds
-Color identity: UR | Bracket: unknown | Popularity: 4 | Commander: legal
-Produces: Infinite combat damage; Infinite combat phases; Infinite creature tokens with haste; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
-Start: Breath of Fury (battlefield: attached to any other creature you control); The Fire Crystal (battlefield); Council of Reeds (battlefield)
-Prerequisites: You've cast a noncreature spell this turn.
-  An opponent cannot block creatures you control.
-Steps: At the beginning of your combat phase, Council of Reeds triggers, creating a creature token.
-  Deal combat damage using the creature that has Breath of Fury attached. Breath of Fury triggers, causing you to sacrifice the creature it is attached to, then attach Breath of Fury to the creature token, then causing you to untap all creatures you control and to get an additional combat phase after this one. 
-  Repeat each combat phase.
-Notes: If you start the combo with multiple Council of Reeds, you'll create a token for each of them. This'll result in you creating more tokens each loop for infinite tokens.
-
-## Combo 3259-6791-7208
-Cards: Breath of Fury + Pestered Wellguard + Tannuk, Steadfast Second
-Color identity: UR | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
-Start: Breath of Fury (battlefield: attached to another creature you control that doesn't have summoning sickness ); Pestered Wellguard (battlefield: without summoning sickness); Tannuk, Steadfast Second (battlefield)
-Prerequisites: An opponent cannot block creatures you control.
-Steps: Declare Pestered Wellguard and the creature with Breath of Fury attached as attackers. Pestered Wellguard triggers, creating a 1/1 Faerie creature token.
-  Deal combat damage using the creature that has Breath of Fury attached. 
-  Breath of Fury triggers, causing you to sacrifice the creature it is attached to, then attach Breath of Fury to the Faerie token, then causing you to untap all creatures you control and to get an additional combat phase after this one. 
-  Repeat each combat phase.

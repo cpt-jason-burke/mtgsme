@@ -7975,6 +7975,18 @@ Steps: Activate Phyrexian Altar by sacrificing Endless Cockroaches, adding {B}.
   Cast Endless Cockroaches by paying {B}{B}.
   Repeat.
 
+## Combo 501-4050-6115
+Cards: Ozox, the Clattering King + Phyrexian Altar + Jet Medallion
+Color identity: B | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
+Start: Ozox, the Clattering King (battlefield); Phyrexian Altar (battlefield); Jet Medallion (battlefield)
+Steps: Activate Phyrexian Altar by sacrificing Ozox, adding {1}.
+  When Ozox dies, it triggers, creating a legendary 2/1 Jumblebones creature token.
+  Activate Phyrexian Altar by sacrificing Jumblebones, adding {B}.
+  When Jumblebones dies, it triggers, returning Ozox from your graveyard to your hand.
+  Cast Ozox by paying {1}{B} due to Jet Medallion
+  Repeat.
+
 ## Combo 501-5173-5553-5626
 Cards: Chthonian Nightmare + Greedy Freebooter + Shambling Ghast + Jet Medallion
 Color identity: B | Bracket: unknown | Popularity: 2200 | Commander: legal | Mana needed: {B}
@@ -16077,6 +16089,18 @@ Steps: Activate Phyrexian Altar by sacrificing Endless Cockroaches, adding {B}.
   Resolve the Pitiless Plunderer trigger, creating a Treasure token.
   Activate the Treasure by tapping and sacrificing it, adding {B}.
   Cast Endless Cockroaches by paying {B}{B}.
+  Repeat.
+
+## Combo 944-4050-6115
+Cards: Ozox, the Clattering King + Phyrexian Altar + Planar Gate
+Color identity: B | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
+Start: Ozox, the Clattering King (battlefield); Phyrexian Altar (battlefield); Planar Gate (battlefield)
+Steps: Activate Phyrexian Altar by sacrificing Ozox, adding {1}.
+  When Ozox dies, it triggers, creating a legendary 2/1 Jumblebones creature token.
+  Activate Phyrexian Altar by sacrificing Jumblebones, adding {B}.
+  When Jumblebones dies, it triggers, returning Ozox from your graveyard to your hand.
+  Cast Ozox by paying {1}{B} due to Planar Gate
   Repeat.
 
 ## Combo 970-1656-1742
@@ -26952,6 +26976,18 @@ Steps: Cast Mourning by paying 2 life, targeting K'rrik.
   Repeat.
   Once you have infinite life, you may use Aetherflux Reservoir's ability to deal infinite damage to any target(s).
 
+## Combo 1594-4050-6115
+Cards: Ozox, the Clattering King + Phyrexian Altar + Helm of Awakening
+Color identity: B | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
+Start: Ozox, the Clattering King (battlefield); Phyrexian Altar (battlefield); Helm of Awakening (battlefield)
+Steps: Activate Phyrexian Altar by sacrificing Ozox, adding {1}.
+  When Ozox dies, it triggers, creating a legendary 2/1 Jumblebones creature token.
+  Activate Phyrexian Altar by sacrificing Jumblebones, adding {B}.
+  When Jumblebones dies, it triggers, returning Ozox from your graveyard to your hand.
+  Cast Ozox by paying {1}{B} due to Helm of Awakening
+  Repeat.
+
 ## Combo 1594-5173-5553-5626
 Cards: Chthonian Nightmare + Greedy Freebooter + Shambling Ghast + Helm of Awakening
 Color identity: B | Bracket: unknown | Popularity: 40 | Commander: legal | Mana needed: {B}
@@ -32336,42 +32372,6 @@ Prerequisites: You either have Sephiroth, Fabled SOLDIER on the battlefield or h
   A non-Skeleton creature has died under your control this turn.
 Steps: Activate Ashnod's Altar by sacrificing Cult Conscript, adding {C}{C}
   When Cult Conscript dies, Sephiroth triggers, causing you to gain 1 life and target opponent to lose 1 life
-  Activate Cult Conscript by paying {1}{B}, returning it from your graveyard to the battlefield.
-  When Cult Conscript enters, Carnival of Souls triggers, adding {B} and causing you to lose 1 life.
-  Repeat.
-
-## Combo 2034-2530-2946-6634
-Cards: Carnival of Souls + Al Bhed Salvagers + Cult Conscript + Ashnod's Altar
-Color identity: B | Bracket: unknown | Popularity: 14 | Commander: legal | Mana needed: {B}
-Produces: Infinite colorless mana; Infinite lifeloss; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Carnival of Souls (battlefield); Al Bhed Salvagers (battlefield); Cult Conscript (battlefield); Ashnod's Altar (battlefield)
-Prerequisites: A non-Skeleton creature has died under your control this turn.
-Steps: Activate Ashnod's Altar by sacrificing Cult Conscript, adding {C}{C}
-  When Cult Conscript dies, Al Bhed Salvagers triggers, causing you to gain 1 life and target opponent to lose 1 life
-  Activate Cult Conscript by paying {1}{B}, returning it from your graveyard to the battlefield.
-  When Cult Conscript enters, Carnival of Souls triggers, adding {B} and causing you to lose 1 life.
-  Repeat.
-
-## Combo 2034-2530-2946-6794
-Cards: Carnival of Souls + Susurian Voidborn + Cult Conscript + Ashnod's Altar
-Color identity: B | Bracket: unknown | Popularity: 16 | Commander: legal | Mana needed: {B}
-Produces: Infinite colorless mana; Infinite lifeloss; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Carnival of Souls (battlefield); Susurian Voidborn (battlefield); Cult Conscript (battlefield); Ashnod's Altar (battlefield)
-Prerequisites: A non-Skeleton creature has died under your control this turn.
-Steps: Activate Ashnod's Altar by sacrificing Cult Conscript, adding {C}{C}
-  When Cult Conscript dies, Susurian Voidborn triggers, causing you to gain 1 life and target opponent to lose 1 life
-  Activate Cult Conscript by paying {1}{B}, returning it from your graveyard to the battlefield.
-  When Cult Conscript enters, Carnival of Souls triggers, adding {B} and causing you to lose 1 life.
-  Repeat.
-
-## Combo 2034-2530-2946-7192
-Cards: Carnival of Souls + Grave Venerations + Cult Conscript + Ashnod's Altar
-Color identity: B | Bracket: unknown | Popularity: 3 | Commander: legal | Mana needed: {B}
-Produces: Infinite colorless mana; Infinite lifeloss; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: Carnival of Souls (battlefield); Grave Venerations (battlefield); Cult Conscript (battlefield); Ashnod's Altar (battlefield)
-Prerequisites: A non-Skeleton creature has died under your control this turn.
-Steps: Activate Ashnod's Altar by sacrificing Cult Conscript, adding {C}{C}
-  When Cult Conscript dies, Grave Venerations triggers, causing you to gain 1 life and each opponent to lose 1 life
   Activate Cult Conscript by paying {1}{B}, returning it from your graveyard to the battlefield.
   When Cult Conscript enters, Carnival of Souls triggers, adding {B} and causing you to lose 1 life.
   Repeat.

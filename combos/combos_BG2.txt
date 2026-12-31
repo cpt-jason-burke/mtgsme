@@ -1,3 +1,19 @@
+## Combo 1496-2530-2577-6518
+Cards: Gravecrawler + The Sibsig Ceremony + Carnival of Souls + Verdant Sun's Avatar
+Color identity: BG | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {B}
+Produces: Infinite lifegain; Infinite creature tokens; Infinite black mana; Infinite lifegain triggers; Infinite creature LTB; Infinite creature ETB; Infinite death triggers
+Start: Gravecrawler (hand, graveyard); The Sibsig Ceremony (battlefield); Carnival of Souls (battlefield); Verdant Sun's Avatar (battlefield)
+Prerequisites: You control another Zombie if Gravecrawler is in your graveyard.
+Steps: Cast Gravecrawler either from your hand or graveyard by paying {B}.
+  When Gravecrawler enters the battlefield, Verdant Sun's Avatar, Carnival of Souls and The Sibsig Ceremony trigger.
+  Resolve the Verdant Sun's Avatar trigger, causing you to gain 1 life.
+  Resolve the Carnival of Souls trigger, causing you to lose 1 life and add {B}.
+  Resolve the Sibsig Ceremony trigger, destroying Gravecrawler and creating a 2/2 Zombie Druid creature token.
+  When the Zombie Druid enters the battlefield, Verdant Sun's Avatar and Carnival of Souls trigger.
+  Resolve the Verdant Sun's Avatar trigger, causing you to gain 1 life.
+  Resolve the Carnival of Souls trigger, causing you to lose 1 life and add {B}.
+  Repeat.
+
 ## Combo 1496-2577-5670
 Cards: Warren Soultrader + Gravecrawler + Verdant Sun's Avatar
 Color identity: BG | Bracket: unknown | Popularity: 6 | Commander: legal
@@ -2466,6 +2482,19 @@ Steps: Cast Scrap Trawler by paying {0}.
   Cast Workshop Assistant by paying {0}.
   When Workshop Assistant enters the battlefield, The Sibsig Ceremony triggers, destroying Workshop Assistant and creating a 2/2 Zombie Druid creature token.
   When Workshop Assistant dies, it triggers, returning Scrap Trawler from your graveyard to your hand.
+  Repeat.
+
+## Combo 1796-4050-6115
+Cards: Ozox, the Clattering King + Phyrexian Altar + Centaur Omenreader
+Color identity: BG | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
+Start: Ozox, the Clattering King (battlefield); Phyrexian Altar (battlefield); Centaur Omenreader (battlefield)
+Prerequisites: Centaur Omenreader is tapped.
+Steps: Activate Phyrexian Altar by sacrificing Ozox, adding {1}.
+  When Ozox dies, it triggers, creating a legendary 2/1 Jumblebones creature token.
+  Activate Phyrexian Altar by sacrificing Jumblebones, adding {B}.
+  When Jumblebones dies, it triggers, returning Ozox from your graveyard to your hand.
+  Cast Ozox by paying {1}{B} due to Centaur Omenreader
   Repeat.
 
 ## Combo 1800-2429
@@ -29434,6 +29463,18 @@ Steps: Activate Phyrexian Altar by sacrificing Ozox, adding {1}.
   Cast Ozox by paying {2}{B}.
   Repeat.
 
+## Combo 4050-6115-6967
+Cards: Ozox, the Clattering King + Phyrexian Altar + Honest Rutstein
+Color identity: BG | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
+Start: Ozox, the Clattering King (battlefield); Phyrexian Altar (battlefield); Honest Rutstein (battlefield)
+Steps: Activate Phyrexian Altar by sacrificing Ozox, adding {1}.
+  When Ozox dies, it triggers, creating a legendary 2/1 Jumblebones creature token.
+  Activate Phyrexian Altar by sacrificing Jumblebones, adding {B}.
+  When Jumblebones dies, it triggers, returning Ozox from your graveyard to your hand.
+  Cast Ozox by paying {1}{B} due to Honest Rutstein
+  Repeat.
+
 ## Combo 4050-6528-7084
 Cards: Beifong's Bounty Hunters + Phyrexian Altar + Elfsworn Giant
 Color identity: BG | Bracket: unknown | Popularity: 12 | Commander: legal
@@ -32342,38 +32383,4 @@ Steps: Activate Altar of Dementia by sacrificing another nonland creature.
   Resolve the Beifong's Bounty Hunters trigger, returning the land from your graveyard to the battlefield.
   Resolve the Blight Mound trigger, creating a creature token.
   Resolve the Altar of Dementia ability.
-  Repeat.
-
-## Combo 4556-6797-7084
-Cards: Beifong's Bounty Hunters + Phantom Train + Blight Mound
-Color identity: BG | Bracket: unknown | Popularity: 13 | Commander: legal
-Produces: Infinite lifegain; Infinite lifegain triggers; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Beifong's Bounty Hunters (battlefield); Phantom Train (battlefield); Blight Mound (battlefield)
-Prerequisites: You control a land.
-  You control another nonland creature.
-Steps: Activate Phantom Train by sacrificing another nonland creature.
-  When the creature dies, Beifong's Bounty Hunters triggers, earthbending a land you control.
-  Resolve the Phantom Train ability.
-  Activate Phantom Train by sacrificing the earthbent land.
-  When the land dies, Blight Mound and Beifong's Bounty Hunters trigger.
-  Resolve the Beifong's Bounty Hunters trigger, returning the land from your graveyard to the battlefield.
-  Resolve the Blight Mound trigger, creating a creature token.
-  Resolve the Phantom Train ability.
-  Repeat.
-
-## Combo 4556-6798-7084
-Cards: Beifong's Bounty Hunters + Umbral Collar Zealot + Blight Mound
-Color identity: BG | Bracket: unknown | Popularity: 320 | Commander: legal
-Produces: Infinite lifegain; Infinite surveil; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers
-Start: Beifong's Bounty Hunters (battlefield); Umbral Collar Zealot (battlefield); Blight Mound (battlefield)
-Prerequisites: You control a land.
-  You control another nonland creature.
-Steps: Activate Umbral Collar Zealot by sacrificing another nonland creature.
-  When the creature dies, Beifong's Bounty Hunters triggers, earthbending a land you control.
-  Resolve the Umbral Collar Zealot ability.
-  Activate Umbral Collar Zealot by sacrificing the earthbent land.
-  When the land dies, Blight Mound and Beifong's Bounty Hunters trigger.
-  Resolve the Beifong's Bounty Hunters trigger, returning the land from your graveyard to the battlefield.
-  Resolve the Blight Mound trigger, creating a creature token.
-  Resolve the Umbral Collar Zealot ability.
   Repeat.

@@ -28664,6 +28664,19 @@ Steps: Activate Kragma Butcher using Fatestitcher's ability by tapping it, untap
   Kragma Butcher triggers, giving it +2/+0 until end of turn.
   Repeat.
 
+## Combo 950-4747-8551
+Cards: Fleet Captain Christopher Pike + Fatestitcher + Alena, Kessig Trapper
+Color identity: UR | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite mana creatures you control can produce; Infinite red mana; Infinite untap of creatures you control
+Start: Fleet Captain Christopher Pike (battlefield); Fatestitcher (battlefield); Alena, Kessig Trapper (battlefield)
+Prerequisites: Fleet Captain Christopher Pike, Fatestitcher and Alena do not have summoning sickness.
+  You had a creature with power 2 or greater enter the battlefield this turn.
+Steps: Activate Alena by tapping it, adding an amount of {R} equal to the greatest power among creatures you control that entered the battlefield this turn
+  Activate Fleet Captain Christopher Pike's first ability by paying {1} and tapping it, untapping Alena and Fatestitcher.
+  Activate Fatestitcher by tapping it, untapping Fleet Captain Christopher Pike
+  Repeat
+Notes: Once you have infinite mana, you can infinitely untap another creature instead of Alena
+
 ## Combo 950-5475-7786
 Cards: Hawkeye's Bow + Fatestitcher + Forensic Researcher
 Color identity: UR | Bracket: unknown | Popularity: 93 | Commander: legal
@@ -28676,6 +28689,33 @@ Steps: Activate Fatestitcher by tapping it, targeting Forensic Researcher.
   If Forensic Researcher has Hawkeye's Bow attached to it, Hawkeye's Bow triggers, dealing 1 damage to each opponent.
   Resolve the Forensic Researcher ability, untapping Fatestitcher.
   Repeat.
+
+## Combo 950-6274-8551
+Cards: Fleet Captain Christopher Pike + Fatestitcher + Endrider Catalyzer
+Color identity: UR | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite mana creatures you control can produce; Infinite red mana; Infinite untap of creatures you control
+Start: Fleet Captain Christopher Pike (battlefield); Fatestitcher (battlefield); Endrider Catalyzer (battlefield)
+Prerequisites: Fleet Captain Christopher Pike, Fatestitcher and Endrider Catalyzer do not have summoning sickness.
+  You have max speed.
+Steps: Activate Endrider Catalyzer by tapping it, adding {R}{R}
+  Activate Fleet Captain Christopher Pike's first ability by paying {1} and tapping it, untapping Endrider Catalyzer and Fatestitcher.
+  Activate Fatestitcher by tapping it, untapping Fleet Captain Christopher Pike
+  Repeat
+Notes: Once you have infinite mana, you can infinitely untap another creature instead of Endrider Catalyzer
+
+## Combo 950-6410-8551
+Cards: Fleet Captain Christopher Pike + Fatestitcher + Howlsquad Heavy
+Color identity: UR | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite mana creatures you control can produce; Infinite red mana; Infinite untap of creatures you control
+Start: Fleet Captain Christopher Pike (battlefield); Fatestitcher (battlefield); Howlsquad Heavy (battlefield)
+Prerequisites: Fleet Captain Christopher Pike, Fatestitcher and Howlsquad Heavy do not have summoning sickness.
+  You control at least two Goblins.
+  You have max speed.
+Steps: Activate Howlsquad Heavy by tapping it, adding {R} for each Goblin you control
+  Activate Fleet Captain Christopher Pike's first ability by paying {1} and tapping it, untapping Howlsquad Heavy and Fatestitcher.
+  Activate Fatestitcher by tapping it, untapping Fleet Captain Christopher Pike
+  Repeat
+Notes: Once you have infinite mana, you can infinitely untap another creature instead of Howlsquad Heavy
 
 ## Combo 950-7014-7786
 Cards: Hawkeye's Bow + Fatestitcher + North Pole Patrol
@@ -30675,44 +30715,4 @@ Steps: Activate Ashnod's Altar by sacrificing Myr Retriever, adding {C}{C}.
   Activate Ashnod's Altar by sacrificing Scrap Trawler, adding {C}{C}.
   When Scrap Trawler dies, it triggers, returning Myr Retriever from your graveyard to your hand.
   Cast Myr Retriever by paying its mana cost, which is reduced by Armor Wars.
-  Repeat.
-
-## Combo 1020-2866-3446-4659
-Cards: Scrap Trawler + Myr Retriever + Herald of Kozilek + Krark-Clan Ironworks
-Color identity: UR | Bracket: unknown | Popularity: 140 | Commander: legal
-Produces: Infinite colorless mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite storm count
-Start: Scrap Trawler (graveyard); Myr Retriever (battlefield); Herald of Kozilek (battlefield); Krark-Clan Ironworks (battlefield)
-Steps: Activate Krark-Clan Ironworks by sacrificing Myr Retriever, adding {C}{C}.
-  When Myr Retriever dies, it triggers, returning Scrap Trawler from your graveyard to your hand.
-  Cast Scrap Trawler by paying its mana cost, which is reduced by Herald of Kozilek.
-  Activate Krark-Clan Ironworks by sacrificing Scrap Trawler, adding {C}{C}.
-  When Scrap Trawler dies, it triggers, returning Myr Retriever from your graveyard to your hand.
-  Cast Myr Retriever by paying its mana cost, which is reduced by Herald of Kozilek.
-  Repeat.
-
-## Combo 1020-2866-4050-7693
-Cards: Scrap Trawler + Myr Retriever + Armor Wars + Phyrexian Altar
-Color identity: UR | Bracket: unknown | Popularity: 2 | Commander: legal
-Produces: Infinite colored mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite storm count
-Start: Scrap Trawler (graveyard); Myr Retriever (battlefield); Armor Wars (battlefield); Phyrexian Altar (battlefield)
-Prerequisites: Armor Wars' second chapter ability has resolved this turn.
-Steps: Activate Phyrexian Altar by sacrificing Myr Retriever, adding {C}{C}.
-  When Myr Retriever dies, it triggers, returning Scrap Trawler from your graveyard to your hand.
-  Cast Scrap Trawler by paying its mana cost, which is reduced by Armor Wars.
-  Activate Phyrexian Altar by sacrificing Scrap Trawler, adding {1}.
-  When Scrap Trawler dies, it triggers, returning Myr Retriever from your graveyard to your hand.
-  Cast Myr Retriever by paying its mana cost, which is reduced by Armor Wars.
-  Repeat.
-
-## Combo 1020-2866-4659-4908
-Cards: Scrap Trawler + Myr Retriever + Enthusiastic Mechanaut + Krark-Clan Ironworks
-Color identity: UR | Bracket: unknown | Popularity: 4700 | Commander: legal
-Produces: Infinite colorless mana; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite storm count
-Start: Scrap Trawler (graveyard); Myr Retriever (battlefield); Enthusiastic Mechanaut (battlefield); Krark-Clan Ironworks (battlefield)
-Steps: Activate Krark-Clan Ironworks by sacrificing Myr Retriever, adding {C}{C}.
-  When Myr Retriever dies, it triggers, returning Scrap Trawler from your graveyard to your hand.
-  Cast Scrap Trawler by paying its mana cost, which is reduced by Enthusiastic Mechanaut.
-  Activate Krark-Clan Ironworks by sacrificing Scrap Trawler, adding {C}{C}.
-  When Scrap Trawler dies, it triggers, returning Myr Retriever from your graveyard to your hand.
-  Cast Myr Retriever by paying its mana cost, which is reduced by Enthusiastic Mechanaut.
   Repeat.
