@@ -424,8 +424,8 @@
     if (!p.isCmd || !p.art || !APP() || !APP().card) return null;
     const look = (n) => APP().card(n) || APP().card(n.split(" // ")[0]);
     const cards = [p.art, p.art2].filter(Boolean).map((v) => look(artFull(v)));
-    if (!cards[0]) return null;
-    const ci = cards.filter(Boolean).map((c) => c.ci || "").join("");
+    if (cards.some((c) => !c)) return null;   // a card the list doesn't know: the phone looks the colors up itself
+    const ci = cards.map((c) => c.ci || "").join("");
     return "WUBRG".split("").filter((x) => ci.includes(x)).join("");
   }
   const banner = (p) => '<span class="pn">' + esc(p.name) + "</span>" + (cmdLine(p) ? '<small class="pcn">' + esc(cmdLine(p)) + "</small>" : "");
