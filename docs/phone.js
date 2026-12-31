@@ -159,13 +159,33 @@
     if (!list.length) return "";
     return '<h2>Opponents\' commanders</h2><div class="cmds">' + list.map((q) => {
       const names = [q.art, q.art2].filter(Boolean).map(cmdName).join(" & ");
-      const ci = typeof q.ci === "string" ? q.ci.replace(/[^WUBRG]/g, "") : null;
-      const pips = ci === null ? "" : ci === "" ? '<em class="pip pc" title="Colorless">C</em>'
-        : ci.split("").map((x) => '<em class="pip p' + x.toLowerCase() + '" title="' + PIP[x] + '">' + x + "</em>").join("");
-      const said = ci === null ? "" : ci === "" ? "Colorless" : ci.split("").map((x) => PIP[x]).join(", ");
+      const ci = typeof q.ci === "string" ? q.ci : null;
+      // No colors from the table (an older table page, or a name the card list doesn't know): the phone looks them up itself.
+      const ask = ci === null ? ' data-ocmd="' + esc(JSON.stringify([q.art, q.art2].filter(Boolean).map(cmdName))) + '"' : "";
       return '<div class="ocmd" style="--pc:' + q.color + '"><i></i><div class="ot"><span class="on">' + esc(q.name) + '</span><span class="oc">' + esc(names) + "</span></div>" +
-        (pips ? '<span class="pips" role="img" aria-label="' + esc(said) + '">' + pips + "</span>" : "") + "</div>";
+        '<span class="pips" role="img"' + ask + (ci === null ? "" : ' aria-label="' + esc(pipSaid(ci)) + '"') + ">" + (ci === null ? "" : pipsHTML(ci)) + "</span></div>";
     }).join("") + "</div>";
+  }
+  const wubrg = (ci) => "WUBRG".split("").filter((x) => String(ci || "").includes(x)).join("");
+  // Each color as its mana symbol (Scryfall's own picture); if the picture can't load, a colored dot with the letter stays.
+  const pip = (x, name) => '<em class="pip p' + x.toLowerCase() + '" title="' + name + '">' + x +
+    '<img src="https://svgs.scryfall.io/card-symbols/' + x + '.svg" alt="" loading="lazy" onerror="this.remove()"></em>';
+  const pipsHTML = (ci) => { ci = wubrg(ci); return ci === "" ? pip("C", "Colorless") : ci.split("").map((x) => pip(x, PIP[x])).join(""); };
+  const pipSaid = (ci) => { ci = wubrg(ci); return ci === "" ? "Colorless" : ci.split("").map((x) => PIP[x]).join(", "); };
+  function hydrateOppCmds() {
+    if (!window.Scry) return;
+    document.querySelectorAll("[data-ocmd]").forEach((el) => {
+      const key = el.dataset.ocmd; let names = [];
+      try { names = JSON.parse(key); } catch (e) { return; }
+      const got = [];
+      names.forEach((n, i) => Scry.get(n, (img) => {
+        got[i] = img && typeof img.ci === "string" ? img.ci : null;
+        if (got.filter((x) => x !== undefined).length < names.length || el.dataset.ocmd !== key) return;
+        if (got.includes(null)) return;
+        const ci = got.filter((x) => typeof x === "string").join("");
+        el.innerHTML = pipsHTML(ci); el.setAttribute("aria-label", pipSaid(ci));
+      }));
+    });
   }
   function renderPlayer(me) {
     const opps = players().filter((q) => q.id !== me.id), why = losses(me, players());
@@ -199,7 +219,7 @@
       '<div class="foot"><button class="link" data-a="seats">Switch player</button><button class="link" data-a="leave">Leave this game</button></div>';
     window.scrollTo(0, keepScroll);
     shape = shapeKey();
-    hydrateArt();
+    hydrateArt(); hydrateOppCmds();
     koFx(me);
     whisperFx(me);
     posSync(me);
@@ -631,7 +651,7 @@
   let shape = "";
   function shapeKey() {
     const s = st(), me = mySeat();
-    return JSON.stringify([me, online, msg, note, picking, players().map((p) => [p.id, p.name, p.color, p.art, p.art2, !!p.isCmd]), room.seats || {}, s.clock || {}, s.threat || {}, P(me) ? myWhispers(P(me)).map((w) => w.i) : []]);
+    return JSON.stringify([me, online, msg, note, picking, players().map((p) => [p.id, p.name, p.color, p.art, p.art2, !!p.isCmd, p.ci]), room.seats || {}, s.clock || {}, s.threat || {}, P(me) ? myWhispers(P(me)).map((w) => w.i) : []]);
   }
   const sameShape = () => shapeKey() === shape;
   function patch() {
