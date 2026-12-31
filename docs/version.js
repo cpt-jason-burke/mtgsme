@@ -2,7 +2,7 @@
 // number) and at (UTC) here, and the ?v= on the script tags in index.html and remote.html to the same n,
 // so ☰ → Version on the table and the line under the phone remote show the build.
 (function () {
-  const V = { n: 42, at: "2026-12-31T03:53:00Z" };
+  const V = { n: 43, at: "2026-12-31T04:02:00Z" };
   V.when = function (iso) {
     const d = new Date(iso);
     return isNaN(d) ? "at an unknown time" : d.toLocaleString([], { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
