@@ -693,7 +693,7 @@
     const c = game.clock;
     const body = '<section class="gm-sec"><label class="gm-lbl">New game</label><div class="gm-row">' + [2, 3, 4, 5, 6].map((n) => '<button class="gm-chip' + (n === game.players.length ? " on" : "") + '" data-n="' + n + '">' + n + " players</button>").join("") + "</div>" +
       '<div class="gm-row">' + [20, 25, 30, 40].map((l) => '<button class="gm-chip' + (l === game.life ? " on" : "") + '" data-life="' + l + '">' + l + " life</button>").join("") + "</div>" +
-      '<div class="gm-row"><button class="gm-chip on" data-restart>Restart with the same players</button><button class="gm-chip" data-seat>Randomize seating</button><button class="gm-chip" data-arrange>Move players to match your table</button></div>' +
+      '<div class="gm-row"><button class="gm-chip on" data-restart>Restart with the same players</button><button class="gm-chip" data-seat>Randomize seating</button><button class="gm-chip" data-gmrp>Random player</button><button class="gm-chip" data-arrange>Move players to match your table</button></div>' +
       '</section><section class="gm-sec"><label class="gm-lbl">Chess clock</label><div class="gm-row"><button class="gm-chip' + (c.on ? " on" : "") + '" data-clockon>' + (c.on ? "On" : "Off") + "</button>" +
       [0, 1, 2, 3, 5].map((m) => '<button class="gm-chip' + (c.limit === m ? " on" : "") + '" data-limit="' + m + '">' + (m ? m + " min turns" : "No turn limit") + "</button>").join("") + "</div>" +
       '<div class="gm-row"><button class="gm-chip" data-resetclock>Reset all clocks</button></div>' +
@@ -746,6 +746,7 @@
       }
       if (t.dataset.hear) { if (window.MTGPlaySounds) MTGPlaySounds.unlock().then(() => MTGPlaySounds.play(t.dataset.hear, true)); return; }
       if (t.dataset.hap !== undefined) { opts.haptics = !opts.haptics; store.set(OPTS, opts); haptic(); return gameMenu(); }
+      if (t.dataset.gmrp !== undefined) { haptic(); return diceMenu(randomPlayer()); }
       if (t.dataset.tvfx !== undefined) { opts.tvfx = opts.tvfx === false; store.set(OPTS, opts); setGlow(); return gameMenu(); }
       if (t.dataset.tlook) { opts.tlook = t.dataset.tlook === "plain" ? "plain" : "bold"; store.set(OPTS, opts); setGlow(); return gameMenu(); }
       if (t.dataset.tilt !== undefined) { opts.tilt = !opts.tilt; store.set(OPTS, opts); sizePanels(); return gameMenu(); }
@@ -754,6 +755,17 @@
     if (tr) tr.addEventListener("input", () => { opts.tiltAmt = +tr.value; store.set(OPTS, opts); sizePanels(); });
   }
 
+  // picks a random living player, as the dice menu's Random player button and the Game menu's both do
+  function randomPlayer() {
+    const alive = living();
+    if (!alive.length) return "Nobody is left in the game";
+    // skip anyone the table already shows as having lost, as passing the turn does
+    const can = alive.filter((p) => !losses(p).length), pool = can.length ? can : alive;
+    const pick = pool[Math.floor(Math.random() * pool.length)];
+    // Before the first turn starts, the random player goes first: the clock waits on their panel.
+    if (notStarted()) { const c = game.clock; c.active = c.holder = c.first = pick.id; save(); update(); return "<b>" + esc(pick.name) + "</b> goes first. Tap their clock to start."; }
+    return "<b>" + esc(pick.name) + "</b>";
+  }
   function diceMenu(result) {
     const dice = [4, 6, 8, 10, 12, 20];
     const body = '<div class="gm-result">' + (result || "Roll a die or flip a coin") + "</div>" +
@@ -766,16 +778,9 @@
       if (t.dataset.coin !== undefined) return diceMenu(Math.random() < 0.5 ? "Heads" : "Tails");
       if (t.dataset.d) return diceMenu("d" + t.dataset.d + ": <b>" + r(+t.dataset.d) + "</b>");
       if (t.dataset.custom !== undefined) { const n = parseInt(prompt("How many sides?", "100"), 10); if (n > 1) diceMenu("d" + n + ": <b>" + r(n) + "</b>"); return; }
+      if (t.dataset.rp !== undefined) return diceMenu(randomPlayer());
       const alive = living();
       if (!alive.length) return diceMenu("Nobody is left in the game");
-      if (t.dataset.rp !== undefined) {
-        // skip anyone the table already shows as having lost, as passing the turn does
-        const can = alive.filter((p) => !losses(p).length), pool = can.length ? can : alive;
-        const pick = pool[r(pool.length) - 1];
-        // Before the first turn starts, the random player goes first: the clock waits on their panel.
-        if (notStarted()) { const c = game.clock; c.active = c.holder = c.first = pick.id; save(); update(); return diceMenu("<b>" + esc(pick.name) + "</b> goes first. Tap their clock to start."); }
-        return diceMenu("<b>" + esc(pick.name) + "</b>");
-      }
       if (t.dataset.ro !== undefined) { const me = game.clock.on ? game.clock.active : null, pool = alive.filter((p) => p.id !== me); if (!pool.length) return diceMenu("No opponent is left"); return diceMenu((me != null ? esc(P(me).name) + " targets " : "") + "<b>" + esc(pool[r(pool.length) - 1].name) + "</b>"); }
     });
   }
