@@ -151,6 +151,22 @@
     return (h ? h + ":" + String(m).padStart(2, "0") : m) + ":" + String(x).padStart(2, "0");
   }
   setInterval(() => { const t = document.getElementById("ptotal"); if (t) t.textContent = fmtTotal(); }, 1000);
+  // Each opponent's commander (and partner) with its colors, when they've marked their art as their commander.
+  const PIP = { W: "White", U: "Blue", B: "Black", R: "Red", G: "Green" };
+  const cmdName = (v) => String(v || "").replace(/@[^@]*$/, "");
+  function oppCmdsHTML(opps) {
+    const list = opps.filter((q) => q.isCmd && q.art);
+    if (!list.length) return "";
+    return '<h2>Opponents\' commanders</h2><div class="cmds">' + list.map((q) => {
+      const names = [q.art, q.art2].filter(Boolean).map(cmdName).join(" & ");
+      const ci = typeof q.ci === "string" ? q.ci : null;
+      const pips = ci === null ? "" : ci === "" ? '<em class="pip pc" title="Colorless">C</em>'
+        : ci.split("").map((x) => '<em class="pip p' + x.toLowerCase() + '" title="' + PIP[x] + '">' + x + "</em>").join("");
+      const said = ci === null ? "" : ci === "" ? "Colorless" : ci.split("").map((x) => PIP[x]).join(", ");
+      return '<div class="ocmd" style="--pc:' + q.color + '"><i></i><div class="ot"><span class="on">' + esc(q.name) + '</span><span class="oc">' + esc(names) + "</span></div>" +
+        (pips ? '<span class="pips" role="img" aria-label="' + esc(said) + '">' + pips + "</span>" : "") + "</div>";
+    }).join("") + "</div>";
+  }
   function renderPlayer(me) {
     const opps = players().filter((q) => q.id !== me.id), why = losses(me, players());
     const c = me.c || {};
@@ -170,6 +186,7 @@
         const v = cmdShown(me, q.id, slot);
         return '<div class="cmd' + (v >= 21 ? " lethal" : "") + '" style="--pc:' + q.color + '"><i></i><span>' + esc(q.name) + (slot ? " (partner)" : "") + '</span><button data-cmd="' + q.id + ":" + slot + ':-1" aria-label="Less">−</button><b data-cv="' + q.id + ":" + slot + '">' + v + '</b><button data-cmd="' + q.id + ":" + slot + ':1" aria-label="More">+</button></div>';
       }).join("")).join("") + '</div><p class="mute small">Commander damage also comes off your life. 21 from one commander loses the game (rule 903.10a).</p>' : "") +
+      oppCmdsHTML(opps) +
       "<h2>Counters</h2><div class=\"cts\">" + COUNTERS.map((d) => {
         const v = ctShown(c, d.k);
         return d.flag
