@@ -625,7 +625,20 @@ async function until(fn, what, ms) {
       eq(await tv.$eval('[data-screen="tv"]', (e) => e.classList.contains("on")), true, "TV chip on");
       await tv.setViewportSize({ width: 1180, height: 820 });
       await until(async () => (await tv.$$eval("#game .pcell", (cs) => cs.map((c) => c.dataset.rot).join())) === "0,0,0,0" && (await inside()), "upright in landscape", 5000);
+      // 3D art: two depth layers copy the panel's picture and drift; the toggle turns them off
+      await tv.evaluate(() => {
+        const c = document.createElement("canvas"); c.width = 320; c.height = 240; const x = c.getContext("2d");
+        const g = x.createRadialGradient(160, 110, 10, 160, 120, 200); g.addColorStop(0, "#ffd36b"); g.addColorStop(0.35, "#c0392b"); g.addColorStop(1, "#1b2a4a");
+        x.fillStyle = g; x.fillRect(0, 0, 320, 240); x.fillStyle = "#222"; x.beginPath(); x.arc(160, 115, 45, 0, 7); x.fill();
+        document.querySelectorAll("#game .pbg").forEach((el) => { el.style.backgroundImage = 'url("' + c.toDataURL() + '")'; });
+      });
+      const depth = () => tv.$eval("#game .pbg", (el) => { const n = el.querySelector(".pdep.near"); const c = getComputedStyle(n); return c.display === "block" && c.backgroundImage === getComputedStyle(el).backgroundImage && c.animationName === "dnear"; });
+      await until(depth, "the art has its depth layers on the TV", 5000);
       if (process.env.SHOTS) await tv.screenshot({ path: path.join(process.env.SHOTS, "table-tv.png") });
+      await tv.click("button[data-depth]");
+      await until(async () => !(await depth()), "3D art turns off", 5000);
+      await tv.click("button[data-depth]");
+      await until(depth, "and back on", 5000);
       await tv.click('[data-glow="red"]');
       await until(() => tv.$eval("#game", (e) => e.dataset.glow === "red" && getComputedStyle(e.querySelector(".pinner.active") || e).boxShadow.includes("255, 77, 77")), "red turn glow", 5000);
       eq(await tv.$eval(".pinner.active", (e) => getComputedStyle(e, "::before").boxShadow.includes("255, 77, 77") && getComputedStyle(e, "::before").zIndex === "1"), true, "turn ring sits above the background art");
