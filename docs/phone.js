@@ -167,7 +167,10 @@
     }).join("") + "</div>";
   }
   const wubrg = (ci) => "WUBRG".split("").filter((x) => String(ci || "").includes(x)).join("");
-  const pipsHTML = (ci) => { ci = wubrg(ci); return ci === "" ? '<em class="pip pc" title="Colorless">C</em>' : ci.split("").map((x) => '<em class="pip p' + x.toLowerCase() + '" title="' + PIP[x] + '">' + x + "</em>").join(""); };
+  // Each color as its mana symbol (Scryfall's own picture); if the picture can't load, a colored dot with the letter stays.
+  const pip = (x, name) => '<em class="pip p' + x.toLowerCase() + '" title="' + name + '">' + x +
+    '<img src="https://svgs.scryfall.io/card-symbols/' + x + '.svg" alt="" loading="lazy" onerror="this.remove()"></em>';
+  const pipsHTML = (ci) => { ci = wubrg(ci); return ci === "" ? pip("C", "Colorless") : ci.split("").map((x) => pip(x, PIP[x])).join(""); };
   const pipSaid = (ci) => { ci = wubrg(ci); return ci === "" ? "Colorless" : ci.split("").map((x) => PIP[x]).join(", "); };
   function hydrateOppCmds() {
     if (!window.Scry) return;
