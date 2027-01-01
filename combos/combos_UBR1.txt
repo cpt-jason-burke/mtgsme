@@ -604,7 +604,7 @@ Steps: Declare Fire Lord Azula as an attacker, triggering its firebending abilit
 
 ## Combo 11-2365-5864-7089
 Cards: Fire Lord Azula + Narset's Reversal + Valley Floodcaller + Expropriate
-Color identity: UBR | Bracket: unknown | Popularity: 53 | Commander: legal | Mana needed: {5}{U}{U}{U}{U} each other turn
+Color identity: UBR | Bracket: unknown | Popularity: 54 | Commander: legal | Mana needed: {5}{U}{U}{U}{U} each other turn
 Produces: Infinite turns; Lock
 Start: Fire Lord Azula (battlefield: without summoning sickness); Narset's Reversal (hand); Valley Floodcaller (battlefield); Expropriate (hand)
 Prerequisites: An opponent cannot block and kill Fire Lord Azula
@@ -1075,7 +1075,7 @@ Steps: Activate Cormela by paying {1} and tapping it, adding {U}{B}{R} that can 
 
 ## Combo 34-4050-4867
 Cards: Cormela, Glamour Thief + Footsteps of the Goryo + Phyrexian Altar
-Color identity: UBR | Bracket: unknown | Popularity: 77 | Commander: legal | Mana needed: {1}
+Color identity: UBR | Bracket: unknown | Popularity: 78 | Commander: legal | Mana needed: {1}
 Produces: Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite creature sacrifice triggers; Infinite storm count
 Start: Cormela, Glamour Thief (battlefield); Footsteps of the Goryo (graveyard); Phyrexian Altar (battlefield)
 Steps: Activate Cormela by paying {1} and tapping it, adding {U}{B}{R} that can only be spent to cast instant and sorcery spells.
@@ -1512,7 +1512,7 @@ Steps: Cast Final Fortune by paying {R}{R}, causing you to take an extra turn af
 
 ## Combo 57-126-1173-5913
 Cards: Feldon of the Third Path + Final Fortune + Pinnacle Monk // Mystic Peak + Obeka, Brute Chronologist
-Color identity: UBR | Bracket: unknown | Popularity: 280 | Commander: legal | Mana needed: {2}{R}{R}{R} each turn
+Color identity: UBR | Bracket: unknown | Popularity: 290 | Commander: legal | Mana needed: {2}{R}{R}{R} each turn
 Produces: Infinite turns; Lock
 Start: Feldon of the Third Path (battlefield); Final Fortune (hand); Pinnacle Monk // Mystic Peak (graveyard); Obeka, Brute Chronologist (battlefield)
 Prerequisites: Obeka doesn't have summoning sickness.
@@ -1750,7 +1750,7 @@ Steps: Cast Warrior's Oath by paying {R}{R}, causing you to take an extra turn a
 
 ## Combo 57-126-2647-5913
 Cards: Feldon of the Third Path + Warrior's Oath + Pinnacle Monk // Mystic Peak + Obeka, Brute Chronologist
-Color identity: UBR | Bracket: unknown | Popularity: 230 | Commander: legal | Mana needed: {2}{R}{R}{R} each turn
+Color identity: UBR | Bracket: unknown | Popularity: 240 | Commander: legal | Mana needed: {2}{R}{R}{R} each turn
 Produces: Infinite turns; Lock
 Start: Feldon of the Third Path (battlefield); Warrior's Oath (hand); Pinnacle Monk // Mystic Peak (graveyard); Obeka, Brute Chronologist (battlefield)
 Prerequisites: Obeka doesn't have summoning sickness.
@@ -2408,7 +2408,7 @@ Steps: Activate Mairsil using Endling's third ability by paying {B}, giving Mair
 
 ## Combo 91-5086-5112-5284
 Cards: Mairsil, the Pretender + Endling + Blood Vassal + Triskelavus
-Color identity: UBR | Bracket: unknown | Popularity: 5 | Commander: legal | Mana needed: {B}
+Color identity: UBR | Bracket: unknown | Popularity: 4 | Commander: legal | Mana needed: {B}
 Produces: Infinite creature tokens; Infinite damage; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Mairsil, the Pretender (battlefield); Endling (exile); Blood Vassal (exile); Triskelavus (exile)
 Prerequisites: Mairsil does not have a +1/+1 counter on it.
@@ -2747,6 +2747,19 @@ Steps: Cast Twinflame by paying {3}{R}{R}, creating a token copy of Dockside Ext
   Activate five Treasure tokens by tapping and sacrificing them, adding {3}{R}{R}.
   Repeat.
 
+## Combo 101-943-1460-1987
+Cards: Ghostly Flicker + Vampire Charmseeker + Deserted Temple + Storm the Vault // Vault of Catlacan
+Color identity: UBR | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite blue mana; Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite artifact ETB; Infinite artifact LTB; Infinite blinking of artifacts, creatures, and lands; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Vampire Charmseeker (battlefield); Deserted Temple (battlefield); Storm the Vault // Vault of Catlacan (battlefield)
+Prerequisites: You control at least four artifacts.
+Steps: Activate Vault of Catlacan by tapping it, adding {U} for each artifact you control
+  Activate Deserted Temple by paying {1} and tapping it, untapping Vault of Catlacan
+  Cast Ghostly Flicker by paying {2}{U}, blinking Deserted Temple and Vampire Charmseeker.
+  When Vampire Charmseeker enters, it triggers, returning Ghostly Flicker from your graveyard to your hand
+  Repeat
+Notes: With infinite mana, you can forego tapping Vault of Catlacan, thus also foregoing blinking Deserted Temple, in favor of blinking another applicable permanent.
+
 ## Combo 101-974-1235
 Cards: There and Back Again + Twinflame + Vampire Charmseeker
 Color identity: UBR | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {3}{R}{R}
@@ -2774,6 +2787,19 @@ Steps: Cast Final Fortune by paying {R}{R}, causing you to take an extra turn af
   At the beginning of your end step during each extra turn, Final Fortune triggers.
   Activate Sundial of the Infinite by paying {1} and tapping it, ending the turn. This exiles any "you lose the game" triggers from Final Fortune before they can resolve.
   Repeat each turn.
+
+## Combo 101-1460-1987-2821
+Cards: Ghostly Flicker + Vampire Charmseeker + Minamo, School at Water's Edge + Storm the Vault // Vault of Catlacan
+Color identity: UBR | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite blue mana; Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite artifact ETB; Infinite artifact LTB; Infinite blinking of artifacts, creatures, and lands; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Vampire Charmseeker (battlefield); Minamo, School at Water's Edge (battlefield); Storm the Vault // Vault of Catlacan (battlefield)
+Prerequisites: You control at least four artifacts.
+Steps: Activate Vault of Catlacan by tapping it, adding {U} for each artifact you control
+  Activate Minamo by paying {U} and tapping it, untapping Vault of Catlacan
+  Cast Ghostly Flicker by paying {2}{U}, blinking Minamo, School at Water's Edge and Vampire Charmseeker.
+  When Vampire Charmseeker enters, it triggers, returning Ghostly Flicker from your graveyard to your hand
+  Repeat
+Notes: With infinite mana, you can forego tapping Vault of Catlacan, thus also foregoing blinking Minamo, School at Water's Edge, in favor of blinking another applicable permanent.
 
 ## Combo 101-1799-2579-2701-4050
 Cards: Grenzo, Dungeon Warden + The Cauldron of Eternity + Phyrexian Altar + Dark Ritual + Vampire Charmseeker
@@ -3550,7 +3576,7 @@ Steps: Cast Final Fortune by paying {R}{R}, causing you to take an extra turn af
 
 ## Combo 126-618-1173-2493
 Cards: Kiki-Jiki, Mirror Breaker + Final Fortune + Archaeomancer + Obeka, Brute Chronologist
-Color identity: UBR | Bracket: unknown | Popularity: 270 | Commander: legal | Mana needed: {R}{R} each turn
+Color identity: UBR | Bracket: unknown | Popularity: 280 | Commander: legal | Mana needed: {R}{R} each turn
 Produces: Infinite turns; Lock
 Start: Kiki-Jiki, Mirror Breaker (battlefield); Final Fortune (hand); Archaeomancer (battlefield); Obeka, Brute Chronologist (battlefield)
 Prerequisites: Obeka doesn't have summoning sickness.
@@ -3771,7 +3797,7 @@ Steps: Cast Warrior's Oath by paying {R}{R}, causing you to take an extra turn a
 
 ## Combo 126-618-2493-2697
 Cards: Kiki-Jiki, Mirror Breaker + Last Chance + Archaeomancer + Obeka, Brute Chronologist
-Color identity: UBR | Bracket: unknown | Popularity: 280 | Commander: legal | Mana needed: {R}{R} each turn
+Color identity: UBR | Bracket: unknown | Popularity: 290 | Commander: legal | Mana needed: {R}{R} each turn
 Produces: Infinite turns; Lock
 Start: Kiki-Jiki, Mirror Breaker (battlefield); Last Chance (hand); Archaeomancer (battlefield); Obeka, Brute Chronologist (battlefield)
 Prerequisites: Obeka doesn't have summoning sickness.
@@ -3849,7 +3875,7 @@ Steps: Cast Warrior's Oath by paying {R}{R}, causing you to take an extra turn a
 
 ## Combo 126-618-2647-5913
 Cards: Kiki-Jiki, Mirror Breaker + Warrior's Oath + Pinnacle Monk // Mystic Peak + Obeka, Brute Chronologist
-Color identity: UBR | Bracket: unknown | Popularity: 330 | Commander: legal | Mana needed: {R}{R} each turn
+Color identity: UBR | Bracket: unknown | Popularity: 340 | Commander: legal | Mana needed: {R}{R} each turn
 Produces: Infinite turns; Lock
 Start: Kiki-Jiki, Mirror Breaker (battlefield); Warrior's Oath (hand); Pinnacle Monk // Mystic Peak (battlefield); Obeka, Brute Chronologist (battlefield)
 Prerequisites: Obeka doesn't have summoning sickness.
@@ -5525,7 +5551,7 @@ Steps: Cast Zombify by paying its mana cost.
 
 ## Combo 141-3125-5147
 Cards: Naru Meha, Master Wizard + Victimize + Goblin Bombardment
-Color identity: UBR | Bracket: unknown | Popularity: 48 | Commander: legal | Mana needed: {4}{U}{U}{B}
+Color identity: UBR | Bracket: unknown | Popularity: 49 | Commander: legal | Mana needed: {4}{U}{U}{B}
 Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite magecraft triggers; Infinite creature sacrifice triggers
 Start: Naru Meha, Master Wizard (hand); Victimize (hand); Goblin Bombardment (battlefield)
 Prerequisites: You control another nontoken creature.
@@ -6939,7 +6965,7 @@ Notes: When choosing modes, the other mode you choose will net additional result
 
 ## Combo 167-654-2034-4867
 Cards: Cormela, Glamour Thief + Not Dead After All + Ashnod's Altar + Amulet of Vigor
-Color identity: UBR | Bracket: unknown | Popularity: 12 | Commander: legal | Mana needed: {1}
+Color identity: UBR | Bracket: unknown | Popularity: 11 | Commander: legal | Mana needed: {1}
 Produces: Infinite blue mana that can only be spent to cast instant and sorcery spells; Infinite colorless mana; Infinite lifeloss; Infinite red mana that can only be spent to cast instant and sorcery spells; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite creature sacrifice triggers; Infinite storm count
 Start: Cormela, Glamour Thief (battlefield); Not Dead After All (hand); Ashnod's Altar (battlefield); Amulet of Vigor (battlefield)
 Steps: Activate Cormela by paying {1} and tapping it, adding {U}{B}{R} that can only be spent to cast instant and/or sorcery spells.
@@ -8645,7 +8671,7 @@ Steps: Activate Altar of Dementia by sacrificing Coral Trickster.
 
 ## Combo 313-813-1777
 Cards: Scholar of the Ages + Burnt Offering + Corpse Dance
-Color identity: UBR | Bracket: unknown | Popularity: 770 | Commander: legal | Mana needed: {B}
+Color identity: UBR | Bracket: unknown | Popularity: 780 | Commander: legal | Mana needed: {B}
 Produces: Infinite black mana; Infinite red mana; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count; Return all instant and sorcery cards from your graveyard to your hand; Infinite creature sacrifice triggers
 Start: Scholar of the Ages (battlefield); Burnt Offering (hand); Corpse Dance (hand)
 Steps: Cast Burnt Offering by paying {B} and sacrificing Scholar of the Ages, adding {B}{B} and then an amount of additional {B} and/or {R} equal to its mana value minus 2.
@@ -9878,7 +9904,7 @@ Steps: Activate Cormela by paying {1} and tapping it, adding {U}{B}{R} that can 
 
 ## Combo 392-6574-8493
 Cards: Tinybones, Pocket Nuisance + Kefka, Court Mage // Kefka, Ruler of Ruin + Birgi, God of Storytelling // Harnfel, Horn of Bounty
-Color identity: UBR | Bracket: unknown | Popularity: 74 | Commander: legal
+Color identity: UBR | Bracket: unknown | Popularity: 73 | Commander: legal
 Produces: Near-infinite damage; Cast a subset of spells in your library; Infinite looting; Infinite draw triggers; Infinite self-discard triggers
 Start: Tinybones, Pocket Nuisance (battlefield); Kefka, Court Mage // Kefka, Ruler of Ruin (battlefield); Birgi, God of Storytelling // Harnfel, Horn of Bounty (battlefield)
 Prerequisites: You have a card in hand.
@@ -10974,7 +11000,7 @@ Steps: Activate Zevlor by paying {2} and tapping it, causing you to copy the nex
 
 ## Combo 461-1561-4475
 Cards: Zevlor, Elturel Exile + Peer into the Abyss + Wound Reflection
-Color identity: UBR | Bracket: unknown | Popularity: 34 | Commander: legal | Mana needed: {6}{B}{B}{B}
+Color identity: UBR | Bracket: unknown | Popularity: 33 | Commander: legal | Mana needed: {6}{B}{B}{B}
 Produces: Each opponent loses the game; Near-infinite card draw for each opponent; Near-infinite lifeloss; Target opponent loses the game; Near-infinite draw triggers for each opponent; Infinite lifeloss for target opponent
 Start: Zevlor, Elturel Exile (battlefield); Peer into the Abyss (hand); Wound Reflection (battlefield)
 Steps: Activate Zevlor by paying {2} and tapping it, causing you to copy the next spell you cast this turn that targets a single opponent for each other opponent.
@@ -12206,7 +12232,7 @@ Steps: Cast Saw in Half by paying {2}{B}, destroying Possessed Skaab and creatin
 
 ## Combo 500-1777-2493
 Cards: Saw in Half + Burnt Offering + Archaeomancer
-Color identity: UBR | Bracket: unknown | Popularity: 980 | Commander: legal | Mana needed: {2}{B}{B}
+Color identity: UBR | Bracket: unknown | Popularity: 990 | Commander: legal | Mana needed: {2}{B}{B}
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count; Infinite magecraft triggers
 Start: Saw in Half (hand); Burnt Offering (graveyard); Archaeomancer (battlefield)
 Steps: Cast Saw in Half by paying {2}{B}, destroying Archaeomancer and creating two token copies of it with base power equal to half the destroyed creature's power and base toughness equal to half the destroyed creature's toughness, rounding up each time.
@@ -16980,7 +17006,7 @@ Steps: Activate Grimgrin by sacrificing a creature token.
 
 ## Combo 728-1339-1940
 Cards: The Locust God + Liliana, Dreadhorde General + Grimgrin, Corpse-Born
-Color identity: UBR | Bracket: unknown | Popularity: 25 | Commander: legal
+Color identity: UBR | Bracket: unknown | Popularity: 26 | Commander: legal
 Produces: Infinite card draw; Near-infinite colorless mana; Near-infinite lifegain; Near-infinite lifegain triggers; Infinite draw triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers
 Start: The Locust God (battlefield); Liliana, Dreadhorde General (battlefield); Grimgrin, Corpse-Born (battlefield)
 Prerequisites: You control at least one additional creature.
@@ -16992,7 +17018,7 @@ Steps: Activate Grimgrin by sacrificing another creature.
 
 ## Combo 728-1339-2425
 Cards: The Locust God + Smothering Abomination + Grimgrin, Corpse-Born
-Color identity: UBR | Bracket: unknown | Popularity: 2 | Commander: legal
+Color identity: UBR | Bracket: unknown | Popularity: 3 | Commander: legal
 Produces: Infinite card draw; Near-infinite colorless mana; Near-infinite lifegain; Near-infinite lifegain triggers; Infinite draw triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers
 Start: The Locust God (battlefield); Smothering Abomination (battlefield); Grimgrin, Corpse-Born (battlefield)
 Prerequisites: You control at least one additional creature.
@@ -17500,7 +17526,7 @@ Steps: Activate Grimgrin by sacrificing the persist creature.
 
 ## Combo 728-5961--5
 Cards: Grimgrin, Corpse-Born + Uncivil Unrest
-Color identity: UBR | Bracket: unknown | Popularity: 340 | Commander: legal
+Color identity: UBR | Bracket: unknown | Popularity: 350 | Commander: legal
 Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Requires: Persist Creature (battlefield)
 Start: Grimgrin, Corpse-Born (battlefield); Uncivil Unrest (battlefield)
@@ -19172,7 +19198,7 @@ Steps: Cast Burnt Offering by paying {B} and sacrificing Scholar of the Ages, ad
 
 ## Combo 813-1269-1777
 Cards: Scholar of the Ages + Burnt Offering + Exhume
-Color identity: UBR | Bracket: unknown | Popularity: 370 | Commander: legal | Mana needed: {B}
+Color identity: UBR | Bracket: unknown | Popularity: 380 | Commander: legal | Mana needed: {B}
 Produces: Infinite black mana; Each opponent returns all creature cards from their graveyard to the battlefield; Infinite magecraft triggers; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite storm count; Return all instant and sorcery cards from your graveyard to your hand
 Start: Scholar of the Ages (battlefield); Burnt Offering (hand); Exhume (hand)
 Steps: Cast Burnt Offering by paying {B} and sacrificing Scholar of the Ages, adding seven mana in any combination of {B} and/or {R}.
@@ -19234,7 +19260,7 @@ Steps: Cast Burnt Offering by paying {B} and sacrificing Scholar of the Ages, ad
 
 ## Combo 813-1777-3905
 Cards: Scholar of the Ages + Burnt Offering + Unbreakable Bond
-Color identity: UBR | Bracket: unknown | Popularity: 4 | Commander: legal | Mana needed: {B}
+Color identity: UBR | Bracket: unknown | Popularity: 5 | Commander: legal | Mana needed: {B}
 Produces: Infinite black mana; Infinite creature sacrifice triggers; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count; Return all instant and sorcery cards from your graveyard to your hand
 Start: Scholar of the Ages (battlefield); Burnt Offering (hand); Unbreakable Bond (hand)
 Steps: Cast Burnt Offering by paying {B} and sacrificing Scholar of the Ages, adding seven mana in any combination of {B} and/or {R}.
@@ -19304,7 +19330,7 @@ Steps: Cast Burnt Offering by paying {B} and sacrificing Scholar of the Ages, ad
 
 ## Combo 813-1777-8129
 Cards: Scholar of the Ages + Burnt Offering + Stitch Together
-Color identity: UBR | Bracket: unknown | Popularity: 98 | Commander: legal | Mana needed: {B}
+Color identity: UBR | Bracket: unknown | Popularity: 99 | Commander: legal | Mana needed: {B}
 Produces: Infinite black mana; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite magecraft triggers; Infinite storm count; Return all instant and sorcery cards from your graveyard to your hand
 Start: Scholar of the Ages (battlefield); Burnt Offering (hand); Stitch Together (hand)
 Prerequisites: There are at least seven cards in your graveyard.
@@ -19637,7 +19663,7 @@ Steps: Cast Cauldron Familiar by paying {B}.
 
 ## Combo 856-3765-5049
 Cards: Worldfire + Leyline of Anticipation + Cauldron Familiar
-Color identity: UBR | Bracket: unknown | Popularity: 1 | Commander: legal | Mana needed: {6}{B}{R}{R}{R}
+Color identity: UBR | Bracket: unknown | Popularity: 2 | Commander: legal | Mana needed: {6}{B}{R}{R}{R}
 Produces: Each opponent loses the game; Near-infinite lifeloss; Exile all permanents; Exile all cards in hands and graveyards; Mass Land Denial
 Start: Worldfire (hand); Leyline of Anticipation (battlefield); Cauldron Familiar (hand)
 Steps: Cast Cauldron Familiar by paying {B}.
@@ -19854,7 +19880,7 @@ Steps: At the beginning of your combat phase, Mishra triggers, creating a token 
 
 ## Combo 888-1167-3094-5159
 Cards: Mishra, Eminent One + Mindslaver + Lithoform Engine + Tawnos, Urza's Apprentice
-Color identity: UBR | Bracket: unknown | Popularity: 43 | Commander: legal | Mana needed: {6}{U}{R} each turn
+Color identity: UBR | Bracket: unknown | Popularity: 42 | Commander: legal | Mana needed: {6}{U}{R} each turn
 Produces: You control up to three opponents on each of their turns; Lock
 Start: Mishra, Eminent One (battlefield); Mindslaver (battlefield); Lithoform Engine (battlefield); Tawnos, Urza's Apprentice (battlefield)
 Steps: At the beginning of your combat phase, Mishra triggers, creating a token copy of Mindslaver that is a 4/4 artifact creature named Mishra's Warform in addition to it's other types.
@@ -20691,6 +20717,19 @@ Steps: Activate Steelfin Whale using the ability granted to it by Arcane Teachin
   Smaug triggers, creating a Treasure token.
   When the Treasure enters, Steelfin Whale triggers, untapping Steelfin Whale.
   Repeat.
+
+## Combo 943-1460-1987-2187
+Cards: Ghostly Flicker + Possessed Skaab + Deserted Temple + Storm the Vault // Vault of Catlacan
+Color identity: UBR | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite blue mana; Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite artifact ETB; Infinite artifact LTB; Infinite blinking of artifacts, creatures, and lands; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Possessed Skaab (battlefield); Deserted Temple (battlefield); Storm the Vault // Vault of Catlacan (battlefield)
+Prerequisites: You control at least four artifacts.
+Steps: Activate Vault of Catlacan by tapping it, adding {U} for each artifact you control
+  Activate Deserted Temple by paying {1} and tapping it, untapping Vault of Catlacan
+  Cast Ghostly Flicker by paying {2}{U}, blinking Deserted Temple and Possessed Skaab.
+  When Possessed Skaab enters, it triggers, returning Ghostly Flicker from your graveyard to your hand
+  Repeat
+Notes: With infinite mana, you can forego tapping Vault of Catlacan, thus also foregoing blinking Deserted Temple, in favor of blinking another applicable permanent.
 
 ## Combo 944-4484-4871-5147-5643
 Cards: Geralf, the Fleshwright + Pitiless Plunderer + Ebondeath, Dracolich + Goblin Bombardment + Planar Gate
@@ -22631,7 +22670,7 @@ Steps: During your upkeep, activate Hell's Caretaker by tapping and sacrificing 
 
 ## Combo 1115-3259-7358
 Cards: Breath of Fury + Hammer of Purphoros + Maestros Diabolist
-Color identity: UBR | Bracket: unknown | Popularity: 30 | Commander: legal
+Color identity: UBR | Bracket: unknown | Popularity: 29 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite damage; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite untap of creatures you control
 Start: Breath of Fury (battlefield: attached to another creature you control ); Hammer of Purphoros (battlefield); Maestros Diabolist (battlefield)
 Prerequisites: You don't control a Devil token.
@@ -23329,7 +23368,7 @@ Steps: Cast the copy of Vicious Verse by paying {B/R}.
 
 ## Combo 1170-5195-8281
 Cards: Displacer Kitten + Whiplash Wordsmith // Vicious Verse + Storm-Kiln Artist
-Color identity: UBR | Bracket: unknown | Popularity: 90 | Commander: legal | Mana needed: {B/R}
+Color identity: UBR | Bracket: unknown | Popularity: 89 | Commander: legal | Mana needed: {B/R}
 Produces: Infinite damage; Infinite damage to most opponents; Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count
 Start: Displacer Kitten (battlefield); Whiplash Wordsmith // Vicious Verse (battlefield); Storm-Kiln Artist (battlefield)
 Prerequisites: Whiplash Wordsmith is prepared.
@@ -23356,7 +23395,7 @@ Steps: Cast the copy of Vicious Verse by paying {B/R}.
 
 ## Combo 1170-6898-8280
 Cards: Displacer Kitten + Hallway Heckler // Vicious Verse + Electro, Assaulting Battery
-Color identity: UBR | Bracket: unknown | Popularity: 7 | Commander: legal | Mana needed: {B/R}
+Color identity: UBR | Bracket: unknown | Popularity: 8 | Commander: legal | Mana needed: {B/R}
 Produces: Infinite damage; Infinite damage to most opponents; Infinite creature ETB; Infinite creature LTB; Infinite storm count; Infinite magecraft triggers
 Start: Displacer Kitten (battlefield); Hallway Heckler // Vicious Verse (battlefield); Electro, Assaulting Battery (battlefield)
 Prerequisites: Hallway Heckler is prepared.
@@ -23488,7 +23527,7 @@ Steps: Cast Final Fortune by paying its mana cost, causing you to take an extra 
 
 ## Combo 1181-1869-2171-2493
 Cards: Inalla, Archmage Ritualist + Persist + Sacrifice + Archaeomancer
-Color identity: UBR | Bracket: unknown | Popularity: 490 | Commander: legal | Mana needed: {B}
+Color identity: UBR | Bracket: unknown | Popularity: 500 | Commander: legal | Mana needed: {B}
 Produces: Infinite lifeloss; Infinite creature tokens with haste; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count; Infinite magecraft triggers
 Start: Inalla, Archmage Ritualist (battlefield, command zone); Persist (hand); Sacrifice (hand); Archaeomancer (battlefield)
 Steps: Cast Sacrifice by paying {B} and sacrificing Archaeomancer, adding {B}{B}{B}{B}.
@@ -24139,7 +24178,7 @@ Steps: Cast Replication Technique by paying {4}{U}, creating a token copy of Dar
 
 ## Combo 1296-1377-1777-1869-1893-2081-2493-3077-3890-4062
 Cards: Inalla, Archmage Ritualist + Spellseeker + Culling the Weak + Shallow Grave + Burnt Offering + Finale of Promise + Reanimate + Entomb + Archaeomancer + Unearth
-Color identity: UBR | Bracket: unknown | Popularity: 680 | Commander: legal | Mana needed: {2}{U}{B}
+Color identity: UBR | Bracket: unknown | Popularity: 690 | Commander: legal | Mana needed: {2}{U}{B}
 Produces: Infinite lifeloss; Infinite creature tokens with haste; Infinite magecraft triggers; Infinite storm count; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Inalla, Archmage Ritualist (battlefield, command zone); Spellseeker (hand); Culling the Weak (hand, library); Shallow Grave (hand, library); Burnt Offering (hand, library); Finale of Promise (hand, library); Reanimate (hand, library); Entomb (hand, library); Archaeomancer (library); Unearth (hand, library)
 Prerequisites: Your life total is at least 13 life.
@@ -24195,7 +24234,7 @@ Steps: Activate The Tenth Doctor by paying {7}, removing all time counters from 
 
 ## Combo 1303-1769-5147
 Cards: Necroduality + Rot Hulk + Goblin Bombardment
-Color identity: UBR | Bracket: unknown | Popularity: 24 | Commander: legal | Mana needed: {5}{B}{B}
+Color identity: UBR | Bracket: unknown | Popularity: 25 | Commander: legal | Mana needed: {5}{B}{B}
 Produces: Infinite creature tokens; Infinite damage; Infinite creature sacrifice triggers; Return some creature cards from your graveyard to the battlefield; Infinite death triggers; Infinite creature ETB; Infinite creature LTB
 Start: Necroduality (battlefield); Rot Hulk (hand); Goblin Bombardment (battlefield)
 Steps: Cast Rot Hulk by paying {5}{B}{B}.
@@ -24570,7 +24609,7 @@ Steps: Activate Sinister Starfish by tapping it, causing you to surveil 1.
 
 ## Combo 1339-1679
 Cards: The Locust God + Dire Undercurrents
-Color identity: UBR | Bracket: unknown | Popularity: 49 | Commander: legal
+Color identity: UBR | Bracket: unknown | Popularity: 50 | Commander: legal
 Produces: Infinite card draw; Near-infinite creature tokens with haste; Infinite draw triggers; Near-infinite creature ETB
 Start: The Locust God (battlefield); Dire Undercurrents (battlefield)
 Prerequisites: You have a way to draw a card.
@@ -25462,7 +25501,7 @@ Steps: Activate Ashnod's Altar by sacrificing another creature.
 
 ## Combo 1339-1940-2292
 Cards: The Locust God + Liliana, Dreadhorde General + Viscera Seer
-Color identity: UBR | Bracket: unknown | Popularity: 170 | Commander: legal
+Color identity: UBR | Bracket: unknown | Popularity: 180 | Commander: legal
 Produces: Infinite card draw; Near-infinite colorless mana; Near-infinite lifegain; Near-infinite lifegain triggers; Infinite draw triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers
 Start: The Locust God (battlefield); Liliana, Dreadhorde General (battlefield); Viscera Seer (battlefield)
 Prerequisites: You control at least one additional creature.
@@ -25546,7 +25585,7 @@ Steps: Draw a card.
 
 ## Combo 1339-1940-4050
 Cards: The Locust God + Liliana, Dreadhorde General + Phyrexian Altar
-Color identity: UBR | Bracket: unknown | Popularity: 180 | Commander: legal
+Color identity: UBR | Bracket: unknown | Popularity: 190 | Commander: legal
 Produces: Near-infinite colorless mana; Near-infinite lifegain; Infinite card draw; Near-infinite lifegain triggers; Infinite draw triggers; Near-infinite death triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers
 Start: The Locust God (battlefield); Liliana, Dreadhorde General (battlefield); Phyrexian Altar (battlefield)
 Prerequisites: You control at least one additional creature.
@@ -25592,7 +25631,7 @@ Steps: Activate Thermopod by sacrificing another creature.
 
 ## Combo 1339-1940-5256
 Cards: The Locust God + Liliana, Dreadhorde General + Altar of Dementia
-Color identity: UBR | Bracket: unknown | Popularity: 29 | Commander: legal
+Color identity: UBR | Bracket: unknown | Popularity: 30 | Commander: legal
 Produces: Near-infinite colorless mana; Near-infinite lifegain; Infinite card draw; Near-infinite lifegain triggers; Infinite draw triggers; Near-infinite death triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers
 Start: The Locust God (battlefield); Liliana, Dreadhorde General (battlefield); Altar of Dementia (battlefield)
 Prerequisites: You control at least one additional creature.
@@ -25652,7 +25691,7 @@ Steps: Activate Hammerhead by sacrificing another creature.
 
 ## Combo 1339-2034-2425
 Cards: The Locust God + Smothering Abomination + Ashnod's Altar
-Color identity: UBR | Bracket: unknown | Popularity: 60 | Commander: legal
+Color identity: UBR | Bracket: unknown | Popularity: 62 | Commander: legal
 Produces: Near-infinite lifegain; Infinite card draw; Near-infinite colorless mana; Near-infinite lifegain triggers; Infinite draw triggers; Near-infinite death triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers
 Start: The Locust God (battlefield); Smothering Abomination (battlefield); Ashnod's Altar (battlefield)
 Prerequisites: You control at least one additional creature.
@@ -25699,7 +25738,7 @@ Steps: Draw a card.
 
 ## Combo 1339-2292-2425
 Cards: The Locust God + Smothering Abomination + Viscera Seer
-Color identity: UBR | Bracket: unknown | Popularity: 54 | Commander: legal
+Color identity: UBR | Bracket: unknown | Popularity: 55 | Commander: legal
 Produces: Infinite card draw; Near-infinite colorless mana; Near-infinite lifegain; Near-infinite lifegain triggers; Infinite draw triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers
 Start: The Locust God (battlefield); Smothering Abomination (battlefield); Viscera Seer (battlefield)
 Prerequisites: You control at least one additional creature.
@@ -25782,7 +25821,7 @@ Steps: Activate Krav by paying {B} and sacrificing a creature.
 
 ## Combo 1339-2425-2438
 Cards: The Locust God + Smothering Abomination + Carrion Feeder
-Color identity: UBR | Bracket: unknown | Popularity: 37 | Commander: legal
+Color identity: UBR | Bracket: unknown | Popularity: 38 | Commander: legal
 Produces: Near-infinite colorless mana; Near-infinite lifegain; Infinite card draw; Near-infinite lifegain triggers; Infinite draw triggers; Near-infinite death triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers
 Start: The Locust God (battlefield); Smothering Abomination (battlefield); Carrion Feeder (battlefield)
 Prerequisites: You control at least one additional creature.
@@ -25830,7 +25869,7 @@ Steps: Activate Yahenni by sacrificing another creature.
 
 ## Combo 1339-2425-4050
 Cards: The Locust God + Smothering Abomination + Phyrexian Altar
-Color identity: UBR | Bracket: unknown | Popularity: 40 | Commander: legal
+Color identity: UBR | Bracket: unknown | Popularity: 42 | Commander: legal
 Produces: Near-infinite colorless mana; Near-infinite lifegain; Infinite card draw; Near-infinite lifegain triggers; Infinite draw triggers; Near-infinite death triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers
 Start: The Locust God (battlefield); Smothering Abomination (battlefield); Phyrexian Altar (battlefield)
 Prerequisites: You control at least one additional creature.
@@ -25853,7 +25892,7 @@ Steps: Activate Bloodthrone Vampire by sacrificing another creature.
 
 ## Combo 1339-2425-5147
 Cards: The Locust God + Smothering Abomination + Goblin Bombardment
-Color identity: UBR | Bracket: unknown | Popularity: 62 | Commander: legal
+Color identity: UBR | Bracket: unknown | Popularity: 63 | Commander: legal
 Produces: Near-infinite colorless mana; Near-infinite lifegain; Infinite card draw; Near-infinite lifegain triggers; Infinite draw triggers; Near-infinite death triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers
 Start: The Locust God (battlefield); Smothering Abomination (battlefield); Goblin Bombardment (battlefield)
 Prerequisites: You control at least one additional creature.
@@ -25876,7 +25915,7 @@ Steps: Activate Thermopod by sacrificing another creature.
 
 ## Combo 1339-2425-5256
 Cards: The Locust God + Smothering Abomination + Altar of Dementia
-Color identity: UBR | Bracket: unknown | Popularity: 11 | Commander: legal
+Color identity: UBR | Bracket: unknown | Popularity: 13 | Commander: legal
 Produces: Near-infinite colorless mana; Near-infinite lifegain; Infinite card draw; Near-infinite lifegain triggers; Infinite draw triggers; Near-infinite creature ETB; Near-infinite death triggers; Near-infinite creature LTB; Near-infinite creature sacrifice triggers
 Start: The Locust God (battlefield); Smothering Abomination (battlefield); Altar of Dementia (battlefield)
 Prerequisites: You control at least one additional creature.
@@ -25912,7 +25951,7 @@ Steps: Activate Phantom Train by sacrificing another creature.
 
 ## Combo 1339-2425-6798
 Cards: The Locust God + Smothering Abomination + Umbral Collar Zealot
-Color identity: UBR | Bracket: unknown | Popularity: 14 | Commander: legal
+Color identity: UBR | Bracket: unknown | Popularity: 15 | Commander: legal
 Produces: Infinite card draw; Near-infinite colorless mana; Near-infinite lifegain; Near-infinite lifegain triggers; Infinite draw triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers
 Start: The Locust God (battlefield); Smothering Abomination (battlefield); Umbral Collar Zealot (battlefield)
 Prerequisites: You control at least one additional creature.
@@ -26562,7 +26601,7 @@ Steps: Cast Mistbind Clique by paying {3}{U}.
 
 ## Combo 1352-1869-4050
 Cards: Inalla, Archmage Ritualist + Mistbind Clique + Phyrexian Altar
-Color identity: UBR | Bracket: unknown | Popularity: 71 | Commander: legal | Mana needed: {4}{U}
+Color identity: UBR | Bracket: unknown | Popularity: 70 | Commander: legal | Mana needed: {4}{U}
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Inalla, Archmage Ritualist (battlefield, command zone); Mistbind Clique (hand); Phyrexian Altar (battlefield)
 Steps: Cast Mistbind Clique by paying {3}{U}.
@@ -28121,6 +28160,19 @@ Steps: Cast Banishing Knack by paying {U}, targeting Rona.
   Rona triggers, untapping itself.
   Repeat from step 2.
 
+## Combo 1460-1987-2187-2821
+Cards: Ghostly Flicker + Possessed Skaab + Minamo, School at Water's Edge + Storm the Vault // Vault of Catlacan
+Color identity: UBR | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite blue mana; Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite artifact ETB; Infinite artifact LTB; Infinite blinking of artifacts, creatures, and lands; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Possessed Skaab (battlefield); Minamo, School at Water's Edge (battlefield); Storm the Vault // Vault of Catlacan (battlefield)
+Prerequisites: You control at least four artifacts.
+Steps: Activate Vault of Catlacan by tapping it, adding {U} for each artifact you control
+  Activate Minamo by paying {U} and tapping it, untapping Vault of Catlacan
+  Cast Ghostly Flicker by paying {2}{U}, blinking Minamo, School at Water's Edge and Possessed Skaab.
+  When Possessed Skaab enters, it triggers, returning Ghostly Flicker from your graveyard to your hand
+  Repeat
+Notes: With infinite mana, you can forego tapping Vault of Catlacan, thus also foregoing blinking Minamo, School at Water's Edge, in favor of blinking another applicable permanent.
+
 ## Combo 1469-1558-5471
 Cards: Obeka, Splitter of Seconds + Time Sieve + Court of Vantress
 Color identity: UBR | Bracket: unknown | Popularity: 500 | Commander: legal
@@ -28558,7 +28610,7 @@ Steps: Declare any creature as an attacker. Dawnsire triggers, dealing 100 damag
 
 ## Combo 1558-7748
 Cards: Ant-Man, Elusive Avenger + Time Sieve
-Color identity: UBR | Bracket: unknown | Popularity: 19 | Commander: legal
+Color identity: UBR | Bracket: unknown | Popularity: 20 | Commander: legal
 Produces: Infinite turns; Lock
 Start: Ant-Man, Elusive Avenger (battlefield: with power 5 or greater); Time Sieve (battlefield)
 Prerequisites: An opponent cannot block Ant-Man.
@@ -29649,7 +29701,7 @@ Notes: Your commander(s) must be chosen appropriately from the template so as to
 
 ## Combo 1649-2068-3255-4404
 Cards: Ashnod the Uncaring + Goblin Engineer + Corridor Monitor + Commander's Sphere
-Color identity: UBR | Bracket: unknown | Popularity: 89 | Commander: legal
+Color identity: UBR | Bracket: unknown | Popularity: 88 | Commander: legal
 Produces: Infinite card draw; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite draw triggers
 Start: Ashnod the Uncaring (battlefield); Goblin Engineer (battlefield); Corridor Monitor (battlefield); Commander's Sphere (battlefield)
 Prerequisites: Goblin Engineer does not have summoning sickness.
@@ -29740,7 +29792,7 @@ Steps: Activate Ashnod's Altar by sacrificing Spark Double, adding {C}{C}.
 
 ## Combo 1657-2292-3908
 Cards: Spark Double + Murderous Redcap + Viscera Seer
-Color identity: UBR | Bracket: unknown | Popularity: 480 | Commander: legal | Mana needed: {3}{U}
+Color identity: UBR | Bracket: unknown | Popularity: 490 | Commander: legal | Mana needed: {3}{U}
 Produces: Infinite damage; Infinite scry; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Spark Double (hand); Murderous Redcap (battlefield); Viscera Seer (battlefield)
 Steps: Cast Spark Double choosing to have it enter as a copy of Murderous Redcap, dealing 3 damage to any target.
@@ -30076,7 +30128,7 @@ Steps: Activate Thermopod's second ability by sacrificing Shambling Ghast, addin
 
 ## Combo 1766-1978-5159
 Cards: Mishra, Eminent One + Voltaic Construct + Thran Dynamo
-Color identity: UBR | Bracket: unknown | Popularity: 140 | Commander: legal
+Color identity: UBR | Bracket: unknown | Popularity: 150 | Commander: legal
 Produces: Infinite colorless mana; Infinite untap of artifact creatures you control
 Start: Mishra, Eminent One (battlefield); Voltaic Construct (battlefield); Thran Dynamo (battlefield)
 Steps: At the beginning of your combat phase, Mishra triggers, creaitng a token copy of Thran Dynamo that is a 4/4 Construct artifact creature token with haste named Mishra's Warform in addition to its other types.
@@ -30097,7 +30149,7 @@ Steps: Activate Thran Dynamo by tapping it, adding {C}{C}{C}.
 
 ## Combo 1777-1869-2171-2493
 Cards: Inalla, Archmage Ritualist + Persist + Burnt Offering + Archaeomancer
-Color identity: UBR | Bracket: unknown | Popularity: 1500 | Commander: legal | Mana needed: {B}
+Color identity: UBR | Bracket: unknown | Popularity: 1600 | Commander: legal | Mana needed: {B}
 Produces: Infinite creature tokens with haste; Infinite lifeloss; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite creature sacrifice triggers; Infinite storm count
 Start: Inalla, Archmage Ritualist (battlefield, command zone); Persist (hand); Burnt Offering (hand); Archaeomancer (battlefield)
 Steps: Cast Burnt Offering by paying {B} and sacrificing Archaeomancer, adding {2}{B}{B}.
@@ -30587,63 +30639,3 @@ Steps: Cast Dark Ritual by paying {B}, adding {B}{B}{B}.
   When Donnie & April enters the battlefield, it triggers, returning Dark Ritual from your graveyard to your hand.
   Repeat.
   Once you have infinite mana, you may activate Grenzo's ability any number of times.
-
-## Combo 1799-4050-5359-7817
-Cards: Grenzo, Dungeon Warden + Threefold Thunderhulk + Paradox Shaper // Omit Variables + Phyrexian Altar
-Color identity: UBR | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {4}
-Produces: Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Grenzo, Dungeon Warden (battlefield); Threefold Thunderhulk (graveyard); Paradox Shaper // Omit Variables (battlefield); Phyrexian Altar (battlefield)
-Steps: Activate Paradox Shaper by paying {2}, putting Threefold Thunderhulk on the bottom of your library from your graveyard.
-  Activate Grenzo by paying {2}, putting Threefold Thunderhulk into your graveyard from the bottom of your library, and then putting it onto the battlefield.
-  When Threefold Thunderhulk enters the battlefield, it triggers, creating three 1/1 Gnome artifact creature tokens.
-  Activate Phyrexian Altar four times by sacrificing Threefold Thunderhulk and the Gnomes, adding {4}.
-  Repeat.
-
-## Combo 1799-5231-5359-7817
-Cards: Grenzo, Dungeon Warden + Threefold Thunderhulk + Paradox Shaper // Omit Variables + Thermopod
-Color identity: UBR | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {4}
-Produces: Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Grenzo, Dungeon Warden (battlefield); Threefold Thunderhulk (graveyard); Paradox Shaper // Omit Variables (battlefield); Thermopod (battlefield)
-Steps: Activate Paradox Shaper by paying {2}, putting Threefold Thunderhulk on the bottom of your library from your graveyard.
-  Activate Grenzo by paying {2}, putting Threefold Thunderhulk into your graveyard from the bottom of your library, and then putting it onto the battlefield.
-  When Threefold Thunderhulk enters the battlefield, it triggers, creating three 1/1 Gnome artifact creature tokens.
-  Activate Thermopod four times by sacrificing Threefold Thunderhulk and the Gnomes, adding {4}.
-  Repeat.
-
-## Combo 1806-2034-5997-6333
-Cards: Iraxxa, Empress of Mars + Eternal Scourge + Ashnod's Altar + Emet-Selch, Unsundered // Hades, Sorcerer of Eld
-Color identity: UBR | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}
-Produces: Infinite colorless mana; Infinite creature tokens; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite storm count
-Start: Iraxxa, Empress of Mars (battlefield); Eternal Scourge (battlefield); Ashnod's Altar (battlefield); Emet-Selch, Unsundered // Hades, Sorcerer of Eld (battlefield)
-Steps: Activate Ashnod's Altar by sacrificing Eternal Scourge, adding {C}{C}.
-  Eternal Scourge is exiled instead of being put into your graveyard due to Hades
-  Cast Eternal Scourge from exile by paying {3}.
-  Iraxxa triggers, creating a 2/2 Alien Warrior creature token.
-  Activate Ashnod's Altar twice by sacrificing the Alien Warrior and Eternal Scourge, adding {C}{C}{C}{C}.
-  Repeat from step 2.
-
-## Combo 1808-2099-6291
-Cards: Eloise, Nephalia Sleuth + Stridehangar Automaton + Sarcatog
-Color identity: UBR | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite self-mill; Infinite card draw; Infinite surveil; Infinite artifact tokens; Infinitely large creature until end of turn; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite Clue tokens
-Start: Eloise, Nephalia Sleuth (battlefield); Stridehangar Automaton (battlefield); Sarcatog (battlefield)
-Prerequisites: You control an additional artifact creature.
-Steps: Activate Sarcatog by sacrificing another creature you control.
-  Eloise's first ability triggers, and Eloise's second ability triggers if the creature was a token.
-  Resolve the first trigger, creating a Clue token and a 1/1 Thopter artifact creature token.
-  Resolve the second trigger, if applicable, causing you to surveil 1.
-  Resolve the Sarcatog ability.
-  Repeat.
-
-## Combo 1808-2981-6291
-Cards: Eloise, Nephalia Sleuth + Stridehangar Automaton + Megatog
-Color identity: UBR | Bracket: unknown | Popularity: 3 | Commander: legal
-Produces: Infinite self-mill; Infinite card draw; Infinite surveil; Infinite artifact tokens; Infinitely large creature until end of turn; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite Clue tokens
-Start: Eloise, Nephalia Sleuth (battlefield); Stridehangar Automaton (battlefield); Megatog (battlefield)
-Prerequisites: You control an additional artifact creature.
-Steps: Activate Megatog by sacrificing another creature you control.
-  Eloise's first ability triggers, and Eloise's second ability triggers if the creature was a token.
-  Resolve the first trigger, creating a Clue token and a 1/1 Thopter artifact creature token.
-  Resolve the second trigger, if applicable, causing you to surveil 1.
-  Resolve the Megatog ability.
-  Repeat.

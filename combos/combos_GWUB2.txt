@@ -1,3 +1,60 @@
+## Combo 1762-2034-2144-3613
+Cards: Wilhelt, the Rotcleaver + Myrkul, Lord of Bones + Dress Down + Ashnod's Altar
+Color identity: GWUB | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite colorless mana; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
+Start: Wilhelt, the Rotcleaver (battlefield); Myrkul, Lord of Bones (battlefield); Dress Down (hand); Ashnod's Altar (battlefield)
+Prerequisites: You control at least one additional Zombie.
+Steps: Activate Ashnod's Altar by sacrificing Wilhelt, adding {C}{C}.
+  When Wilhelt dies, Myrkul triggers, exiling Wilhelt from your graveyard and creating a token copy of Wilhelt that is an enchantment.
+  Cast Dress Down by paying {1}{U}.
+  When Dress Down enters the battlefield, it triggers, causing you to draw a card.
+  Activate Ashnod's Altar by sacrificing a Zombie, {C}{C}.
+  When the Zombie dies, the Wilhelt token triggers, creating a 2/2 Zombie creature token with decayed, which becomes a 1/1 Zombie without decayed due to Dress Down.
+  Repeat from step 5.
+
+## Combo 1762-2034-2144-3615
+Cards: Wilhelt, the Rotcleaver + Myrkul, Lord of Bones + Humility + Ashnod's Altar
+Color identity: GWUB | Bracket: unknown | Popularity: 1 | Commander: legal | Mana needed: {W}{W}
+Produces: Infinite colorless mana; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
+Start: Wilhelt, the Rotcleaver (battlefield); Myrkul, Lord of Bones (battlefield); Humility (hand); Ashnod's Altar (battlefield)
+Prerequisites: You control at least one additional Zombie.
+Steps: Activate Ashnod's Altar by sacrificing Wilhelt, adding {C}{C}.
+  When Wilhelt dies, Myrkul triggers, exiling Wilhelt from your graveyard and creating a token copy of Wilhelt that is an enchantment.
+  Cast Humility by paying {2}{W}{W}.
+  Activate Ashnod's Altar by sacrificing a Zombie, {C}{C}.
+  When the Zombie dies, the Wilhelt token triggers, creating a 2/2 Zombie creature token with decayed, which becomes a 1/1 Zombie without decayed due to Humility.
+  Repeat from step 4.
+
+## Combo 1762-2144-3613-4050
+Cards: Wilhelt, the Rotcleaver + Myrkul, Lord of Bones + Dress Down + Phyrexian Altar
+Color identity: GWUB | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}
+Produces: Infinite colored mana; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
+Start: Wilhelt, the Rotcleaver (battlefield); Myrkul, Lord of Bones (battlefield); Dress Down (hand); Phyrexian Altar (battlefield)
+Prerequisites: You control at least one additional Zombie.
+Steps: Activate Phyrexian Altar by sacrificing Wilhelt, adding {U}.
+  When Wilhelt dies, Myrkul triggers, exiling Wilhelt from your graveyard and creating a token copy of Wilhelt that is an enchantment.
+  Cast Dress Down by paying {1}{U}.
+  When Dress Down enters the battlefield, it triggers, causing you to draw a card.
+  Activate Phyrexian Altar by sacrificing a Zombie, adding one mana of any color.
+  When the Zombie dies, the Wilhelt token triggers, creating a 2/2 Zombie creature token with decayed, which becomes a 2/2 Zombie without decayed due to Dress Down.
+  Repeat from step 5.
+
+## Combo 1762-2144-3613-5256
+Cards: Wilhelt, the Rotcleaver + Myrkul, Lord of Bones + Dress Down + Altar of Dementia
+Color identity: GWUB | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}{U}
+Produces: Infinite mill; Infinite self-mill; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
+Start: Wilhelt, the Rotcleaver (battlefield); Myrkul, Lord of Bones (battlefield); Dress Down (hand); Altar of Dementia (battlefield)
+Prerequisites: You control at least one additional Zombie.
+Steps: Activate Altar of Dementia by sacrificing Wilhelt.
+  When Wilhelt dies, Myrkul triggers, exiling Wilhelt from your graveyard and creating a token copy of Wilhelt that is an enchantment.
+  Resolve the Altar of Dementia ability, causing target player to mill cards equal to Wilhelt's power.
+  Cast Dress Down by paying {1}{U}.
+  When Dress Down enters the battlefield, it triggers, causing you to draw a card.
+  Activate Altar of Dementia by sacrificing a Zombie.
+  When the Zombie dies, the Wilhelt token triggers, creating a 2/2 Zombie creature token with decayed, which becomes a 1/1 Zombie without decayed due to Dress Down.
+  Resolve the Altar of Dementia ability, causing target player to mill cards equal to the Zombie's power.
+  Repeat from step 6.
+
 ## Combo 1762-2144-3615-4050
 Cards: Wilhelt, the Rotcleaver + Myrkul, Lord of Bones + Humility + Phyrexian Altar
 Color identity: GWUB | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {2}{W}
@@ -3705,6 +3762,18 @@ Steps: Activate Viscera Seer by sacrificing another creature, causing you to scr
   Basking Broodscale triggers, creating a creature token.
   Repeat.
 
+## Combo 2292-6243-8562
+Cards: Valkyrie's Call + Viscera Seer + Oko, the Trickster
+Color identity: GWUB | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite scry 1
+Start: Valkyrie's Call (battlefield); Viscera Seer (battlefield); Oko, the Trickster (battlefield)
+Prerequisites: You control a targetable nonlegendary creature.
+Steps: Activate Oko, the Trickster's second loyalty ability by putting zero loyalty counters on it, causing it to become a copy of a creaature you control that has hexproof
+  Activate Viscera Seer by sacrificing Oko, the Trickster
+  When Oko, the Trickster dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Oko, the Trickster will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve the Viscera Seer ability, scrying 1.
+  Repeat
+
 ## Combo 2292-6566--5--195
 Cards: Viscera Seer + Yuna, Grand Summoner
 Color identity: GWUB | Bracket: unknown | Popularity: 25 | Commander: legal
@@ -4298,6 +4367,18 @@ Steps: Cast an artifact in your hand by paying {0}.
   Repeat.
 Notes: One of the {0} cost artifacts must be in your hand with the other on the battlefield.
 
+## Combo 2438-6243-8562
+Cards: Valkyrie's Call + Carrion Feeder + Oko, the Trickster
+Color identity: GWUB | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Valkyrie's Call (battlefield); Carrion Feeder (battlefield); Oko, the Trickster (battlefield)
+Prerequisites: You control a targetable nonlegendary creature.
+Steps: Activate Oko, the Trickster's second loyalty ability by putting zero loyalty counters on it, causing it to become a copy of a creaature you control that has hexproof
+  Activate Carrion Feeder by sacrificing Oko, the Trickster
+  When Oko, the Trickster dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Oko, the Trickster will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve the Carrion Feeder ability, putting a +1/+1 counter on it.
+  Repeat
+
 ## Combo 2438-6566--5--195
 Cards: Carrion Feeder + Yuna, Grand Summoner
 Color identity: GWUB | Bracket: unknown | Popularity: 34 | Commander: legal
@@ -4674,7 +4755,7 @@ Steps: Activate Aethergeode Miner by paying {E}{E}, blinking it.
 
 ## Combo 2499-3487-4374
 Cards: Aethergeode Miner + Aetherstorm Roc + Yarok, the Desecrated
-Color identity: GWUB | Bracket: unknown | Popularity: 20 | Commander: legal
+Color identity: GWUB | Bracket: unknown | Popularity: 19 | Commander: legal
 Produces: Infinite creature LTB; Infinite creature ETB
 Start: Aethergeode Miner (battlefield); Aetherstorm Roc (battlefield); Yarok, the Desecrated (battlefield)
 Prerequisites: You have at least two energy counters.
@@ -4729,7 +4810,7 @@ Steps: Activate up to five lands by tapping them, adding at least {2}{W}{U}.
 
 ## Combo 2499-4374-5870
 Cards: Aethergeode Miner + Guide of Souls + Yarok, the Desecrated
-Color identity: GWUB | Bracket: unknown | Popularity: 21 | Commander: legal
+Color identity: GWUB | Bracket: unknown | Popularity: 20 | Commander: legal
 Produces: Infinite lifegain; Infinite lifegain triggers; Infinite creature LTB; Infinite creature ETB
 Start: Aethergeode Miner (battlefield); Guide of Souls (battlefield); Yarok, the Desecrated (battlefield)
 Prerequisites: You have at least two energy counters.
@@ -4952,6 +5033,18 @@ Steps: Cast an artifact in your hand by paying {0}.
   Activate Bloodflow Connoisseur by sacrificing Mirkwood Nurturer
   Repeat.
 Notes: One of the {0} cost artifacts must be in your hand with the other on the battlefield.
+
+## Combo 2511-6243-8562
+Cards: Valkyrie's Call + Bloodflow Connoisseur + Oko, the Trickster
+Color identity: GWUB | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Valkyrie's Call (battlefield); Bloodflow Connoisseur (battlefield); Oko, the Trickster (battlefield)
+Prerequisites: You control a targetable nonlegendary creature.
+Steps: Activate Oko, the Trickster's second loyalty ability by putting zero loyalty counters on it, causing it to become a copy of a creaature you control that has hexproof
+  Activate Bloodflow Connoisseur by sacrificing Oko, the Trickster
+  When Oko, the Trickster dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Oko, the Trickster will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve the Bloodflow Connoisseur ability, putting a +1/+1 counter on it.
+  Repeat
 
 ## Combo 2511-6566--5--195
 Cards: Bloodflow Connoisseur + Yuna, Grand Summoner
@@ -7479,6 +7572,18 @@ Steps: Cast Tower Winder from your graveyard by paying {1}{G} and discarding Com
   Activate two Treasures by tapping and sacrificing them, adding {1}{G}.
   Repeat.
 
+## Combo 2921-6243-8562
+Cards: Valkyrie's Call + Bartolomé del Presidio + Oko, the Trickster
+Color identity: GWUB | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Valkyrie's Call (battlefield); Bartolomé del Presidio (battlefield); Oko, the Trickster (battlefield)
+Prerequisites: You control a targetable nonlegendary creature.
+Steps: Activate Oko, the Trickster's second loyalty ability by putting zero loyalty counters on it, causing it to become a copy of a creaature you control that has hexproof
+  Activate Bartolomé del Presidio by sacrificing Oko, the Trickster
+  When Oko, the Trickster dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Oko, the Trickster will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve the Bartolomé del Presidio ability, putting a +1/+1 counter on them.
+  Repeat
+
 ## Combo 2921-6248-7084
 Cards: Beifong's Bounty Hunters + Bartolomé del Presidio + Phenomenon Investigators
 Color identity: GWUB | Bracket: unknown | Popularity: 1 | Commander: legal
@@ -9893,6 +9998,18 @@ Steps: Cast an artifact in your hand by paying {0}.
   Repeat.
 Notes: One of the {0} cost artifacts must be in your hand with the other on the battlefield.
 
+## Combo 3967-6243-8562
+Cards: Valkyrie's Call + Yahenni, Undying Partisan + Oko, the Trickster
+Color identity: GWUB | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Valkyrie's Call (battlefield); Yahenni, Undying Partisan (battlefield); Oko, the Trickster (battlefield)
+Prerequisites: You control a targetable nonlegendary creature.
+Steps: Activate Oko, the Trickster's second loyalty ability by putting zero loyalty counters on it, causing it to become a copy of a creaature you control that has hexproof
+  Activate Yahenni by sacrificing Oko, the Trickster
+  When Oko, the Trickster dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Oko, the Trickster will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve the Yahenni ability, giving them indestructible until end of turn.
+  Repeat
+
 ## Combo 3967-6566--5--195
 Cards: Yahenni, Undying Partisan + Yuna, Grand Summoner
 Color identity: GWUB | Bracket: unknown | Popularity: 47 | Commander: legal
@@ -10995,6 +11112,18 @@ Steps: Activate Bloodthrone Vampire by sacrificing Ancient Adamantoise.
   Cast Ancient Adamantoise by paying {5}{G}{G}{G}.
   Activate Sword of the Realms by paying {1}{W}, attaching it to Ancient Adamantoise.
   Repeat.
+
+## Combo 4247-6243-8562
+Cards: Valkyrie's Call + Bloodthrone Vampire + Oko, the Trickster
+Color identity: GWUB | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinitely large creature until end of turn; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Valkyrie's Call (battlefield); Bloodthrone Vampire (battlefield); Oko, the Trickster (battlefield)
+Prerequisites: You control a targetable nonlegendary creature.
+Steps: Activate Oko, the Trickster's second loyalty ability by putting zero loyalty counters on it, causing it to become a copy of a creaature you control that has hexproof
+  Activate Bloodthrone Vampire by sacrificing Oko, the Trickster
+  When Oko, the Trickster dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Oko, the Trickster will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve the Bloodthrone Vampire ability, giving it +2/+2 until end of turn.
+  Repeat
 
 ## Combo 4247-6566--5--195
 Cards: Bloodthrone Vampire + Yuna, Grand Summoner
@@ -12419,6 +12548,18 @@ Steps: Cast Tower Winder from your graveyard by paying {1}{G} and discarding Com
   Activate two Treasures by tapping and sacrificing them, adding {1}{G}.
   Repeat.
 
+## Combo 5686-6243-8562
+Cards: Valkyrie's Call + Shilgengar, Sire of Famine + Oko, the Trickster
+Color identity: GWUB | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite artifact tokens; Infinite Blood tokens; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Valkyrie's Call (battlefield); Shilgengar, Sire of Famine (battlefield); Oko, the Trickster (battlefield)
+Prerequisites: You control a targetable nonlegendary creature.
+Steps: Activate Oko, the Trickster's second loyalty ability by putting zero loyalty counters on it, causing it to become a copy of a creaature you control that has hexproof
+  Activate Shilgengar by sacrificing Oko, the Trickster
+  When Oko, the Trickster dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Oko, the Trickster will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve the Shilgengar ability, creating a Blood token.
+  Repeat
+
 ## Combo 5686-6248-7084
 Cards: Beifong's Bounty Hunters + Shilgengar, Sire of Famine + Phenomenon Investigators
 Color identity: GWUB | Bracket: unknown | Popularity: 1 | Commander: legal
@@ -12542,6 +12683,67 @@ Steps: Activate Lilysplash Mentor by paying {1}{G}{U}, blinking Kwia.
   Activate the Lotus by tapping and sacrificing it, adding {G}{G}{G} or {U}{U}{U}.
   Repeat.
 Notes: Alternate adding {G} and {U} each time. Start by adding the opposite of whatever mana you provide for the {G/U} in the cost.
+
+## Combo 6243-6797-8562
+Cards: Valkyrie's Call + Phantom Train + Oko, the Trickster
+Color identity: GWUB | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Valkyrie's Call (battlefield); Phantom Train (battlefield); Oko, the Trickster (battlefield)
+Prerequisites: You control a targetable nonlegendary creature.
+Steps: Activate Oko, the Trickster's second loyalty ability by putting zero loyalty counters on it, causing it to become a copy of a creaature you control that has hexproof
+  Activate Phantom Train by sacrificing Oko, the Trickster
+  When Oko, the Trickster dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Oko, the Trickster will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve the Phantom Train ability, putting a +1/+1 counter on it and causing it to become a Spirit artifact creature in addition to its other types until end of turn.
+  Repeat
+
+## Combo 6243-6798-8562
+Cards: Valkyrie's Call + Umbral Collar Zealot + Oko, the Trickster
+Color identity: GWUB | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite surveil; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Valkyrie's Call (battlefield); Umbral Collar Zealot (battlefield); Oko, the Trickster (battlefield)
+Prerequisites: You control a targetable nonlegendary creature.
+Steps: Activate Oko, the Trickster's second loyalty ability by putting zero loyalty counters on it, causing it to become a copy of a creaature you control that has hexproof
+  Activate Umbral Collar Zealot by sacrificing Oko, the Trickster
+  When Oko, the Trickster dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Oko, the Trickster will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve the Umbral Collar Zealot ability, surveiling 1.
+  Repeat
+
+## Combo 6243-8095-8562
+Cards: Valkyrie's Call + Hammerhead, Maggia Boss + Oko, the Trickster
+Color identity: GWUB | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Valkyrie's Call (battlefield); Hammerhead, Maggia Boss (battlefield); Oko, the Trickster (battlefield)
+Prerequisites: You control a targetable nonlegendary creature.
+Steps: Activate Oko, the Trickster's second loyalty ability by putting zero loyalty counters on it, causing it to become a copy of a creaature you control that has hexproof
+  Activate Hammerhead by sacrificing Oko, the Trickster
+  When Oko, the Trickster dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Oko, the Trickster will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve the Hammerhead ability, putting a +1/+1 counter on it.
+  Repeat
+
+## Combo 6243-8227-8562
+Cards: Valkyrie's Call + Loot, the Anomaly + Oko, the Trickster
+Color identity: GWUB | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinitely powerful creature until end of turn
+Start: Valkyrie's Call (battlefield); Loot, the Anomaly (battlefield); Oko, the Trickster (battlefield)
+Prerequisites: You control a targetable nonlegendary creature.
+  You have at least seven cards in your graveyard.
+Steps: Activate Oko, the Trickster's second loyalty ability by putting zero loyalty counters on it, causing it to become a copy of a creaature you control that has hexproof
+  Activate Loot by sacrificing Oko, the Trickster
+  When Oko, the Trickster dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Oko, the Trickster will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve Loot's ability, giving them -2/-0 until end of turn.
+  Repeat
+
+## Combo 6243-8249-8562
+Cards: Valkyrie's Call + Defiant Salvager + Oko, the Trickster
+Color identity: GWUB | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Valkyrie's Call (battlefield); Defiant Salvager (battlefield); Oko, the Trickster (battlefield)
+Prerequisites: You control a targetable nonlegendary creature.
+Steps: Activate Oko, the Trickster's second loyalty ability by putting zero loyalty counters on it, causing it to become a copy of a creaature you control that has hexproof
+  Activate Defiant Salvager by sacrificing Oko, the Trickster
+  When Oko, the Trickster dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Oko, the Trickster will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve Defiant Salvager's ability, putting a +1/+1 counter on it.
+  Repeat
 
 ## Combo 6351-7084-7272
 Cards: Beifong's Bounty Hunters + Reaper of Flight Moonsilver + Teval, the Balanced Scale

@@ -2286,7 +2286,7 @@ Steps: Activate any number of lands by tapping them, adding at least {3}{U}{R}.
 
 ## Combo 184-2097-4682
 Cards: Faerie Mastermind + Smothering Tithe + Jolene, the Plunder Queen
-Color identity: RGWU | Bracket: unknown | Popularity: 49 | Commander: legal | Mana needed: {3}{U}
+Color identity: RGWU | Bracket: unknown | Popularity: 48 | Commander: legal | Mana needed: {3}{U}
 Produces: Infinite card draw for all players; Near-infinite Treasure tokens; Near-infinite colored mana; Near-infinite colorless mana; Near-infinite +1/+1 counters on a creature; Infinite draw triggers for all players
 Start: Faerie Mastermind (battlefield); Smothering Tithe (battlefield); Jolene, the Plunder Queen (battlefield)
 Prerequisites: You have at least three opponents.
@@ -3680,7 +3680,7 @@ Steps: Activate Gilded Lotus by tapping it, adding {U}{U}{U}.
 
 ## Combo 224-2248-5233
 Cards: Boros Garrison + Skyshroud Ranger + Retreat to Coralhelm
-Color identity: RGWU | Bracket: unknown | Popularity: 640 | Commander: legal
+Color identity: RGWU | Bracket: unknown | Popularity: 650 | Commander: legal
 Produces: Infinite landfall triggers
 Start: Boros Garrison (hand); Skyshroud Ranger (battlefield: without summoning sickness); Retreat to Coralhelm (battlefield)
 Steps: Activate Skyshroud Ranger by tapping it, putting Boros Garrison from your hand onto the battlefield.
@@ -5855,7 +5855,7 @@ Steps: Activate Ashnod's Altar by sacrificing Optimus Prime, Hero, adding {C}{C}
 
 ## Combo 397-851-3868
 Cards: Stimulus Package + Prosperous Partnership + Adrix and Nev, Twincasters
-Color identity: RGWU | Bracket: unknown | Popularity: 76 | Commander: legal
+Color identity: RGWU | Bracket: unknown | Popularity: 77 | Commander: legal
 Produces: Infinite colored mana; Infinite creature tokens; Infinite Treasure tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB
 Start: Stimulus Package (battlefield); Prosperous Partnership (battlefield); Adrix and Nev, Twincasters (battlefield)
 Prerequisites: You control a Treasure token.
@@ -5867,7 +5867,7 @@ Steps: Activate Stimulus Package by sacrificing a Treasure, creating two 1/1 Cit
 
 ## Combo 397-1636-3868
 Cards: Stimulus Package + Prosperous Partnership + Intruder Alarm
-Color identity: RGWU | Bracket: unknown | Popularity: 9 | Commander: legal
+Color identity: RGWU | Bracket: unknown | Popularity: 10 | Commander: legal
 Produces: Infinite Treasure tokens; Infinite colored mana; Infinite creature tokens; Infinite mana creatures you control can produce; Infinite artifact tokens; Infinite untap of creatures; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB
 Start: Stimulus Package (battlefield); Prosperous Partnership (battlefield); Intruder Alarm (battlefield)
 Prerequisites: You control a Treasure token.
@@ -7226,7 +7226,7 @@ Steps: Activate Selvala by paying {G} and tapping it, adding at least {3}{G}
 
 ## Combo 527-4499-4785
 Cards: Selvala, Heart of the Wilds + Dynaheir, Invoker Adept + Emiel the Blessed
-Color identity: RGWU | Bracket: unknown | Popularity: 980 | Commander: legal | Mana needed: {G}
+Color identity: RGWU | Bracket: unknown | Popularity: 970 | Commander: legal | Mana needed: {G}
 Produces: Infinite colored mana; Infinite creature LTB; Infinite creature ETB; Infinite blinking
 Start: Selvala, Heart of the Wilds (battlefield); Dynaheir, Invoker Adept (battlefield); Emiel the Blessed (battlefield)
 Steps: Activate Selvala by paying {G} and tapping it, adding at least {3}{G}
@@ -11841,7 +11841,7 @@ Steps: Activate Emiel the Blessed by paying {1}, blinking Galazeth Prismari.
 
 ## Combo 774-2653-5233
 Cards: Patron of the Moon + Nissa, Resurgent Animist + Boros Garrison
-Color identity: RGWU | Bracket: unknown | Popularity: 38 | Commander: legal | Mana needed: {1}
+Color identity: RGWU | Bracket: unknown | Popularity: 39 | Commander: legal | Mana needed: {1}
 Produces: Infinite landfall triggers
 Start: Patron of the Moon (battlefield); Nissa, Resurgent Animist (battlefield); Boros Garrison (hand)
 Steps: Activate Patron of the Moon by paying {1}, putting Boros Garrison from your hand onto the battlefield tapped.
@@ -14485,6 +14485,19 @@ Steps: Cast Cloudshift by paying {W}, targeting Eternal Witness.
   Activate a Treasure by tapping and sacrificing it, adding {W}.
   Repeat.
 
+## Combo 864-1460-1987-4407
+Cards: Ghostly Flicker + Eternal Witness + Unbender Tine + Storm the Vault // Vault of Catlacan
+Color identity: RGWU | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite blue mana; Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite artifact ETB; Infinite artifact LTB; Infinite blinking of artifacts, creatures, and lands; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Eternal Witness (battlefield); Unbender Tine (battlefield); Storm the Vault // Vault of Catlacan (battlefield)
+Prerequisites: You control at least three artifacts.
+Steps: Activate Vault of Catlacan by tapping it, adding {U} for each artifact you control
+  Activate Unbender Tine by tapping it, untapping Vault of Catlacan
+  Cast Ghostly Flicker by paying {2}{U}, blinking Unbender Tine and Eternal Witness.
+  When Eternal Witness enters, it triggers, returning Ghostly Flicker from your graveyard to your hand
+  Repeat
+Notes: With infinite mana, you can forego tapping Vault of Catlacan, thus also foregoing blinking Unbender Tine, in favor of blinking another applicable permanent.
+
 ## Combo 864-1809-1987-2320
 Cards: Ghostly Flicker + Eternal Witness + Returned Pastcaller + Reset
 Color identity: RGWU | Bracket: unknown | Popularity: 0 | Commander: legal
@@ -16903,6 +16916,19 @@ Steps: Activate Sensei's Divining Top's second ability by tapping it, causing yo
   Wizard Class triggers, putting a +1/+1 counter on it.
   Cast Sensei's Divining Top from the top of your library by paying {0} and removing a counter from a creature you control.
   Repeat.
+
+## Combo 1018-1460-1987-4407
+Cards: Ghostly Flicker + Skullwinder + Unbender Tine + Storm the Vault // Vault of Catlacan
+Color identity: RGWU | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite blue mana; Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite artifact ETB; Infinite artifact LTB; Infinite blinking of artifacts, creatures, and lands; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count; Target opponent returns all cards in their graveyard to their hand
+Start: Ghostly Flicker (hand); Skullwinder (battlefield); Unbender Tine (battlefield); Storm the Vault // Vault of Catlacan (battlefield)
+Prerequisites: You control at least three artifacts.
+Steps: Activate Vault of Catlacan by tapping it, adding {U} for each artifact you control
+  Activate Unbender Tine by tapping it, untapping Vault of Catlacan
+  Cast Ghostly Flicker by paying {2}{U}, blinking Unbender Tine and Skullwinder.
+  When Skullwinder enters, it triggers, returning Ghostly Flicker from your graveyard to your hand
+  Repeat
+Notes: With infinite mana, you can forego tapping Vault of Catlacan, thus also foregoing blinking Unbender Tine, in favor of blinking another applicable permanent.
 
 ## Combo 1018-1809-1987-2320
 Cards: Ghostly Flicker + Skullwinder + Returned Pastcaller + Reset
@@ -22366,6 +22392,32 @@ Steps: Activate Emiel the Blessed by paying {1}, blinking any other nontoken cre
   Repeat.
   Once you have infinite mana, you may instead choose any of Galadriel's modes.
 
+## Combo 1460-1987-4407-4477
+Cards: Ghostly Flicker + Greenwarden of Murasa + Unbender Tine + Storm the Vault // Vault of Catlacan
+Color identity: RGWU | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite blue mana; Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite artifact ETB; Infinite artifact LTB; Infinite blinking of artifacts, creatures, and lands; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Greenwarden of Murasa (battlefield); Unbender Tine (battlefield); Storm the Vault // Vault of Catlacan (battlefield)
+Prerequisites: You control at least three artifacts.
+Steps: Activate Vault of Catlacan by tapping it, adding {U} for each artifact you control
+  Activate Unbender Tine by tapping it, untapping Vault of Catlacan
+  Cast Ghostly Flicker by paying {2}{U}, blinking Unbender Tine and Greenwarden of Murasa.
+  When Greenwarden of Murasa enters, it triggers, returning Ghostly Flicker from your graveyard to your hand
+  Repeat
+Notes: With infinite mana, you can forego tapping Vault of Catlacan, thus also foregoing blinking Unbender Tine, in favor of blinking another applicable permanent.
+
+## Combo 1460-1987-4407-4823
+Cards: Ghostly Flicker + Timeless Witness + Unbender Tine + Storm the Vault // Vault of Catlacan
+Color identity: RGWU | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite blue mana; Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite artifact ETB; Infinite artifact LTB; Infinite blinking of artifacts, creatures, and lands; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Timeless Witness (battlefield); Unbender Tine (battlefield); Storm the Vault // Vault of Catlacan (battlefield)
+Prerequisites: You control at least three artifacts.
+Steps: Activate Vault of Catlacan by tapping it, adding {U} for each artifact you control
+  Activate Unbender Tine by tapping it, untapping Vault of Catlacan
+  Cast Ghostly Flicker by paying {2}{U}, blinking Unbender Tine and Timeless Witness.
+  When Timeless Witness enters, it triggers, returning Ghostly Flicker from your graveyard to your hand
+  Repeat
+Notes: With infinite mana, you can forego tapping Vault of Catlacan, thus also foregoing blinking Unbender Tine, in favor of blinking another applicable permanent.
+
 ## Combo 1460-2608-4499
 Cards: Derevi, Empyrial Tactician + Emiel the Blessed + Storm the Vault // Vault of Catlacan
 Color identity: RGWU | Bracket: unknown | Popularity: 9 | Commander: legal
@@ -22786,7 +22838,7 @@ Steps: Play Boros Garrison.
 
 ## Combo 1479-5233-7893
 Cards: Kodama of the East Tree + Boros Garrison + Thranduil, Sindarin Liege // Silvan Rally
-Color identity: RGWU | Bracket: unknown | Popularity: 9 | Commander: legal
+Color identity: RGWU | Bracket: unknown | Popularity: 8 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Boros Garrison (hand); Thranduil, Sindarin Liege // Silvan Rally (battlefield)
 Steps: Play Boros Garrison.
@@ -25907,7 +25959,7 @@ Steps: Activate Ghired by tapping it, creating a token copy of any creature toke
 
 ## Combo 1636-5641-6702--119
 Cards: Kilo, Apogee Mind + Intruder Alarm + Basking Broodscale
-Color identity: RGWU | Bracket: unknown | Popularity: 1 | Commander: legal
+Color identity: RGWU | Bracket: unknown | Popularity: 2 | Commander: legal
 Produces: Infinite creature tokens; Infinite colorless mana; Infinite proliferate; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Requires: Cards Allowing a Creature to Tap for Free (battlefield)
 Start: Kilo, Apogee Mind (battlefield); Intruder Alarm (battlefield); Basking Broodscale (battlefield)
@@ -27891,7 +27943,7 @@ Steps: Cast Kindred Charge for free due to Vision, choosing a creature type gran
 
 ## Combo 1817-2649
 Cards: Double Major + Vadrok, Apex of Thunder
-Color identity: RGWU | Bracket: unknown | Popularity: 510 | Commander: legal | Mana needed: {1}{R}{R}{G}{W/U}{U}
+Color identity: RGWU | Bracket: unknown | Popularity: 520 | Commander: legal | Mana needed: {1}{R}{R}{G}{W/U}{U}
 Produces: Cast a subset of spells in your graveyard; Infinite magecraft triggers; Infinite storm count
 Start: Double Major (hand); Vadrok, Apex of Thunder (hand)
 Prerequisites: You control at least one non-Human creature.
@@ -30148,78 +30200,6 @@ Cards: Aragorn, the Uniter + Thousand-Year Elixir + Cryptolith Rite + Whitemane 
 Color identity: RGWU | Bracket: unknown | Popularity: 1 | Commander: legal | Mana needed: {1}{W}
 Produces: Infinite tapped creature tokens; Infinite creature ETB; Infinite creature LTB; Infinite storm count
 Start: Aragorn, the Uniter (battlefield); Thousand-Year Elixir (battlefield); Cryptolith Rite (battlefield); Whitemane Lion (hand)
-Steps: Cast Whitemane Lion by paying its mana cost.
-  Aragorn triggers, creating a 1/1 Human Soldier creature token.
-  When Whitemane Lion enters, it triggers.
-  Holding priority, activate Whitemane Lion and the Human Soldier token by tapping them, adding {1}{W}.
-  Resolve the Whitemane Lion ability, returning it from the battlefield to your hand.
-  Repeat.
-
-## Combo 2023-4289-4770-5434
-Cards: Aragorn, the Uniter + Yarus, Roar of the Old Gods + Cryptolith Rite + Whitemane Lion
-Color identity: RGWU | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}{W}
-Produces: Infinite tapped creature tokens; Infinite creature ETB; Infinite creature LTB; Infinite storm count
-Start: Aragorn, the Uniter (battlefield); Yarus, Roar of the Old Gods (battlefield); Cryptolith Rite (battlefield); Whitemane Lion (hand)
-Steps: Cast Whitemane Lion by paying its mana cost.
-  Aragorn triggers, creating a 1/1 Human Soldier creature token.
-  When Whitemane Lion enters, it triggers.
-  Holding priority, activate Whitemane Lion and the Human Soldier token by tapping them, adding {1}{W}.
-  Resolve the Whitemane Lion ability, returning it from the battlefield to your hand.
-  Repeat.
-
-## Combo 2023-4289-4770-6633
-Cards: Aragorn, the Uniter + The Fire Crystal + Cryptolith Rite + Whitemane Lion
-Color identity: RGWU | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}{W}
-Produces: Infinite tapped creature tokens; Infinite creature ETB; Infinite creature LTB; Infinite storm count
-Start: Aragorn, the Uniter (battlefield); The Fire Crystal (battlefield); Cryptolith Rite (battlefield); Whitemane Lion (hand)
-Steps: Cast Whitemane Lion by paying its mana cost.
-  Aragorn triggers, creating a 1/1 Human Soldier creature token.
-  When Whitemane Lion enters, it triggers.
-  Holding priority, activate Whitemane Lion and the Human Soldier token by tapping them, adding {1}{W}.
-  Resolve the Whitemane Lion ability, returning it from the battlefield to your hand.
-  Repeat.
-
-## Combo 2023-4289-4770-6791
-Cards: Aragorn, the Uniter + Tannuk, Steadfast Second + Cryptolith Rite + Whitemane Lion
-Color identity: RGWU | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}{W}
-Produces: Infinite tapped creature tokens; Infinite creature ETB; Infinite creature LTB; Infinite storm count
-Start: Aragorn, the Uniter (battlefield); Tannuk, Steadfast Second (battlefield); Cryptolith Rite (battlefield); Whitemane Lion (hand)
-Steps: Cast Whitemane Lion by paying its mana cost.
-  Aragorn triggers, creating a 1/1 Human Soldier creature token.
-  When Whitemane Lion enters, it triggers.
-  Holding priority, activate Whitemane Lion and the Human Soldier token by tapping them, adding {1}{W}.
-  Resolve the Whitemane Lion ability, returning it from the battlefield to your hand.
-  Repeat.
-
-## Combo 2023-4289-4770-6965
-Cards: Aragorn, the Uniter + Frostcliff Siege + Cryptolith Rite + Whitemane Lion
-Color identity: RGWU | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}{W}
-Produces: Infinite tapped creature tokens; Infinite creature ETB; Infinite creature LTB; Infinite storm count
-Start: Aragorn, the Uniter (battlefield); Frostcliff Siege (battlefield: with "Temur" chosen); Cryptolith Rite (battlefield); Whitemane Lion (hand)
-Steps: Cast Whitemane Lion by paying its mana cost.
-  Aragorn triggers, creating a 1/1 Human Soldier creature token.
-  When Whitemane Lion enters, it triggers.
-  Holding priority, activate Whitemane Lion and the Human Soldier token by tapping them, adding {1}{W}.
-  Resolve the Whitemane Lion ability, returning it from the battlefield to your hand.
-  Repeat.
-
-## Combo 2023-4289-4770-6968
-Cards: Aragorn, the Uniter + Kratos, God of War + Cryptolith Rite + Whitemane Lion
-Color identity: RGWU | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}{W}
-Produces: Infinite tapped creature tokens; Infinite creature ETB; Infinite creature LTB; Infinite storm count
-Start: Aragorn, the Uniter (battlefield); Kratos, God of War (battlefield); Cryptolith Rite (battlefield); Whitemane Lion (hand)
-Steps: Cast Whitemane Lion by paying its mana cost.
-  Aragorn triggers, creating a 1/1 Human Soldier creature token.
-  When Whitemane Lion enters, it triggers.
-  Holding priority, activate Whitemane Lion and the Human Soldier token by tapping them, adding {1}{W}.
-  Resolve the Whitemane Lion ability, returning it from the battlefield to your hand.
-  Repeat.
-
-## Combo 2023-4289-4770-7060
-Cards: Aragorn, the Uniter + Smellerbee, Rebel Fighter + Cryptolith Rite + Whitemane Lion
-Color identity: RGWU | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}{W}
-Produces: Infinite tapped creature tokens; Infinite creature ETB; Infinite creature LTB; Infinite storm count
-Start: Aragorn, the Uniter (battlefield); Smellerbee, Rebel Fighter (battlefield); Cryptolith Rite (battlefield); Whitemane Lion (hand)
 Steps: Cast Whitemane Lion by paying its mana cost.
   Aragorn triggers, creating a 1/1 Human Soldier creature token.
   When Whitemane Lion enters, it triggers.

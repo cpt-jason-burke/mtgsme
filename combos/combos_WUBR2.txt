@@ -1,3 +1,65 @@
+## Combo 4681-6495-6542-7747
+Cards: Sidisi, Regent of the Mire + Karmic Guide + Giant-Sized Flying Ant + Evereth, Viceroy of Plunder
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite damage; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Sidisi, Regent of the Mire (battlefield: without summoning sickness); Karmic Guide (graveyard); Giant-Sized Flying Ant (battlefield); Evereth, Viceroy of Plunder (battlefield)
+Steps: Activate Sidisi by tapping it and sacrificing Giant-Sized Flying Ant, returning Karmic Guide from your graveyard to the battlefield.
+  When Karmic Guide enters the battlefield, it triggers, returning Giant-Sized Flying Ant from your graveyard to the battlefield.
+  When Giant-Sized Flying Ant enters the battlefield, it triggers, untapping Sidisi.
+  Activate Evereth by sacrificing Karmic Guide.
+  Repeat.
+Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so after putting a significant amount of +1/+1 counters on it to deal damage to each opponent using its second ability.
+
+## Combo 4691-4971-6035
+Cards: Vilis, Broker of Blood + Niv-Mizzet, the Firemind + Courageous Resolve
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite card draw; Near-infinite damage; Infinite draw triggers
+Start: Vilis, Broker of Blood (battlefield); Niv-Mizzet, the Firemind (battlefield); Courageous Resolve (hand)
+Prerequisites: You have a way to draw a card.
+Steps: Draw a card.
+  When you draw a card, Niv-Mizzet triggers, dealing 1 damage to you.
+  Vilis triggers, causing you to draw a card.
+  Repeat from step 2 until you have 5 life.
+  In response to the next trigger, cast Courageous Resolve by paying {2}{W}, giving a creature you control protection from your opponents until end of turn, drawing a card, and preventing yourself from losing the game this turn.
+  Repeat steps 2 and 3 until your library is empty.
+
+## Combo 4691-4971-6036
+Cards: Vilis, Broker of Blood + Niv-Mizzet, the Firemind + The Book of Exalted Deeds
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {W}{W}{W}
+Produces: Infinite card draw; Near-infinite damage; Infinite draw triggers
+Start: Vilis, Broker of Blood (battlefield); Niv-Mizzet, the Firemind (battlefield); The Book of Exalted Deeds (battlefield)
+Prerequisites: You have a way to draw a card.
+  You control an Angel.
+Steps: Activate Book of Exalted Deeds by paying {W}{W}{W}, tapping it, and exiling it, giving an Angel you control an ability that prevents you from losing the game this turn.
+  Draw a card.
+  Niv-Mizzet triggers, dealing 1 damage to you.
+  Vilis triggers, causing you to draw a card.
+  Repeat from step 3 until your library is empty.
+
+## Combo 4691-4971-6124
+Cards: Vilis, Broker of Blood + Niv-Mizzet, the Firemind + Herald of Eternal Dawn
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite card draw; Near-infinite damage; Infinite draw triggers
+Start: Vilis, Broker of Blood (battlefield); Niv-Mizzet, the Firemind (battlefield); Herald of Eternal Dawn (battlefield)
+Prerequisites: You have a way to draw a card.
+Steps: Draw a card.
+  Niv-Mizzet triggers, dealing 1 damage to you.
+  Vilis triggers, causing you to draw a card.
+  Repeat from step 2 until your library is empty, preventing a game loss with Herald of Eternal Dawn.
+
+## Combo 4694-4875-7827
+Cards: Conspiracy + Thorin, King of Durin's Folk + March of the Machines
+Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Draw the game; Infinite creature ETB; Infinite creature LTB; Infinite death triggers
+Start: Conspiracy (battlefield); Thorin, King of Durin's Folk (battlefield); March of the Machines (battlefield)
+Prerequisites: Conspiracy has "Dwarf" chosen.
+  You have a way to cause a creature to enter the battlefield under your control.
+Steps: Cause a creature to enter the battlefield under your control, which will be a Dwarf due to Conspiracy. (Thorin can be used to perform this step.)
+  Thorin triggers, creating a Treasure token.
+  When the Treasure enters as a Dwarf due to Conspiracy and as a 0/0 artifact creature due to March of the Machines, Thorin triggers, creating a Treasure token, and the Treasure dies as a state-based action due to having zero or less toughness.
+  Repeat from step 3.
+Notes: This combo creates a mandatory infinite loop that'll cause the game to end in a draw if it isn't interacted with.
+
 ## Combo 4694-5686-5805-7306
 Cards: The Ooze + Shilgengar, Sire of Famine + March of the Machines + Gev, Scaled Scorch
 Color identity: WUBR | Bracket: unknown | Popularity: 0 | Commander: legal

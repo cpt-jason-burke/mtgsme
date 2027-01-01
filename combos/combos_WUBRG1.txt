@@ -780,6 +780,22 @@ Steps: Activate any number of lands by tapping them, adding an amount of mana.
   Repeat.
 Notes: The starting cost can be reduced by the lands you control and can tap to start, as well as those in your graveyard.
 
+## Combo 64-1741-1987-2499
+Cards: Cloud of Faeries + Ghostly Flicker + Yarok, the Desecrated + Warden of the Eye
+Color identity: WUBRG | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}
+Produces: Infinite mana lands you control can produce; Infinite casts of any instants and/or sorcery cards in your hand or graveyard; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count
+Start: Cloud of Faeries (battlefield); Ghostly Flicker (hand); Yarok, the Desecrated (battlefield); Warden of the Eye (battlefield)
+Prerequisites: You control up to two lands that can tap to produce at least {1}{U}.
+Steps: Activate up to two lands by tapping them, adding at least {1}{U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Warden of the Eye and Cloud of Faeries.
+  When Warden of the Eye and Cloud of Faeries enter the battlefield, their abilities trigger twice each due to Yarok
+  Resolve the first Warden of the Eye trigger, returning Ghostly Flicker from your graveyard to your hand.
+  Resolve the second Warden of the Eye trigger, returning any other instant or sorcery card from your graveyard to your hand.
+  Resolve the first Cloud of Faeries trigger, untapping up to two lands.
+  Activate up to two lands by tapping them, adding at least {1}{U}.
+  Resolve the second Cloud of Faeries trigger, untapping up to two lands.
+  Repeat.
+
 ## Combo 64-1846-1987-2499
 Cards: High Tide + Ghostly Flicker + Warden of the Eye + Yarok, the Desecrated
 Color identity: WUBRG | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {U}
@@ -1792,7 +1808,7 @@ Steps: Activate Marina by tapping it, unlocking Mirror Room.
 
 ## Combo 116-4742-5921-5970
 Cards: Marina Vendrell + Mirror Room // Fractured Realm + Nahiri's Resolve + Kiora's Follower
-Color identity: WUBRG | Bracket: unknown | Popularity: 15 | Commander: legal
+Color identity: WUBRG | Bracket: unknown | Popularity: 14 | Commander: legal
 Produces: Infinite tapped creature tokens; Infinite creature ETB
 Start: Marina Vendrell (battlefield); Mirror Room // Fractured Realm (battlefield: with Mirror Room locked and Fractured Realm unlocked); Nahiri's Resolve (battlefield); Kiora's Follower (battlefield: without summoning sickness)
 Steps: Activate Marina by tapping it, unlocking Mirror Room.
@@ -1864,7 +1880,7 @@ Steps: Activate Marina by tapping it, unlocking Mirror Room.
 
 ## Combo 116-5434-5921-5970
 Cards: Marina Vendrell + Mirror Room // Fractured Realm + Yarus, Roar of the Old Gods + Kiora's Follower
-Color identity: WUBRG | Bracket: unknown | Popularity: 5 | Commander: legal
+Color identity: WUBRG | Bracket: unknown | Popularity: 4 | Commander: legal
 Produces: Infinite tapped creature tokens; Infinite creature ETB
 Start: Marina Vendrell (battlefield); Mirror Room // Fractured Realm (battlefield: with Mirror Room locked and Fractured Realm unlocked); Yarus, Roar of the Old Gods (battlefield); Kiora's Follower (battlefield: without summoning sickness)
 Steps: Activate Marina by tapping it, unlocking Mirror Room.
@@ -2447,7 +2463,7 @@ Steps: Activate Cogwork Assembler by paying {7}, creating two token copies of Co
 
 ## Combo 152-1872-2713
 Cards: Cogwork Assembler + Composite Golem + Zirda, the Dawnwaker
-Color identity: WUBRG | Bracket: unknown | Popularity: 6 | Commander: legal | Mana needed: {5}
+Color identity: WUBRG | Bracket: unknown | Popularity: 5 | Commander: legal | Mana needed: {5}
 Produces: Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Cogwork Assembler (battlefield); Composite Golem (battlefield); Zirda, the Dawnwaker (battlefield)
 Steps: Activate Cogwork Assembler by paying {5}, creating a token copy of Composite Golem with haste.
@@ -2483,7 +2499,7 @@ Steps: Activate Cogwork Assembler by paying {7}, creating two token copies of Co
 
 ## Combo 152-1872-4893
 Cards: Cogwork Assembler + Composite Golem + Training Grounds
-Color identity: WUBRG | Bracket: unknown | Popularity: 4 | Commander: legal | Mana needed: {5}
+Color identity: WUBRG | Bracket: unknown | Popularity: 3 | Commander: legal | Mana needed: {5}
 Produces: Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Cogwork Assembler (battlefield); Composite Golem (battlefield); Training Grounds (battlefield)
 Steps: Activate Cogwork Assembler by paying {5}, creating a token copy of Composite Golem with haste.
@@ -3312,7 +3328,7 @@ Steps: Activate Kenrith by paying {U}, causing an opponent to draw a card.
 
 ## Combo 186-4050-4385
 Cards: Sliver Queen + Phyrexian Altar + Heartstone
-Color identity: WUBRG | Bracket: unknown | Popularity: 200 | Commander: legal | Mana needed: {1}
+Color identity: WUBRG | Bracket: unknown | Popularity: 190 | Commander: legal | Mana needed: {1}
 Produces: Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Sliver Queen (battlefield); Phyrexian Altar (battlefield); Heartstone (battlefield)
 Steps: Activate Sliver Queen by paying {1}, creating a 1/1 Sliver creature token.
@@ -8380,7 +8396,7 @@ Steps: Cast Hibernation Sliver by paying {0} due to Morophon.
 
 ## Combo 321-877-4740
 Cards: Morophon, the Boundless + Hibernation Sliver + Aetherflux Reservoir
-Color identity: WUBRG | Bracket: unknown | Popularity: 170 | Commander: legal
+Color identity: WUBRG | Bracket: unknown | Popularity: 180 | Commander: legal
 Produces: Infinite damage; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite storm count
 Start: Morophon, the Boundless (battlefield); Hibernation Sliver (hand); Aetherflux Reservoir (battlefield)
 Prerequisites: "Sliver" chosen with Morophon.
@@ -12234,7 +12250,7 @@ Steps: Activate Jegantha by tapping it, adding {W}{U}{B}{R}{G} that cannot be sp
 
 ## Combo 339-677-2034-7175
 Cards: Jegantha, the Wellspring + Horde of Notions + Ashnod's Altar + Lavaleaper
-Color identity: WUBRG | Bracket: unknown | Popularity: 53 | Commander: legal
+Color identity: WUBRG | Bracket: unknown | Popularity: 52 | Commander: legal
 Produces: Infinite colorless mana; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite storm count
 Start: Jegantha, the Wellspring (battlefield); Horde of Notions (battlefield); Ashnod's Altar (battlefield); Lavaleaper (battlefield)
 Steps: Activate Jegantha by tapping it, adding {W}{U}{B}{R}{G} that cannot be spent to pay generic mana costs.
@@ -12402,7 +12418,7 @@ Steps: Activate Jegantha by tapping it, adding {W}{U}{B}{R}{G} that cannot be sp
 
 ## Combo 339-677-2079-5256
 Cards: Jegantha, the Wellspring + Horde of Notions + Altar of Dementia + Temur Ascendancy
-Color identity: WUBRG | Bracket: unknown | Popularity: 83 | Commander: legal
+Color identity: WUBRG | Bracket: unknown | Popularity: 82 | Commander: legal
 Produces: Infinite mill; Infinite self-mill; Infinite card draw; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count; Infinite draw triggers
 Start: Jegantha, the Wellspring (battlefield); Horde of Notions (battlefield); Altar of Dementia (battlefield); Temur Ascendancy (battlefield)
 Steps: Activate Jegantha by tapping it, adding {W}{U}{B}{R}{G} that cannot be spent to pay generic mana costs.
@@ -18069,7 +18085,7 @@ Steps: Activate The World Tree's second ability by paying {W}{W}{U}{U}{U}{B}{B}{
 
 ## Combo 367-5712
 Cards: Ezio Auditore da Firenze + Sorin Markov
-Color identity: WUBRG | Bracket: unknown | Popularity: 4800 | Commander: legal | Mana needed: {W}{U}{B}{R}{G}
+Color identity: WUBRG | Bracket: unknown | Popularity: 4700 | Commander: legal | Mana needed: {W}{U}{B}{R}{G}
 Produces: Near-infinite lifeloss for target opponent; Target opponent loses the game
 Start: Ezio Auditore da Firenze (battlefield); Sorin Markov (battlefield)
 Prerequisites: Sorin has at least three loyalty counters on it.
@@ -18369,7 +18385,7 @@ Steps: Cast Spider-Man 2099 by paying {0}.
 
 ## Combo 373-877-6845
 Cards: Spider-Byte, Web Warden + Morophon, the Boundless + Fist of Suns
-Color identity: WUBRG | Bracket: unknown | Popularity: 87 | Commander: legal
+Color identity: WUBRG | Bracket: unknown | Popularity: 88 | Commander: legal
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite storm count
 Start: Spider-Byte, Web Warden (hand); Morophon, the Boundless (battlefield: with "Spider", "Avatar" or "Hero" chosen); Fist of Suns (battlefield)
 Steps: Cast Spider-Byte by paying {0}.
@@ -20020,7 +20036,7 @@ Notes: Once you have infinite mana, you may spend it on Kenrith's other abilitie
 
 ## Combo 527-2921-5140
 Cards: Kenrith, the Returned King + Selvala, Heart of the Wilds + Bartolomé del Presidio
-Color identity: WUBRG | Bracket: unknown | Popularity: 14 | Commander: legal | Mana needed: {G}, plus {R} if Selvala has summoning sickness
+Color identity: WUBRG | Bracket: unknown | Popularity: 13 | Commander: legal | Mana needed: {G}, plus {R} if Selvala has summoning sickness
 Produces: Infinite colored mana; Infinite lifegain; Infinite card draw for any number of players; Infinite +1/+1 counters on creatures you control; Infinite lifegain triggers; Return all creature cards from all graveyards to the battlefield under your control; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite draw triggers for any number of opponents
 Start: Kenrith, the Returned King (battlefield); Selvala, Heart of the Wilds (battlefield); Bartolomé del Presidio (battlefield)
 Prerequisites: You control a creature with power 7 or greater that isn't Selvala.
@@ -20124,7 +20140,7 @@ Notes: Once you have infinite mana, you may spend it on Kenrith's other abilitie
 
 ## Combo 527-5140-5686
 Cards: Kenrith, the Returned King + Selvala, Heart of the Wilds + Shilgengar, Sire of Famine
-Color identity: WUBRG | Bracket: unknown | Popularity: 5 | Commander: legal | Mana needed: {G}, plus {R} if Selvala has summoning sickness
+Color identity: WUBRG | Bracket: unknown | Popularity: 4 | Commander: legal | Mana needed: {G}, plus {R} if Selvala has summoning sickness
 Produces: Infinite colored mana; Infinite lifegain; Infinite card draw for any number of players; Infinite +1/+1 counters on creatures you control; Infinite artifact tokens; Infinite lifegain triggers; Return all creature cards from all graveyards to the battlefield under your control; Infinite rummaging; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite draw triggers for any number of opponents; Infinite self-discard triggers; Infinite draw triggers; Infinite Blood tokens
 Start: Kenrith, the Returned King (battlefield); Selvala, Heart of the Wilds (battlefield); Shilgengar, Sire of Famine (battlefield)
 Prerequisites: You control a creature with power 7 or greater that isn't Selvala.
@@ -21617,7 +21633,7 @@ Steps: Declare Najeela, Ahn-Crop Champion and Faeburrow Elder as attackers, choo
 
 ## Combo 570-2011-2635
 Cards: Najeela, the Blade-Blossom + Faeburrow Elder + Raggadragga, Goreguts Boss
-Color identity: WUBRG | Bracket: unknown | Popularity: 50 | Commander: legal
+Color identity: WUBRG | Bracket: unknown | Popularity: 51 | Commander: legal
 Produces: Infinite creature tokens with haste; Infinite combat phases; Infinite lifegain; Infinite lifegain triggers; Infinite creature ETB
 Start: Najeela, the Blade-Blossom (battlefield); Faeburrow Elder (battlefield); Raggadragga, Goreguts Boss (battlefield)
 Prerequisites: Faeburrow Elder and Najeela do not have summoning sickness.
@@ -22804,7 +22820,7 @@ Steps: Activate Kiki-Jiki by tapping it, creating a token copy of Composite Gole
 
 ## Combo 618-1872-3525
 Cards: Kiki-Jiki, Mirror Breaker + Pemmin's Aura + Composite Golem
-Color identity: WUBRG | Bracket: unknown | Popularity: 14 | Commander: legal
+Color identity: WUBRG | Bracket: unknown | Popularity: 15 | Commander: legal
 Produces: Infinite black mana; Infinite green mana; Infinite red mana; Infinite white mana; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Kiki-Jiki, Mirror Breaker (battlefield); Pemmin's Aura (battlefield); Composite Golem (battlefield)
 Prerequisites: Pemmin's Aura attached to Kiki-Jiki.
@@ -22815,7 +22831,7 @@ Steps: Activate Kiki-Jiki by tapping it, creating a token copy of Composite Gole
 
 ## Combo 618-1872-4222
 Cards: Kiki-Jiki, Mirror Breaker + Freed from the Real + Composite Golem
-Color identity: WUBRG | Bracket: unknown | Popularity: 19 | Commander: legal
+Color identity: WUBRG | Bracket: unknown | Popularity: 20 | Commander: legal
 Produces: Infinite black mana; Infinite green mana; Infinite red mana; Infinite white mana; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Kiki-Jiki, Mirror Breaker (battlefield); Freed from the Real (battlefield); Composite Golem (battlefield)
 Prerequisites: Freed from the Real attached to Kiki-Jiki.
@@ -26411,6 +26427,18 @@ Steps: Cast any artifact creature by paying its mana cost.
   Resolve the Grimgrin ability, putting a +1/+1 counter on Grimgrin and untapping it.
   Repeat from step 3.
 
+## Combo 728-6243-8560
+Cards: Valkyrie's Call + Grimgrin, Corpse-Born + Arlinn, the Pack's Hope // Arlinn, the Moon's Fury
+Color identity: WUBRG | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Valkyrie's Call (battlefield); Grimgrin, Corpse-Born (battlefield); Arlinn, the Pack's Hope // Arlinn, the Moon's Fury (battlefield)
+Prerequisites: It is currently night.
+Steps: Activate Arlinn, the Moon's Fury's second ability by putting zero loyalty counters on it, causing it to become a 5/5 Werewolf creature with indestructible, trample and haste until end of turn
+  Activate Grimgrin by sacrificing Arlinn, the Moon's Fury
+  When Arlinn, the Moon's Fury dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Arlinn, the Moon's Fury will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve the Grimgrin ability, untapping it and putting a +1/+1 counter on it.
+  Repeat
+
 ## Combo 728-6871-6879-6880
 Cards: Toph, the First Metalbender + Haru, Hidden Talent + Stonework Puma + Grimgrin, Corpse-Born
 Color identity: WUBRG | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {3}
@@ -28608,7 +28636,7 @@ Steps: Declare Altaïr as an attacker, triggering its ability, creating two tapp
 
 ## Combo 851-4050-4385
 Cards: Sliver Queen + Phyrexian Altar + Adrix and Nev, Twincasters
-Color identity: WUBRG | Bracket: unknown | Popularity: 37 | Commander: legal | Mana needed: {2}
+Color identity: WUBRG | Bracket: unknown | Popularity: 36 | Commander: legal | Mana needed: {2}
 Produces: Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Sliver Queen (battlefield); Phyrexian Altar (battlefield); Adrix and Nev, Twincasters (battlefield)
 Steps: Activate Sliver Queen by paying {2}, creating two 1/1 Sliver creature tokens.
@@ -28749,37 +28777,3 @@ Steps: Activate Kaya's second loyalty ability by removing two loyalty counters f
   Activate Aerid Konstrari by paying {6}, creating eight Heartwood tokens due to Adrix and Nev, Kaya, Geist Hunter and Bard and giving Aerid Konstrari +1/+0 until end of turn for each artifact you control
   Activate six Heartwoods by tapping them, adding {6}.
   Repeat from step 2
-
-## Combo 851-4359-7515-8171
-Cards: Vraska, Soul of Stone + Spiritcall Enthusiast // Scrollboost + Garna, the Bloodflame + Adrix and Nev, Twincasters
-Color identity: WUBRG | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}{W}
-Produces: Infinitely large creatures you control until end of turn; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite magecraft triggers; Infinite storm count
-Start: Vraska, Soul of Stone (battlefield); Spiritcall Enthusiast // Scrollboost (battlefield); Garna, the Bloodflame (battlefield); Adrix and Nev, Twincasters (battlefield)
-Prerequisites: Spiritcall Enthusiast is prepared.
-Steps: Cast a copy of Scrollboost by paying {1}{W}.
-  Vraska triggers, creating two 1/1 Sculpture Treasure creature tokens due to Adrix and Nev
-  When the tokens enter, Spiritcall Enthusiast triggers, causing it to become prepared.
-  Resolve Scrollboost, giving up to two creatures +2/+2 until end of turn.
-  Activate two Sculpture Treasures by tapping and sacrificing them, adding {1}{W}.
-  Repeat from step 1
-
-## Combo 851-4365-4682-5140
-Cards: Kenrith, the Returned King + Smothering Tithe + Adrix and Nev, Twincasters + Mondrak, Glory Dominus
-Color identity: WUBRG | Bracket: unknown | Popularity: 120 | Commander: legal | Mana needed: {3}{U}
-Produces: Infinite card draw for any number of opponents; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Infinite draw triggers for any number of opponents
-Start: Kenrith, the Returned King (battlefield); Smothering Tithe (battlefield); Adrix and Nev, Twincasters (battlefield); Mondrak, Glory Dominus (battlefield)
-Prerequisites: An opponent cannot pay for Smothering Tithe's trigger.
-Steps: Activate Kenrith's fourth ability by paying {3}{U}, causing an opponent who cannot pay for Smothering Tithe's trigger to draw a card.
-  Smothering Tithe triggers, causing you to create four Treasure tokens due to Adrix and Nev and Mondrak.
-  Activate the Treasures by tapping and sacrificing them, adding {3}{U}.
-  Repeat.
-Notes: Eventually the opponent will lose the game due to drawing from an empty library. You can repeat this loop with other opponents that also cannot pay for Smothering Tithe's trigger.
-
-## Combo 851-4365-4772-6664-7942
-Cards: Saurian Explorer + Adrix and Nev, Twincasters + Mondrak, Glory Dominus + Doubling Season + The Wandering Minstrel
-Color identity: WUBRG | Bracket: unknown | Popularity: 5 | Commander: legal | Mana needed: {6}
-Produces: Infinite colored mana; Infinite landfall triggers
-Start: Saurian Explorer (battlefield); Adrix and Nev, Twincasters (battlefield); Mondrak, Glory Dominus (battlefield); Doubling Season (battlefield); The Wandering Minstrel (battlefield)
-Steps: Activate Saurian Explorer by paying {6}, creating eight untapped New Planet tokens due to the three token doublers and The Wandering Minstrel.
-  Activate six of the tokens by tapping them, adding {6}.
-  Repeat

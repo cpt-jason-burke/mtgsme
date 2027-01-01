@@ -10258,7 +10258,7 @@ Notes: Depending on how many counters this combo puts on Vish Kal, you can activ
 
 ## Combo 240-643-997
 Cards: Atla Palani, Nest Tender + Woe Strider + Maskwood Nexus
-Color identity: BRGW | Bracket: unknown | Popularity: 2 | Commander: legal
+Color identity: BRGW | Bracket: unknown | Popularity: 3 | Commander: legal
 Produces: Put all creature cards in your library onto the battlefield, then into your graveyard; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers; Near-infinite scry 1
 Start: Atla Palani, Nest Tender (battlefield); Woe Strider (battlefield); Maskwood Nexus (battlefield)
 Prerequisites: You control another creature.
@@ -21594,6 +21594,19 @@ Steps: Activate Vish Kal by sacrificing The Notary Hobbits
   Repeat
 Notes: Once Vish Kal has infinite +1/+1 counters, you may activate its last ability any number of times to reduce the toughnesses of any number of creatures to 0.
 
+## Combo 574-6243-8560
+Cards: Valkyrie's Call + Vish Kal, Blood Arbiter + Arlinn, the Pack's Hope // Arlinn, the Moon's Fury
+Color identity: BRGW | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Destroy all creatures opponents control; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Valkyrie's Call (battlefield); Vish Kal, Blood Arbiter (battlefield); Arlinn, the Pack's Hope // Arlinn, the Moon's Fury (battlefield)
+Prerequisites: It is currently night.
+Steps: Activate Arlinn, the Moon's Fury's second ability by putting zero loyalty counters on it, causing it to become a 5/5 Werewolf creature with indestructible, trample and haste until end of turn
+  Activate Vish Kal by sacrificing Arlinn, the Moon's Fury
+  When Arlinn, the Moon's Fury dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Arlinn, the Moon's Fury will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve Vish Kal's ability, putting a number of +1/+1 counters on them equal to the sacrificed creature's power.
+  Repeat
+Notes: Once Vish Kal has infinite +1/+1 counters, you may activate its last ability any number of times to reduce the toughnesses of any number of creatures to 0.
+
 ## Combo 574-7084-7396
 Cards: Beifong's Bounty Hunters + Vish Kal, Blood Arbiter + Quintorius, History Chaser
 Color identity: BRGW | Bracket: unknown | Popularity: 0 | Commander: legal
@@ -22668,6 +22681,18 @@ Steps: Activate Nantuko Husk by sacrificing The Notary Hobbits
   When The Notary Hobbits enter, they trigger, creating two token copies of it that aren't legendary.
   Resolve the Nantuko Husk ability, giving it +2/+2 until end of turn
   Activate The Notary Hobbits and the two Notary Hobbits tokens, adding {C}{C}{C} for each Halfling you control. The nontoken Notary Hobbits will not count as a Halfling because its type is overwritten by Nim Deathmantle.
+  Repeat
+
+## Combo 595-6243-8560
+Cards: Valkyrie's Call + Nantuko Husk + Arlinn, the Pack's Hope // Arlinn, the Moon's Fury
+Color identity: BRGW | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinitely large creature until end of turn; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Valkyrie's Call (battlefield); Nantuko Husk (battlefield); Arlinn, the Pack's Hope // Arlinn, the Moon's Fury (battlefield)
+Prerequisites: It is currently night.
+Steps: Activate Arlinn, the Moon's Fury's second ability by putting zero loyalty counters on it, causing it to become a 5/5 Werewolf creature with indestructible, trample and haste until end of turn
+  Activate Nantuko Husk by sacrificing Arlinn, the Moon's Fury
+  When Arlinn, the Moon's Fury dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Arlinn, the Moon's Fury will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve the Nantuko Husk ability, giving it +2/+2 until end of turn.
   Repeat
 
 ## Combo 603-997-5470
@@ -25794,6 +25819,17 @@ Steps: Activate Scarland Thrinax by sacrificing another nonland creature you con
   Resolve Scarland Thrinax's ability, putting a +1/+1 counter on it.
   Repeat.
 
+## Combo 739-6243-8250
+Cards: Valkyrie's Call + Scarland Thrinax + Gideon of the Trials
+Color identity: BRGW | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Valkyrie's Call (battlefield); Scarland Thrinax (battlefield); Gideon of the Trials (battlefield)
+Steps: Activate Gideon of the Trials's second loyalty ability by putting zero loyalty counters on it, causing it to become a 4/4 Human Soldier creature with indestructible that's still a planeswalker until end of turn
+  Activate Scarland Thrinax by sacrificing Gideon of the Trials
+  When Gideon of the Trials dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Gideon of the Trials will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve Scarland Thrinax's ability, putting a +1/+1 counter on it.
+  Repeat
+
 ## Combo 765-833-1059-3827
 Cards: Soul of Windgrace + Waves of Aggression + Guildless Commons + Grand Warlord Radha
 Color identity: BRGW | Bracket: unknown | Popularity: 0 | Commander: legal
@@ -28577,41 +28613,3 @@ Steps: Cast the artifact by paying {0}.
   When Selesnya Sanctuary enters, it triggers, returning the artifact cast in step 1 from the battlefield to your hand, as it's a land due to Toph, the First Metalbender.
   Resolve the Phantom Train ability
   Repeat.
-
-## Combo 907-6798-6871-7115--44
-Cards: Toph, the First Metalbender + Toph, Hardheaded Teacher + Selesnya Sanctuary + Umbral Collar Zealot
-Color identity: BRGW | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite surveil; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers; Infinite storm count; Infinite artifact ETB; Infinite artifact LTB
-Requires: Artifact Castable for {0} that survives (hand)
-Start: Toph, the First Metalbender (battlefield); Toph, Hardheaded Teacher (battlefield); Selesnya Sanctuary (battlefield); Umbral Collar Zealot (battlefield)
-Steps: Cast the artifact by paying {0}.
-  Toph, Hardheaded Teacher triggers, earthbending Selesnya Sanctuary.
-  Resolve the artifact spell.
-  Activate Umbral Collar Zealot by sacrificing Selesnya Sanctuary.
-  When Selesnya Sanctuary dies, Toph, Hardheaded Teach triggers, returning Selesnya Sanctuary from your graveyard to the battlefield tapped.
-  When Selesnya Sanctuary enters, it triggers, returning the artifact cast in step 1 from the battlefield to your hand, as it's a land due to Toph, the First Metalbender.
-  Resolve the Umbral Collar Zealot ability
-  Repeat.
-
-## Combo 914-1982-2034-3269-5311
-Cards: Ascend from Avernus + Dockside Extortionist + Sidisi, Undead Vizier + Riftsweeper + Ashnod's Altar
-Color identity: BRGW | Bracket: unknown | Popularity: 0 | Commander: not legal | Mana needed: {5}{R}
-Produces: Infinite colored mana; Infinite Treasure tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite creature sacrifice triggers; Infinite storm count
-Start: Ascend from Avernus (library); Dockside Extortionist (hand); Sidisi, Undead Vizier (hand); Riftsweeper (battlefield); Ashnod's Altar (battlefield)
-Prerequisites: Opponents control at least five artifacts and/or enchantments.
-Steps: Cast Dockside Extortionist by paying {1}{R}.
-  Dockside Extortionist enters the battlefield, creating at least five Treasure tokens.
-  Activate two Treasure tokens by tapping and sacrificing them, adding {B}{B}.
-  Activate Ashnod's Altar twice by sacrificing Dockside Extortionist and Riftsweeper, adding {C}{C}{C}{C}.
-  Cast Sidisi by paying {3}{B}{B}.
-  Sidisi enters the battlefield, exploiting itself.
-  Sidisi triggers, searching your library for Ascend for Avernus and putting it into your hand.
-  Activate three Treasure tokens by tapping and sacrificing them, adding {W}{W}{W}.
-  Cast Ascend from Avernus by paying {5}{W}{W}{W}, returning Sidisi, Riftsweeper, and Dockside Extortionist from your graveyard to the battlefield, and exiling Ascend from Avernus.
-  Sidisi, Riftsweeper, and Dockside Extortionist enter the battlefield, triggering their abilities.
-  Resolve the Dockside Extortionist trigger, creating at least five Treasure tokens.
-  Resolve the Riftsweeper trigger, shuffling Ascend from Avernus into your library from exile.
-  Holding priority, activate Ashnod's Altar twice by sacrificing Dockside Extortionist and Riftsweeper, adding {C}{C}{C}{C}.
-  Activate a Treasure token by tapping and sacrificing it, adding {1}.
-  Resolve the Sidisi trigger from step 10, exploiting itself.
-  Repeat from step 7.

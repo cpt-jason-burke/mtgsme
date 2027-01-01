@@ -73,7 +73,7 @@ Steps: Cast Wheel of Misfortune by paying {2}{R}.
 
 ## Combo 24-4090-5356
 Cards: Wheel of Misfortune + Barbed Servitor + Pariah
-Color identity: RWB | Bracket: unknown | Popularity: 92 | Commander: legal | Mana needed: {2}{R}
+Color identity: RWB | Bracket: unknown | Popularity: 93 | Commander: legal | Mana needed: {2}{R}
 Produces: Near-infinite lifeloss for target opponent
 Start: Wheel of Misfortune (hand); Barbed Servitor (battlefield); Pariah (battlefield: attached to Barbed Servitor)
 Steps: Cast Wheel of Misfortune by paying {2}{R}, choosing an arbitrarily large number and having Wheel of Misfortune deal that much damage to Barbed Servitor instead of you due to Pariah if you chose the largest number.
@@ -82,7 +82,7 @@ Notes: If you didn't choose the highest number, Wheel of Misfortune will deal da
 
 ## Combo 24-5356-6899
 Cards: Wheel of Misfortune + Barbed Servitor + With Great Power . . .
-Color identity: RWB | Bracket: unknown | Popularity: 22 | Commander: legal | Mana needed: {2}{R}
+Color identity: RWB | Bracket: unknown | Popularity: 23 | Commander: legal | Mana needed: {2}{R}
 Produces: Near-infinite lifeloss for target opponent
 Start: Wheel of Misfortune (hand); Barbed Servitor (battlefield); With Great Power . . . (battlefield: attached to Barbed Servitor)
 Steps: Cast Wheel of Misfortune by paying {2}{R}, choosing an arbitrarily large number and having Wheel of Misfortune deal that much damage to Barbed Servitor instead of you due to With Great Power... if you chose the largest number.
@@ -4242,7 +4242,7 @@ Steps: Activate Jan Jansen's first ability by tapping it and sacrificing another
 
 ## Combo 228-625-4853-4917
 Cards: Jan Jansen, Chaos Crafter + Dross Scorpion + Skullclamp + Ashnod's Transmogrant
-Color identity: RWB | Bracket: unknown | Popularity: 390 | Commander: legal
+Color identity: RWB | Bracket: unknown | Popularity: 380 | Commander: legal
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite death triggers; Near-infinite creature ETB; Near-infinite creature LTB
 Start: Jan Jansen, Chaos Crafter (battlefield); Dross Scorpion (battlefield); Skullclamp (battlefield); Ashnod's Transmogrant (battlefield)
 Prerequisites: You control an additional creature.
@@ -11617,6 +11617,30 @@ Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
   Repeat from step 3.
 Notes: Once Vish Kal has infinite +1/+1 counters, you may activate its last ability any number of times to reduce the toughnesses of any number of creatures to 0.
 
+## Combo 574-5297-6243
+Cards: Valkyrie's Call + Vish Kal, Blood Arbiter + Sarkhan, the Dragonspeaker
+Color identity: RWB | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Destroy all creatures opponents control; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Valkyrie's Call (battlefield); Vish Kal, Blood Arbiter (battlefield); Sarkhan, the Dragonspeaker (battlefield)
+Steps: Activate Sarkhan, the Dragonspeaker's first loyalty ability by putting a loyalty counter on it, causing it to become a legendary 4/4 red Dragon creature with flying, indestructible, and haste until end of turn
+  Activate Vish Kal by sacrificing Sarkhan, the Dragonspeaker
+  When Sarkhan, the Dragonspeaker dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Sarkhan, the Dragonspeaker will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve Vish Kal's ability, putting a number of +1/+1 counters on them equal to the sacrificed creature's power.
+  Repeat
+Notes: Once Vish Kal has infinite +1/+1 counters, you may activate its last ability any number of times to reduce the toughnesses of any number of creatures to 0.
+
+## Combo 574-6243-8563
+Cards: Valkyrie's Call + Vish Kal, Blood Arbiter + Sarkhan the Masterless
+Color identity: RWB | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Destroy all creatures opponents control; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Valkyrie's Call (battlefield); Vish Kal, Blood Arbiter (battlefield); Sarkhan the Masterless (battlefield)
+Steps: Activate Sarkhan the Masterless's first loyalty ability by putting a loyalty counter on it, causing each planeswalker you control to become 4/4 Dragon creatures with flying until end of turn
+  Activate Vish Kal by sacrificing Sarkhan the Masterless
+  When Sarkhan the Masterless dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Sarkhan the Masterless will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve Vish Kal's ability, putting a number of +1/+1 counters on them equal to the sacrificed creature's power.
+  Repeat
+Notes: Once Vish Kal has infinite +1/+1 counters, you may activate its last ability any number of times to reduce the toughnesses of any number of creatures to 0.
+
 ## Combo 574-8503-8504
 Cards: Rinoa, Angel Wing + Kira Nerys, Firebrand + Vish Kal, Blood Arbiter
 Color identity: RWB | Bracket: unknown | Popularity: 0 | Commander: legal
@@ -12768,6 +12792,28 @@ Steps: Cast Shield Sphere either from your hand or graveyard by paying {0}.
   Activate Nantuko Husk by sacrificing Shield Sphere, giving it +2/+2 until end of turn
   Repeat
 
+## Combo 595-5297-6243
+Cards: Valkyrie's Call + Nantuko Husk + Sarkhan, the Dragonspeaker
+Color identity: RWB | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinitely large creature until end of turn; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Valkyrie's Call (battlefield); Nantuko Husk (battlefield); Sarkhan, the Dragonspeaker (battlefield)
+Steps: Activate Sarkhan, the Dragonspeaker's first loyalty ability by putting a loyalty counter on it, causing it to become a legendary 4/4 red Dragon creature with flying, indestructible, and haste until end of turn
+  Activate Nantuko Husk by sacrificing Sarkhan, the Dragonspeaker
+  When Sarkhan, the Dragonspeaker dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Sarkhan, the Dragonspeaker will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve the Nantuko Husk ability, giving it +2/+2 until end of turn.
+  Repeat
+
+## Combo 595-6243-8563
+Cards: Valkyrie's Call + Nantuko Husk + Sarkhan the Masterless
+Color identity: RWB | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinitely large creature until end of turn; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Valkyrie's Call (battlefield); Nantuko Husk (battlefield); Sarkhan the Masterless (battlefield)
+Steps: Activate Sarkhan the Masterless's first loyalty ability by putting a loyalty counter on it, causing each planeswalker you control to become 4/4 Dragon creatures with flying until end of turn
+  Activate Nantuko Husk by sacrificing Sarkhan the Masterless
+  When Sarkhan the Masterless dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Sarkhan the Masterless will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve the Nantuko Husk ability, giving it +2/+2 until end of turn.
+  Repeat
+
 ## Combo 595-8503-8504
 Cards: Rinoa, Angel Wing + Kira Nerys, Firebrand + Nantuko Husk
 Color identity: RWB | Bracket: unknown | Popularity: 0 | Commander: legal
@@ -13667,7 +13713,7 @@ Steps: Activate Kiki-Jiki by tapping it, targeting Sister Hospitaller
 
 ## Combo 618-3817-5147
 Cards: Kiki-Jiki, Mirror Breaker + Sister Hospitaller + Goblin Bombardment
-Color identity: RWB | Bracket: unknown | Popularity: 390 | Commander: legal
+Color identity: RWB | Bracket: unknown | Popularity: 400 | Commander: legal
 Produces: Infinite creature tokens with haste; Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Kiki-Jiki, Mirror Breaker (battlefield); Sister Hospitaller (battlefield); Goblin Bombardment (battlefield)
 Steps: Activate Kiki-Jiki by tapping it, targeting Sister Hospitaller
@@ -13689,7 +13735,7 @@ Steps: Activate Kiki-Jiki by tapping it, targeting Sister Hospitaller
 
 ## Combo 618-3817-5256
 Cards: Kiki-Jiki, Mirror Breaker + Sister Hospitaller + Altar of Dementia
-Color identity: RWB | Bracket: unknown | Popularity: 390 | Commander: legal
+Color identity: RWB | Bracket: unknown | Popularity: 400 | Commander: legal
 Produces: Infinite creature tokens with haste; Infinite mill; Infinite self-mill; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Kiki-Jiki, Mirror Breaker (battlefield); Sister Hospitaller (battlefield); Altar of Dementia (battlefield)
 Steps: Activate Kiki-Jiki by tapping it, targeting Sister Hospitaller
@@ -14239,7 +14285,7 @@ Steps: Activate the mutated Necropanther and Kiki-Jiki creature by tapping it, c
 
 ## Combo 625-1651-4917
 Cards: Jan Jansen, Chaos Crafter + Clock of Omens + Ashnod's Transmogrant
-Color identity: RWB | Bracket: unknown | Popularity: 620 | Commander: legal
+Color identity: RWB | Bracket: unknown | Popularity: 610 | Commander: legal
 Produces: Infinite tapped creature tokens; Infinite tapped Treasure tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Jan Jansen, Chaos Crafter (battlefield); Clock of Omens (battlefield); Ashnod's Transmogrant (battlefield)
 Prerequisites: You control an additional creature.
@@ -17886,6 +17932,18 @@ Steps: Activate Hardened Academic by discarding Ovalchase Daredevil.
   Activate Shilgengar's first ability by sacrificing the Zombie, creating a Blood token.
   When the Blood enters the battlefield, Ovalchase Daredevil triggers, returning Ovalchase Daredevil from your graveyard to your hand.
   Repeat.
+
+## Combo 739-6243-6495
+Cards: Valkyrie's Call + Evereth, Viceroy of Plunder + Gideon of the Trials
+Color identity: RWB | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite damage; Infinite +1/+1 counters on a creature; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Valkyrie's Call (battlefield); Evereth, Viceroy of Plunder (battlefield); Gideon of the Trials (battlefield)
+Steps: Activate Gideon of the Trials's second loyalty ability by putting zero loyalty counters on it, causing it to become a 4/4 Human Soldier creature with indestructible that's still a planeswalker until end of turn
+  Activate Evereth by sacrificing Gideon of the Trials
+  When Gideon of the Trials dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Gideon of the Trials will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve the Evereth ability, putting a +1/+1 counter on them.
+  Repeat
+Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so after putting a significant amount of +1/+1 counters on it to deal damage to each opponent using its second ability.
 
 ## Combo 752-2686-4333
 Cards: Barren Glory + Leave // Chance + One with Nothing
@@ -23509,6 +23567,17 @@ Steps: Cast All-Out Assault by paying {2}{R}{W}{B}.
   Resolve the Woe Strider ability.
   Repeat from step 3.
 
+## Combo 997-5297-6243
+Cards: Valkyrie's Call + Woe Strider + Sarkhan, the Dragonspeaker
+Color identity: RWB | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite scry 1
+Start: Valkyrie's Call (battlefield); Woe Strider (battlefield); Sarkhan, the Dragonspeaker (battlefield)
+Steps: Activate Sarkhan, the Dragonspeaker's first loyalty ability by putting a loyalty counter on it, causing it to become a legendary 4/4 red Dragon creature with flying, indestructible, and haste until end of turn
+  Activate Woe Strider by sacrificing Sarkhan, the Dragonspeaker
+  When Sarkhan, the Dragonspeaker dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Sarkhan, the Dragonspeaker will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve the Woe Strider ability, scrying 1.
+  Repeat
+
 ## Combo 997-5571-7046--6
 Cards: Blightbeetle + Iroh, Tea Master + Woe Strider
 Color identity: RWB | Bracket: unknown | Popularity: 0 | Commander: legal
@@ -23562,6 +23631,17 @@ Steps: Declare Squall and Fear of Missing Out as attackers.
   Deal combat damage to an opponent using Squall, triggering Squall's second ability, returning Fear of Missing Out from your graveyard to the battlefield.
   When Fear of Missing Out enters the battlefield, its first ability triggers, causing you to rummage.
   Repeat each combat phase.
+
+## Combo 997-6243-8563
+Cards: Valkyrie's Call + Woe Strider + Sarkhan the Masterless
+Color identity: RWB | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite scry 1
+Start: Valkyrie's Call (battlefield); Woe Strider (battlefield); Sarkhan the Masterless (battlefield)
+Steps: Activate Sarkhan the Masterless's first loyalty ability by putting a loyalty counter on it, causing each planeswalker you control to become 4/4 Dragon creatures with flying until end of turn
+  Activate Woe Strider by sacrificing Sarkhan the Masterless
+  When Sarkhan the Masterless dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Sarkhan the Masterless will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve the Woe Strider ability, scrying 1.
+  Repeat
 
 ## Combo 997-6431--5
 Cards: Celes, Rune Knight + Woe Strider
@@ -25349,7 +25429,7 @@ Notes: If Flayer of the Hatebound starts with a +1/+1 counter on it, then you ma
 
 ## Combo 1123-2511-6972
 Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Bloodflow Connoisseur + Flayer of the Hatebound
-Color identity: RWB | Bracket: unknown | Popularity: 7 | Commander: legal
+Color identity: RWB | Bracket: unknown | Popularity: 8 | Commander: legal
 Produces: Infinite damage; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Bloodflow Connoisseur (battlefield); Flayer of the Hatebound (battlefield: without a +1/+1 counter on it )
 Steps: Activate Bloodflow Connoisseur by sacrificing Flayer of the Hatebound
@@ -25364,7 +25444,7 @@ Notes: If Flayer of the Hatebound starts with a +1/+1 counter on it, then you ma
 
 ## Combo 1123-2921-6972
 Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Bartolomé del Presidio + Flayer of the Hatebound
-Color identity: RWB | Bracket: unknown | Popularity: 25 | Commander: legal
+Color identity: RWB | Bracket: unknown | Popularity: 26 | Commander: legal
 Produces: Infinite damage; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Bartolomé del Presidio (battlefield); Flayer of the Hatebound (battlefield: without a +1/+1 counter on it )
 Steps: Activate Bartolomé del Presidio by sacrificing Flayer of the Hatebound
@@ -27247,7 +27327,7 @@ Steps: Declare Altaïr as an attacker, triggering its ability, exiling Éomer fr
 
 ## Combo 1308-3951-5703-5744
 Cards: Altaïr Ibn-La'Ahad + Éomer, Marshal of Rohan + Roshan, Hidden Magister + Anointed Procession
-Color identity: RWB | Bracket: unknown | Popularity: 21 | Commander: legal
+Color identity: RWB | Bracket: unknown | Popularity: 22 | Commander: legal
 Produces: Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature LTB; Infinite creature ETB; Infinite death triggers; Infinite untap of creatures you control
 Start: Altaïr Ibn-La'Ahad (battlefield: without summoning sickness); Éomer, Marshal of Rohan (graveyard); Roshan, Hidden Magister (battlefield); Anointed Procession (battlefield)
 Prerequisites: An opponent cannot block and kill Altaïr
@@ -27258,7 +27338,7 @@ Steps: Declare Altaïr as an attacker, triggering its ability, exiling Éomer fr
 
 ## Combo 1308-3951-5703-6646
 Cards: Altaïr Ibn-La'Ahad + Éomer, Marshal of Rohan + The Animus + Anointed Procession
-Color identity: RWB | Bracket: unknown | Popularity: 19 | Commander: legal
+Color identity: RWB | Bracket: unknown | Popularity: 20 | Commander: legal
 Produces: Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature LTB; Infinite creature ETB; Infinite death triggers; Infinite untap of creatures you control
 Start: Altaïr Ibn-La'Ahad (battlefield: without summoning sickness); Éomer, Marshal of Rohan (exile: with a memory counter on it); The Animus (battlefield); Anointed Procession (battlefield)
 Prerequisites: An opponent cannot block and kill Altaïr
@@ -27633,7 +27713,7 @@ Steps: Activate Kaya's second loyalty ability by removing two loyalty counters f
 
 ## Combo 1350-4094-5287
 Cards: Dihada, Binder of Wills + Meticulous Excavation + Kaya, Geist Hunter
-Color identity: RWB | Bracket: unknown | Popularity: 96 | Commander: legal
+Color identity: RWB | Bracket: unknown | Popularity: 95 | Commander: legal
 Produces: Infinite self-mill; Near-infinite colored mana; Near-infinite Treasure tokens; Near-infinite storm count
 Start: Dihada, Binder of Wills (battlefield); Meticulous Excavation (battlefield); Kaya, Geist Hunter (battlefield)
 Prerequisites: Dihada has at least four loyalty counters on it.
@@ -30302,71 +30382,3 @@ Steps: Remove a +1+1 counter from Deathbringer Thoctar to have it deal 1 damage 
   Vampiric Link triggers, gaining you 1 life.
   Deathbringer Thoctar gets a +1+1 counter from Sunbond.
   Repeat until opponent are dead.
-
-## Combo 1548-2921-3719-6307--85
-Cards: Luxurious Locomotive + Ruthless Technomancer + Port Razer + Bartolomé del Presidio
-Color identity: RWB | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite colored mana; Infinite combat phases; Infinite mana creatures you control can produce; Infinite Treasure tokens; Infinite artifact tokens; Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite untap of creatures you control; Return all creature cards from your graveyard to the battlefield
-Requires: Haste Enabler (battlefield)
-Start: Luxurious Locomotive (battlefield); Ruthless Technomancer (battlefield); Port Razer (battlefield); Bartolomé del Presidio (battlefield)
-Prerequisites: You control at least seven creatures, excluding Port Razer, that have total power 1 or greater.
-  An opponent cannot block and kill Port Razer or Luxurious Locomotive.
-  There are at least four card types among cards in your graveyard.
-Steps: Activate Luxurious Locomotive's crew ability by tapping seven creatures you control with total power 1 or greater, causing Luxurious Locomotive to become an artifact creature until end of turn.
-  Declare Luxurious Locomotive and Port Raazer as attackers, triggering Luxurious Locomotive, creating at least seven Treasure tokens.
-  Deal combat damage using Port Razer, triggering its ability.
-  Holding priority, activate Bartolomé del Presidio by sacrificing Port Razer.
-  Resolve the Port Razer ability, untapping all creatures you control and causing you to get an additional combat phase after this one.
-  Activate three Treasures by tapping and sacrificing them, adding {2}{B}.
-  Activate Ruthless Technomancer by paying {2}{B} and sacrificing four Treasures, returning Port Razer from your graveyard to the battlefield.
-  Repeat from step 2 each combat phase.
-
-## Combo 1548-3719-5686-6307--85
-Cards: Luxurious Locomotive + Ruthless Technomancer + Port Razer + Shilgengar, Sire of Famine
-Color identity: RWB | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite colored mana; Infinite combat phases; Infinite mana creatures you control can produce; Infinite Treasure tokens; Infinite artifact tokens; Infinite rummaging; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite self-discard triggers; Infinite untap of creatures you control; Infinite draw triggers; Infinite Blood tokens; Return all creature cards from your graveyard to the battlefield
-Requires: Haste Enabler (battlefield)
-Start: Luxurious Locomotive (battlefield); Ruthless Technomancer (battlefield); Port Razer (battlefield); Shilgengar, Sire of Famine (battlefield)
-Prerequisites: You control at least seven creatures, excluding Port Razer, that have total power 1 or greater.
-  An opponent cannot block and kill Port Razer or Luxurious Locomotive.
-  There are at least four card types among cards in your graveyard.
-Steps: Activate Luxurious Locomotive's crew ability by tapping seven creatures you control with total power 1 or greater, causing Luxurious Locomotive to become an artifact creature until end of turn.
-  Declare Luxurious Locomotive and Port Raazer as attackers, triggering Luxurious Locomotive, creating at least seven Treasure tokens.
-  Deal combat damage using Port Razer, triggering its ability.
-  Holding priority, activate Shilgengar by sacrificing Port Razer.
-  Resolve the Port Razer ability, untapping all creatures you control and causing you to get an additional combat phase after this one.
-  Activate three Treasures by tapping and sacrificing them, adding {2}{B}.
-  Activate Ruthless Technomancer by paying {2}{B} and sacrificing four Treasures, returning Port Razer from your graveyard to the battlefield.
-  Repeat from step 2 each combat phase.
-
-## Combo 1548-4192-5703
-Cards: Altaïr Ibn-La'Ahad + Port Razer + Ashes of the Fallen
-Color identity: RWB | Bracket: unknown | Popularity: 470 | Commander: legal
-Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite untap of creatures you control
-Start: Altaïr Ibn-La'Ahad (battlefield); Port Razer (graveyard); Ashes of the Fallen (battlefield)
-Prerequisites: "Assassin" chosen with Ashes of the Fallen.
-  An opponent cannot block creatures you control.
-Steps: Declare Altaïr Ibn-La'Ahad as an attacker.
-  Altaïr Ibn-La'Ahad triggers, exiling Port Razer from your graveyard with a memory counter on it as it is an Assassin due to Ashes of the Fallen, and then creating a tapped and attacking token copy of each creature you own in exile with a memory counter on it.
-  Deal combat damage to an opponent using the Port Razer token.
-  The Port Razer token triggers, causing you to untap all creatures you control and to get an additional combat phase after this one.
-  At the end of your combat phase, Altaïr Ibn-La'Ahad triggers, exiling the Port Razer token.
-  Move to your next combat phase, and declare Altaïr Ibn-La'Ahad as an attacker.
-  Altaïr Ibn-La'Ahad triggers, creating a tapped and attacking token copy of each creature you own in exile with a memory counter on it.
-  Repeat from step 3.
-
-## Combo 1548-4875-5703
-Cards: Altaïr Ibn-La'Ahad + Port Razer + Conspiracy
-Color identity: RWB | Bracket: unknown | Popularity: 430 | Commander: legal
-Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite untap of creatures you control
-Start: Altaïr Ibn-La'Ahad (battlefield); Port Razer (graveyard); Conspiracy (battlefield)
-Prerequisites: "Assassin" chosen with Conspiracy.
-  An opponent cannot block creatures you control.
-Steps: Declare Altaïr Ibn-La'Ahad as an attacker.
-  Altaïr Ibn-La'Ahad triggers, exiling Port Razer from your graveyard with a memory counter on it as it is an Assassin due to Maskwood Nexus, and then creating a tapped and attacking token copy of each creature you own in exile with a memory counter on it.
-  Deal combat damage to an opponent using the Port Razer token.
-  The Port Razer token triggers, causing you to untap all creatures you control and to get an additional combat phase after this one.
-  At the end of your combat phase, Altaïr Ibn-La'Ahad triggers, exiling the Port Razer token.
-  Move to your next combat phase, and declare Altaïr Ibn-La'Ahad as an attacker.
-  Altaïr Ibn-La'Ahad triggers, creating a tapped and attacking token copy of each creature you own in exile with a memory counter on it.
-  Repeat from step 3.

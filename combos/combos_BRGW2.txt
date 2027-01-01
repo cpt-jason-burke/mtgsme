@@ -1,3 +1,41 @@
+## Combo 907-6798-6871-7115--44
+Cards: Toph, the First Metalbender + Toph, Hardheaded Teacher + Selesnya Sanctuary + Umbral Collar Zealot
+Color identity: BRGW | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite surveil; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers; Infinite storm count; Infinite artifact ETB; Infinite artifact LTB
+Requires: Artifact Castable for {0} that survives (hand)
+Start: Toph, the First Metalbender (battlefield); Toph, Hardheaded Teacher (battlefield); Selesnya Sanctuary (battlefield); Umbral Collar Zealot (battlefield)
+Steps: Cast the artifact by paying {0}.
+  Toph, Hardheaded Teacher triggers, earthbending Selesnya Sanctuary.
+  Resolve the artifact spell.
+  Activate Umbral Collar Zealot by sacrificing Selesnya Sanctuary.
+  When Selesnya Sanctuary dies, Toph, Hardheaded Teach triggers, returning Selesnya Sanctuary from your graveyard to the battlefield tapped.
+  When Selesnya Sanctuary enters, it triggers, returning the artifact cast in step 1 from the battlefield to your hand, as it's a land due to Toph, the First Metalbender.
+  Resolve the Umbral Collar Zealot ability
+  Repeat.
+
+## Combo 914-1982-2034-3269-5311
+Cards: Ascend from Avernus + Dockside Extortionist + Sidisi, Undead Vizier + Riftsweeper + Ashnod's Altar
+Color identity: BRGW | Bracket: unknown | Popularity: 0 | Commander: not legal | Mana needed: {5}{R}
+Produces: Infinite colored mana; Infinite Treasure tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite creature sacrifice triggers; Infinite storm count
+Start: Ascend from Avernus (library); Dockside Extortionist (hand); Sidisi, Undead Vizier (hand); Riftsweeper (battlefield); Ashnod's Altar (battlefield)
+Prerequisites: Opponents control at least five artifacts and/or enchantments.
+Steps: Cast Dockside Extortionist by paying {1}{R}.
+  Dockside Extortionist enters the battlefield, creating at least five Treasure tokens.
+  Activate two Treasure tokens by tapping and sacrificing them, adding {B}{B}.
+  Activate Ashnod's Altar twice by sacrificing Dockside Extortionist and Riftsweeper, adding {C}{C}{C}{C}.
+  Cast Sidisi by paying {3}{B}{B}.
+  Sidisi enters the battlefield, exploiting itself.
+  Sidisi triggers, searching your library for Ascend for Avernus and putting it into your hand.
+  Activate three Treasure tokens by tapping and sacrificing them, adding {W}{W}{W}.
+  Cast Ascend from Avernus by paying {5}{W}{W}{W}, returning Sidisi, Riftsweeper, and Dockside Extortionist from your graveyard to the battlefield, and exiling Ascend from Avernus.
+  Sidisi, Riftsweeper, and Dockside Extortionist enter the battlefield, triggering their abilities.
+  Resolve the Dockside Extortionist trigger, creating at least five Treasure tokens.
+  Resolve the Riftsweeper trigger, shuffling Ascend from Avernus into your library from exile.
+  Holding priority, activate Ashnod's Altar twice by sacrificing Dockside Extortionist and Riftsweeper, adding {C}{C}{C}{C}.
+  Activate a Treasure token by tapping and sacrificing it, adding {1}.
+  Resolve the Sidisi trigger from step 10, exploiting itself.
+  Repeat from step 7.
+
 ## Combo 924-1753-4149-4599-4871
 Cards: Ghoulcaller Gisa + Phyrexian Ghoul + Gravespawn Sovereign + Pitiless Plunderer + Samut, Voice of Dissent
 Color identity: BRGW | Bracket: unknown | Popularity: 0 | Commander: legal
@@ -1471,6 +1509,18 @@ Steps: Cast Barkform Harvester by paying {3}.
   When Barkform Harvester enters, Haru triggers, targeting Barkform Harvester as it is a land due to Toph.
   Resolve the Woe Strider ability.
   Repeat from step 3.
+
+## Combo 997-6243-8560
+Cards: Valkyrie's Call + Woe Strider + Arlinn, the Pack's Hope // Arlinn, the Moon's Fury
+Color identity: BRGW | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite scry 1
+Start: Valkyrie's Call (battlefield); Woe Strider (battlefield); Arlinn, the Pack's Hope // Arlinn, the Moon's Fury (battlefield)
+Prerequisites: It is currently night.
+Steps: Activate Arlinn, the Moon's Fury's second ability by putting zero loyalty counters on it, causing it to become a 5/5 Werewolf creature with indestructible, trample and haste until end of turn
+  Activate Woe Strider by sacrificing Arlinn, the Moon's Fury
+  When Arlinn, the Moon's Fury dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Arlinn, the Moon's Fury will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve the Woe Strider ability, scrying 1.
+  Repeat
 
 ## Combo 997-6837-6871-6879
 Cards: Toph, the First Metalbender + Haru, Hidden Talent + Woe Strider + Three Tree Mascot
@@ -6466,7 +6516,7 @@ Steps: Play Orzhov Basilica.
 
 ## Combo 1479-3861-8293
 Cards: Kodama of the East Tree + Orzhov Basilica + Cleveland Booker, Empath
-Color identity: BRGW | Bracket: unknown | Popularity: 3 | Commander: legal
+Color identity: BRGW | Bracket: unknown | Popularity: 4 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Orzhov Basilica (hand); Cleveland Booker, Empath (battlefield)
 Steps: Play Orzhov Basilica.
@@ -18143,6 +18193,18 @@ Steps: Cast Barkform Harvester by paying {3}.
   Resolve the Viscera Seer ability.
   Repeat from step 3.
 
+## Combo 2292-6243-8560
+Cards: Valkyrie's Call + Viscera Seer + Arlinn, the Pack's Hope // Arlinn, the Moon's Fury
+Color identity: BRGW | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite scry 1
+Start: Valkyrie's Call (battlefield); Viscera Seer (battlefield); Arlinn, the Pack's Hope // Arlinn, the Moon's Fury (battlefield)
+Prerequisites: It is currently night.
+Steps: Activate Arlinn, the Moon's Fury's second ability by putting zero loyalty counters on it, causing it to become a 5/5 Werewolf creature with indestructible, trample and haste until end of turn
+  Activate Viscera Seer by sacrificing Arlinn, the Moon's Fury
+  When Arlinn, the Moon's Fury dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Arlinn, the Moon's Fury will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve the Viscera Seer ability, scrying 1.
+  Repeat
+
 ## Combo 2292-6837-6871-6879
 Cards: Toph, the First Metalbender + Haru, Hidden Talent + Viscera Seer + Three Tree Mascot
 Color identity: BRGW | Bracket: unknown | Popularity: 1 | Commander: legal | Mana needed: {2}
@@ -18858,7 +18920,7 @@ Steps: Activate Bartolomé del Presidio by sacrificing the persist creature.
 
 ## Combo 2376-5686--5
 Cards: Shilgengar, Sire of Famine + Rhythm of the Wild
-Color identity: BRGW | Bracket: unknown | Popularity: 33 | Commander: legal
+Color identity: BRGW | Bracket: unknown | Popularity: 34 | Commander: legal
 Produces: Infinite artifact tokens; Infinite Blood tokens; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
 Requires: Persist Creature (battlefield: without a -1/-1 counter on it)
 Start: Shilgengar, Sire of Famine (battlefield); Rhythm of the Wild (battlefield)
@@ -19274,6 +19336,18 @@ Steps: Cast Barkform Harvester by paying {3}.
   When Barkform Harvester enters, Haru triggers, targeting Barkform Harvester as it is a land due to Toph.
   Resolve the Carrion Feeder ability.
   Repeat from step 3.
+
+## Combo 2438-6243-8560
+Cards: Valkyrie's Call + Carrion Feeder + Arlinn, the Pack's Hope // Arlinn, the Moon's Fury
+Color identity: BRGW | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Valkyrie's Call (battlefield); Carrion Feeder (battlefield); Arlinn, the Pack's Hope // Arlinn, the Moon's Fury (battlefield)
+Prerequisites: It is currently night.
+Steps: Activate Arlinn, the Moon's Fury's second ability by putting zero loyalty counters on it, causing it to become a 5/5 Werewolf creature with indestructible, trample and haste until end of turn
+  Activate Carrion Feeder by sacrificing Arlinn, the Moon's Fury
+  When Arlinn, the Moon's Fury dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Arlinn, the Moon's Fury will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve the Carrion Feeder ability, putting a +1/+1 counter on it.
+  Repeat
 
 ## Combo 2438-6837-6871-6879
 Cards: Toph, the First Metalbender + Haru, Hidden Talent + Carrion Feeder + Three Tree Mascot
@@ -20278,6 +20352,18 @@ Steps: Cast Barkform Harvester by paying {3}.
   Resolve the Bloodflow Connoisseur ability.
   Repeat from step 3.
 
+## Combo 2511-6243-8560
+Cards: Valkyrie's Call + Bloodflow Connoisseur + Arlinn, the Pack's Hope // Arlinn, the Moon's Fury
+Color identity: BRGW | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Valkyrie's Call (battlefield); Bloodflow Connoisseur (battlefield); Arlinn, the Pack's Hope // Arlinn, the Moon's Fury (battlefield)
+Prerequisites: It is currently night.
+Steps: Activate Arlinn, the Moon's Fury's second ability by putting zero loyalty counters on it, causing it to become a 5/5 Werewolf creature with indestructible, trample and haste until end of turn
+  Activate Bloodflow Connoisseur by sacrificing Arlinn, the Moon's Fury
+  When Arlinn, the Moon's Fury dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Arlinn, the Moon's Fury will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve the Bloodflow Connoisseur ability, putting a +1/+1 counter on it.
+  Repeat
+
 ## Combo 2511-6837-6871-6879
 Cards: Toph, the First Metalbender + Haru, Hidden Talent + Bloodflow Connoisseur + Three Tree Mascot
 Color identity: BRGW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {2}
@@ -21051,7 +21137,7 @@ Steps: Gain life.
 
 ## Combo 2749-3858
 Cards: Mayael's Aria + Wall of Blood
-Color identity: BRGW | Bracket: unknown | Popularity: 69 | Commander: legal
+Color identity: BRGW | Bracket: unknown | Popularity: 68 | Commander: legal
 Produces: Win the game at the beginning of your next upkeep
 Start: Mayael's Aria (battlefield); Wall of Blood (battlefield)
 Prerequisites: Your life total is greater than or equal to twenty.
@@ -22339,6 +22425,18 @@ Steps: Cast Barkform Harvester by paying {3}.
   When Barkform Harvester enters, Haru triggers, targeting Barkform Harvester as it is a land due to Toph.
   Resolve the Bartolomé del Presidio ability.
   Repeat from step 3.
+
+## Combo 2921-6243-8560
+Cards: Valkyrie's Call + Bartolomé del Presidio + Arlinn, the Pack's Hope // Arlinn, the Moon's Fury
+Color identity: BRGW | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Valkyrie's Call (battlefield); Bartolomé del Presidio (battlefield); Arlinn, the Pack's Hope // Arlinn, the Moon's Fury (battlefield)
+Prerequisites: It is currently night.
+Steps: Activate Arlinn, the Moon's Fury's second ability by putting zero loyalty counters on it, causing it to become a 5/5 Werewolf creature with indestructible, trample and haste until end of turn
+  Activate Bartolomé del Presidio by sacrificing Arlinn, the Moon's Fury
+  When Arlinn, the Moon's Fury dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Arlinn, the Moon's Fury will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve the Bartolomé del Presidio ability, putting a +1/+1 counter on them.
+  Repeat
 
 ## Combo 2921-6701--5
 Cards: Szarel, Genesis Shepherd + Bartolomé del Presidio
@@ -25246,7 +25344,7 @@ Notes: The starting cost can be reduced by the lands you control and can tap to 
 
 ## Combo 3514-4490--210
 Cards: Shalai and Hallar + Karlov of the Ghost Council
-Color identity: BRGW | Bracket: unknown | Popularity: 8 | Commander: legal
+Color identity: BRGW | Bracket: unknown | Popularity: 9 | Commander: legal
 Produces: Infinite damage; Infinite lifegain; Infinite +1/+1 counters on a creature; Infinite lifegain triggers
 Requires: Card That Gives Lifelink (hand, battlefield)
 Start: Shalai and Hallar (battlefield); Karlov of the Ghost Council (battlefield)
@@ -26365,6 +26463,18 @@ Steps: Cast Barkform Harvester by paying {3}.
   Resolve the Yahenni ability.
   Repeat from step 3.
 
+## Combo 3967-6243-8560
+Cards: Valkyrie's Call + Yahenni, Undying Partisan + Arlinn, the Pack's Hope // Arlinn, the Moon's Fury
+Color identity: BRGW | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Valkyrie's Call (battlefield); Yahenni, Undying Partisan (battlefield); Arlinn, the Pack's Hope // Arlinn, the Moon's Fury (battlefield)
+Prerequisites: It is currently night.
+Steps: Activate Arlinn, the Moon's Fury's second ability by putting zero loyalty counters on it, causing it to become a 5/5 Werewolf creature with indestructible, trample and haste until end of turn
+  Activate Yahenni by sacrificing Arlinn, the Moon's Fury
+  When Arlinn, the Moon's Fury dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Arlinn, the Moon's Fury will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve the Yahenni ability, giving them indestructible until end of turn.
+  Repeat
+
 ## Combo 3967-6837-6871-6879
 Cards: Toph, the First Metalbender + Haru, Hidden Talent + Yahenni, Undying Partisan + Three Tree Mascot
 Color identity: BRGW | Bracket: unknown | Popularity: 1 | Commander: legal | Mana needed: {2}
@@ -26853,6 +26963,17 @@ Steps: Activate Kaya's second loyalty ability by removing two loyalty counters f
   Activate six Heartwoods by tapping them, adding {6}.
   Repeat from step 2
 
+## Combo 4110-6243-8250
+Cards: Valkyrie's Call + Scarland Thrinax + Gideon, Martial Paragon
+Color identity: BRGW | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Valkyrie's Call (battlefield); Scarland Thrinax (battlefield); Gideon, Martial Paragon (battlefield)
+Steps: Activate Gideon, Martial Paragon's second loyalty ability by putting zero loyalty counters on it, causing it to become a 5/5 Human Soldier creature with indestructible that's still a planeswalker until end of turn
+  Activate Scarland Thrinax by sacrificing Gideon, Martial Paragon
+  When Gideon, Martial Paragon dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Gideon, Martial Paragon will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve Scarland Thrinax's ability, putting a +1/+1 counter on it.
+  Repeat
+
 ## Combo 4120-4186-5686-7352
 Cards: Electric Seaweed + Vigor + Scurry Oak + Shilgengar, Sire of Famine
 Color identity: BRGW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {2}{R}{R}
@@ -27036,6 +27157,18 @@ Steps: If Morselhoarder has any -1/-1 counters on it, activate it by removing a 
   When Morselhoarder dies, its persist ability triggers, returning it from your graveyard to the battlefield with a -1/-1 counter on it.
   Resolve the Bloodthrone Vampire ability.
   Repeat.
+
+## Combo 4247-6243-8560
+Cards: Valkyrie's Call + Bloodthrone Vampire + Arlinn, the Pack's Hope // Arlinn, the Moon's Fury
+Color identity: BRGW | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinitely large creature until end of turn; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Valkyrie's Call (battlefield); Bloodthrone Vampire (battlefield); Arlinn, the Pack's Hope // Arlinn, the Moon's Fury (battlefield)
+Prerequisites: It is currently night.
+Steps: Activate Arlinn, the Moon's Fury's second ability by putting zero loyalty counters on it, causing it to become a 5/5 Werewolf creature with indestructible, trample and haste until end of turn
+  Activate Bloodthrone Vampire by sacrificing Arlinn, the Moon's Fury
+  When Arlinn, the Moon's Fury dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Arlinn, the Moon's Fury will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve the Bloodthrone Vampire ability, giving it +2/+2 until end of turn.
+  Repeat
 
 ## Combo 4247-6871-6879-6880
 Cards: Toph, the First Metalbender + Haru, Hidden Talent + Stonework Puma + Bloodthrone Vampire
@@ -29190,159 +29323,3 @@ Steps: Activate Goblin Bombardment by sacrificing Ambitious Dragonborn.
   When Ambitious Dragonborn dies, its persist ability triggers, returning it from your graveyard to the battlefield without a -1/-1 counter on it due to its replacement effect.
   Resolve the Goblin Bombardment ability.
   Repeat.
-
-## Combo 5147-6972-7234
-Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Realm Seekers + Goblin Bombardment
-Color identity: BRGW | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Realm Seekers (battlefield: without a -1/-1 counter on it); Goblin Bombardment (battlefield)
-Prerequisites: There are a total of at least two cards in all hands.
-Steps: Activate Goblin Bombardment by sacrificing Realm Seekers.
-  When Realm Seekers dies, its persist ability triggers, returning it from your graveyard to the battlefield without a -1/-1 counter on it due to its replacement effect.
-  Resolve the Goblin Bombardment ability.
-  Repeat.
-
-## Combo 5147-6972-7235
-Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Stag Beetle + Goblin Bombardment
-Color identity: BRGW | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Stag Beetle (battlefield: without a -1/-1 counter on it); Goblin Bombardment (battlefield)
-Prerequisites: There are at least three total creatures on the battlefield.
-Steps: Activate Goblin Bombardment by sacrificing Stag Beetle.
-  When Stag Beetle dies, its persist ability triggers, returning it from your graveyard to the battlefield without a -1/-1 counter on it due to its replacement effect.
-  Resolve the Goblin Bombardment ability.
-  Repeat.
-
-## Combo 5147-6972-7236
-Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Towering Titan + Goblin Bombardment
-Color identity: BRGW | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Towering Titan (battlefield: without a -1/-1 counter on it); Goblin Bombardment (battlefield)
-Steps: Activate Goblin Bombardment by sacrificing Towering Titan.
-  When Towering Titan dies, its persist ability triggers, returning it from your graveyard to the battlefield without a -1/-1 counter on it due to its replacement effect.
-  Resolve the Goblin Bombardment ability.
-  Repeat.
-
-## Combo 5147-6972-7237
-Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Voracious Wurm + Goblin Bombardment
-Color identity: BRGW | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Voracious Wurm (battlefield: without a -1/-1 counter on it); Goblin Bombardment (battlefield)
-Prerequisites: You've gained at least 2 life this turn.
-Steps: Activate Goblin Bombardment by sacrificing Voracious Wurm.
-  When Voracious Wurm dies, its persist ability triggers, returning it from your graveyard to the battlefield without a -1/-1 counter on it due to its replacement effect.
-  Resolve the Goblin Bombardment ability.
-  Repeat.
-
-## Combo 5147-6972-7330
-Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Mikey & Mona, Mutant Sitters + Goblin Bombardment
-Color identity: BRGW | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Mikey & Mona, Mutant Sitters (battlefield: without a -1/-1 counter on it); Goblin Bombardment (battlefield)
-Steps: Activate Goblin Bombardment by sacrificing Mikey & Mona.
-  When Mikey & Mona dies, its persist ability triggers, returning it from your graveyard to the battlefield with a -1/-1 counter on it.
-  When Mikey & Mona enters, it triggers, putting a +1/+1 counter on it.
-  Resolve the Goblin Bombardment ability.
-  Repeat.
-
-## Combo 5147-6972-7338
-Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Putrid Pals + Goblin Bombardment
-Color identity: BRGW | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Putrid Pals (battlefield: without a -1/-1 counter on it); Goblin Bombardment (battlefield)
-Steps: Activate Goblin Bombardment by sacrificing Putrid Pals.
-  When Putrid Pals dies, its persist ability triggers, returning it from your graveyard to the battlefield without a -1/-1 counter on it due to its replacement effect.
-  Resolve the Goblin Bombardment ability.
-  Repeat.
-
-## Combo 5147-6972-7415
-Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Old-Growth Educator + Goblin Bombardment
-Color identity: BRGW | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Old-Growth Educator (battlefield: without a -1/-1 counter on it); Goblin Bombardment (battlefield)
-Prerequisites: You've gained life this turn.
-Steps: Activate Goblin Bombardment by sacrificing Old-Growth Educator.
-  When Old-Growth Educator dies, its persist ability triggers, returning it from your graveyard to the battlefield with a -1/-1 counter on it.
-  When Old-Growth Educator enters, it triggers, putting two +1/+1 counters on it.
-  Resolve the Goblin Bombardment ability.
-  Repeat.
-
-## Combo 5147-6972-7606
-Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Rampant Rejuvenator + Goblin Bombardment
-Color identity: BRGW | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Near-infinite landfall triggers; Put all basic lands from your library onto the battlefield
-Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Rampant Rejuvenator (battlefield: without a -1/-1 counter on it); Goblin Bombardment (battlefield)
-Steps: Activate Goblin Bombardment by sacrificing Rampant Rejuvenator.
-  When Rampant Rejuvenator dies, it's innate ability and persist ability each trigger.
-  Resolve the trigger from Rampant Rejuvenator's innate ability, allowing you to search your library for a number of basic land cards and put them onto the battlefield.
-  Resolve the persist trigger, returning Rampant Rejuvenator from your graveyard to the battlefield without a -1/-1 counter on it due to its replacement effect.
-  Resolve the Goblin Bombardment ability.
-  Repeat.
-
-## Combo 5147-6972-7607
-Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Centaur Vinecrasher + Goblin Bombardment
-Color identity: BRGW | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Centaur Vinecrasher (battlefield: without a -1/-1 counter on it); Goblin Bombardment (battlefield)
-Prerequisites: There are at least one land card in all graveyards
-Steps: Activate Goblin Bombardment by sacrificing Centaur Vinecrasher.
-  When Centaur Vinecrasher dies, its persist ability triggers, returning it from your graveyard to the battlefield without a -1/-1 counter on it due to its replacement effect.
-  Resolve the Goblin Bombardment ability.
-  Repeat.
-
-## Combo 5147-6972-7640
-Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Reputable Merchant + Goblin Bombardment
-Color identity: BRGW | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite +1/+1 counters on creatures you control; Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Reputable Merchant (battlefield: without a -1/-1 counter on it); Goblin Bombardment (battlefield)
-Steps: Activate Goblin Bombardment by sacrificing Reputable Merchant.
-  When Reputable Merchant dies, its innate ability and persist ability trigger.
-  Resolve the Reputable Merchant trigger, putting a +1/+1 counter on a creature you control.
-  Resolve the persist trigger, returning Reputable Merchant from your graveyard to the battlefield with a -1/-1 counter on it.
-  When Reputable Merchant enters, it triggers, putting a +1/+1 counter on it.
-  Resolve the Goblin Bombardment ability.
-  Repeat.
-
-## Combo 5147-6972-7724
-Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Wakandan Royal Guard + Goblin Bombardment
-Color identity: BRGW | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Wakandan Royal Guard (battlefield: without a -1/-1 counter on it); Goblin Bombardment (battlefield)
-Steps: Activate Goblin Bombardment by sacrificing Wakandan Royal Guard.
-  When Wakandan Royal Guard dies, its persist ability triggers, returning it from your graveyard to the battlefield with a -1/-1 counter on it.
-  When Wakandan Royal Guard enters, it triggers, putting a +1/+1 counter on it.
-  Resolve the Goblin Bombardment ability.
-  Repeat.
-
-## Combo 5147-6972-7727
-Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Hulk, Strongest There Is + Goblin Bombardment
-Color identity: BRGW | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Hulk, Strongest There Is (battlefield: without a -1/-1 counter on it); Goblin Bombardment (battlefield)
-Steps: Activate Goblin Bombardment by sacrificing Hulk.
-  When Hulk dies, its persist ability triggers, returning it from your graveyard to the battlefield without a -1/-1 counter on it due to its replacement effect.
-  Resolve the Goblin Bombardment ability.
-  Repeat.
-
-## Combo 5147-6972-7728
-Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + Voracious Brood + Goblin Bombardment
-Color identity: BRGW | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite damage; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); Voracious Brood (battlefield: without a -1/-1 counter on it); Goblin Bombardment (battlefield)
-Steps: Activate Goblin Bombardment by sacrificing Voracious Brood.
-  When Voracious Brood dies, its persist ability triggers, returning it from your graveyard to the battlefield without a -1/-1 counter on it due to its replacement effect.
-  Resolve the Goblin Bombardment ability.
-  Repeat.
-
-## Combo 5147-6972-7754--167
-Cards: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight + X-23, Deadly Weapon + Goblin Bombardment
-Color identity: BRGW | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite damage; Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Requires: Mutant Creature (battlefield: without a -1/-1 counter on it)
-Start: Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (battlefield); X-23, Deadly Weapon (battlefield); Goblin Bombardment (battlefield)
-Steps: Activate Goblin Bombardment by sacrificing the other Mutant.
-  When the Mutant dies, its persist ability triggers, returning it from your graveyard to the battlefield with a -1/-1 counter on it.
-  When the Mutant enters, X-23 triggers, putting a +1/+1 counter on X-23 and the other Mutant.
-  Resolve the Goblin Bombardment ability.
-  Repeat.
-Notes: The chosen Mutant must have toughness 2 or greater.

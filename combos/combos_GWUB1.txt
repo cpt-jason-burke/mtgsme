@@ -2154,7 +2154,7 @@ Steps: Activate Aminatou's second loyalty ability by removing a loyalty counter 
 
 ## Combo 193-1543-1887-2032
 Cards: Aminatou, the Fateshifter + Ichormoon Gauntlet + Vorinclex, Monstrous Raider + Kiora, Behemoth Beckoner
-Color identity: GWUB | Bracket: unknown | Popularity: 80 | Commander: legal
+Color identity: GWUB | Bracket: unknown | Popularity: 81 | Commander: legal
 Produces: Infinite turns; Lock
 Start: Aminatou, the Fateshifter (battlefield); Ichormoon Gauntlet (battlefield); Vorinclex, Monstrous Raider (battlefield); Kiora, Behemoth Beckoner (battlefield)
 Prerequisites: You control at least one additional planeswalker.
@@ -2192,7 +2192,7 @@ Steps: Activate Aminatou's second loyalty ability by removing a loyalty counter 
 
 ## Combo 193-1543-2032-4772
 Cards: Aminatou, the Fateshifter + Ichormoon Gauntlet + Doubling Season + Kiora, Behemoth Beckoner
-Color identity: GWUB | Bracket: unknown | Popularity: 100 | Commander: legal
+Color identity: GWUB | Bracket: unknown | Popularity: 110 | Commander: legal
 Produces: Infinite turns; Lock
 Start: Aminatou, the Fateshifter (battlefield); Ichormoon Gauntlet (battlefield); Doubling Season (battlefield); Kiora, Behemoth Beckoner (battlefield)
 Prerequisites: You control at least one additional planeswalker.
@@ -3624,7 +3624,7 @@ Steps: Activate Marneus by paying {6}, creating four creature tokens due to Quee
 
 ## Combo 245-851-2034
 Cards: Marneus Calgar + Ashnod's Altar + Adrix and Nev, Twincasters
-Color identity: GWUB | Bracket: unknown | Popularity: 55 | Commander: legal | Mana needed: {6}
+Color identity: GWUB | Bracket: unknown | Popularity: 54 | Commander: legal | Mana needed: {6}
 Produces: Infinite card draw; Near-infinite colorless mana; Near-infinite creature tokens; Infinite draw triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers
 Start: Marneus Calgar (battlefield); Ashnod's Altar (battlefield); Adrix and Nev, Twincasters (battlefield)
 Steps: Activate Marneus by paying {6}, creating four creature tokens due to Adrix and Nev.
@@ -3700,7 +3700,7 @@ Steps: Activate Marneus by paying {6}, creating four creature tokens due to Prim
 
 ## Combo 245-2034-4772
 Cards: Marneus Calgar + Ashnod's Altar + Doubling Season
-Color identity: GWUB | Bracket: unknown | Popularity: 72 | Commander: legal | Mana needed: {6}
+Color identity: GWUB | Bracket: unknown | Popularity: 71 | Commander: legal | Mana needed: {6}
 Produces: Infinite card draw; Near-infinite colorless mana; Near-infinite creature tokens; Infinite draw triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers
 Start: Marneus Calgar (battlefield); Ashnod's Altar (battlefield); Doubling Season (battlefield)
 Steps: Activate Marneus by paying {6}, creating four creature tokens due to Doubling Season.
@@ -8897,6 +8897,19 @@ Steps: Activate Vish Kal by sacrificing a creature with a +1/+1 counter on it.
   Repeat from step 1.
 Notes: Once Vish Kal has infinite +1/+1 counters, you may activate its last ability any number of times to reduce the toughnesses of any number of creatures to 0.
 
+## Combo 574-6243-8562
+Cards: Valkyrie's Call + Vish Kal, Blood Arbiter + Oko, the Trickster
+Color identity: GWUB | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Destroy all creatures opponents control; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Valkyrie's Call (battlefield); Vish Kal, Blood Arbiter (battlefield); Oko, the Trickster (battlefield)
+Prerequisites: You control a targetable nonlegendary creature.
+Steps: Activate Oko, the Trickster's second loyalty ability by putting zero loyalty counters on it, causing it to become a copy of a creaature you control that has hexproof
+  Activate Vish Kal by sacrificing Oko, the Trickster
+  When Oko, the Trickster dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Oko, the Trickster will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve Vish Kal's ability, putting a number of +1/+1 counters on them equal to the sacrificed creature's power.
+  Repeat
+Notes: Once Vish Kal has infinite +1/+1 counters, you may activate its last ability any number of times to reduce the toughnesses of any number of creatures to 0.
+
 ## Combo 574-6351-7084
 Cards: Beifong's Bounty Hunters + Vish Kal, Blood Arbiter + Teval, the Balanced Scale
 Color identity: GWUB | Bracket: unknown | Popularity: 0 | Commander: legal
@@ -9484,6 +9497,18 @@ Steps: Activate any number of lands by tapping them, adding an amount of mana.
   Resolve the Donnie & April trigger, returning Second Sunrise from your graveyard to your hand.
   Repeat.
 Notes: The starting cost can be reduced by the lands you control and can tap to start, as well as those in your graveyard.
+
+## Combo 595-6243-8562
+Cards: Valkyrie's Call + Nantuko Husk + Oko, the Trickster
+Color identity: GWUB | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinitely large creature until end of turn; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Valkyrie's Call (battlefield); Nantuko Husk (battlefield); Oko, the Trickster (battlefield)
+Prerequisites: You control a targetable nonlegendary creature.
+Steps: Activate Oko, the Trickster's second loyalty ability by putting zero loyalty counters on it, causing it to become a copy of a creaature you control that has hexproof
+  Activate Nantuko Husk by sacrificing Oko, the Trickster
+  When Oko, the Trickster dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Oko, the Trickster will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve the Nantuko Husk ability, giving it +2/+2 until end of turn.
+  Repeat
 
 ## Combo 600-3334-4450
 Cards: Lae'zel, Vlaakith's Champion + Jace, Cunning Castaway + Carth the Lion
@@ -15634,6 +15659,18 @@ Steps: Activate Grimgrin by sacrificing another modified creature.
   Resolve the Grimgrin ability.
   Repeat.
 
+## Combo 728-6243-8562
+Cards: Valkyrie's Call + Grimgrin, Corpse-Born + Oko, the Trickster
+Color identity: GWUB | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Valkyrie's Call (battlefield); Grimgrin, Corpse-Born (battlefield); Oko, the Trickster (battlefield)
+Prerequisites: You control a targetable nonlegendary creature.
+Steps: Activate Oko, the Trickster's second loyalty ability by putting zero loyalty counters on it, causing it to become a copy of a creaature you control that has hexproof
+  Activate Grimgrin by sacrificing Oko, the Trickster
+  When Oko, the Trickster dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Oko, the Trickster will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve the Grimgrin ability, untapping it and putting a +1/+1 counter on it.
+  Repeat
+
 ## Combo 728-6277-7084
 Cards: Beifong's Bounty Hunters + Grimgrin, Corpse-Born + On Wings of Gold
 Color identity: GWUB | Bracket: unknown | Popularity: 0 | Commander: legal
@@ -16316,7 +16353,7 @@ Steps: Pay {1} to activate Patron of the Moon, putting Selesnya Sanctuary onto t
 
 ## Combo 774-2653-3861
 Cards: Patron of the Moon + Nissa, Resurgent Animist + Orzhov Basilica
-Color identity: GWUB | Bracket: unknown | Popularity: 28 | Commander: legal | Mana needed: {1}
+Color identity: GWUB | Bracket: unknown | Popularity: 29 | Commander: legal | Mana needed: {1}
 Produces: Infinite landfall triggers
 Start: Patron of the Moon (battlefield); Nissa, Resurgent Animist (battlefield); Orzhov Basilica (hand)
 Steps: Activate Patron of the Moon by paying {1}, putting Orzhov Basilica from your hand onto the battlefield tapped.
@@ -16338,7 +16375,7 @@ Steps: Pay {1} to activate Patron of the Moon, putting Azorius Chancery onto the
 
 ## Combo 774-3470-3861
 Cards: Patron of the Moon + Lotus Cobra + Orzhov Basilica
-Color identity: GWUB | Bracket: unknown | Popularity: 100 | Commander: legal | Mana needed: {1}
+Color identity: GWUB | Bracket: unknown | Popularity: 110 | Commander: legal | Mana needed: {1}
 Produces: Infinite landfall triggers
 Start: Patron of the Moon (battlefield); Lotus Cobra (battlefield); Orzhov Basilica (hand)
 Steps: Activate Patron of the Moon by paying {1}, putting Orzhov Basilica from your hand onto the battlefield tapped.
@@ -18336,7 +18373,7 @@ Steps: Activate Freed from the Real's first ability by paying {U}, tapping Atten
 
 ## Combo 855-2021-2060-2313
 Cards: Crystalline Crawler + Simic Ascendancy + Corpsejack Menace + Conclave Mentor
-Color identity: GWUB | Bracket: unknown | Popularity: 560 | Commander: legal | Mana needed: {1}{G}{U}
+Color identity: GWUB | Bracket: unknown | Popularity: 570 | Commander: legal | Mana needed: {1}{G}{U}
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Win the game at the beginning of your next upkeep
 Start: Crystalline Crawler (battlefield); Simic Ascendancy (battlefield); Corpsejack Menace (battlefield); Conclave Mentor (battlefield)
 Steps: Activate Simic Ascendancy by paying {1}{G}{U}, putting four +1/+1 counters on Crystalline Crawler.
@@ -19609,6 +19646,18 @@ Steps: Activate Woe Strider by sacrificing another creature, causing you to scry
   Denzilore triggers, putting a +1/+1 counter on each creature you control.
   Basking Broodscale triggers, creating a creature token.
   Repeat.
+
+## Combo 997-6243-8562
+Cards: Valkyrie's Call + Woe Strider + Oko, the Trickster
+Color identity: GWUB | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite scry 1
+Start: Valkyrie's Call (battlefield); Woe Strider (battlefield); Oko, the Trickster (battlefield)
+Prerequisites: You control a targetable nonlegendary creature.
+Steps: Activate Oko, the Trickster's second loyalty ability by putting zero loyalty counters on it, causing it to become a copy of a creaature you control that has hexproof
+  Activate Woe Strider by sacrificing Oko, the Trickster
+  When Oko, the Trickster dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Oko, the Trickster will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve the Woe Strider ability, scrying 1.
+  Repeat
 
 ## Combo 997-6566--5--195
 Cards: Woe Strider + Yuna, Grand Summoner
@@ -24420,7 +24469,7 @@ Steps: Play Petrified Field.
 
 ## Combo 1479-2692-3478
 Cards: Kodama of the East Tree + Dimir Aqueduct + Felidar Retreat
-Color identity: GWUB | Bracket: unknown | Popularity: 310 | Commander: legal
+Color identity: GWUB | Bracket: unknown | Popularity: 320 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite landfall triggers
 Start: Kodama of the East Tree (battlefield); Dimir Aqueduct (hand); Felidar Retreat (battlefield)
 Prerequisites: You are able to play a land this turn.
@@ -24797,7 +24846,7 @@ Steps: Cast Polukranos Unchained from your graveyard for its escape cost by payi
 
 ## Combo 1494-3961-4353
 Cards: Atraxa, Praetors' Voice + Myojin of Towering Might + Sage of Hours
-Color identity: GWUB | Bracket: unknown | Popularity: 66 | Commander: legal
+Color identity: GWUB | Bracket: unknown | Popularity: 68 | Commander: legal
 Produces: Infinite turns; Lock
 Start: Atraxa, Praetors' Voice (battlefield); Myojin of Towering Might (battlefield); Sage of Hours (battlefield)
 Prerequisites: Myojin of Towering Might has at least one indestructible counter on it.
@@ -28233,60 +28282,3 @@ Steps: Activate Hammerhead by sacrificing Ugin's Nexus
   Resolve Pull from Eternity, putting Ugin's Nexus from exile into your graveyard.
   Cast Ugin's Nexus from your graveyard by paying {5}.
   Repeat.
-
-## Combo 1762-2034-2144-3613
-Cards: Wilhelt, the Rotcleaver + Myrkul, Lord of Bones + Dress Down + Ashnod's Altar
-Color identity: GWUB | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {U}
-Produces: Infinite colorless mana; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
-Start: Wilhelt, the Rotcleaver (battlefield); Myrkul, Lord of Bones (battlefield); Dress Down (hand); Ashnod's Altar (battlefield)
-Prerequisites: You control at least one additional Zombie.
-Steps: Activate Ashnod's Altar by sacrificing Wilhelt, adding {C}{C}.
-  When Wilhelt dies, Myrkul triggers, exiling Wilhelt from your graveyard and creating a token copy of Wilhelt that is an enchantment.
-  Cast Dress Down by paying {1}{U}.
-  When Dress Down enters the battlefield, it triggers, causing you to draw a card.
-  Activate Ashnod's Altar by sacrificing a Zombie, {C}{C}.
-  When the Zombie dies, the Wilhelt token triggers, creating a 2/2 Zombie creature token with decayed, which becomes a 1/1 Zombie without decayed due to Dress Down.
-  Repeat from step 5.
-
-## Combo 1762-2034-2144-3615
-Cards: Wilhelt, the Rotcleaver + Myrkul, Lord of Bones + Humility + Ashnod's Altar
-Color identity: GWUB | Bracket: unknown | Popularity: 1 | Commander: legal | Mana needed: {W}{W}
-Produces: Infinite colorless mana; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
-Start: Wilhelt, the Rotcleaver (battlefield); Myrkul, Lord of Bones (battlefield); Humility (hand); Ashnod's Altar (battlefield)
-Prerequisites: You control at least one additional Zombie.
-Steps: Activate Ashnod's Altar by sacrificing Wilhelt, adding {C}{C}.
-  When Wilhelt dies, Myrkul triggers, exiling Wilhelt from your graveyard and creating a token copy of Wilhelt that is an enchantment.
-  Cast Humility by paying {2}{W}{W}.
-  Activate Ashnod's Altar by sacrificing a Zombie, {C}{C}.
-  When the Zombie dies, the Wilhelt token triggers, creating a 2/2 Zombie creature token with decayed, which becomes a 1/1 Zombie without decayed due to Humility.
-  Repeat from step 4.
-
-## Combo 1762-2144-3613-4050
-Cards: Wilhelt, the Rotcleaver + Myrkul, Lord of Bones + Dress Down + Phyrexian Altar
-Color identity: GWUB | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}
-Produces: Infinite colored mana; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
-Start: Wilhelt, the Rotcleaver (battlefield); Myrkul, Lord of Bones (battlefield); Dress Down (hand); Phyrexian Altar (battlefield)
-Prerequisites: You control at least one additional Zombie.
-Steps: Activate Phyrexian Altar by sacrificing Wilhelt, adding {U}.
-  When Wilhelt dies, Myrkul triggers, exiling Wilhelt from your graveyard and creating a token copy of Wilhelt that is an enchantment.
-  Cast Dress Down by paying {1}{U}.
-  When Dress Down enters the battlefield, it triggers, causing you to draw a card.
-  Activate Phyrexian Altar by sacrificing a Zombie, adding one mana of any color.
-  When the Zombie dies, the Wilhelt token triggers, creating a 2/2 Zombie creature token with decayed, which becomes a 2/2 Zombie without decayed due to Dress Down.
-  Repeat from step 5.
-
-## Combo 1762-2144-3613-5256
-Cards: Wilhelt, the Rotcleaver + Myrkul, Lord of Bones + Dress Down + Altar of Dementia
-Color identity: GWUB | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}{U}
-Produces: Infinite mill; Infinite self-mill; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
-Start: Wilhelt, the Rotcleaver (battlefield); Myrkul, Lord of Bones (battlefield); Dress Down (hand); Altar of Dementia (battlefield)
-Prerequisites: You control at least one additional Zombie.
-Steps: Activate Altar of Dementia by sacrificing Wilhelt.
-  When Wilhelt dies, Myrkul triggers, exiling Wilhelt from your graveyard and creating a token copy of Wilhelt that is an enchantment.
-  Resolve the Altar of Dementia ability, causing target player to mill cards equal to Wilhelt's power.
-  Cast Dress Down by paying {1}{U}.
-  When Dress Down enters the battlefield, it triggers, causing you to draw a card.
-  Activate Altar of Dementia by sacrificing a Zombie.
-  When the Zombie dies, the Wilhelt token triggers, creating a 2/2 Zombie creature token with decayed, which becomes a 1/1 Zombie without decayed due to Dress Down.
-  Resolve the Altar of Dementia ability, causing target player to mill cards equal to the Zombie's power.
-  Repeat from step 6.

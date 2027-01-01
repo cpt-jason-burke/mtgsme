@@ -749,7 +749,7 @@ Steps: Activate Wernog by paying {2}, blinking it.
 
 ## Combo 63-1409-3263-4659
 Cards: Wernog, Rider's Chaplain + Krark-Clan Ironworks + Deadeye Navigator + Mycosynth Lattice
-Color identity: WUB | Bracket: unknown | Popularity: 3 | Commander: legal | Mana needed: {2}
+Color identity: WUB | Bracket: unknown | Popularity: 4 | Commander: legal | Mana needed: {2}
 Produces: Infinite card draw; Infinite colored mana; Infinite colorless mana; Infinite artifact tokens; Infinite blinking; Infinite Clue tokens; Infinite draw triggers; Infinite creature ETB; Infinite creature LTB
 Start: Wernog, Rider's Chaplain (battlefield); Krark-Clan Ironworks (battlefield); Deadeye Navigator (battlefield); Mycosynth Lattice (battlefield)
 Prerequisites: Deadeye Navigator is paired with Wernog.
@@ -1358,6 +1358,22 @@ Steps: Activate any number of permanents you control by tapping them, adding at 
   Repeat.
 Notes: You can repeat this combo as desired during your turns to continually wipe out opponents' permanents.
 
+## Combo 101-1741-1770-1987
+Cards: Cloud of Faeries + Ghostly Flicker + Elesh Norn, Mother of Machines + Vampire Charmseeker
+Color identity: WUB | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}
+Produces: Infinite mana lands you control can produce; Infinite casts of any instants and/or sorcery cards in your hand or graveyard; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count
+Start: Cloud of Faeries (battlefield); Ghostly Flicker (hand); Elesh Norn, Mother of Machines (battlefield); Vampire Charmseeker (battlefield)
+Prerequisites: You control up to two lands that can tap to produce at least {1}{U}.
+Steps: Activate up to two lands by tapping them, adding at least {1}{U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Vampire Charmseeker and Cloud of Faeries.
+  When Vampire Charmseeker and Cloud of Faeries enter the battlefield, their abilities trigger twice each due to Elesh Norn
+  Resolve the first Vampire Charmseeker trigger, returning Ghostly Flicker from your graveyard to your hand.
+  Resolve the second Vampire Charmseeker trigger, returning any other instant or sorcery card from your graveyard to your hand.
+  Resolve the first Cloud of Faeries trigger, untapping up to two lands.
+  Activate up to two lands by tapping them, adding at least {1}{U}.
+  Resolve the second Cloud of Faeries trigger, untapping up to two lands.
+  Repeat.
+
 ## Combo 101-1770-1846-1987
 Cards: High Tide + Ghostly Flicker + Vampire Charmseeker + Elesh Norn, Mother of Machines
 Color identity: WUB | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {U}
@@ -1382,6 +1398,44 @@ Steps: Activate a mana-producing permanent by tapping it, adding at least {U}.
   When Vampire Charmseeker enters, it triggers, returning Ghostly Flicker from your graveyard to your hand.
   Repeat.
 Notes: You must blink a land as your mana-producing permanent to get infinite landfall triggers.
+
+## Combo 101-1987-3664-4407
+Cards: Ghostly Flicker + Vampire Charmseeker + Unbender Tine + Lotus Field
+Color identity: WUB | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Vampire Charmseeker (battlefield); Unbender Tine (battlefield); Lotus Field (battlefield)
+Steps: Activate Lotus Field by tapping it, adding {U}{U}{U}
+  Activate Unbender Tine by tapping it, untapping Lotus Field
+  Cast Ghostly Flicker by paying {2}{U}, blinking Unbender Tine and Vampire Charmseeker.
+  When Vampire Charmseeker enters, it triggers, returning Ghostly Flicker from your graveyard to your hand
+  Repeat
+
+## Combo 101-1987-4407-6071
+Cards: Ghostly Flicker + Vampire Charmseeker + Unbender Tine + Matzalantli, the Great Door // The Core
+Color identity: WUB | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite colored mana; Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite artifact ETB; Infinite artifact LTB; Infinite blinking of artifacts, creatures, and lands; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Vampire Charmseeker (battlefield); Unbender Tine (battlefield); Matzalantli, the Great Door // The Core (battlefield)
+Prerequisites: You have at least three permanent cards in your graveyard.
+Steps: Activate The Core by tapping it, adding {U} for each permanent card in your graveyard
+  Activate Unbender Tine by tapping it, untapping The Core
+  Cast Ghostly Flicker by paying {2}{U}, blinking Unbender Tine and Vampire Charmseeker.
+  When Vampire Charmseeker enters, it triggers, returning Ghostly Flicker from your graveyard to your hand
+  Repeat
+Notes: With infinite mana, you can forego tapping The Core, thus also foregoing blinking Unbender Tine, in favor of blinking another applicable permanent.
+
+## Combo 101-1987-4407-6745
+Cards: Ghostly Flicker + Vampire Charmseeker + Unbender Tine + Uthros, Titanic Godcore
+Color identity: WUB | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite artifact ETB; Infinite artifact LTB; Infinite blinking of artifacts, creatures, and lands; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Vampire Charmseeker (battlefield); Unbender Tine (battlefield); Uthros, Titanic Godcore (battlefield)
+Prerequisites: You control at least four artifacts.
+  Uthros has twelve or more charge counters on it
+Steps: Activate Uthros by paying {U} and tapping it, adding {U} for each artifact you control
+  Activate Unbender Tine by tapping it, untapping Uthros, Titanic Godcore
+  Cast Ghostly Flicker by paying {2}{U}, blinking Unbender Tine and Vampire Charmseeker.
+  When Vampire Charmseeker enters, it triggers, returning Ghostly Flicker from your graveyard to your hand
+  Repeat
+Notes: With infinite mana, you can forego tapping Uthros, Titanic Godcore, thus also foregoing blinking Unbender Tine, in favor of blinking another applicable permanent.
 
 ## Combo 101-1987-4668
 Cards: Ghostly Flicker + Vampire Charmseeker + Heliod, the Radiant Dawn // Heliod, the Warped Eclipse
@@ -4084,7 +4138,7 @@ Steps: Activate Grimgrin by sacrificing another creature.
 
 ## Combo 184-4094-4682
 Cards: Faerie Mastermind + Smothering Tithe + Kaya, Geist Hunter
-Color identity: WUB | Bracket: unknown | Popularity: 62 | Commander: legal | Mana needed: {3}{U}
+Color identity: WUB | Bracket: unknown | Popularity: 63 | Commander: legal | Mana needed: {3}{U}
 Produces: Infinite card draw for all players; Near-infinite Treasure tokens; Near-infinite colored mana; Near-infinite colorless mana; Infinite draw triggers for all players
 Start: Faerie Mastermind (battlefield); Smothering Tithe (battlefield); Kaya, Geist Hunter (battlefield)
 Prerequisites: At least two loyalty counters on Kaya.
@@ -5270,7 +5324,7 @@ Steps: Activate Venser's first loyalty ability by putting two loyalty counters o
 
 ## Combo 198-1358-1978
 Cards: Voltaic Construct + Sydri, Galvanic Genius + Empowered Autogenerator
-Color identity: WUB | Bracket: unknown | Popularity: 18 | Commander: legal | Mana needed: {1}{U}
+Color identity: WUB | Bracket: unknown | Popularity: 17 | Commander: legal | Mana needed: {1}{U}
 Produces: Infinite colored mana; Infinite charge counters on a permanent; Infinite untap of artifact creatures you control
 Start: Voltaic Construct (battlefield); Sydri, Galvanic Genius (battlefield); Empowered Autogenerator (battlefield: without summoning sickness)
 Steps: Animate Empowered Autogenerator using Sydri.
@@ -5281,7 +5335,7 @@ Notes: The combo assumes Empowered Autogenerator has no charge counters on it wh
 
 ## Combo 198-1358-3525
 Cards: Sydri, Galvanic Genius + Pemmin's Aura + Empowered Autogenerator
-Color identity: WUB | Bracket: unknown | Popularity: 6 | Commander: legal | Mana needed: {1}{U}{U}{U}
+Color identity: WUB | Bracket: unknown | Popularity: 5 | Commander: legal | Mana needed: {1}{U}{U}{U}
 Produces: Infinite colored mana; Infinite charge counters on a permanent
 Start: Sydri, Galvanic Genius (battlefield); Pemmin's Aura (hand); Empowered Autogenerator (battlefield)
 Prerequisites: Empowered Autogenerator does not have summoning sickness.
@@ -5294,7 +5348,7 @@ Steps: Activate Sydri by paying {U}, causing Empowered Autogenerator to become a
 
 ## Combo 198-1358-4222
 Cards: Sydri, Galvanic Genius + Freed from the Real + Empowered Autogenerator
-Color identity: WUB | Bracket: unknown | Popularity: 9 | Commander: legal | Mana needed: {2}{U}{U}
+Color identity: WUB | Bracket: unknown | Popularity: 8 | Commander: legal | Mana needed: {2}{U}{U}
 Produces: Infinite colored mana; Infinite charge counters on a permanent
 Start: Sydri, Galvanic Genius (battlefield); Freed from the Real (hand); Empowered Autogenerator (battlefield)
 Prerequisites: Empowered Autogenerator does not have summoning sickness.
@@ -5748,7 +5802,7 @@ Steps: Activate Marneus by paying {6}, creating two 2/2 Astartes Warrior creatur
 
 ## Combo 245-2034-4893
 Cards: Marneus Calgar + Ashnod's Altar + Training Grounds
-Color identity: WUB | Bracket: unknown | Popularity: 3800 | Commander: legal | Mana needed: {4}
+Color identity: WUB | Bracket: unknown | Popularity: 3900 | Commander: legal | Mana needed: {4}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite death triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers
 Start: Marneus Calgar (battlefield); Ashnod's Altar (battlefield); Training Grounds (battlefield)
 Steps: Activate Marneus by paying {4}, creating two 2/2 Astartes Warrior creature tokens.
@@ -5843,7 +5897,7 @@ Steps: Draw a card during an opponent's turn by triggering Marneus Calgar using 
 
 ## Combo 245-3525-4152
 Cards: Marneus Calgar + Undercity Scrounger + Pemmin's Aura
-Color identity: WUB | Bracket: unknown | Popularity: 7 | Commander: legal
+Color identity: WUB | Bracket: unknown | Popularity: 8 | Commander: legal
 Produces: Infinite card draw; Infinite draw triggers
 Start: Marneus Calgar (battlefield); Undercity Scrounger (battlefield); Pemmin's Aura (battlefield)
 Prerequisites: Undercity Scrounger does not have summoning sickness.
@@ -5857,7 +5911,7 @@ Steps: Activate Undercity Scrounger by tapping it, creating a Treasure token.
 
 ## Combo 245-4152-4222
 Cards: Marneus Calgar + Undercity Scrounger + Freed from the Real
-Color identity: WUB | Bracket: unknown | Popularity: 10 | Commander: legal
+Color identity: WUB | Bracket: unknown | Popularity: 11 | Commander: legal
 Produces: Infinite card draw; Infinite draw triggers
 Start: Marneus Calgar (battlefield); Undercity Scrounger (battlefield); Freed from the Real (battlefield)
 Prerequisites: Undercity Scrounger does not have summoning sickness.
@@ -6157,7 +6211,7 @@ Notes: The chosen anthem effect must boost Angel of Invention's toughness by at 
 
 ## Combo 290-1358-1978
 Cards: Voltaic Construct + Sydri, Galvanic Genius + Dreamstone Hedron
-Color identity: WUB | Bracket: unknown | Popularity: 78 | Commander: legal | Mana needed: {U}
+Color identity: WUB | Bracket: unknown | Popularity: 79 | Commander: legal | Mana needed: {U}
 Produces: Infinite colorless mana; Infinite untap of artifact creatures you control
 Start: Voltaic Construct (battlefield); Sydri, Galvanic Genius (battlefield); Dreamstone Hedron (battlefield: without summoning sickness)
 Steps: Animate Dreamstone Hedron using Sydri.
@@ -6397,7 +6451,7 @@ Steps: Activate the Sliver that can be cast using {B}{B} by sacrificing it, addi
 
 ## Combo 315-4465-5243--138
 Cards: Pulmonic Sliver + Basal Sliver + The Reality Chip
-Color identity: WUB | Bracket: unknown | Popularity: 3 | Commander: legal
+Color identity: WUB | Bracket: unknown | Popularity: 2 | Commander: legal
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite storm count
 Requires: Sliver Castable for {B}{B} (battlefield)
 Start: Pulmonic Sliver (battlefield); Basal Sliver (battlefield); The Reality Chip (battlefield: attached to a creature you control)
@@ -6485,7 +6539,7 @@ Steps: Activate Mind Over Matter by discarding a card.
 
 ## Combo 325-602-5014-6282
 Cards: Ketramose, the New Dawn + Toluz, Clever Conductor + Feast of Sanity + Putrid Imp
-Color identity: WUB | Bracket: unknown | Popularity: 17 | Commander: legal
+Color identity: WUB | Bracket: unknown | Popularity: 18 | Commander: legal
 Produces: Near-infinite damage; Near-infinite lifegain triggers; Infinite rummaging; Infinite self-discard triggers; Infinite draw triggers; Exile your library
 Start: Ketramose, the New Dawn (battlefield); Toluz, Clever Conductor (battlefield); Feast of Sanity (battlefield); Putrid Imp (battlefield)
 Prerequisites: You have at least one card in hand.
@@ -6652,7 +6706,7 @@ Steps: Activate Mind Over Matter by discarding a card.
 
 ## Combo 325-1786-5014-6282
 Cards: Ketramose, the New Dawn + Toluz, Clever Conductor + Queza, Augur of Agonies + Putrid Imp
-Color identity: WUB | Bracket: unknown | Popularity: 14 | Commander: legal
+Color identity: WUB | Bracket: unknown | Popularity: 15 | Commander: legal
 Produces: Near-infinite lifeloss; Near-infinite lifegain triggers; Infinite rummaging; Infinite self-discard triggers; Infinite draw triggers; Exile your library
 Start: Ketramose, the New Dawn (battlefield); Toluz, Clever Conductor (battlefield); Queza, Augur of Agonies (battlefield); Putrid Imp (battlefield)
 Prerequisites: Your life total is at least 2.
@@ -7199,7 +7253,7 @@ Steps: Activate Grimgrin by sacrificing Shepherd of the Cosmos.
 
 ## Combo 335-1984-2836
 Cards: Ad Nauseam + Laboratory Maniac + Angel's Grace
-Color identity: WUB | Bracket: unknown | Popularity: 740 | Commander: legal | Mana needed: {3}{W}{B}{B}
+Color identity: WUB | Bracket: unknown | Popularity: 730 | Commander: legal | Mana needed: {3}{W}{B}{B}
 Produces: Win the game
 Start: Ad Nauseam (hand); Laboratory Maniac (battlefield); Angel's Grace (hand)
 Steps: At the beginning of your upkeep, cast Angel's Grace by paying {W}, preventing you from losing the game this turn.
@@ -9719,7 +9773,7 @@ Steps: Draw a card.
 
 ## Combo 444-3965
 Cards: Drogskol Reaver + Curse of Fool's Wisdom
-Color identity: WUB | Bracket: unknown | Popularity: 96 | Commander: legal
+Color identity: WUB | Bracket: unknown | Popularity: 97 | Commander: legal
 Produces: Infinite card draw; Near-infinite lifegain triggers; Infinite draw triggers
 Start: Drogskol Reaver (battlefield); Curse of Fool's Wisdom (battlefield)
 Prerequisites: Curse of Fool's Wisdom attached to yourself.
@@ -13310,7 +13364,7 @@ Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
 
 ## Combo 624-4112
 Cards: Sharuum the Hegemon + Phantasmal Image
-Color identity: WUB | Bracket: unknown | Popularity: 330 | Commander: legal | Mana needed: {1}{U}
+Color identity: WUB | Bracket: unknown | Popularity: 320 | Commander: legal | Mana needed: {1}{U}
 Produces: Infinite creature ETB; Infinite creature LTB
 Start: Sharuum the Hegemon (battlefield); Phantasmal Image (hand)
 Steps: Cast Phantasmal Image by paying {1}{U}.
@@ -13913,7 +13967,7 @@ Notes: If you are currently venturing in a dungeon when starting the combo, you 
 
 ## Combo 670-745-1619-1974
 Cards: Sefris of the Hidden Ways + Radiant Solar + Mirrorhall Mimic // Ghastly Mimicry + Quicksilver Gargantuan
-Color identity: WUB | Bracket: unknown | Popularity: 1 | Commander: legal
+Color identity: WUB | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Near-infinite lifeloss for all players; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Start: Sefris of the Hidden Ways (battlefield); Radiant Solar (battlefield); Mirrorhall Mimic // Ghastly Mimicry (battlefield: as a copy of Radiant Solar); Quicksilver Gargantuan (battlefield: as a copy of Radiant Solar)
 Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
@@ -14100,7 +14154,7 @@ Notes: If you are currently venturing in a dungeon when starting the combo, you 
 
 ## Combo 670-745-1619-4284
 Cards: Sefris of the Hidden Ways + Radiant Solar + Mirrorhall Mimic // Ghastly Mimicry + Clone
-Color identity: WUB | Bracket: unknown | Popularity: 11 | Commander: legal
+Color identity: WUB | Bracket: unknown | Popularity: 10 | Commander: legal
 Produces: Near-infinite lifeloss for all players; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Start: Sefris of the Hidden Ways (battlefield); Radiant Solar (battlefield); Mirrorhall Mimic // Ghastly Mimicry (battlefield: as a copy of Radiant Solar); Clone (battlefield: as a copy of Radiant Solar)
 Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
@@ -14794,7 +14848,7 @@ Notes: If you are currently venturing in a dungeon when starting the combo, you 
 
 ## Combo 670-1430-1619-1974
 Cards: Sefris of the Hidden Ways + Radiant Solar + Mirror Image + Quicksilver Gargantuan
-Color identity: WUB | Bracket: unknown | Popularity: 1 | Commander: legal
+Color identity: WUB | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Near-infinite lifeloss for all players; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Start: Sefris of the Hidden Ways (battlefield); Radiant Solar (battlefield); Mirror Image (battlefield: as a copy of Radiant Solar); Quicksilver Gargantuan (battlefield: as a copy of Radiant Solar)
 Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
@@ -15001,7 +15055,7 @@ Notes: If you are currently venturing in a dungeon when starting the combo, you 
 
 ## Combo 670-1430-1619-4284
 Cards: Sefris of the Hidden Ways + Radiant Solar + Mirror Image + Clone
-Color identity: WUB | Bracket: unknown | Popularity: 16 | Commander: legal
+Color identity: WUB | Bracket: unknown | Popularity: 15 | Commander: legal
 Produces: Near-infinite lifeloss for all players; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Start: Sefris of the Hidden Ways (battlefield); Radiant Solar (battlefield); Mirror Image (battlefield: as a copy of Radiant Solar); Clone (battlefield: as a copy of Radiant Solar)
 Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
@@ -15205,7 +15259,7 @@ Notes: If you are currently venturing in a dungeon when starting the combo, you 
 
 ## Combo 670-1603-1619-1974
 Cards: Sefris of the Hidden Ways + Radiant Solar + Evil Twin + Quicksilver Gargantuan
-Color identity: WUB | Bracket: unknown | Popularity: 1 | Commander: legal
+Color identity: WUB | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Near-infinite lifeloss for all players; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Start: Sefris of the Hidden Ways (battlefield); Radiant Solar (battlefield); Evil Twin (battlefield: as a copy of Radiant Solar); Quicksilver Gargantuan (battlefield: as a copy of Radiant Solar)
 Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
@@ -15392,7 +15446,7 @@ Notes: If you are currently venturing in a dungeon when starting the combo, you 
 
 ## Combo 670-1603-1619-4284
 Cards: Sefris of the Hidden Ways + Radiant Solar + Evil Twin + Clone
-Color identity: WUB | Bracket: unknown | Popularity: 9 | Commander: legal
+Color identity: WUB | Bracket: unknown | Popularity: 8 | Commander: legal
 Produces: Near-infinite lifeloss for all players; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Start: Sefris of the Hidden Ways (battlefield); Radiant Solar (battlefield); Evil Twin (battlefield: as a copy of Radiant Solar); Clone (battlefield: as a copy of Radiant Solar)
 Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
@@ -16051,7 +16105,7 @@ Notes: If you are currently venturing in a dungeon when starting the combo, you 
 
 ## Combo 670-1619-1974-3734
 Cards: Sefris of the Hidden Ways + Radiant Solar + Quicksilver Gargantuan + Phyrexian Metamorph
-Color identity: WUB | Bracket: unknown | Popularity: 1 | Commander: legal
+Color identity: WUB | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Near-infinite lifeloss for all players; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Start: Sefris of the Hidden Ways (battlefield); Radiant Solar (battlefield); Quicksilver Gargantuan (battlefield: as a copy of Radiant Solar); Phyrexian Metamorph (battlefield: as a copy of Radiant Solar)
 Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
@@ -16102,7 +16156,7 @@ Notes: If you are currently venturing in a dungeon when starting the combo, you 
 
 ## Combo 670-1619-1974-4284
 Cards: Sefris of the Hidden Ways + Radiant Solar + Quicksilver Gargantuan + Clone
-Color identity: WUB | Bracket: unknown | Popularity: 2 | Commander: legal
+Color identity: WUB | Bracket: unknown | Popularity: 1 | Commander: legal
 Produces: Near-infinite lifeloss for all players; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Start: Sefris of the Hidden Ways (battlefield); Radiant Solar (battlefield); Quicksilver Gargantuan (battlefield: as a copy of Radiant Solar); Clone (battlefield: as a copy of Radiant Solar)
 Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
@@ -16238,7 +16292,7 @@ Notes: If you are currently venturing in a dungeon when starting the combo, you 
 
 ## Combo 670-1619-1974-6558
 Cards: Sefris of the Hidden Ways + Radiant Solar + Quicksilver Gargantuan + Naga Fleshcrafter
-Color identity: WUB | Bracket: unknown | Popularity: 1 | Commander: legal
+Color identity: WUB | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Near-infinite lifeloss for all players; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Start: Sefris of the Hidden Ways (battlefield); Radiant Solar (battlefield); Quicksilver Gargantuan (battlefield: as a copy of Radiant Solar); Naga Fleshcrafter (battlefield: as a copy of Radiant Solar)
 Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
@@ -16272,7 +16326,7 @@ Notes: If you are currently venturing in a dungeon when starting the combo, you 
 
 ## Combo 670-1619-1974-7193
 Cards: Sefris of the Hidden Ways + Radiant Solar + Quicksilver Gargantuan + Omni-Changeling
-Color identity: WUB | Bracket: unknown | Popularity: 1 | Commander: legal
+Color identity: WUB | Bracket: unknown | Popularity: 0 | Commander: legal
 Produces: Near-infinite lifeloss for all players; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Start: Sefris of the Hidden Ways (battlefield); Radiant Solar (battlefield); Quicksilver Gargantuan (battlefield: as a copy of Radiant Solar); Omni-Changeling (battlefield: as a copy of Radiant Solar)
 Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
@@ -16306,7 +16360,7 @@ Notes: If you are currently venturing in a dungeon when starting the combo, you 
 
 ## Combo 670-1619-2034-3175-4681
 Cards: Sefris of the Hidden Ways + Radiant Solar + Sun Titan + Karmic Guide + Ashnod's Altar
-Color identity: WUB | Bracket: unknown | Popularity: 720 | Commander: legal
+Color identity: WUB | Bracket: unknown | Popularity: 730 | Commander: legal
 Produces: Infinite card draw; Near-infinite Treasure tokens; Near-infinite colored mana; Near-infinite colorless mana; Near-infinite creature tokens; Near-infinite lifegain; Near-infinite lifeloss; Near-infinite +1/+1 counters on creatures you control; Near-infinite lifegain triggers; Near-infinite lifeloss for all players; Infinite draw triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Start: Sefris of the Hidden Ways (battlefield); Radiant Solar (battlefield); Sun Titan (battlefield); Karmic Guide (battlefield); Ashnod's Altar (battlefield)
 Prerequisites: Sefris' first ability hasn't triggered this turn.
@@ -16349,7 +16403,7 @@ Notes: You may instead execute this combo by venturing into Tomb of Annihilation
 
 ## Combo 670-1619-2438-3175-4681
 Cards: Sefris of the Hidden Ways + Radiant Solar + Sun Titan + Karmic Guide + Carrion Feeder
-Color identity: WUB | Bracket: unknown | Popularity: 510 | Commander: legal
+Color identity: WUB | Bracket: unknown | Popularity: 520 | Commander: legal
 Produces: Infinite card draw; Near-infinite Treasure tokens; Near-infinite colored mana; Near-infinite creature tokens; Near-infinite lifegain; Near-infinite lifeloss; Near-infinite +1/+1 counters on creatures you control; Near-infinite lifegain triggers; Near-infinite lifeloss for all players; Infinite draw triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Start: Sefris of the Hidden Ways (battlefield); Radiant Solar (battlefield); Sun Titan (battlefield); Karmic Guide (battlefield); Carrion Feeder (battlefield)
 Prerequisites: Sefris' first ability hasn't triggered this turn.
@@ -16371,7 +16425,7 @@ Notes: You may instead execute this combo by venturing into Tomb of Annihilation
 
 ## Combo 670-1619-2511-3175-4681
 Cards: Sefris of the Hidden Ways + Radiant Solar + Sun Titan + Karmic Guide + Bloodflow Connoisseur
-Color identity: WUB | Bracket: unknown | Popularity: 24 | Commander: legal
+Color identity: WUB | Bracket: unknown | Popularity: 23 | Commander: legal
 Produces: Infinite card draw; Near-infinite Treasure tokens; Near-infinite colored mana; Near-infinite creature tokens; Near-infinite lifegain; Near-infinite lifeloss; Near-infinite +1/+1 counters on creatures you control; Near-infinite lifegain triggers; Near-infinite lifeloss for all players; Infinite draw triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Start: Sefris of the Hidden Ways (battlefield); Radiant Solar (battlefield); Sun Titan (battlefield); Karmic Guide (battlefield); Bloodflow Connoisseur (battlefield)
 Prerequisites: Sefris' first ability hasn't triggered this turn.
@@ -17664,7 +17718,7 @@ Notes: You may instead execute this combo by venturing into Tomb of Annihilation
 
 ## Combo 670-1619-3175-4681-6798
 Cards: Sefris of the Hidden Ways + Radiant Solar + Sun Titan + Karmic Guide + Umbral Collar Zealot
-Color identity: WUB | Bracket: unknown | Popularity: 610 | Commander: legal
+Color identity: WUB | Bracket: unknown | Popularity: 620 | Commander: legal
 Produces: Infinite card draw; Near-infinite Treasure tokens; Near-infinite colored mana; Near-infinite creature tokens; Near-infinite lifegain; Near-infinite lifeloss; Near-infinite +1/+1 counters on creatures you control; Near-infinite lifegain triggers; Near-infinite lifeloss for all players; Infinite draw triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Start: Sefris of the Hidden Ways (battlefield); Radiant Solar (battlefield); Sun Titan (battlefield); Karmic Guide (battlefield); Umbral Collar Zealot (battlefield)
 Prerequisites: Sefris' first ability hasn't triggered this turn.
@@ -18383,7 +18437,7 @@ Notes: If you are currently venturing in a dungeon when starting the combo, you 
 
 ## Combo 670-1619-3668-4753
 Cards: Sefris of the Hidden Ways + Radiant Solar + Flesh Duplicate + Clever Impersonator
-Color identity: WUB | Bracket: unknown | Popularity: 56 | Commander: legal
+Color identity: WUB | Bracket: unknown | Popularity: 57 | Commander: legal
 Produces: Near-infinite lifeloss for all players; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Start: Sefris of the Hidden Ways (battlefield); Radiant Solar (battlefield); Flesh Duplicate (battlefield: as a copy of Radiant Solar); Clever Impersonator (battlefield: as a copy of Radiant Solar)
 Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
@@ -18876,7 +18930,7 @@ Notes: If you are currently venturing in a dungeon when starting the combo, you 
 
 ## Combo 670-1619-3734-4753
 Cards: Sefris of the Hidden Ways + Radiant Solar + Phyrexian Metamorph + Clever Impersonator
-Color identity: WUB | Bracket: unknown | Popularity: 85 | Commander: legal
+Color identity: WUB | Bracket: unknown | Popularity: 86 | Commander: legal
 Produces: Near-infinite lifeloss for all players; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Start: Sefris of the Hidden Ways (battlefield); Radiant Solar (battlefield); Phyrexian Metamorph (battlefield: as a copy of Radiant Solar); Clever Impersonator (battlefield: as a copy of Radiant Solar)
 Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
@@ -19088,7 +19142,7 @@ Steps: Cast Phantom Steed by paying its mana cost.
 
 ## Combo 670-1619-3742-6140
 Cards: Radiant Solar + Sefris of the Hidden Ways + Phantom Steed + Cloister Gargoyle
-Color identity: WUB | Bracket: unknown | Popularity: 99 | Commander: legal | Mana needed: {3}{U}
+Color identity: WUB | Bracket: unknown | Popularity: 100 | Commander: legal | Mana needed: {3}{U}
 Produces: Near-infinite lifeloss for all players; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Start: Radiant Solar (battlefield); Sefris of the Hidden Ways (battlefield); Phantom Steed (hand); Cloister Gargoyle (battlefield)
 Prerequisites: You are currently venturing in Tomb of Annihilation in the Trapped Entry room.
@@ -19973,7 +20027,7 @@ Notes: If you are currently venturing in a dungeon when starting the combo, you 
 
 ## Combo 670-1619-4089-4753
 Cards: Sefris of the Hidden Ways + Radiant Solar + Glasspool Mimic // Glasspool Shore + Clever Impersonator
-Color identity: WUB | Bracket: unknown | Popularity: 84 | Commander: legal
+Color identity: WUB | Bracket: unknown | Popularity: 85 | Commander: legal
 Produces: Near-infinite lifeloss for all players; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Start: Sefris of the Hidden Ways (battlefield); Radiant Solar (battlefield); Glasspool Mimic // Glasspool Shore (battlefield: as a copy of Radiant Solar); Clever Impersonator (battlefield: as a copy of Radiant Solar)
 Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
@@ -20496,7 +20550,7 @@ Notes: If you are currently venturing in a dungeon when starting the combo, you 
 
 ## Combo 670-1619-4284-4753
 Cards: Sefris of the Hidden Ways + Radiant Solar + Clone + Clever Impersonator
-Color identity: WUB | Bracket: unknown | Popularity: 15 | Commander: legal
+Color identity: WUB | Bracket: unknown | Popularity: 16 | Commander: legal
 Produces: Near-infinite lifeloss for all players; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Start: Sefris of the Hidden Ways (battlefield); Radiant Solar (battlefield); Clone (battlefield: as a copy of Radiant Solar); Clever Impersonator (battlefield: as a copy of Radiant Solar)
 Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
@@ -20598,7 +20652,7 @@ Notes: If you are currently venturing in a dungeon when starting the combo, you 
 
 ## Combo 670-1619-4284-6558
 Cards: Sefris of the Hidden Ways + Radiant Solar + Clone + Naga Fleshcrafter
-Color identity: WUB | Bracket: unknown | Popularity: 8 | Commander: legal
+Color identity: WUB | Bracket: unknown | Popularity: 7 | Commander: legal
 Produces: Near-infinite lifeloss for all players; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Start: Sefris of the Hidden Ways (battlefield); Radiant Solar (battlefield); Clone (battlefield: as a copy of Radiant Solar); Naga Fleshcrafter (battlefield: as a copy of Radiant Solar)
 Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
@@ -20632,7 +20686,7 @@ Notes: If you are currently venturing in a dungeon when starting the combo, you 
 
 ## Combo 670-1619-4284-7193
 Cards: Sefris of the Hidden Ways + Radiant Solar + Clone + Omni-Changeling
-Color identity: WUB | Bracket: unknown | Popularity: 2 | Commander: legal
+Color identity: WUB | Bracket: unknown | Popularity: 1 | Commander: legal
 Produces: Near-infinite lifeloss for all players; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Start: Sefris of the Hidden Ways (battlefield); Radiant Solar (battlefield); Clone (battlefield: as a copy of Radiant Solar); Omni-Changeling (battlefield: as a copy of Radiant Solar)
 Prerequisites: You have a way to cause a creature to enter the battlefield under your control.
@@ -23868,6 +23922,17 @@ Steps: Activate Tawnos' second ability by paying {1}{W}{U}{B}, tapping it, sacri
   Activate Tawnos' first ability by paying {2} and tapping it, creating a token copy of the Workhorse token and causing you to mill two cards .
   Repeat from step 2.
 
+## Combo 728-739-6243
+Cards: Valkyrie's Call + Grimgrin, Corpse-Born + Gideon of the Trials
+Color identity: WUB | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Valkyrie's Call (battlefield); Grimgrin, Corpse-Born (battlefield); Gideon of the Trials (battlefield)
+Steps: Activate Gideon of the Trials's second loyalty ability by putting zero loyalty counters on it, causing it to become a 4/4 Human Soldier creature with indestructible that's still a planeswalker until end of turn
+  Activate Grimgrin by sacrificing Gideon of the Trials
+  When Gideon of the Trials dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Gideon of the Trials will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve the Grimgrin ability, untapping it and putting a +1/+1 counter on it.
+  Repeat
+
 ## Combo 728-772-3175
 Cards: Sun Titan + Grimgrin, Corpse-Born + Shade's Form
 Color identity: WUB | Bracket: unknown | Popularity: 2 | Commander: legal
@@ -25658,6 +25723,17 @@ Steps: Activate Grimgrin by sacrificing a Villain without a finality counter on 
   Resolve the Grimgrin ability.
   Repeat.
 
+## Combo 728-4110-6243
+Cards: Valkyrie's Call + Grimgrin, Corpse-Born + Gideon, Martial Paragon
+Color identity: WUB | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Valkyrie's Call (battlefield); Grimgrin, Corpse-Born (battlefield); Gideon, Martial Paragon (battlefield)
+Steps: Activate Gideon, Martial Paragon's second loyalty ability by putting zero loyalty counters on it, causing it to become a 5/5 Human Soldier creature with indestructible that's still a planeswalker until end of turn
+  Activate Grimgrin by sacrificing Gideon, Martial Paragon
+  When Gideon, Martial Paragon dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Gideon, Martial Paragon will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve the Grimgrin ability, untapping it and putting a +1/+1 counter on it.
+  Repeat
+
 ## Combo 728-4112-4375
 Cards: Sharuum the Hegemon + Technomancer + Grimgrin, Corpse-Born
 Color identity: WUB | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {3}{W}{U}{B} plus commander tax if applicable
@@ -26131,6 +26207,50 @@ Steps: Activate Grimgrin by sacrificing Marionette Apprentice.
   When Marionette Apprentice enters, its fabricate ability triggers, putting a +1/+1 counter on it.
   Resolve the Grimgrin ability.
   Repeat.
+
+## Combo 728-6243-6803
+Cards: Valkyrie's Call + Grimgrin, Corpse-Born + Gideon, Champion of Justice
+Color identity: WUB | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Valkyrie's Call (battlefield); Grimgrin, Corpse-Born (battlefield); Gideon, Champion of Justice (battlefield)
+Steps: Activate Gideon, Champion of Justice's second loyalty ability by putting zero loyalty counters on it, causing it to become a Human Soldier creature with power and toughness each equal to the number of loyalty counters on him that's still a planeswalker until end of turn
+  Activate Grimgrin by sacrificing Gideon, Champion of Justice
+  When Gideon, Champion of Justice dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Gideon, Champion of Justice will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve the Grimgrin ability, untapping it and putting a +1/+1 counter on it.
+  Repeat
+
+## Combo 728-6243-8234
+Cards: Valkyrie's Call + Grimgrin, Corpse-Born + Gideon, the Oathsworn
+Color identity: WUB | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Valkyrie's Call (battlefield); Grimgrin, Corpse-Born (battlefield); Gideon, the Oathsworn (battlefield)
+Steps: Activate Gideon, the Oathsworn's first loyalty ability by putting two loyalty counters on it, causing it to become a 5/5 white Soldier creature that's still a planeswalker until end of turn
+  Activate Grimgrin by sacrificing Gideon, the Oathsworn
+  When Gideon, the Oathsworn dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Gideon, the Oathsworn will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve the Grimgrin ability, untapping it and putting a +1/+1 counter on it.
+  Repeat
+
+## Combo 728-6243-8235
+Cards: Valkyrie's Call + Grimgrin, Corpse-Born + Gideon, Ally of Zendikar
+Color identity: WUB | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Valkyrie's Call (battlefield); Grimgrin, Corpse-Born (battlefield); Gideon, Ally of Zendikar (battlefield)
+Steps: Activate Gideon, Ally of Zendikar's first loyalty ability by putting a loyalty counter on it, causing it to become a 5/5 Human Soldier Ally creature with indestructible that's still a planeswalker until end of turn
+  Activate Grimgrin by sacrificing Gideon, Ally of Zendikar
+  When Gideon, Ally of Zendikar dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Gideon, Ally of Zendikar will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve the Grimgrin ability, untapping it and putting a +1/+1 counter on it.
+  Repeat
+
+## Combo 728-6243-8236
+Cards: Valkyrie's Call + Grimgrin, Corpse-Born + Gideon Jura
+Color identity: WUB | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite +1/+1 counters on a creature; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: Valkyrie's Call (battlefield); Grimgrin, Corpse-Born (battlefield); Gideon Jura (battlefield)
+Steps: Activate Gideon Jura's third loyalty ability by putting zero loyalty counters on it, causing it to become a 6/6 Human Soldier creature that's still a planeswalker until end of turn
+  Activate Grimgrin by sacrificing Gideon Jura
+  When Gideon Jura dies, Valkyrie's Call triggers, returning it from your graveyard to the battlefield. Gideon Jura will not be an Angel, as it isn't a creature when it enters, and thus cannot be given a creature type.
+  Resolve the Grimgrin ability, untapping it and putting a +1/+1 counter on it.
+  Repeat
 
 ## Combo 728-6553-7424
 Cards: Brotherhood Outcast + Changing Loyalty + Grimgrin, Corpse-Born
@@ -27221,7 +27341,7 @@ Steps: Activate all your lands by tapping them, adding at least enough mana to c
 
 ## Combo 814-1558
 Cards: Myrel, Shield of Argive + Time Sieve
-Color identity: WUB | Bracket: unknown | Popularity: 750 | Commander: legal
+Color identity: WUB | Bracket: unknown | Popularity: 760 | Commander: legal
 Produces: Infinite turns; Lock
 Start: Myrel, Shield of Argive (battlefield); Time Sieve (battlefield)
 Prerequisites: Myrel does not have summoning sickness and cannot be blocked and killed by an opponent.
@@ -28503,157 +28623,4 @@ Steps: Activate Yahenni by sacrificing Boonweaver Giant
   When Boonweaver Giant enters, it triggers, returning Fool's Demise from your graveyard to the battlefield attached to Boonweaver Giant.
   Resolve the second Fool's Demise ability, doing nothing,.
   Resolve the Yahenni ability from step 1.
-  Repeat.
-
-## Combo 891-1703-5686
-Cards: Boonweaver Giant + Shilgengar, Sire of Famine + Fool's Demise
-Color identity: WUB | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite artifact tokens; Infinite Blood tokens; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Boonweaver Giant (battlefield); Shilgengar, Sire of Famine (battlefield); Fool's Demise (battlefield: attached to Boonweaver Giant)
-Steps: Activate Shilgengar by sacrificing Boonweaver Giant
-  When Boonweaver Giant dies, Fool's Demise's first and second ability triggers.
-  Resolve the first trigger, returning Boonweaver Giant from your graveyard to the battlefield
-  When Boonweaver Giant enters, it triggers, returning Fool's Demise from your graveyard to the battlefield attached to Boonweaver Giant.
-  Resolve the second Fool's Demise ability, doing nothing,.
-  Resolve the Shilgengar ability from step 1.
-  Repeat.
-
-## Combo 891-1703-6797
-Cards: Boonweaver Giant + Phantom Train + Fool's Demise
-Color identity: WUB | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Boonweaver Giant (battlefield); Phantom Train (battlefield); Fool's Demise (battlefield: attached to Boonweaver Giant)
-Steps: Activate Phantom Train by sacrificing Boonweaver Giant
-  When Boonweaver Giant dies, Fool's Demise's first and second ability triggers.
-  Resolve the first trigger, returning Boonweaver Giant from your graveyard to the battlefield
-  When Boonweaver Giant enters, it triggers, returning Fool's Demise from your graveyard to the battlefield attached to Boonweaver Giant.
-  Resolve the second Fool's Demise ability, doing nothing,.
-  Resolve the Phantom Train ability from step 1.
-  Repeat.
-
-## Combo 891-1703-6798
-Cards: Boonweaver Giant + Umbral Collar Zealot + Fool's Demise
-Color identity: WUB | Bracket: unknown | Popularity: 1 | Commander: legal
-Produces: Infinite surveil; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Boonweaver Giant (battlefield); Umbral Collar Zealot (battlefield); Fool's Demise (battlefield: attached to Boonweaver Giant)
-Steps: Activate Umbral Collar Zealot by sacrificing Boonweaver Giant
-  When Boonweaver Giant dies, Fool's Demise's first and second ability triggers.
-  Resolve the first trigger, returning Boonweaver Giant from your graveyard to the battlefield
-  When Boonweaver Giant enters, it triggers, returning Fool's Demise from your graveyard to the battlefield attached to Boonweaver Giant.
-  Resolve the second Fool's Demise ability, doing nothing,.
-  Resolve the Umbral Collar Zealot ability from step 1.
-  Repeat.
-
-## Combo 891-2292-2961
-Cards: Boonweaver Giant + Viscera Seer + False Demise
-Color identity: WUB | Bracket: unknown | Popularity: 2 | Commander: legal
-Produces: Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite scry 1
-Start: Boonweaver Giant (battlefield); Viscera Seer (battlefield); False Demise (battlefield: attached to Boonweaver Giant)
-Steps: Activate Viscera Seer by sacrificing Boonweaver Giant
-  When Boonweaver Giant dies, False Demise triggers, returning Boonweaver Giant from your graveyard to the battlefield
-  When Boonweaver Giant enters, it triggers, returning False Demise from your graveyard to the battlefield attached to Boonweaver Giant.
-  Resolve the Viscera Seer ability from step 1.
-  Repeat.
-
-## Combo 891-2438-2961
-Cards: Boonweaver Giant + Carrion Feeder + False Demise
-Color identity: WUB | Bracket: unknown | Popularity: 1 | Commander: legal
-Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Boonweaver Giant (battlefield); Carrion Feeder (battlefield); False Demise (battlefield: attached to Boonweaver Giant)
-Steps: Activate Carrion Feeder by sacrificing Boonweaver Giant
-  When Boonweaver Giant dies, False Demise triggers, returning Boonweaver Giant from your graveyard to the battlefield
-  When Boonweaver Giant enters, it triggers, returning False Demise from your graveyard to the battlefield attached to Boonweaver Giant.
-  Resolve the Carrion Feeder ability from step 1.
-  Repeat.
-
-## Combo 891-2511-2961
-Cards: Boonweaver Giant + Bloodflow Connoisseur + False Demise
-Color identity: WUB | Bracket: unknown | Popularity: 2 | Commander: legal
-Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Boonweaver Giant (battlefield); Bloodflow Connoisseur (battlefield); False Demise (battlefield: attached to Boonweaver Giant)
-Steps: Activate Bloodflow Connoisseur by sacrificing Boonweaver Giant
-  When Boonweaver Giant dies, False Demise triggers, returning Boonweaver Giant from your graveyard to the battlefield
-  When Boonweaver Giant enters, it triggers, returning False Demise from your graveyard to the battlefield attached to Boonweaver Giant.
-  Resolve the Bloodflow Connoisseur ability from step 1.
-  Repeat.
-
-## Combo 891-2921-2961
-Cards: Boonweaver Giant + Bartolomé del Presidio + False Demise
-Color identity: WUB | Bracket: unknown | Popularity: 1 | Commander: legal
-Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Boonweaver Giant (battlefield); Bartolomé del Presidio (battlefield); False Demise (battlefield: attached to Boonweaver Giant)
-Steps: Activate Bartolomé del Presidio by sacrificing Boonweaver Giant
-  When Boonweaver Giant dies, False Demise triggers, returning Boonweaver Giant from your graveyard to the battlefield
-  When Boonweaver Giant enters, it triggers, returning False Demise from your graveyard to the battlefield attached to Boonweaver Giant.
-  Resolve the Bartolomé del Presidio ability from step 1.
-  Repeat.
-
-## Combo 891-2961-3967
-Cards: Boonweaver Giant + Yahenni, Undying Partisan + False Demise
-Color identity: WUB | Bracket: unknown | Popularity: 2 | Commander: legal
-Produces: Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Boonweaver Giant (battlefield); Yahenni, Undying Partisan (battlefield); False Demise (battlefield: attached to Boonweaver Giant)
-Steps: Activate Yahenni by sacrificing Boonweaver Giant
-  When Boonweaver Giant dies, False Demise triggers, returning Boonweaver Giant from your graveyard to the battlefield
-  When Boonweaver Giant enters, it triggers, returning False Demise from your graveyard to the battlefield attached to Boonweaver Giant.
-  Resolve the Yahenni ability from step 1.
-  Repeat.
-
-## Combo 891-2961-5686
-Cards: Boonweaver Giant + Shilgengar, Sire of Famine + False Demise
-Color identity: WUB | Bracket: unknown | Popularity: 1 | Commander: legal
-Produces: Infinite artifact tokens; Infinite Blood tokens; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Boonweaver Giant (battlefield); Shilgengar, Sire of Famine (battlefield); False Demise (battlefield: attached to Boonweaver Giant)
-Steps: Activate Shilgengar by sacrificing Boonweaver Giant
-  When Boonweaver Giant dies, False Demise triggers, returning Boonweaver Giant from your graveyard to the battlefield
-  When Boonweaver Giant enters, it triggers, returning False Demise from your graveyard to the battlefield attached to Boonweaver Giant.
-  Resolve the Shilgengar ability from step 1.
-  Repeat.
-
-## Combo 891-2961-6797
-Cards: Boonweaver Giant + Phantom Train + False Demise
-Color identity: WUB | Bracket: unknown | Popularity: 1 | Commander: legal
-Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Boonweaver Giant (battlefield); Phantom Train (battlefield); False Demise (battlefield: attached to Boonweaver Giant)
-Steps: Activate Phantom Train by sacrificing Boonweaver Giant
-  When Boonweaver Giant dies, False Demise triggers, returning Boonweaver Giant from your graveyard to the battlefield
-  When Boonweaver Giant enters, it triggers, returning False Demise from your graveyard to the battlefield attached to Boonweaver Giant.
-  Resolve the Phantom Train ability from step 1.
-  Repeat.
-
-## Combo 891-2961-6798
-Cards: Boonweaver Giant + Umbral Collar Zealot + False Demise
-Color identity: WUB | Bracket: unknown | Popularity: 2 | Commander: legal
-Produces: Infinite surveil; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers
-Start: Boonweaver Giant (battlefield); Umbral Collar Zealot (battlefield); False Demise (battlefield: attached to Boonweaver Giant)
-Steps: Activate Umbral Collar Zealot by sacrificing Boonweaver Giant
-  When Boonweaver Giant dies, False Demise triggers, returning Boonweaver Giant from your graveyard to the battlefield
-  When Boonweaver Giant enters, it triggers, returning False Demise from your graveyard to the battlefield attached to Boonweaver Giant.
-  Resolve the Umbral Collar Zealot ability from step 1.
-  Repeat.
-
-## Combo 913-1358-2034-2073--90
-Cards: Sydri, Galvanic Genius + Salvaging Station + Signpost Scarecrow + Ashnod's Altar
-Color identity: WUB | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {U}
-Produces: Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
-Requires: Noncreature Artifact with MV<=1 (battlefield)
-Start: Sydri, Galvanic Genius (battlefield); Salvaging Station (battlefield); Signpost Scarecrow (battlefield); Ashnod's Altar (battlefield)
-Steps: Activate Salvaging Station by tapping it, returning the mana value 1 artifact from your graveyard to the battlefield.
-  Activate Sydri's first ability by paying {U}, causing the artifact to become an artifact creature until end of turn.
-  Activate Ashnod's Altar by sacrificing the artifact, adding {C}{C}.
-  When the artifact dies, Salvaging Station triggers, untapping Salvaging Station.
-  Activate Signpost Scarecrow by paying {2}, adding {U}.
-  Repeat.
-
-## Combo 913-1358-2073-4659--90
-Cards: Sydri, Galvanic Genius + Salvaging Station + Signpost Scarecrow + Krark-Clan Ironworks
-Color identity: WUB | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {U}
-Produces: Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
-Requires: Noncreature Artifact with MV<=1 (battlefield)
-Start: Sydri, Galvanic Genius (battlefield); Salvaging Station (battlefield); Signpost Scarecrow (battlefield); Krark-Clan Ironworks (battlefield)
-Steps: Activate Salvaging Station by tapping it, returning the mana value 1 artifact from your graveyard to the battlefield.
-  Activate Sydri's first ability by paying {U}, causing the artifact to become an artifact creature until end of turn.
-  Activate Krark-Clan Ironworks by sacrificing the artifact, adding {C}{C}.
-  When the artifact dies, Salvaging Station triggers, untapping Salvaging Station.
-  Activate Signpost Scarecrow by paying {2}, adding {U}.
   Repeat.

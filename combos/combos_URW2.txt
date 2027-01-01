@@ -1,3 +1,739 @@
+## Combo 1741-1809-1987-6751
+Cards: Cloud of Faeries + Ghostly Flicker + Starfield Vocalist + Returned Pastcaller
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}
+Produces: Infinite mana lands you control can produce; Infinite casts of any instants and/or sorcery cards in your hand or graveyard; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count
+Start: Cloud of Faeries (battlefield); Ghostly Flicker (hand); Starfield Vocalist (battlefield); Returned Pastcaller (battlefield)
+Prerequisites: You control up to two lands that can tap to produce at least {1}{U}.
+Steps: Activate up to two lands by tapping them, adding at least {1}{U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Returned Pastcaller and Cloud of Faeries.
+  When Returned Pastcaller and Cloud of Faeries enter the battlefield, their abilities trigger twice each due to Starfield Vocalist
+  Resolve the first Returned Pastcaller trigger, returning Ghostly Flicker from your graveyard to your hand.
+  Resolve the second Returned Pastcaller trigger, returning any other instant or sorcery card from your graveyard to your hand.
+  Resolve the first Cloud of Faeries trigger, untapping up to two lands.
+  Activate up to two lands by tapping them, adding at least {1}{U}.
+  Resolve the second Cloud of Faeries trigger, untapping up to two lands.
+  Repeat.
+
+## Combo 1741-2232-5778
+Cards: Zinnia, Valley's Voice + Cloudstone Curio + Cloud of Faeries
+Color identity: URW | Bracket: unknown | Popularity: 370 | Commander: legal | Mana needed: {2}
+Produces: Infinite creature tokens; Infinite creature LTB; Infinite creature ETB; Infinite storm count; Infinite power for any creature
+Start: Zinnia, Valley's Voice (battlefield); Cloudstone Curio (battlefield); Cloud of Faeries (hand)
+Prerequisites: You control up to two lands that can tap to produce at least {1}{U}.
+Steps: Activate up to two lands by tapping them, adding at least {1}{U}.
+  Cast Cloud of Faeries by paying {1}{U} plus an additional {2} for its offspring cost.
+  When Cloud of Faeries enters the battlefield, it triggers twice and Cloudstone Curio triggers once.
+  Resolve the Cloudstone Curio trigger, returning nothing to your hand.
+  Resolve the first Cloud of Faeries trigger, untapping up to two lands.
+  Holding priority, activate up to two lands by tapping them, adding at least {1}{U}.
+  Resolve the second Cloud of Faeries trigger, creating a token copy of it that is 1/1.
+  When the Cloud of Faeries token enters the battlefield, it and Cloudstone Curio trigger.
+  Resolve the Cloudstone Curio trigger, returning the nontoken Cloud of Faeries from the battlefield to your hand.
+  Resolve the Cloud of Faeries token's trigger, untapping up to two lands.
+  Repeat.
+
+## Combo 1741-2617-4613-5917
+Cards: The Jolly Balloon Man + Agatha's Soul Cauldron + Midnight Guard + Cloud of Faeries
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite mana lands you control can produce; Infinite creature tokens with haste; Infinite copies of most creatures you control with haste; Infinite untap of lands you control; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
+Start: The Jolly Balloon Man (exile: exiled by Agatha's Soul Cauldron); Agatha's Soul Cauldron (battlefield); Midnight Guard (battlefield); Cloud of Faeries (battlefield)
+Prerequisites: Midnight Guard has at least one +1/+1 counter on it.
+  Midnight Guard does not have summoning sickness.
+  You control at least one mana-producing land.
+Steps: Activate up to two lands by tapping them, adding at least {1}.
+  Activate Midnight Guard using The Jolly Balloon Man's ability by paying {1} and tapping it, creating a token copy of Cloud of Faeries that is a 1/1 Balloon with flying and haste in addition to its other types.
+  When the Cloud of Faeries token enters the battlefield, it and Midnight Guard trigger.
+  Resolve the Cloud of Faeries token's trigger, untapping up to two lands.
+  Resolve the Midnight Guard trigger, untapping it.
+  Repeat.
+Notes: Once you have infinite mana, you may target any other creature using step 1 instead.
+
+## Combo 1741-2713-4013
+Cards: Cloud of Faeries + Eldrazi Displacer + Zirda, the Dawnwaker
+Color identity: URW | Bracket: unknown | Popularity: 20 | Commander: legal
+Produces: Infinite mana lands you control can produce; Infinite untap of lands you control; Infinite creature LTB; Infinite creature ETB; Infinite blinking
+Start: Cloud of Faeries (battlefield); Eldrazi Displacer (battlefield); Zirda, the Dawnwaker (battlefield)
+Prerequisites: You control up to two lands that can tap to produce at least {C}
+Steps: Activate up to two lands by tapping them, adding at least {C}.
+  Activate Eldrazi Displacer by paying {C}, blinking Cloud of Faeries.
+  When Cloud of Faeries enters the battlefield, it triggers, untapping up to two lands.
+  Repeat.
+
+## Combo 1744-2560-3149-3994
+Cards: Precursor Golem + Rite of Replication + Chandra's Ignition + Avacyn, Angel of Hope
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {10}{U}{U}{R}{R}
+Produces: Near-infinite damage; Near-infinite magecraft triggers
+Start: Precursor Golem (battlefield); Rite of Replication (hand); Chandra's Ignition (hand); Avacyn, Angel of Hope (battlefield)
+Steps: Cast Rite of Replication with kicker by paying {7}{U}{U}, targeting Precursor Golem.
+  Precursor Golem's second ability triggers, creating a kicked copy of Rite of Replication targeting every other Golem.
+  Resolve the first Rite of Replication, creating five token copies of the Golem it is targeting.
+  If the Golem was Percursor Golem, the Percursor Golem tokens enter the battlefield, triggering their first abilities, creating a total of ten 3/3 Golem artifact creature tokens.
+  Repeat from step 3 for each other Rite of Replication.
+  Cast Chandra's Ignition by paying {3}{R}{R}, targeting any Golem.
+  The six Percursor Golems' second abilities each trigger, creating six copies of Chandra's Ignition targeting every other Golem.
+  Resolve the first Chandra's Ignition, causing the Golem to deal damage equal to its power to each other creature and each opponent.
+  Repeat step 8 for each remaining Chandra's Ignition.
+
+## Combo 1744-3604-6567
+Cards: Dragonhawk, Fate's Tempest + Rite of Replication + Cadric, Soul Kindler
+Color identity: URW | Bracket: unknown | Popularity: 2 | Commander: legal | Mana needed: {7}{U}{U}
+Produces: Near-infinite damage; Cast a subset of spells in your library
+Start: Dragonhawk, Fate's Tempest (battlefield); Rite of Replication (hand); Cadric, Soul Kindler (battlefield)
+Steps: Cast Rite of Replication with kicker by paying {7}{U}{U}, creating five token copies of Dragonhawk.
+  When the Dragonhawk tokens enter the battlefield, they each trigger.
+  Resolve the first trigger, exiling a number of cards from the top of your library with the ability to play them until your next end step.
+  Repeat step 3 for each remaining trigger.
+  At the beginning of your end step, each Dragonhawk token triggers, dealing 2 damage to each opponent for each card exiled by the Dragonhawk tokens that were not played.
+Notes: Assuming you control no other creatures with power 4 or greater, this combo can deal up to 70 damage to each opponent. This is reduced by 2 for each card you play that is exiled. For every additional creature you control with power 4 or greater, this combo deals up to an additional 10 damage per creature to each opponent.
+
+## Combo 1750-1979-2103-5261
+Cards: Efreet Flamepainter + Isochron Scepter + Pull from Eternity + Capture of Jingzhou
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {2} each turn
+Produces: Infinite turns; Lock
+Start: Efreet Flamepainter (battlefield); Isochron Scepter (battlefield); Pull from Eternity (exile: exiled by Isochron Scepter); Capture of Jingzhou (graveyard)
+Prerequisites: Efreet Flamepainter does not have summoning sickness and cannot be blocked by an opponent.
+Steps: Deal combat damage to an opponent using Efreet Flamepainter.
+  Efreet Flamepainter triggers, causing you to cast Capture of Jingzhou from your graveyard without paying its mana cost.
+  Resolve Capture of Jingzhou, causing you to take an extra turn after this one and exile it.
+  Activate Isochron Scepter by paying {2} and tapping it, casting a copy of Pull from Eternity without paying its mana cost.
+  Resolve Pull from Eternity, putting Capture of Jingzhou from exile into your graveyard.
+  Repeat each turn.
+
+## Combo 1750-1979-2104-5261
+Cards: Efreet Flamepainter + Isochron Scepter + Pull from Eternity + Temporal Manipulation
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {2} each turn
+Produces: Infinite turns; Lock
+Start: Efreet Flamepainter (battlefield); Isochron Scepter (battlefield); Pull from Eternity (exile: exiled by Isochron Scepter); Temporal Manipulation (graveyard)
+Prerequisites: Efreet Flamepainter does not have summoning sickness and cannot be blocked by an opponent.
+Steps: Deal combat damage to an opponent using Efreet Flamepainter.
+  Efreet Flamepainter triggers, causing you to cast Temporal Manipulation from your graveyard without paying its mana cost.
+  Resolve Temporal Manipulation, causing you to take an extra turn after this one and exile it.
+  Activate Isochron Scepter by paying {2} and tapping it, casting a copy of Pull from Eternity without paying its mana cost.
+  Resolve Pull from Eternity, putting Temporal Manipulation from exile into your graveyard.
+  Repeat each turn.
+
+## Combo 1750-1979-2365-5261
+Cards: Efreet Flamepainter + Isochron Scepter + Pull from Eternity + Expropriate
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {2} each turn
+Produces: Infinite turns; Lock
+Start: Efreet Flamepainter (battlefield); Isochron Scepter (battlefield); Pull from Eternity (exile: exiled by Isochron Scepter); Expropriate (graveyard)
+Prerequisites: Efreet Flamepainter does not have summoning sickness and cannot be blocked by an opponent.
+Steps: Deal combat damage to an opponent using Efreet Flamepainter.
+  Efreet Flamepainter triggers, causing you to cast Expropriate from your graveyard without paying its mana cost.
+  Resolve Expropriate, causing you to take an extra turn after this one and exile it.
+  Activate Isochron Scepter by paying {2} and tapping it, casting a copy of Pull from Eternity without paying its mana cost.
+  Resolve Pull from Eternity, putting Expropriate from exile into your graveyard.
+  Repeat each turn.
+
+## Combo 1750-1979-2575-5261
+Cards: Efreet Flamepainter + Isochron Scepter + Pull from Eternity + Temporal Mastery
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {2} each turn
+Produces: Infinite turns; Lock
+Start: Efreet Flamepainter (battlefield); Isochron Scepter (battlefield); Pull from Eternity (exile: exiled by Isochron Scepter); Temporal Mastery (graveyard)
+Prerequisites: Efreet Flamepainter does not have summoning sickness and cannot be blocked by an opponent.
+Steps: Deal combat damage to an opponent using Efreet Flamepainter.
+  Efreet Flamepainter triggers, causing you to cast Temporal Mastery from your graveyard without paying its mana cost.
+  Resolve Temporal Mastery, causing you to take an extra turn after this one and exile it.
+  Activate Isochron Scepter by paying {2} and tapping it, casting a copy of Pull from Eternity without paying its mana cost.
+  Resolve Pull from Eternity, putting Temporal Mastery from exile into your graveyard.
+  Repeat each turn.
+
+## Combo 1750-1979-2631-5261
+Cards: Efreet Flamepainter + Isochron Scepter + Pull from Eternity + Alrund's Epiphany
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {2} each turn
+Produces: Infinite turns; Lock
+Start: Efreet Flamepainter (battlefield); Isochron Scepter (battlefield); Pull from Eternity (exile: exiled by Isochron Scepter); Alrund's Epiphany (graveyard)
+Prerequisites: Efreet Flamepainter does not have summoning sickness and cannot be blocked by an opponent.
+Steps: Deal combat damage to an opponent using Efreet Flamepainter.
+  Efreet Flamepainter triggers, causing you to cast Alrund's Epiphany from your graveyard without paying its mana cost.
+  Resolve Alrund's Epiphany, causing you to create two 1/1 Bird creature tokens, take an extra turn after this one and exile Alrund's Epiphany.
+  Activate Isochron Scepter by paying {2} and tapping it, casting a copy of Pull from Eternity without paying its mana cost.
+  Resolve Pull from Eternity, putting Alrund's Epiphany from exile into your graveyard.
+  Repeat each turn.
+
+## Combo 1750-1979-3617-5261
+Cards: Efreet Flamepainter + Isochron Scepter + Pull from Eternity + Time Walk
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: not legal | Mana needed: {2} each turn
+Produces: Infinite turns; Lock
+Start: Efreet Flamepainter (battlefield); Isochron Scepter (battlefield); Pull from Eternity (exile: exiled by Isochron Scepter); Time Walk (graveyard)
+Prerequisites: Efreet Flamepainter does not have summoning sickness and cannot be blocked by an opponent.
+Steps: Deal combat damage to an opponent using Efreet Flamepainter.
+  Efreet Flamepainter triggers, causing you to cast Time Walk from your graveyard without paying its mana cost.
+  Resolve Time Walk, causing you to take an extra turn after this one and exile it.
+  Activate Isochron Scepter by paying {2} and tapping it, casting a copy of Pull from Eternity without paying its mana cost.
+  Resolve Pull from Eternity, putting Time Walk from exile into your graveyard.
+  Repeat each turn.
+
+## Combo 1750-1979-4084-5261
+Cards: Efreet Flamepainter + Isochron Scepter + Pull from Eternity + Part the Waterveil
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {2} each turn
+Produces: Infinite turns; Lock
+Start: Efreet Flamepainter (battlefield); Isochron Scepter (battlefield); Pull from Eternity (exile: exiled by Isochron Scepter); Part the Waterveil (graveyard)
+Prerequisites: Efreet Flamepainter does not have summoning sickness and cannot be blocked by an opponent.
+Steps: Deal combat damage to an opponent using Efreet Flamepainter.
+  Efreet Flamepainter triggers, causing you to cast Part the Waterveil from your graveyard without paying its mana cost.
+  Resolve Part the Waterveil, causing you to take an extra turn after this one and exile it.
+  Activate Isochron Scepter by paying {2} and tapping it, casting a copy of Pull from Eternity without paying its mana cost.
+  Resolve Pull from Eternity, putting Part the Waterveil from exile into your graveyard.
+  Repeat each turn.
+
+## Combo 1750-1979-4377-5261
+Cards: Efreet Flamepainter + Isochron Scepter + Pull from Eternity + Walk the Aeons
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {2} each turn
+Produces: Infinite turns; Lock
+Start: Efreet Flamepainter (battlefield); Isochron Scepter (battlefield); Pull from Eternity (exile: exiled by Isochron Scepter); Walk the Aeons (graveyard)
+Prerequisites: Efreet Flamepainter does not have summoning sickness and cannot be blocked by an opponent.
+Steps: Deal combat damage to an opponent using Efreet Flamepainter.
+  Efreet Flamepainter triggers, causing you to cast Walk the Aeons from your graveyard without paying its mana cost.
+  Resolve Walk the Aeons, causing you to take an extra turn after this one and exile it.
+  Activate Isochron Scepter by paying {2} and tapping it, casting a copy of Pull from Eternity without paying its mana cost.
+  Resolve Pull from Eternity, putting Walk the Aeons from exile into your graveyard.
+  Repeat each turn.
+
+## Combo 1750-1979-4872-5261
+Cards: Efreet Flamepainter + Isochron Scepter + Pull from Eternity + Time Warp
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {2} each turn
+Produces: Infinite turns; Lock
+Start: Efreet Flamepainter (battlefield); Isochron Scepter (battlefield); Pull from Eternity (exile: exiled by Isochron Scepter); Time Warp (graveyard)
+Prerequisites: Efreet Flamepainter does not have summoning sickness and cannot be blocked by an opponent.
+Steps: Deal combat damage to an opponent using Efreet Flamepainter.
+  Efreet Flamepainter triggers, causing you to cast Time Warp from your graveyard without paying its mana cost.
+  Resolve Time Warp, causing you to take an extra turn after this one and exile it.
+  Activate Isochron Scepter by paying {2} and tapping it, casting a copy of Pull from Eternity without paying its mana cost.
+  Resolve Pull from Eternity, putting Time Warp from exile into your graveyard.
+  Repeat each turn.
+
+## Combo 1750-1979-5261-6070
+Cards: Efreet Flamepainter + Isochron Scepter + Pull from Eternity + Twice Upon a Time // Unlikely Meeting
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {2} each turn
+Produces: Infinite turns; Lock
+Start: Efreet Flamepainter (battlefield); Isochron Scepter (battlefield); Pull from Eternity (exile: exiled by Isochron Scepter); Twice Upon a Time // Unlikely Meeting (graveyard)
+Prerequisites: You control at least two Doctors.
+  Efreet Flamepainter does not have summoning sickness and cannot be blocked by an opponent.
+Steps: Deal combat damage to an opponent using Efreet Flamepainter.
+  Efreet Flamepainter triggers, causing you to cast Unlikely Meeting from your graveyard without paying its mana cost.
+  Resolve Unlikely Meeting, causing you to take an extra turn after this one and exile it.
+  Activate Isochron Scepter by paying {2} and tapping it, casting a copy of Pull from Eternity without paying its mana cost.
+  Resolve Pull from Eternity, putting Unlikely Meeting from exile into your graveyard.
+  Repeat each turn.
+
+## Combo 1750-1980-5530-6346
+Cards: Shiko, Paragon of the Way + Pull from Eternity + Another Round + Swarm Intelligence
+Color identity: URW | Bracket: unknown | Popularity: 14 | Commander: legal | Mana needed: {2}{U}{R}{W} plus enough mana to pay for commander tax if applicable
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite storm count; Infinite magecraft triggers; Infinite blinking
+Start: Shiko, Paragon of the Way (hand, command zone); Pull from Eternity (graveyard); Another Round (graveyard); Swarm Intelligence (battlefield)
+Steps: Cast Shiko either from your hand or from the command zone by paying {2}{U}{R}{W} plus commander tax, if applicable.
+  When Shiko enters the battlefield, it triggers, exiling Another Round from your graveyard and casting a copy of it without paying its mana cost.
+  Swarm Intelligence triggers, copying the Another Round spell.
+  Resolve the first copy of Another Round, blinking Shiko.
+  When Shiko enters the battlefield, it triggers, exiling Pull from Eternity from your graveyard and casting a copy of it without paying its mana cost.
+  Swarm Intelligence triggers, copying the Pull from Eternity spell.
+  Resolve both copies of Pull from Eternity, returning the original Pull from Eternity and Another Round from exile to your graveyard.
+  Resolve the second copy of Another Round from step 2, blinking Shiko.
+  Repeat from step 2.
+
+## Combo 1750-2365-4903-5261
+Cards: Isochron Scepter + Pull from Eternity + Backdraft Hellkite + Expropriate
+Color identity: URW | Bracket: unknown | Popularity: 1 | Commander: legal | Mana needed: {9}{U}{U}
+Produces: Infinite turns; Lock
+Start: Isochron Scepter (battlefield); Pull from Eternity (exile: exiled by Isochron Scepter); Backdraft Hellkite (battlefield); Expropriate (hand)
+Steps: Cast your Expropriate and vote for extra turn.
+  Move to extra turn.
+  Tap isochron to move your extra turn spell from exile to your graveyard.
+  Attack with Backdraft Hellkite to give your extra turn flashback, then cast it.
+
+## Combo 1750-2430-3452-3584-4276
+Cards: Spellweaver Volute + Pull from Eternity + Thousand-Year Storm + Petals of Insight + Turnabout
+Color identity: URW | Bracket: unknown | Popularity: 8 | Commander: legal | Mana needed: {4}{U}
+Produces: Cast any instant cards from your graveyard, your library, exile, and opponents' graveyards infinite times; Infinite mana lands you control can produce; Near-infinite card draw; Infinite untap of lands, creatures, and artifacts you control; Infinite storm count; Near-infinite draw triggers
+Start: Spellweaver Volute (battlefield); Pull from Eternity (graveyard); Thousand-Year Storm (battlefield); Petals of Insight (hand); Turnabout (graveyard)
+Prerequisites: Two additional instant cards in graveyard.
+  Spellweaver Volute attached to Turnabout.
+  You control lands that can tap to add at least {6}{U}{U}.
+Steps: Cast Petals of Insight by paying {4}{U}.
+  Thousand-Year Storm and Spellweaver Volute trigger.
+  Resolve Spellweaver Volute's trigger, casting a copy of Turnabout, exiling Turnabout, and attaching Spellweaver Volute to Pull from Eternity.
+  Thousand-Year Storm triggers, copying Turnabout for each other instant and sorcery spell you've cast before it this turn.
+  Activate your lands by tapping them to add mana.
+  Resolve a copy of Turnabout, untapping all lands you control.
+  Repeat the previous two steps for each remaining Turnabout on the stack, resulting in at least {U}{U}{U} plus twelve generic mana available.
+  Resolve the remaining Thousand-Year Storm trigger, copying Petals of Insight for each other instant and sorcery spell you've cast before it this turn.
+  Resolve all non-card copies of Petals of Insight, drawing three cards for each one.
+  Resolve the original Petals of Insight, returning it to your hand.
+  Cast Petals of Insight by paying {4}{U}.
+  Thousand-Year Storm and Spellweaver Volute trigger.
+  Resolve Spellweaver Volute's trigger, casting a copy of Pull from Eternity, exiling Pull from Eternity, and attaching Spellweaver Volute to any instant card in your graveyard.
+  Thousand-Year Storm triggers, copying Pull from Eternity for each other instant and sorcery spell you've cast before it this turn.
+  Resolve all copies of Pull from Eternity, returning Pull from Eternity, Turnabout, and (if possible) any other instant card from exile to your graveyard.
+  Resolve the remaining Thousand-Year Storm trigger, copying Petals of Insight for each other instant and sorcery spell you've cast before it this turn.
+  Resolve all non-card copies of Petals of Insight, drawing three cards for each one.
+  Resolve the original Petals of Insight, returning it to your hand.
+  Cast Petals of Insight by paying {4}{U}.
+  Thousand-Year Storm and Spellweaver Volute trigger.
+  Resolve Spellweaver Volute's trigger, casting a copy of the instant it is attached to, exiling that instant card, and attaching Spellweaver Volute to Turnabout.
+  Thousand-Year Storm triggers, copying the instant for each other instant and sorcery spell you've cast before it this turn.
+  Resolve all copies of the instant.
+  Resolve the remaining Thousand-Year Storm trigger, copying Petals of Insight for each other instant or sorcery you've cast before it this turn.
+  Resolve all non-card copies of Petals of Insight, drawing three cards for each one.
+  Resolve the original Petals of Insight, returning it to your hand.
+  Repeat, choosing not to draw cards with Petals of Insight when needed to avoid losing the game.
+
+## Combo 1750-2575-4903-5261
+Cards: Isochron Scepter + Pull from Eternity + Backdraft Hellkite + Temporal Mastery
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {7}{U}{U}
+Produces: Infinite turns; Lock
+Start: Isochron Scepter (battlefield); Pull from Eternity (exile: exiled by Isochron Scepter); Backdraft Hellkite (battlefield); Temporal Mastery (hand)
+Steps: Cast the extra turn spell and move to your extra turn.
+  Activate Isochron Sceptre to cast Pull from Eternity, putting the extra turn spell from exile to your graveyard.
+  Attack with Backdraft Hellkite to give your extra turn flashback, then cast it.
+  Repeat for infinite turns.
+
+## Combo 1750-3584-5530-6346
+Cards: Shiko, Paragon of the Way + Pull from Eternity + Another Round + Thousand-Year Storm
+Color identity: URW | Bracket: unknown | Popularity: 110 | Commander: legal | Mana needed: {2}{U}{R}{W} plus enough mana to pay for commander tax if applicable
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite storm count; Infinite magecraft triggers; Infinite blinking
+Start: Shiko, Paragon of the Way (hand, command zone); Pull from Eternity (graveyard); Another Round (graveyard); Thousand-Year Storm (battlefield)
+Prerequisites: You have cast an instant or sorcery spell this turn.
+Steps: Cast Shiko either from your hand or from the command zone by paying {2}{U}{R}{W} plus commander tax, if applicable.
+  When Shiko enters the battlefield, it triggers, exiling Another Round from your graveyard and casting a copy of it without paying its mana cost.
+  Thousand-Year Storm triggers, copying the Another Round spell at least once.
+  Resolve the first copy of Another Round, blinking Shiko.
+  When Shiko enters the battlefield, it triggers, exiling Pull from Eternity from your graveyard and casting a copy of it without paying its mana cost.
+  Thousand-Year Storm triggers, copying the Pull from Eternity spell at least twice.
+  Resolve all copies of Pull from Eternity, returning the original Pull from Eternity and Another Round from exile to your graveyard.
+  Resolve the second copy of Another Round from step 2, blinking Shiko.
+  Repeat from step 2.
+
+## Combo 1750-4084-4903-5261
+Cards: Isochron Scepter + Pull from Eternity + Backdraft Hellkite + Part the Waterveil
+Color identity: URW | Bracket: unknown | Popularity: 1 | Commander: legal | Mana needed: {6}{U}{U}
+Produces: Infinite turns; Lock
+Start: Isochron Scepter (battlefield); Pull from Eternity (exile: exiled by Isochron Scepter); Backdraft Hellkite (battlefield); Part the Waterveil (hand)
+Steps: Cast the extra turn spell and move to your extra turn.
+  Activate Isochron Sceptre to cast Pull from Eternity, putting the extra turn spell from exile to your graveyard.
+  Attack with Backdraft Hellkite to give your extra turn flashback, then cast it.
+  Repeat for infinite turns.
+
+## Combo 1760-1987-4364
+Cards: Aurelia, the Warleader + Surge to Victory + Ghostly Flicker
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {4}{R}{R}
+Produces: Infinite combat damage; Infinite combat phases; Infinite mana lands you control can produce; Infinite blinking of permanents; Infinite creature ETB; Infinite landfall triggers; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count
+Start: Aurelia, the Warleader (battlefield); Surge to Victory (hand); Ghostly Flicker (graveyard)
+Prerequisites: An opponent is unable to block and kill Aurelia.
+Steps: Cast Surge to Victory by paying {4}{R}{R}, exiling Ghostly Flicker from your graveyard and giving creatures you control +3/+0 until end of turn.
+  Declare Aurelia as an attacker.
+  Aurelia triggers, untapping all creatures you control and causing you to get an additional combat phase after this one.
+  Deal combat damage to an opponent using Aurelia.
+  Surge to Victory triggers, casting a copy of Ghostly Flicker without paying its mana cost.
+  Resolve Ghostly Flicker, blinking Aurelia and up to one other land, artifact and/or creature you control.
+  Repeat from step 2 each combat phase.
+
+## Combo 1760-3647-4364
+Cards: Aurelia, the Warleader + Surge to Victory + Displace
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {4}{R}{R}
+Produces: Infinite combat damage; Infinite combat phases; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count
+Start: Aurelia, the Warleader (battlefield); Surge to Victory (hand); Displace (graveyard)
+Prerequisites: An opponent is unable to block and kill Aurelia.
+Steps: Cast Surge to Victory by paying {4}{R}{R}, exiling Displace from your graveyard and giving creatures you control +3/+0 until end of turn.
+  Declare Aurelia as an attacker.
+  Aurelia triggers, untapping all creatures you control and causing you to get an additional combat phase after this one.
+  Deal combat damage to an opponent using Aurelia.
+  Surge to Victory triggers, casting a copy of Displace without paying its mana cost.
+  Resolve Displace, blinking Aurelia and up to one other creature you control.
+  Repeat from step 2 each combat phase.
+
+## Combo 1760-4364-4598
+Cards: Aurelia, the Warleader + Surge to Victory + Essence Flux
+Color identity: URW | Bracket: unknown | Popularity: 2 | Commander: legal | Mana needed: {4}{R}{R}
+Produces: Infinite combat damage; Infinite combat phases; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count
+Start: Aurelia, the Warleader (battlefield); Surge to Victory (hand); Essence Flux (graveyard)
+Prerequisites: An opponent is unable to block and kill Aurelia.
+Steps: Cast Surge to Victory by paying {4}{R}{R}, exiling Essence Flux from your graveyard and giving creatures you control +1/+0 until end of turn.
+  Declare Aurelia as an attacker.
+  Aurelia triggers, untapping all creatures you control and causing you to get an additional combat phase after this one.
+  Deal combat damage to an opponent using Aurelia.
+  Surge to Victory triggers, casting a copy of Essence Flux without paying its mana cost.
+  Resolve Essence Flux, blinking Aurelia.
+  Repeat from step 2 each combat phase.
+
+## Combo 1770-1809-1846-1987
+Cards: High Tide + Ghostly Flicker + Returned Pastcaller + Elesh Norn, Mother of Machines
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); Returned Pastcaller (battlefield); Elesh Norn, Mother of Machines (battlefield)
+Prerequisites: You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Returned Pastcaller and the tapped Island.
+  When Returned Pastcaller enters, it triggers twice due to Elesh Norn, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
+## Combo 1770-1846-1987-2239
+Cards: High Tide + Ghostly Flicker + Ardent Elementalist + Elesh Norn, Mother of Machines
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); Ardent Elementalist (battlefield); Elesh Norn, Mother of Machines (battlefield)
+Prerequisites: You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Ardent Elementalist and the tapped Island.
+  When Ardent Elementalist enters, it triggers twice due to Elesh Norn, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
+## Combo 1770-1846-1987-3277
+Cards: High Tide + Ghostly Flicker + Izzet Chronarch + Elesh Norn, Mother of Machines
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); Izzet Chronarch (battlefield); Elesh Norn, Mother of Machines (battlefield)
+Prerequisites: You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Izzet Chronarch and the tapped Island.
+  When Izzet Chronarch enters, it triggers twice due to Elesh Norn, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
+## Combo 1770-1846-1987-4863
+Cards: High Tide + Ghostly Flicker + Revolutionist + Elesh Norn, Mother of Machines
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); Revolutionist (battlefield); Elesh Norn, Mother of Machines (battlefield)
+Prerequisites: You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Revolutionist and the tapped Island.
+  When Revolutionist enters, it triggers twice due to Elesh Norn, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
+## Combo 1770-1846-1987-5913
+Cards: High Tide + Ghostly Flicker + Pinnacle Monk // Mystic Peak + Elesh Norn, Mother of Machines
+Color identity: URW | Bracket: unknown | Popularity: 1 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); Pinnacle Monk // Mystic Peak (battlefield); Elesh Norn, Mother of Machines (battlefield)
+Prerequisites: You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Pinnacle Monk and the tapped Island.
+  When Pinnacle Monk enters, it triggers twice due to Elesh Norn, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
+## Combo 1770-1846-1987-7487
+Cards: High Tide + Ghostly Flicker + Zealous Lorecaster + Elesh Norn, Mother of Machines
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); Zealous Lorecaster (battlefield); Elesh Norn, Mother of Machines (battlefield)
+Prerequisites: You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Zealous Lorecaster and the tapped Island.
+  When Zealous Lorecaster enters, it triggers twice due to Elesh Norn, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
+## Combo 1770-1846-1987-7874
+Cards: High Tide + Ghostly Flicker + The Immortal Weapons + Elesh Norn, Mother of Machines
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinitely powerful creatures you control until end of turn; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); The Immortal Weapons (battlefield); Elesh Norn, Mother of Machines (battlefield)
+Prerequisites: You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking The Immortal Weapons and the tapped Island.
+  When The Immortal Weapons enters, it triggers twice due to Elesh Norn, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
+## Combo 1770-2043-6252
+Cards: Urza, Prince of Kroog + Boommobile + Elesh Norn, Mother of Machines
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {6}
+Produces: Infinite damage; Infinite creature tokens; Infinite creature copies of artifacts you control; Infinite colored mana that can only be spent to activate abilities; Infinite creature ETB
+Start: Urza, Prince of Kroog (battlefield); Boommobile (battlefield); Elesh Norn, Mother of Machines (battlefield)
+Steps: Activate Urza by paying {6}, creating a token copy of Boommobile that is a 1/1 Soldier artifact creature.
+  When the Boommobile token enters the battlefield, it triggers twice, adding {8} that can only be spent to activate abilities.
+  Repeat.
+Notes: Once you have infinite mana, you may activate a Boommobile to deal infinite damage to any target(s).
+
+## Combo 1770-2060-2762-6792
+Cards: Thopter Squadron + Crystalline Crawler + Mm'menon, Uthros Exile + Elesh Norn, Mother of Machines
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}
+Produces: Infinite creature tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite creature ETB
+Start: Thopter Squadron (battlefield: with two or more +1/+1 counters on it); Crystalline Crawler (battlefield); Mm'menon, Uthros Exile (battlefield); Elesh Norn, Mother of Machines (battlefield)
+Steps: Activate Thopter Squadron's first ability by paying {1} and removing a +1/+1 counter from it, creating a 1/1 Thopter artifact creature token.
+  When the Thopter enters, Mm'menon triggers twice due to Elesh Norn, putting a +1/+1 counter on Thopter Squadron and Crystalline Crawler.
+  Activate Crystalline Crawler by removing a +1/+1 counter from it, adding {1}.
+  Repeat.
+
+## Combo 1770-2103-2788-3634
+Cards: Double Vision + Venser, Shaper Savant + Elesh Norn, Mother of Machines + Capture of Jingzhou
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {5}{U}{U}{U}{U} each turn
+Produces: Infinite turns; Lock
+Start: Double Vision (battlefield); Venser, Shaper Savant (hand); Elesh Norn, Mother of Machines (battlefield); Capture of Jingzhou (hand)
+Prerequisites: You haven't cast an instant or sorcery spell this turn.
+Steps: Cast Capture of Jingzhou by paying {3}{U}{U}.
+  Double Vision triggers, copying Capture of Jingzhou.
+  Holding priority, cast Venser by paying {2}{U}{U}.
+  When Venser enters the battlefield, it triggers twice, returning itself and the original Capture of Jingzhou to your hand from the battlefield and stack respectively.
+  Resolve the copy of Capture of Jingzhou, causing you to take an extra turn after this one.
+  Repeat each turn.
+
+## Combo 1770-2104-2788-3634
+Cards: Double Vision + Venser, Shaper Savant + Elesh Norn, Mother of Machines + Temporal Manipulation
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {5}{U}{U}{U}{U} each turn
+Produces: Infinite turns; Lock
+Start: Double Vision (battlefield); Venser, Shaper Savant (hand); Elesh Norn, Mother of Machines (battlefield); Temporal Manipulation (hand)
+Prerequisites: You haven't cast an instant or sorcery spell this turn.
+Steps: Cast Temporal Manipulation by paying {3}{U}{U}.
+  Double Vision triggers, copying Temporal Manipulation.
+  Holding priority, cast Venser by paying {2}{U}{U}.
+  When Venser enters the battlefield, it triggers twice, returning itself and the original Temporal Manipulation to your hand from the battlefield and stack respectively.
+  Resolve the copy of Temporal Manipulation, causing you to take an extra turn after this one.
+  Repeat each turn.
+
+## Combo 1770-2788-3634-4377
+Cards: Double Vision + Venser, Shaper Savant + Elesh Norn, Mother of Machines + Walk the Aeons
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {6}{U}{U}{U}{U} each turn
+Produces: Infinite turns; Lock
+Start: Double Vision (battlefield); Venser, Shaper Savant (hand); Elesh Norn, Mother of Machines (battlefield); Walk the Aeons (hand)
+Prerequisites: You haven't cast an instant or sorcery spell this turn.
+Steps: Cast Walk the Aeons by paying {4}{U}{U}.
+  Double Vision triggers, copying Walk the Aeons.
+  Holding priority, cast Venser by paying {2}{U}{U}.
+  When Venser enters the battlefield, it triggers twice, returning itself and the original Walk the Aeons to your hand from the battlefield and stack respectively.
+  Resolve the copy of Walk the Aeons, causing you to take an extra turn after this one.
+  Repeat each turn.
+
+## Combo 1770-2788-3634-4872
+Cards: Double Vision + Venser, Shaper Savant + Elesh Norn, Mother of Machines + Time Warp
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {5}{U}{U}{U}{U} each turn
+Produces: Infinite turns; Lock
+Start: Double Vision (battlefield); Venser, Shaper Savant (hand); Elesh Norn, Mother of Machines (battlefield); Time Warp (hand)
+Prerequisites: You haven't cast an instant or sorcery spell this turn.
+Steps: Cast Time Warp by paying {3}{U}{U}.
+  Double Vision triggers, copying Time Warp.
+  Holding priority, cast Venser by paying {2}{U}{U}.
+  When Venser enters the battlefield, it triggers twice, returning itself and the original Time Warp to your hand from the battlefield and stack respectively.
+  Resolve the copy of Time Warp, causing you to take an extra turn after this one.
+  Repeat each turn.
+
+## Combo 1778-2459-4668-6516
+Cards: Glen Elendra Pranksters + Memnite + Rograkh, Son of Rohgahh + Heliod, the Radiant Dawn // Heliod, the Warped Eclipse
+Color identity: URW | Bracket: unknown | Popularity: 3 | Commander: legal
+Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite storm count
+Start: Glen Elendra Pranksters (battlefield); Memnite (hand, battlefield); Rograkh, Son of Rohgahh (hand, battlefield); Heliod, the Radiant Dawn // Heliod, the Warped Eclipse (battlefield)
+Prerequisites: It is an opponent's turn.
+  One of the {0}-cost creatures must be in your hand, with the other being on the battlefield.
+Steps: During an opponent's turn, cast the {0}-cost creature in your hand by paying {0}.
+  Glen Elendra Pranksters triggers, returning the other {0}-cost creature from the battlefield to your hand.
+  Resolve the spell from step 1.
+  Repeat.
+
+## Combo 1778-2459-5860-6516
+Cards: Glen Elendra Pranksters + Memnite + Rograkh, Son of Rohgahh + Sally Sparrow
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite storm count
+Start: Glen Elendra Pranksters (battlefield); Memnite (hand, battlefield); Rograkh, Son of Rohgahh (hand, battlefield); Sally Sparrow (battlefield)
+Prerequisites: It is an opponent's turn.
+  One of the {0}-cost creatures must be in your hand, with the other being on the battlefield.
+Steps: During an opponent's turn, cast the {0}-cost creature in your hand by paying {0}.
+  Glen Elendra Pranksters triggers, returning the other {0}-cost creature from the battlefield to your hand.
+  Resolve the spell from step 1.
+  Repeat.
+
+## Combo 1778-2736-2773-3892
+Cards: Zedruu the Greathearted + Warstorm Surge + Dissipation Field + Memnite
+Color identity: URW | Bracket: unknown | Popularity: 39 | Commander: legal | Mana needed: {W}{U}{R} for each opponent
+Produces: Each opponent loses the game; Infinite damage
+Start: Zedruu the Greathearted (battlefield); Warstorm Surge (battlefield); Dissipation Field (battlefield); Memnite (hand)
+Steps: Activate Zedruu by paying {W}{U}{R}, giving Dissipation Field to any opponent.
+  Cast Memnite from your hand by paying {0}.
+  Warstorm Surge triggers, causing Memnite to deal one damage to the opponent that controls Dissipation Field.
+  Dissipation Field triggers, returning Memnite to your hand.
+  Repeat from step 2 until the opponent dies.
+  When the opponent dies, you regain control of Dissipation Field.
+  Repeat from step 1 for each remaining opponent.
+
+## Combo 1778-3558-4668-6516
+Cards: Glen Elendra Pranksters + Memnite + Crookshank Kobolds + Heliod, the Radiant Dawn // Heliod, the Warped Eclipse
+Color identity: URW | Bracket: unknown | Popularity: 3 | Commander: legal
+Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite storm count
+Start: Glen Elendra Pranksters (battlefield); Memnite (hand, battlefield); Crookshank Kobolds (hand, battlefield); Heliod, the Radiant Dawn // Heliod, the Warped Eclipse (battlefield)
+Prerequisites: It is an opponent's turn.
+  One of the {0}-cost creatures must be in your hand, with the other being on the battlefield.
+Steps: During an opponent's turn, cast the {0}-cost creature in your hand by paying {0}.
+  Glen Elendra Pranksters triggers, returning the other {0}-cost creature from the battlefield to your hand.
+  Resolve the spell from step 1.
+  Repeat.
+
+## Combo 1778-3558-5860-6516
+Cards: Glen Elendra Pranksters + Memnite + Crookshank Kobolds + Sally Sparrow
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite storm count
+Start: Glen Elendra Pranksters (battlefield); Memnite (hand, battlefield); Crookshank Kobolds (hand, battlefield); Sally Sparrow (battlefield)
+Prerequisites: It is an opponent's turn.
+  One of the {0}-cost creatures must be in your hand, with the other being on the battlefield.
+Steps: During an opponent's turn, cast the {0}-cost creature in your hand by paying {0}.
+  Glen Elendra Pranksters triggers, returning the other {0}-cost creature from the battlefield to your hand.
+  Resolve the spell from step 1.
+  Repeat.
+
+## Combo 1778-4336-4668-6516
+Cards: Glen Elendra Pranksters + Memnite + Kobolds of Kher Keep + Heliod, the Radiant Dawn // Heliod, the Warped Eclipse
+Color identity: URW | Bracket: unknown | Popularity: 3 | Commander: legal
+Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite storm count
+Start: Glen Elendra Pranksters (battlefield); Memnite (hand, battlefield); Kobolds of Kher Keep (hand, battlefield); Heliod, the Radiant Dawn // Heliod, the Warped Eclipse (battlefield)
+Prerequisites: It is an opponent's turn.
+  One of the {0}-cost creatures must be in your hand, with the other being on the battlefield.
+Steps: During an opponent's turn, cast the {0}-cost creature in your hand by paying {0}.
+  Glen Elendra Pranksters triggers, returning the other {0}-cost creature from the battlefield to your hand.
+  Resolve the spell from step 1.
+  Repeat.
+
+## Combo 1778-4336-5860-6516
+Cards: Glen Elendra Pranksters + Memnite + Kobolds of Kher Keep + Sally Sparrow
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite storm count
+Start: Glen Elendra Pranksters (battlefield); Memnite (hand, battlefield); Kobolds of Kher Keep (hand, battlefield); Sally Sparrow (battlefield)
+Prerequisites: It is an opponent's turn.
+  One of the {0}-cost creatures must be in your hand, with the other being on the battlefield.
+Steps: During an opponent's turn, cast the {0}-cost creature in your hand by paying {0}.
+  Glen Elendra Pranksters triggers, returning the other {0}-cost creature from the battlefield to your hand.
+  Resolve the spell from step 1.
+  Repeat.
+
+## Combo 1778-4785-8170-8287
+Cards: Rescue Girl, First Responder + Flickering Hound + Memnite + Dynaheir, Invoker Adept
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite storm count
+Start: Rescue Girl, First Responder (battlefield); Flickering Hound (battlefield); Memnite (battlefield); Dynaheir, Invoker Adept (battlefield)
+Steps: Activate Rescue Girl by tapping it, returning Memnite from the battlefield to your hand.
+  Cast Memnite by paying {0}.
+  Flickering Hound triggers, blinking Rescue Girl.
+  Resolve the Memnite spell.
+  Repeat.
+
+## Combo 1778-6965-8170-8287
+Cards: Rescue Girl, First Responder + Flickering Hound + Memnite + Frostcliff Siege
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite storm count
+Start: Rescue Girl, First Responder (battlefield); Flickering Hound (battlefield); Memnite (battlefield); Frostcliff Siege (battlefield: with "Temur" chosen)
+Steps: Activate Rescue Girl by tapping it, returning Memnite from the battlefield to your hand.
+  Cast Memnite by paying {0}.
+  Flickering Hound triggers, blinking Rescue Girl.
+  Resolve the Memnite spell.
+  Repeat.
+
+## Combo 1805-3581-4331-4993
+Cards: Drafna, Founder of Lat-Nam + Manifold Key + Kykar, Wind's Fury + Pyramid of the Pantheon
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}
+Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
+Start: Drafna, Founder of Lat-Nam (battlefield); Manifold Key (battlefield); Kykar, Wind's Fury (battlefield); Pyramid of the Pantheon (battlefield: with three or more brick counters on it)
+Steps: Activate Pyramid of the Pantheon by tapping it, adding {U}{U}{U}.
+  Activate Manifold Key's first ability by paying {1} and tapping it, untapping Pyramid of the Pantheon.
+  Activate Drafna's first ability by paying {1}{U}, returning Manifold Key from the battlefield to your hand.
+  Cast Manifold Key by paying {1}.
+  Kykar triggers, creating a 1/1 white Spirit creature token with flying.
+  Activate Kykar by sacrificing a Spirit, adding {R}.
+  Manifold Key enters.
+  Repeat.
+
+## Combo 1809-1846-1987-2397
+Cards: High Tide + Ghostly Flicker + Returned Pastcaller + Panharmonicon
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); Returned Pastcaller (battlefield); Panharmonicon (battlefield)
+Prerequisites: You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Returned Pastcaller and the tapped Island.
+  When Returned Pastcaller enters, it triggers twice due to Panharmonicon, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
+## Combo 1809-1846-1987-5921
+Cards: High Tide + Ghostly Flicker + Returned Pastcaller + Mirror Room // Fractured Realm
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); Returned Pastcaller (battlefield); Mirror Room // Fractured Realm (battlefield)
+Prerequisites: Fractured Realm is unlocked.
+  You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Returned Pastcaller and the tapped Island.
+  When Returned Pastcaller enters, it triggers twice due to Fractured Realm, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
+## Combo 1809-1846-1987-6751
+Cards: High Tide + Ghostly Flicker + Returned Pastcaller + Starfield Vocalist
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: High Tide (hand); Ghostly Flicker (hand); Returned Pastcaller (battlefield); Starfield Vocalist (battlefield)
+Prerequisites: You control an Island that enters the battlefield untapped.
+Steps: Cast High Tide by paying {U}.
+  Activate an Island by tapping it, adding {U}.
+  Each High Tide cast this turn triggers, each causing you to add {U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Returned Pastcaller and the tapped Island.
+  When Returned Pastcaller enters, it triggers twice due to Starfield Vocalist, returning High Tide and Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
+## Combo 1809-1987-2020
+Cards: Ghostly Flicker + Returned Pastcaller + Vadrik, Astral Archmage
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Returned Pastcaller (battlefield); Vadrik, Astral Archmage (battlefield)
+Prerequisites: You control an artifact, creature or land that taps to produce at least {U}
+  Vadrik has at least 2 power.
+Steps: Activate a mana-producing permanent by tapping it, adding at least {U}.
+  Cast Ghostly Flicker by paying {U}, blinking the mana-producing permanent and Returned Pastcaller.
+  When Returned Pastcaller enters, it triggers, returning Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+Notes: You must blink a land as your mana-producing permanent to get infinite landfall triggers.
+
+## Combo 1809-1987-2103-4423
+Cards: Ghostly Flicker + Mystic Sanctuary + Returned Pastcaller + Capture of Jingzhou
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {5}{U}{U} each turn
+Produces: Infinite turns; Skip your draw steps; Lock
+Start: Ghostly Flicker (hand); Mystic Sanctuary (battlefield); Returned Pastcaller (battlefield); Capture of Jingzhou (hand)
+Prerequisites: You control at least four Islands.
+Steps: Activate Mystic Sanctuary by tapping it, adding {U}.
+  Cast Capture of Jingzhou by paying its mana cost, causing you to take an extra turn after this one.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Mystic Sanctuary and Returned Pastcaller.
+  When Returned Pastcaller and Mystic Sanctuary enter the battlefield, they trigger.
+  Resolve the Returned Pastcaller trigger, returning Ghostly Flicker from your graveyard to your hand.
+  Resolve the Mystic Sanctuary trigger, putting Capture of Jingzhou from your graveyard onto the top of your library.
+  Move to your next turn, drawing Capture of Jingzhou during your draw step.
+  Repeat.
+
+## Combo 1809-1987-2104-4423
+Cards: Ghostly Flicker + Mystic Sanctuary + Returned Pastcaller + Temporal Manipulation
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {5}{U}{U} each turn
+Produces: Infinite turns; Skip your draw steps; Lock
+Start: Ghostly Flicker (hand); Mystic Sanctuary (battlefield); Returned Pastcaller (battlefield); Temporal Manipulation (hand)
+Prerequisites: You control at least four Islands.
+Steps: Activate Mystic Sanctuary by tapping it, adding {U}.
+  Cast Temporal Manipulation by paying its mana cost, causing you to take an extra turn after this one.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Mystic Sanctuary and Returned Pastcaller.
+  When Returned Pastcaller and Mystic Sanctuary enter the battlefield, they trigger.
+  Resolve the Returned Pastcaller trigger, returning Ghostly Flicker from your graveyard to your hand.
+  Resolve the Mystic Sanctuary trigger, putting Temporal Manipulation from your graveyard onto the top of your library.
+  Move to your next turn, drawing Temporal Manipulation during your draw step.
+  Repeat.
+
+## Combo 1809-1987-2128
+Cards: Hinata, Dawn-Crowned + Ghostly Flicker + Returned Pastcaller
+Color identity: URW | Bracket: unknown | Popularity: 4 | Commander: legal
+Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature LTB; Infinite creature ETB; Infinite storm count; Infinite magecraft triggers; Infinite landfall triggers
+Start: Hinata, Dawn-Crowned (battlefield); Ghostly Flicker (hand); Returned Pastcaller (battlefield)
+Prerequisites: You control an artifact, creature, or land that can produce at least {U} the turn it enters the battlefield.
+Steps: Activate a permanent by tapping it, adding at least {U}.
+  Cast Ghostly Flicker by paying {U} due to Hinata, blinking Returned Pastcaller and the permanent tapped for mana in step 1.
+  When Returned Pastcaller enters the battlefield, it triggers, returning Ghostly Flicker from your graveyard to your hand.
+  Repeat.
+
 ## Combo 1809-1987-2239-2320
 Cards: Ghostly Flicker + Returned Pastcaller + Ardent Elementalist + Reset
 Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal
@@ -195,6 +931,33 @@ Steps: Activate any number of lands you control by tapping them, adding at least
 Notes: You can use artifacts or creatures instead if they happen to produce the needed amount of mana.
   Should you make excess mana, you can cast another spell instead of Turnabout. You could also instead blink either Returned Pastcaller or Mnemonic Wall and another applicable permanent.
 
+## Combo 1809-1987-2821-6071
+Cards: Ghostly Flicker + Returned Pastcaller + Minamo, School at Water's Edge + Matzalantli, the Great Door // The Core
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite colored mana; Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite artifact ETB; Infinite artifact LTB; Infinite blinking of artifacts, creatures, and lands; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Returned Pastcaller (battlefield); Minamo, School at Water's Edge (battlefield); Matzalantli, the Great Door // The Core (battlefield)
+Prerequisites: You have at least four permanent cards in your graveyard.
+Steps: Activate The Core by tapping it, adding {U} for each permanent card in your graveyard
+  Activate Minamo by paying {U} and tapping it, untapping The Core
+  Cast Ghostly Flicker by paying {2}{U}, blinking Minamo, School at Water's Edge and Returned Pastcaller.
+  When Returned Pastcaller enters, it triggers, returning Ghostly Flicker from your graveyard to your hand
+  Repeat
+Notes: With infinite mana, you can forego tapping The Core, thus also foregoing blinking Minamo, School at Water's Edge, in favor of blinking another applicable permanent.
+
+## Combo 1809-1987-2821-6745
+Cards: Ghostly Flicker + Returned Pastcaller + Minamo, School at Water's Edge + Uthros, Titanic Godcore
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite artifact ETB; Infinite artifact LTB; Infinite blinking of artifacts, creatures, and lands; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Returned Pastcaller (battlefield); Minamo, School at Water's Edge (battlefield); Uthros, Titanic Godcore (battlefield)
+Prerequisites: You control at least five artifacts.
+  Uthros has twelve or more charge counters on it
+Steps: Activate Uthros by paying {U} and tapping it, adding {U} for each artifact you control
+  Activate Minamo by paying {U} and tapping it, untapping Uthros, Titanic Godcore
+  Cast Ghostly Flicker by paying {2}{U}, blinking Minamo, School at Water's Edge and Returned Pastcaller.
+  When Returned Pastcaller enters, it triggers, returning Ghostly Flicker from your graveyard to your hand
+  Repeat
+Notes: With infinite mana, you can forego tapping Uthros, Titanic Godcore, thus also foregoing blinking Minamo, School at Water's Edge, in favor of blinking another applicable permanent.
+
 ## Combo 1809-1987-3075
 Cards: Ghostly Flicker + Returned Pastcaller + Mizzix of the Izmagnus
 Color identity: URW | Bracket: unknown | Popularity: 2 | Commander: legal
@@ -274,6 +1037,17 @@ Steps: Activate Mystic Sanctuary by tapping it, adding {U}.
   Resolve the Mystic Sanctuary trigger, putting Time Walk from your graveyard onto the top of your library.
   Move to your next turn, drawing Time Walk during your draw step.
   Repeat.
+
+## Combo 1809-1987-3664-4407
+Cards: Ghostly Flicker + Returned Pastcaller + Unbender Tine + Lotus Field
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Returned Pastcaller (battlefield); Unbender Tine (battlefield); Lotus Field (battlefield)
+Steps: Activate Lotus Field by tapping it, adding {U}{U}{U}
+  Activate Unbender Tine by tapping it, untapping Lotus Field
+  Cast Ghostly Flicker by paying {2}{U}, blinking Unbender Tine and Returned Pastcaller.
+  When Returned Pastcaller enters, it triggers, returning Ghostly Flicker from your graveyard to your hand
+  Repeat
 
 ## Combo 1809-1987-3821
 Cards: Ghostly Flicker + Peregrine Drake + Returned Pastcaller
@@ -394,6 +1168,33 @@ Steps: Activate Mystic Sanctuary by tapping it, adding {U}.
   Resolve the Mystic Sanctuary trigger, putting Walk the Aeons from your graveyard onto the top of your library.
   Move to your next turn, drawing Walk the Aeons during your draw step.
   Repeat.
+
+## Combo 1809-1987-4407-6071
+Cards: Ghostly Flicker + Returned Pastcaller + Unbender Tine + Matzalantli, the Great Door // The Core
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite colored mana; Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite artifact ETB; Infinite artifact LTB; Infinite blinking of artifacts, creatures, and lands; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Returned Pastcaller (battlefield); Unbender Tine (battlefield); Matzalantli, the Great Door // The Core (battlefield)
+Prerequisites: You have at least three permanent cards in your graveyard.
+Steps: Activate The Core by tapping it, adding {U} for each permanent card in your graveyard
+  Activate Unbender Tine by tapping it, untapping The Core
+  Cast Ghostly Flicker by paying {2}{U}, blinking Unbender Tine and Returned Pastcaller.
+  When Returned Pastcaller enters, it triggers, returning Ghostly Flicker from your graveyard to your hand
+  Repeat
+Notes: With infinite mana, you can forego tapping The Core, thus also foregoing blinking Unbender Tine, in favor of blinking another applicable permanent.
+
+## Combo 1809-1987-4407-6745
+Cards: Ghostly Flicker + Returned Pastcaller + Unbender Tine + Uthros, Titanic Godcore
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite artifact ETB; Infinite artifact LTB; Infinite blinking of artifacts, creatures, and lands; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Returned Pastcaller (battlefield); Unbender Tine (battlefield); Uthros, Titanic Godcore (battlefield)
+Prerequisites: You control at least four artifacts.
+  Uthros has twelve or more charge counters on it
+Steps: Activate Uthros by paying {U} and tapping it, adding {U} for each artifact you control
+  Activate Unbender Tine by tapping it, untapping Uthros, Titanic Godcore
+  Cast Ghostly Flicker by paying {2}{U}, blinking Unbender Tine and Returned Pastcaller.
+  When Returned Pastcaller enters, it triggers, returning Ghostly Flicker from your graveyard to your hand
+  Repeat
+Notes: With infinite mana, you can forego tapping Uthros, Titanic Godcore, thus also foregoing blinking Unbender Tine, in favor of blinking another applicable permanent.
 
 ## Combo 1809-1987-4423-4872
 Cards: Ghostly Flicker + Mystic Sanctuary + Returned Pastcaller + Time Warp
@@ -1395,7 +2196,7 @@ Steps: Cast Brilliance Unleashed by paying {4}{U}{R}. Choose its second mode, ta
 
 ## Combo 1849-3259-6438
 Cards: Breath of Fury + Elsha, Threefold Master + Mass Hysteria
-Color identity: URW | Bracket: unknown | Popularity: 4 | Commander: legal
+Color identity: URW | Bracket: unknown | Popularity: 5 | Commander: legal
 Produces: Infinite combat phases; Infinite creature tokens with haste; Infinite mana creatures you control can produce; Infinite combat damage; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite untap of creatures you control
 Start: Breath of Fury (battlefield: attached to any other creature you control  ); Elsha, Threefold Master (battlefield); Mass Hysteria (battlefield)
 Prerequisites: At least one opponent cannot block creatures you control.
@@ -1441,7 +2242,7 @@ Steps: Cast a copy of Scrollboost by paying {1}{W}.
 
 ## Combo 1849-5078-5243-8171
 Cards: Vraska, Soul of Stone + Sensei's Divining Top + The Reality Chip + Mass Hysteria
-Color identity: URW | Bracket: unknown | Popularity: 57 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: unknown | Popularity: 58 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite storm count
 Start: Vraska, Soul of Stone (battlefield); Sensei's Divining Top (battlefield); The Reality Chip (battlefield: attached to a creature you control); Mass Hysteria (battlefield)
 Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
@@ -1452,7 +2253,7 @@ Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card 
 
 ## Combo 1849-5078-5741-8171
 Cards: Vraska, Soul of Stone + Sensei's Divining Top + Crystal Skull, Isu Spyglass + Mass Hysteria
-Color identity: URW | Bracket: unknown | Popularity: 43 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: unknown | Popularity: 44 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite storm count
 Start: Vraska, Soul of Stone (battlefield); Sensei's Divining Top (battlefield); Crystal Skull, Isu Spyglass (battlefield); Mass Hysteria (battlefield)
 Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
@@ -1771,7 +2572,7 @@ Steps: Cast Brilliance Unleashed by paying {4}{U}{R}. Choose its second mode, ta
 
 ## Combo 1879-3259-6438
 Cards: Breath of Fury + Elsha, Threefold Master + Rising of the Day
-Color identity: URW | Bracket: unknown | Popularity: 18 | Commander: legal
+Color identity: URW | Bracket: unknown | Popularity: 19 | Commander: legal
 Produces: Infinite combat phases; Infinite creature tokens with haste; Infinite mana creatures you control can produce; Infinite combat damage; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite untap of creatures you control
 Start: Breath of Fury (battlefield: attached to any other creature you control  ); Elsha, Threefold Master (battlefield); Rising of the Day (battlefield)
 Prerequisites: At least one opponent cannot block creatures you control.
@@ -1828,7 +2629,7 @@ Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card 
 
 ## Combo 1879-5078-5741-8171
 Cards: Vraska, Soul of Stone + Sensei's Divining Top + Crystal Skull, Isu Spyglass + Rising of the Day
-Color identity: URW | Bracket: unknown | Popularity: 22 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: unknown | Popularity: 23 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite storm count
 Start: Vraska, Soul of Stone (battlefield); Sensei's Divining Top (battlefield); Crystal Skull, Isu Spyglass (battlefield); Rising of the Day (battlefield)
 Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
@@ -2411,6 +3212,44 @@ Steps: Activate a mana-producing permanent by tapping it, adding at least {U}.
   Repeat.
 Notes: You must blink a land as your mana-producing permanent to get infinite landfall triggers.
 
+## Combo 1987-2239-3664-4407
+Cards: Ghostly Flicker + Ardent Elementalist + Unbender Tine + Lotus Field
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Ardent Elementalist (battlefield); Unbender Tine (battlefield); Lotus Field (battlefield)
+Steps: Activate Lotus Field by tapping it, adding {U}{U}{U}
+  Activate Unbender Tine by tapping it, untapping Lotus Field
+  Cast Ghostly Flicker by paying {2}{U}, blinking Unbender Tine and Ardent Elementalist.
+  When Ardent Elementalist enters, it triggers, returning Ghostly Flicker from your graveyard to your hand
+  Repeat
+
+## Combo 1987-2239-4407-6071
+Cards: Ghostly Flicker + Ardent Elementalist + Unbender Tine + Matzalantli, the Great Door // The Core
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite colored mana; Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite artifact ETB; Infinite artifact LTB; Infinite blinking of artifacts, creatures, and lands; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Ardent Elementalist (battlefield); Unbender Tine (battlefield); Matzalantli, the Great Door // The Core (battlefield)
+Prerequisites: You have at least three permanent cards in your graveyard.
+Steps: Activate The Core by tapping it, adding {U} for each permanent card in your graveyard
+  Activate Unbender Tine by tapping it, untapping The Core
+  Cast Ghostly Flicker by paying {2}{U}, blinking Unbender Tine and Ardent Elementalist.
+  When Ardent Elementalist enters, it triggers, returning Ghostly Flicker from your graveyard to your hand
+  Repeat
+Notes: With infinite mana, you can forego tapping The Core, thus also foregoing blinking Unbender Tine, in favor of blinking another applicable permanent.
+
+## Combo 1987-2239-4407-6745
+Cards: Ghostly Flicker + Ardent Elementalist + Unbender Tine + Uthros, Titanic Godcore
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite artifact ETB; Infinite artifact LTB; Infinite blinking of artifacts, creatures, and lands; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Ardent Elementalist (battlefield); Unbender Tine (battlefield); Uthros, Titanic Godcore (battlefield)
+Prerequisites: You control at least four artifacts.
+  Uthros has twelve or more charge counters on it
+Steps: Activate Uthros by paying {U} and tapping it, adding {U} for each artifact you control
+  Activate Unbender Tine by tapping it, untapping Uthros, Titanic Godcore
+  Cast Ghostly Flicker by paying {2}{U}, blinking Unbender Tine and Ardent Elementalist.
+  When Ardent Elementalist enters, it triggers, returning Ghostly Flicker from your graveyard to your hand
+  Repeat
+Notes: With infinite mana, you can forego tapping Uthros, Titanic Godcore, thus also foregoing blinking Unbender Tine, in favor of blinking another applicable permanent.
+
 ## Combo 1987-2239-4668
 Cards: Ghostly Flicker + Ardent Elementalist + Heliod, the Radiant Dawn // Heliod, the Warped Eclipse
 Color identity: URW | Bracket: unknown | Popularity: 3 | Commander: legal
@@ -2524,6 +3363,44 @@ Steps: Activate a mana-producing permanent by tapping it, adding at least {U}.
   Repeat.
 Notes: You must blink a land as your mana-producing permanent to get infinite landfall triggers.
 
+## Combo 1987-3277-3664-4407
+Cards: Ghostly Flicker + Izzet Chronarch + Unbender Tine + Lotus Field
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Izzet Chronarch (battlefield); Unbender Tine (battlefield); Lotus Field (battlefield)
+Steps: Activate Lotus Field by tapping it, adding {U}{U}{U}
+  Activate Unbender Tine by tapping it, untapping Lotus Field
+  Cast Ghostly Flicker by paying {2}{U}, blinking Unbender Tine and Izzet Chronarch.
+  When Izzet Chronarch enters, it triggers, returning Ghostly Flicker from your graveyard to your hand
+  Repeat
+
+## Combo 1987-3277-4407-6071
+Cards: Ghostly Flicker + Izzet Chronarch + Unbender Tine + Matzalantli, the Great Door // The Core
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite colored mana; Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite artifact ETB; Infinite artifact LTB; Infinite blinking of artifacts, creatures, and lands; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Izzet Chronarch (battlefield); Unbender Tine (battlefield); Matzalantli, the Great Door // The Core (battlefield)
+Prerequisites: You have at least three permanent cards in your graveyard.
+Steps: Activate The Core by tapping it, adding {U} for each permanent card in your graveyard
+  Activate Unbender Tine by tapping it, untapping The Core
+  Cast Ghostly Flicker by paying {2}{U}, blinking Unbender Tine and Izzet Chronarch.
+  When Izzet Chronarch enters, it triggers, returning Ghostly Flicker from your graveyard to your hand
+  Repeat
+Notes: With infinite mana, you can forego tapping The Core, thus also foregoing blinking Unbender Tine, in favor of blinking another applicable permanent.
+
+## Combo 1987-3277-4407-6745
+Cards: Ghostly Flicker + Izzet Chronarch + Unbender Tine + Uthros, Titanic Godcore
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite artifact ETB; Infinite artifact LTB; Infinite blinking of artifacts, creatures, and lands; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Izzet Chronarch (battlefield); Unbender Tine (battlefield); Uthros, Titanic Godcore (battlefield)
+Prerequisites: You control at least four artifacts.
+  Uthros has twelve or more charge counters on it
+Steps: Activate Uthros by paying {U} and tapping it, adding {U} for each artifact you control
+  Activate Unbender Tine by tapping it, untapping Uthros, Titanic Godcore
+  Cast Ghostly Flicker by paying {2}{U}, blinking Unbender Tine and Izzet Chronarch.
+  When Izzet Chronarch enters, it triggers, returning Ghostly Flicker from your graveyard to your hand
+  Repeat
+Notes: With infinite mana, you can forego tapping Uthros, Titanic Godcore, thus also foregoing blinking Unbender Tine, in favor of blinking another applicable permanent.
+
 ## Combo 1987-3277-4668
 Cards: Ghostly Flicker + Izzet Chronarch + Heliod, the Radiant Dawn // Heliod, the Warped Eclipse
 Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal
@@ -2550,6 +3427,39 @@ Steps: Activate a mana-producing permanent by tapping it, adding at least {U}.
   Repeat.
 Notes: You must blink a land as your mana-producing permanent to get infinite landfall triggers.
 
+## Combo 1987-3664-4407-4863
+Cards: Ghostly Flicker + Revolutionist + Unbender Tine + Lotus Field
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Revolutionist (battlefield); Unbender Tine (battlefield); Lotus Field (battlefield)
+Steps: Activate Lotus Field by tapping it, adding {U}{U}{U}
+  Activate Unbender Tine by tapping it, untapping Lotus Field
+  Cast Ghostly Flicker by paying {2}{U}, blinking Unbender Tine and Revolutionist.
+  When Revolutionist enters, it triggers, returning Ghostly Flicker from your graveyard to your hand
+  Repeat
+
+## Combo 1987-3664-4407-5913
+Cards: Ghostly Flicker + Pinnacle Monk // Mystic Peak + Unbender Tine + Lotus Field
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Pinnacle Monk // Mystic Peak (battlefield); Unbender Tine (battlefield); Lotus Field (battlefield)
+Steps: Activate Lotus Field by tapping it, adding {U}{U}{U}
+  Activate Unbender Tine by tapping it, untapping Lotus Field
+  Cast Ghostly Flicker by paying {2}{U}, blinking Unbender Tine and Pinnacle Monk.
+  When Pinnacle Monk enters, it triggers, returning Ghostly Flicker from your graveyard to your hand
+  Repeat
+
+## Combo 1987-3664-4407-7487
+Cards: Ghostly Flicker + Zealous Lorecaster + Unbender Tine + Lotus Field
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Zealous Lorecaster (battlefield); Unbender Tine (battlefield); Lotus Field (battlefield)
+Steps: Activate Lotus Field by tapping it, adding {U}{U}{U}
+  Activate Unbender Tine by tapping it, untapping Lotus Field
+  Cast Ghostly Flicker by paying {2}{U}, blinking Unbender Tine and Zealous Lorecaster.
+  When Zealous Lorecaster enters, it triggers, returning Ghostly Flicker from your graveyard to your hand
+  Repeat
+
 ## Combo 1987-4125-6747
 Cards: Ghostly Flicker + Shipwreck Dowser + Sami, Wildcat Captain
 Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal
@@ -2562,6 +3472,87 @@ Steps: Activate a mana-producing permanent by tapping it, adding at least {U}.
   When Shipwreck Dowser enters, it triggers, returning Ghostly Flicker from your graveyard to your hand.
   Repeat.
 Notes: You must blink a land as your mana-producing permanent to get infinite landfall triggers.
+
+## Combo 1987-4407-4863-6071
+Cards: Ghostly Flicker + Revolutionist + Unbender Tine + Matzalantli, the Great Door // The Core
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite colored mana; Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite artifact ETB; Infinite artifact LTB; Infinite blinking of artifacts, creatures, and lands; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Revolutionist (battlefield); Unbender Tine (battlefield); Matzalantli, the Great Door // The Core (battlefield)
+Prerequisites: You have at least three permanent cards in your graveyard.
+Steps: Activate The Core by tapping it, adding {U} for each permanent card in your graveyard
+  Activate Unbender Tine by tapping it, untapping The Core
+  Cast Ghostly Flicker by paying {2}{U}, blinking Unbender Tine and Revolutionist.
+  When Revolutionist enters, it triggers, returning Ghostly Flicker from your graveyard to your hand
+  Repeat
+Notes: With infinite mana, you can forego tapping The Core, thus also foregoing blinking Unbender Tine, in favor of blinking another applicable permanent.
+
+## Combo 1987-4407-4863-6745
+Cards: Ghostly Flicker + Revolutionist + Unbender Tine + Uthros, Titanic Godcore
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite artifact ETB; Infinite artifact LTB; Infinite blinking of artifacts, creatures, and lands; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Revolutionist (battlefield); Unbender Tine (battlefield); Uthros, Titanic Godcore (battlefield)
+Prerequisites: You control at least four artifacts.
+  Uthros has twelve or more charge counters on it
+Steps: Activate Uthros by paying {U} and tapping it, adding {U} for each artifact you control
+  Activate Unbender Tine by tapping it, untapping Uthros, Titanic Godcore
+  Cast Ghostly Flicker by paying {2}{U}, blinking Unbender Tine and Revolutionist.
+  When Revolutionist enters, it triggers, returning Ghostly Flicker from your graveyard to your hand
+  Repeat
+Notes: With infinite mana, you can forego tapping Uthros, Titanic Godcore, thus also foregoing blinking Unbender Tine, in favor of blinking another applicable permanent.
+
+## Combo 1987-4407-5913-6071
+Cards: Ghostly Flicker + Pinnacle Monk // Mystic Peak + Unbender Tine + Matzalantli, the Great Door // The Core
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite colored mana; Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite artifact ETB; Infinite artifact LTB; Infinite blinking of artifacts, creatures, and lands; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Pinnacle Monk // Mystic Peak (battlefield); Unbender Tine (battlefield); Matzalantli, the Great Door // The Core (battlefield)
+Prerequisites: You have at least three permanent cards in your graveyard.
+Steps: Activate The Core by tapping it, adding {U} for each permanent card in your graveyard
+  Activate Unbender Tine by tapping it, untapping The Core
+  Cast Ghostly Flicker by paying {2}{U}, blinking Unbender Tine and Pinnacle Monk.
+  When Pinnacle Monk enters, it triggers, returning Ghostly Flicker from your graveyard to your hand
+  Repeat
+Notes: With infinite mana, you can forego tapping The Core, thus also foregoing blinking Unbender Tine, in favor of blinking another applicable permanent.
+
+## Combo 1987-4407-5913-6745
+Cards: Ghostly Flicker + Pinnacle Monk // Mystic Peak + Unbender Tine + Uthros, Titanic Godcore
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite artifact ETB; Infinite artifact LTB; Infinite blinking of artifacts, creatures, and lands; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Pinnacle Monk // Mystic Peak (battlefield); Unbender Tine (battlefield); Uthros, Titanic Godcore (battlefield)
+Prerequisites: You control at least four artifacts.
+  Uthros has twelve or more charge counters on it
+Steps: Activate Uthros by paying {U} and tapping it, adding {U} for each artifact you control
+  Activate Unbender Tine by tapping it, untapping Uthros, Titanic Godcore
+  Cast Ghostly Flicker by paying {2}{U}, blinking Unbender Tine and Pinnacle Monk.
+  When Pinnacle Monk enters, it triggers, returning Ghostly Flicker from your graveyard to your hand
+  Repeat
+Notes: With infinite mana, you can forego tapping Uthros, Titanic Godcore, thus also foregoing blinking Unbender Tine, in favor of blinking another applicable permanent.
+
+## Combo 1987-4407-6071-7487
+Cards: Ghostly Flicker + Zealous Lorecaster + Unbender Tine + Matzalantli, the Great Door // The Core
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite colored mana; Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite artifact ETB; Infinite artifact LTB; Infinite blinking of artifacts, creatures, and lands; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Zealous Lorecaster (battlefield); Unbender Tine (battlefield); Matzalantli, the Great Door // The Core (battlefield)
+Prerequisites: You have at least three permanent cards in your graveyard.
+Steps: Activate The Core by tapping it, adding {U} for each permanent card in your graveyard
+  Activate Unbender Tine by tapping it, untapping The Core
+  Cast Ghostly Flicker by paying {2}{U}, blinking Unbender Tine and Zealous Lorecaster.
+  When Zealous Lorecaster enters, it triggers, returning Ghostly Flicker from your graveyard to your hand
+  Repeat
+Notes: With infinite mana, you can forego tapping The Core, thus also foregoing blinking Unbender Tine, in favor of blinking another applicable permanent.
+
+## Combo 1987-4407-6745-7487
+Cards: Ghostly Flicker + Zealous Lorecaster + Unbender Tine + Uthros, Titanic Godcore
+Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite artifact ETB; Infinite artifact LTB; Infinite blinking of artifacts, creatures, and lands; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Zealous Lorecaster (battlefield); Unbender Tine (battlefield); Uthros, Titanic Godcore (battlefield)
+Prerequisites: You control at least four artifacts.
+  Uthros has twelve or more charge counters on it
+Steps: Activate Uthros by paying {U} and tapping it, adding {U} for each artifact you control
+  Activate Unbender Tine by tapping it, untapping Uthros, Titanic Godcore
+  Cast Ghostly Flicker by paying {2}{U}, blinking Unbender Tine and Zealous Lorecaster.
+  When Zealous Lorecaster enters, it triggers, returning Ghostly Flicker from your graveyard to your hand
+  Repeat
+Notes: With infinite mana, you can forego tapping Uthros, Titanic Godcore, thus also foregoing blinking Unbender Tine, in favor of blinking another applicable permanent.
 
 ## Combo 1987-4668-4863
 Cards: Ghostly Flicker + Revolutionist + Heliod, the Radiant Dawn // Heliod, the Warped Eclipse
@@ -3941,7 +4932,7 @@ Steps: Activate Gnostro by tapping it, causing you to gain life.
 
 ## Combo 2060-3525-6702--119
 Cards: Kilo, Apogee Mind + Pemmin's Aura + Crystalline Crawler
-Color identity: URW | Bracket: unknown | Popularity: 5700 | Commander: legal
+Color identity: URW | Bracket: unknown | Popularity: 5800 | Commander: legal
 Produces: Infinite proliferate
 Requires: Cards Allowing a Creature to Tap for Free (battlefield)
 Start: Kilo, Apogee Mind (battlefield); Pemmin's Aura (battlefield: attached to Kilo); Crystalline Crawler (battlefield: with a +1/+1 counter on it)
@@ -4821,7 +5812,7 @@ Steps: Cast Massimo by paying its mana cost plus commander tax if applicable.
 
 ## Combo 2105-3557-4068
 Cards: Brago, King Eternal + Combat Celebrant + Anger
-Color identity: URW | Bracket: unknown | Popularity: 30 | Commander: legal
+Color identity: URW | Bracket: unknown | Popularity: 31 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite blinking; Infinite creature ETB; Infinite creature LTB; Infinite untap of creatures you control
 Start: Brago, King Eternal (battlefield); Combat Celebrant (battlefield); Anger (graveyard)
 Prerequisites: An opponent cannot block Brago and Combat Celebrant.
@@ -9219,7 +10210,7 @@ Steps: Cast Daydream by paying {W}, targeting Mnemonic Wall
 
 ## Combo 2558-2829-7082
 Cards: Sokka and Suki + Sword of the Meek + Arcbound Ravager
-Color identity: URW | Bracket: unknown | Popularity: 200 | Commander: legal | Mana needed: {2}
+Color identity: URW | Bracket: unknown | Popularity: 210 | Commander: legal | Mana needed: {2}
 Produces: Infinite creature tokens; Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB
 Start: Sokka and Suki (battlefield); Sword of the Meek (hand); Arcbound Ravager (battlefield)
 Steps: Cast Sword of the Meek by paying {2}.
@@ -9365,7 +10356,7 @@ Steps: Activate Whirler Virtuoso by paying {E}{E}{E}, creating two 1/1 Thopter a
 
 ## Combo 2583-4636-7824
 Cards: Gonti's Aether Heart + Whirler Virtuoso + Bard, King of Dale
-Color identity: URW | Bracket: unknown | Popularity: 36 | Commander: legal
+Color identity: URW | Bracket: unknown | Popularity: 37 | Commander: legal
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite energy counters
 Start: Gonti's Aether Heart (battlefield); Whirler Virtuoso (battlefield); Bard, King of Dale (battlefield)
 Prerequisites: You have at least {E}{E}{E}.
@@ -10306,7 +11297,7 @@ Steps: Activate Zedruu by paying {U}{R}{W}, causing target opponent to gain cont
 
 ## Combo 2736-8195--222
 Cards: Venser, Fervent Forger + Zedruu the Greathearted
-Color identity: URW | Bracket: unknown | Popularity: 49 | Commander: legal | Mana needed: {U}{R}{W} plus the cost of copying Venser
+Color identity: URW | Bracket: unknown | Popularity: 50 | Commander: legal | Mana needed: {U}{R}{W} plus the cost of copying Venser
 Produces: Infinite copies of permanents opponents control; Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers
 Requires: Instant or Sorcery that Creates One or More Copies of an Opposing Creature (hand)
 Start: Venser, Fervent Forger (battlefield); Zedruu the Greathearted (battlefield)
@@ -10319,7 +11310,7 @@ Steps: Activate Zedruu by paying {U}{R}{W}, causing target opponent to gain cont
 
 ## Combo 2736-8195--223
 Cards: Venser, Fervent Forger + Zedruu the Greathearted
-Color identity: URW | Bracket: unknown | Popularity: 49 | Commander: legal | Mana needed: {U}{R}{W} plus the cost of copying Venser
+Color identity: URW | Bracket: unknown | Popularity: 50 | Commander: legal | Mana needed: {U}{R}{W} plus the cost of copying Venser
 Produces: Infinite copies of permanents opponents control; Infinite artifact ETB; Infinite artifact LTB; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers
 Requires: Clone — Can Copy Opponent's Creatures (hand)
 Start: Venser, Fervent Forger (battlefield); Zedruu the Greathearted (battlefield)
@@ -10332,7 +11323,7 @@ Steps: Activate Zedruu by paying {U}{R}{W}, causing target opponent to gain cont
 
 ## Combo 2736-8297
 Cards: Kobayashi Maru Scenario + Zedruu the Greathearted
-Color identity: URW | Bracket: unknown | Popularity: 760 | Commander: legal | Mana needed: {U}{R}{W}
+Color identity: URW | Bracket: unknown | Popularity: 770 | Commander: legal | Mana needed: {U}{R}{W}
 Produces: Target opponent loses the game at the beginning of their next upkeep
 Start: Kobayashi Maru Scenario (battlefield); Zedruu the Greathearted (battlefield)
 Prerequisites: All modes but "Abandon Ship" have been chosen for Kobayashi Maru Scenario.
@@ -12344,7 +13335,7 @@ Notes: If both creatures used have haste, you can ignore the haste enabler.
 
 ## Combo 3259-4068-6438
 Cards: Breath of Fury + Elsha, Threefold Master + Anger
-Color identity: URW | Bracket: unknown | Popularity: 5 | Commander: legal
+Color identity: URW | Bracket: unknown | Popularity: 6 | Commander: legal
 Produces: Infinite combat phases; Infinite creature tokens with haste; Infinite mana creatures you control can produce; Infinite combat damage; Infinite untap of creatures you control; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Breath of Fury (battlefield: attached to any other creature you control  ); Elsha, Threefold Master (battlefield); Anger (graveyard)
 Prerequisites: At least one opponent cannot block creatures you control.
@@ -12532,7 +13523,7 @@ Steps: Deal combat damage using the creature that has Breath of Fury attached an
 
 ## Combo 3259-6438-6965
 Cards: Breath of Fury + Elsha, Threefold Master + Frostcliff Siege
-Color identity: URW | Bracket: unknown | Popularity: 51 | Commander: legal
+Color identity: URW | Bracket: unknown | Popularity: 53 | Commander: legal
 Produces: Infinite combat phases; Infinite creature tokens with haste; Infinite mana creatures you control can produce; Infinite combat damage; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite untap of creatures you control
 Start: Breath of Fury (battlefield: attached to any other creature you control  ); Elsha, Threefold Master (battlefield); Frostcliff Siege (battlefield: with "Temur" chosen)
 Prerequisites: At least one opponent cannot block creatures you control.
@@ -13299,7 +14290,7 @@ Steps: Cause an artifact to enter the battlefield under your control.
 
 ## Combo 3492-3609-6750
 Cards: Inspirit, Flagship Vessel + Magistrate's Scepter + Coretapper
-Color identity: URW | Bracket: unknown | Popularity: 6800 | Commander: legal
+Color identity: URW | Bracket: unknown | Popularity: 6900 | Commander: legal
 Produces: Infinite turns; Lock
 Start: Inspirit, Flagship Vessel (battlefield); Magistrate's Scepter (battlefield); Coretapper (battlefield: without summoning sickness)
 Prerequisites: Inspirit has one or more charge counters on it.
@@ -13514,7 +14505,7 @@ Steps: Activate Kilo by tapping it, adding {U}.
 
 ## Combo 3525-4549-6702
 Cards: Kilo, Apogee Mind + Relic of Legends + Pemmin's Aura
-Color identity: URW | Bracket: unknown | Popularity: 5800 | Commander: legal
+Color identity: URW | Bracket: unknown | Popularity: 5900 | Commander: legal
 Produces: Infinite proliferate
 Start: Kilo, Apogee Mind (battlefield); Relic of Legends (battlefield); Pemmin's Aura (battlefield: attached to Kilo)
 Steps: Activate Relic of Legends' second ability by tapping Kilo, adding {U}.
@@ -13537,7 +14528,7 @@ Notes: This combo will also give you infinite results from whatever method you u
 
 ## Combo 3525-5479-6702--119
 Cards: Kilo, Apogee Mind + Pemmin's Aura + Lost Jitte
-Color identity: URW | Bracket: unknown | Popularity: 600 | Commander: legal
+Color identity: URW | Bracket: unknown | Popularity: 610 | Commander: legal
 Produces: Infinite proliferate
 Requires: Cards Allowing a Creature to Tap for Free (battlefield)
 Start: Kilo, Apogee Mind (battlefield); Pemmin's Aura (battlefield: attached to Kilo); Lost Jitte (battlefield: with a charge counter on it)
@@ -13581,7 +14572,7 @@ Steps: Declare Brago and Aurelia as attackers, attacking an opponent unable to b
 
 ## Combo 3557-4367
 Cards: Brago, King Eternal + Akki Battle Squad
-Color identity: URW | Bracket: unknown | Popularity: 50 | Commander: legal
+Color identity: URW | Bracket: unknown | Popularity: 51 | Commander: legal
 Produces: Infinite combat damage; Infinite combat phases; Infinite untap of modified creatures you control; Infinite blinking; Infinite creature ETB; Infinite creature LTB
 Start: Brago, King Eternal (battlefield); Akki Battle Squad (battlefield)
 Prerequisites: Brago is modified and does not have summoning sickness.
@@ -13861,7 +14852,7 @@ Steps: Activate Gilded Lotus by tapping it, adding {U}{U}{U}.
 
 ## Combo 3581-5078-5243
 Cards: Sensei's Divining Top + Kykar, Wind's Fury + The Reality Chip
-Color identity: URW | Bracket: unknown | Popularity: 750 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: unknown | Popularity: 760 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite storm count; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite creature sacrifice triggers
 Start: Sensei's Divining Top (battlefield); Kykar, Wind's Fury (battlefield); The Reality Chip (battlefield: attached to a creature you control)
 Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
@@ -14025,7 +15016,7 @@ Steps: Cast Cloudshift by paying {W}, targeting Shipwreck Dowser
 
 ## Combo 3603-4364-8330
 Cards: Massimo, the Magician + Aurelia, the Warleader + Cloudshift
-Color identity: URW | Bracket: unknown | Popularity: 44 | Commander: legal | Mana needed: {U}{R}{W} plus commander tax if applicable
+Color identity: URW | Bracket: unknown | Popularity: 45 | Commander: legal | Mana needed: {U}{R}{W} plus commander tax if applicable
 Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count; Infinite untap of creatures you control
 Start: Massimo, the Magician (hand, command zone); Aurelia, the Warleader (battlefield); Cloudshift (graveyard)
 Prerequisites: An opponent cannot block creatures you control.
@@ -15698,7 +16689,7 @@ Steps: Cast Whirlwind Technique by paying its mana cost, targeting any applicabl
 
 ## Combo 4222-4474-6702
 Cards: Kilo, Apogee Mind + Paradise Mantle + Freed from the Real
-Color identity: URW | Bracket: unknown | Popularity: 7300 | Commander: legal
+Color identity: URW | Bracket: unknown | Popularity: 7400 | Commander: legal
 Produces: Infinite proliferate
 Start: Kilo, Apogee Mind (battlefield); Paradise Mantle (battlefield: attached to Kilo); Freed from the Real (battlefield: attached to Kilo)
 Steps: Activate Kilo by tapping it, adding {U}.
@@ -15731,7 +16722,7 @@ Notes: This combo will also give you infinite results from whatever method you u
 
 ## Combo 4222-5479-6702--119
 Cards: Kilo, Apogee Mind + Freed from the Real + Lost Jitte
-Color identity: URW | Bracket: unknown | Popularity: 870 | Commander: legal
+Color identity: URW | Bracket: unknown | Popularity: 880 | Commander: legal
 Produces: Infinite proliferate
 Requires: Cards Allowing a Creature to Tap for Free (battlefield)
 Start: Kilo, Apogee Mind (battlefield); Freed from the Real (battlefield: attached to Kilo); Lost Jitte (battlefield: with a charge counter on it)
@@ -15745,7 +16736,7 @@ Steps: Tap Kilo using any free method.
 
 ## Combo 4240-8194-8195
 Cards: Dack Fayden, Helping Hand + Venser, Fervent Forger + Cavalier of Gales
-Color identity: URW | Bracket: unknown | Popularity: 4 | Commander: legal | Mana needed: {6}{W}{W}{U}{U}{U}
+Color identity: URW | Bracket: unknown | Popularity: 5 | Commander: legal | Mana needed: {6}{W}{W}{U}{U}{U}
 Produces: Infinite creature tokens with haste; Infinite artifact tokens; Infinite copies of permanents opponents control; Infinite artifact ETB; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers
 Start: Dack Fayden, Helping Hand (hand); Venser, Fervent Forger (hand); Cavalier of Gales (hand)
 Steps: Cast Cavalier of Gales by paying {2}{U}{U}{U}.
@@ -16315,7 +17306,7 @@ Notes: You can also do this combo in one turn if you give the ability to a creat
 
 ## Combo 4364-5144-8330
 Cards: Massimo, the Magician + Aurelia, the Warleader + Ephemerate
-Color identity: URW | Bracket: unknown | Popularity: 65 | Commander: legal | Mana needed: {U}{R}{W} plus commander tax if applicable
+Color identity: URW | Bracket: unknown | Popularity: 64 | Commander: legal | Mana needed: {U}{R}{W} plus commander tax if applicable
 Produces: Infinite combat damage; Infinite combat phases; Infinite mana creatures you control can produce; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count; Infinite untap of creatures you control
 Start: Massimo, the Magician (hand, command zone); Aurelia, the Warleader (battlefield); Ephemerate (graveyard)
 Prerequisites: An opponent cannot block creatures you control.
@@ -16805,7 +17796,7 @@ Steps: Activate Aethergeode Miner by paying {E}{E}, blinking it.
 
 ## Combo 4377-4560
 Cards: Soulfire Grand Master + Walk the Aeons
-Color identity: URW | Bracket: unknown | Popularity: 68 | Commander: legal | Mana needed: {U/R} each turn
+Color identity: URW | Bracket: unknown | Popularity: 67 | Commander: legal | Mana needed: {U/R} each turn
 Produces: Infinite turns; Lock
 Start: Soulfire Grand Master (battlefield); Walk the Aeons (hand)
 Prerequisites: {6}{U}{U}{U/R}
@@ -17108,7 +18099,7 @@ Steps: Cast a copy of Scrollboost by paying {1}{W}.
 
 ## Combo 4478-5078-5243-8171
 Cards: Vraska, Soul of Stone + Sensei's Divining Top + The Reality Chip + Roar of Resistance
-Color identity: URW | Bracket: unknown | Popularity: 140 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: unknown | Popularity: 150 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite storm count
 Start: Vraska, Soul of Stone (battlefield); Sensei's Divining Top (battlefield); The Reality Chip (battlefield: attached to a creature you control); Roar of Resistance (battlefield)
 Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
@@ -18294,7 +19285,7 @@ Steps: Declare Lightning Runner and Satya as attackers, triggering their abiliti
 
 ## Combo 4947-5078-6766-7295
 Cards: Mm'menon, the Right Hand + Sai, Master Thopterist + Sensei's Divining Top + Alibou, Ancient Witness
-Color identity: URW | Bracket: unknown | Popularity: 77 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: unknown | Popularity: 78 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Near-infinite tapped creature tokens; Infinite draw triggers; Near-infinite creature ETB; Near-infinite storm count
 Start: Mm'menon, the Right Hand (battlefield); Sai, Master Thopterist (battlefield); Sensei's Divining Top (battlefield); Alibou, Ancient Witness (battlefield)
 Steps: Activate Sensei's Divining Top's second ability by tapping it, causing you to draw a card and put Sensei's Diving Top on top of your library.
@@ -18391,7 +19382,7 @@ Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card 
 
 ## Combo 5078-5243-7292-8171
 Cards: Vraska, Soul of Stone + Sensei's Divining Top + The Reality Chip + Krang, Utrom Warlord
-Color identity: URW | Bracket: unknown | Popularity: 15 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: unknown | Popularity: 16 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite storm count
 Start: Vraska, Soul of Stone (battlefield); Sensei's Divining Top (battlefield); The Reality Chip (battlefield: attached to a creature you control); Krang, Utrom Warlord (battlefield)
 Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
@@ -18402,7 +19393,7 @@ Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card 
 
 ## Combo 5078-5243-7295-8171
 Cards: Vraska, Soul of Stone + Sensei's Divining Top + The Reality Chip + Alibou, Ancient Witness
-Color identity: URW | Bracket: unknown | Popularity: 65 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: unknown | Popularity: 67 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite storm count
 Start: Vraska, Soul of Stone (battlefield); Sensei's Divining Top (battlefield); The Reality Chip (battlefield: attached to a creature you control); Alibou, Ancient Witness (battlefield)
 Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
@@ -18435,7 +19426,7 @@ Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card 
 
 ## Combo 5078-5295-5741-8171
 Cards: Vraska, Soul of Stone + Sensei's Divining Top + Crystal Skull, Isu Spyglass + Thousand-Year Elixir
-Color identity: URW | Bracket: unknown | Popularity: 73 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: unknown | Popularity: 74 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite storm count
 Start: Vraska, Soul of Stone (battlefield); Sensei's Divining Top (battlefield); Crystal Skull, Isu Spyglass (battlefield); Thousand-Year Elixir (battlefield)
 Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
@@ -18458,7 +19449,7 @@ Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card 
 
 ## Combo 5078-5295-6766-8171
 Cards: Vraska, Soul of Stone + Sensei's Divining Top + Mm'menon, the Right Hand + Thousand-Year Elixir
-Color identity: URW | Bracket: unknown | Popularity: 17 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: unknown | Popularity: 18 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite storm count
 Start: Vraska, Soul of Stone (battlefield); Sensei's Divining Top (battlefield); Mm'menon, the Right Hand (battlefield); Thousand-Year Elixir (battlefield)
 Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
@@ -18511,7 +19502,7 @@ Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card 
 
 ## Combo 5078-5741-6965-8171
 Cards: Vraska, Soul of Stone + Sensei's Divining Top + Crystal Skull, Isu Spyglass + Frostcliff Siege
-Color identity: URW | Bracket: unknown | Popularity: 93 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: unknown | Popularity: 94 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite storm count
 Start: Vraska, Soul of Stone (battlefield); Sensei's Divining Top (battlefield); Crystal Skull, Isu Spyglass (battlefield); Frostcliff Siege (battlefield: with "Temur" chosen)
 Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
@@ -18555,7 +19546,7 @@ Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card 
 
 ## Combo 5078-5741-7292-8171
 Cards: Vraska, Soul of Stone + Sensei's Divining Top + Crystal Skull, Isu Spyglass + Krang, Utrom Warlord
-Color identity: URW | Bracket: unknown | Popularity: 37 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: unknown | Popularity: 38 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite storm count
 Start: Vraska, Soul of Stone (battlefield); Sensei's Divining Top (battlefield); Crystal Skull, Isu Spyglass (battlefield); Krang, Utrom Warlord (battlefield)
 Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
@@ -18861,7 +19852,7 @@ Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card 
 
 ## Combo 5078-6766-7292-8171
 Cards: Vraska, Soul of Stone + Sensei's Divining Top + Mm'menon, the Right Hand + Krang, Utrom Warlord
-Color identity: URW | Bracket: unknown | Popularity: 17 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: unknown | Popularity: 18 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite storm count
 Start: Vraska, Soul of Stone (battlefield); Sensei's Divining Top (battlefield); Mm'menon, the Right Hand (battlefield); Krang, Utrom Warlord (battlefield)
 Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
@@ -18872,7 +19863,7 @@ Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card 
 
 ## Combo 5078-6766-7295-8171
 Cards: Vraska, Soul of Stone + Sensei's Divining Top + Mm'menon, the Right Hand + Alibou, Ancient Witness
-Color identity: URW | Bracket: unknown | Popularity: 51 | Commander: legal | Mana needed: {1}
+Color identity: URW | Bracket: unknown | Popularity: 52 | Commander: legal | Mana needed: {1}
 Produces: Infinite card draw; Infinite draw triggers; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite storm count
 Start: Vraska, Soul of Stone (battlefield); Sensei's Divining Top (battlefield); Mm'menon, the Right Hand (battlefield); Alibou, Ancient Witness (battlefield)
 Steps: Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.
@@ -19184,7 +20175,7 @@ Steps: Cast Daydream by paying {W}, targeting Donnie & April
 
 ## Combo 5195-7683-7910
 Cards: Prismari, the Inspiration + Storm-Kiln Artist + Bilbo's Gambit
-Color identity: URW | Bracket: unknown | Popularity: 56 | Commander: legal | Mana needed: {1}{W}
+Color identity: URW | Bracket: unknown | Popularity: 59 | Commander: legal | Mana needed: {1}{W}
 Produces: Infinite Treasure tokens; Infinite colored mana; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite magecraft triggers; Infinite storm count
 Start: Prismari, the Inspiration (battlefield); Storm-Kiln Artist (battlefield); Bilbo's Gambit (hand)
 Prerequisites: You have another nonland card in hand with the mana to cast it and applicable targets if needed.
@@ -19213,7 +20204,7 @@ Steps: Activate Thermopod by sacrificing Optimus Prime, Hero, adding {R}.
 
 ## Combo 5231-5663--5
 Cards: Thermopod + Cayth, Famed Mechanist
-Color identity: URW | Bracket: unknown | Popularity: 26 | Commander: legal
+Color identity: URW | Bracket: unknown | Popularity: 27 | Commander: legal
 Produces: Infinite red mana; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Requires: Persist Creature (battlefield)
 Start: Thermopod (battlefield); Cayth, Famed Mechanist (battlefield)
@@ -20436,7 +21427,7 @@ Steps: Cast a copy of Scrollboost by paying {1}{W}.
 
 ## Combo 7046-8297
 Cards: Kobayashi Maru Scenario + Iroh, Tea Master
-Color identity: URW | Bracket: unknown | Popularity: 610 | Commander: legal
+Color identity: URW | Bracket: unknown | Popularity: 620 | Commander: legal
 Produces: Target opponent loses the game at the beginning of their next upkeep
 Start: Kobayashi Maru Scenario (battlefield); Iroh, Tea Master (battlefield)
 Prerequisites: All modes but "Abandon Ship" have been chosen for Kobayashi Maru Scenario.
@@ -20558,7 +21549,7 @@ Steps: Cast a copy of Scrollboost by paying {1}{W}.
 
 ## Combo 7542-8194-8195
 Cards: Dack Fayden, Helping Hand + Venser, Fervent Forger + Harmonized Trio // Brainstorm
-Color identity: URW | Bracket: unknown | Popularity: 14 | Commander: legal | Mana needed: {4}{W}{W}{U}
+Color identity: URW | Bracket: unknown | Popularity: 15 | Commander: legal | Mana needed: {4}{W}{W}{U}
 Produces: Infinite creature tokens with haste; Infinite artifact tokens; Infinite copies of permanents opponents control; Infinite artifact ETB; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers
 Start: Dack Fayden, Helping Hand (hand); Venser, Fervent Forger (hand); Harmonized Trio // Brainstorm (battlefield: is prepared)
 Prerequisites: Harmonized Trio is prepared.
@@ -20626,7 +21617,7 @@ Steps: Cast the spell in your hand by paying its cost.
 
 ## Combo 8194-8195-8257
 Cards: Dack Fayden, Helping Hand + Venser, Fervent Forger + Riverwise Augur
-Color identity: URW | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {7}{W}{W}{U}
+Color identity: URW | Bracket: unknown | Popularity: 1 | Commander: legal | Mana needed: {7}{W}{W}{U}
 Produces: Infinite creature tokens with haste; Infinite artifact tokens; Infinite copies of permanents opponents control; Infinite artifact ETB; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers
 Start: Dack Fayden, Helping Hand (hand); Venser, Fervent Forger (hand); Riverwise Augur (hand)
 Steps: Cast Riverwise Augur by paying {3}{U}.

@@ -818,6 +818,20 @@ Steps: Cast Cabal Ritual by paying {1}{B}, adding {B}{B}{B}{B}{B}.
   Both Vampire Charmseeker tokens enter the battlefield, returning Saw in Half and Cabal Ritual from your graveyard to your hand.
   Repeat.
 
+## Combo 101-536-4276
+Cards: Riptide Laboratory + Vampire Charmseeker + Turnabout
+Color identity: UB | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite mana lands you control can produce; Infinite untap of lands you control; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count
+Start: Riptide Laboratory (battlefield); Vampire Charmseeker (battlefield); Turnabout (hand)
+Prerequisites: Lands you control can tap to produce at least {9}{U}{U}{U}{U}{B} while excluding Riptide Laboratory.
+Steps: Activate any number of lands by tapping them, adding at least {9}{U}{U}{U}{U}{B}.
+  Cast Turnabout by paying {2}{U}{U}, untapping all lands you control
+  Cast Vampire Charmseeker by paying its mana cost.
+  When Vampire Charmseeker enters, it triggers, returning Turnabout from your graveyard to your hand.
+  Activate Riptide Laboratory's second ability by paying {1}{U}, returning Vampire Charmseeker from the battlefield to your hand.
+  Repeat.
+Notes: You can use artifacts or creatures instead if they happen to produce the needed amount of mana.
+
 ## Combo 101-780-4050
 Cards: Supernatural Stamina + Phyrexian Altar + Vampire Charmseeker
 Color identity: UB | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {B}
@@ -862,6 +876,33 @@ Steps: Activate any number of lands you control by tapping them, adding at least
   Repeat.
 Notes: You can use artifacts or creatures instead if they happen to produce the needed amount of mana.
   Should you make excess mana, you can cast another spell instead of Turnabout. You could also instead blink either Vampire Charmseeker or Scholar of the Ages and another applicable permanent.
+
+## Combo 101-943-1987-6071
+Cards: Ghostly Flicker + Vampire Charmseeker + Deserted Temple + Matzalantli, the Great Door // The Core
+Color identity: UB | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite colored mana; Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite artifact ETB; Infinite artifact LTB; Infinite blinking of artifacts, creatures, and lands; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Vampire Charmseeker (battlefield); Deserted Temple (battlefield); Matzalantli, the Great Door // The Core (battlefield)
+Prerequisites: You have at least four permanent cards in your graveyard.
+Steps: Activate The Core by tapping it, adding {U} for each permanent card in your graveyard
+  Activate Deserted Temple by paying {1} and tapping it, untapping The Core
+  Cast Ghostly Flicker by paying {2}{U}, blinking Deserted Temple and Vampire Charmseeker.
+  When Vampire Charmseeker enters, it triggers, returning Ghostly Flicker from your graveyard to your hand
+  Repeat
+Notes: With infinite mana, you can forego tapping The Core, thus also foregoing blinking Deserted Temple, in favor of blinking another applicable permanent.
+
+## Combo 101-943-1987-6745
+Cards: Ghostly Flicker + Vampire Charmseeker + Deserted Temple + Uthros, Titanic Godcore
+Color identity: UB | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite artifact ETB; Infinite artifact LTB; Infinite blinking of artifacts, creatures, and lands; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Vampire Charmseeker (battlefield); Deserted Temple (battlefield); Uthros, Titanic Godcore (battlefield)
+Prerequisites: You control at least five artifacts.
+  Uthros has twelve or more charge counters on it
+Steps: Activate Uthros by paying {U} and tapping it, adding {U} for each artifact you control
+  Activate Deserted Temple by paying {1} and tapping it, untapping Uthros, Titanic Godcore
+  Cast Ghostly Flicker by paying {2}{U}, blinking Deserted Temple and Vampire Charmseeker.
+  When Vampire Charmseeker enters, it triggers, returning Ghostly Flicker from your graveyard to your hand
+  Repeat
+Notes: With infinite mana, you can forego tapping Uthros, Titanic Godcore, thus also foregoing blinking Deserted Temple, in favor of blinking another applicable permanent.
 
 ## Combo 101-957-1987-4423
 Cards: Ghostly Flicker + Mystic Sanctuary + Vampire Charmseeker + Time Stretch
@@ -1043,6 +1084,22 @@ Steps: Activate any number of lands by tapping them, adding at least {3}{U}{U}{U
 Notes: You can use artifacts or creatures instead if they happen to produce the needed amount of mana.
   If you net mana each loop, you can eventually return other instants/sorceries as desired. Assuming the mana you create can be used to cast those cards, you can then cast them infinitely.
 
+## Combo 101-1418-1741-1987
+Cards: Cloud of Faeries + Ghostly Flicker + Virtue of Knowledge // Vantress Visions + Vampire Charmseeker
+Color identity: UB | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}
+Produces: Infinite mana lands you control can produce; Infinite casts of any instants and/or sorcery cards in your hand or graveyard; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count
+Start: Cloud of Faeries (battlefield); Ghostly Flicker (hand); Virtue of Knowledge // Vantress Visions (battlefield); Vampire Charmseeker (battlefield)
+Prerequisites: You control up to two lands that can tap to produce at least {1}{U}.
+Steps: Activate up to two lands by tapping them, adding at least {1}{U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Vampire Charmseeker and Cloud of Faeries.
+  When Vampire Charmseeker and Cloud of Faeries enter the battlefield, their abilities trigger twice each due to Virtue of Knowledge
+  Resolve the first Vampire Charmseeker trigger, returning Ghostly Flicker from your graveyard to your hand.
+  Resolve the second Vampire Charmseeker trigger, returning any other instant or sorcery card from your graveyard to your hand.
+  Resolve the first Cloud of Faeries trigger, untapping up to two lands.
+  Activate up to two lands by tapping them, adding at least {1}{U}.
+  Resolve the second Cloud of Faeries trigger, untapping up to two lands.
+  Repeat.
+
 ## Combo 101-1418-1846-1987
 Cards: High Tide + Ghostly Flicker + Vampire Charmseeker + Virtue of Knowledge // Vantress Visions
 Color identity: UB | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {U}
@@ -1070,6 +1127,55 @@ Steps: Activate a mana-producing permanent by tapping it, adding at least {1}.
   Reoslve the Escape Protocol trigger, blinking Vampire Charmseeker.
   When Vampire Charmseeker enters the battlefield, it triggers, returning Vizier of Tumbing Sands from your graveyard to your hand.
   Resolve the cycling ability from step 2, causing you to draw a card.
+  Repeat.
+
+## Combo 101-1741-1987-2397
+Cards: Cloud of Faeries + Ghostly Flicker + Panharmonicon + Vampire Charmseeker
+Color identity: UB | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}
+Produces: Infinite mana lands you control can produce; Infinite casts of any instants and/or sorcery cards in your hand or graveyard; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count
+Start: Cloud of Faeries (battlefield); Ghostly Flicker (hand); Panharmonicon (battlefield); Vampire Charmseeker (battlefield)
+Prerequisites: You control up to two lands that can tap to produce at least {1}{U}.
+Steps: Activate up to two lands by tapping them, adding at least {1}{U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Vampire Charmseeker and Cloud of Faeries.
+  When Vampire Charmseeker and Cloud of Faeries enter the battlefield, their abilities trigger twice each due to Panharmonicon
+  Resolve the first Vampire Charmseeker trigger, returning Ghostly Flicker from your graveyard to your hand.
+  Resolve the second Vampire Charmseeker trigger, returning any other instant or sorcery card from your graveyard to your hand.
+  Resolve the first Cloud of Faeries trigger, untapping up to two lands.
+  Activate up to two lands by tapping them, adding at least {1}{U}.
+  Resolve the second Cloud of Faeries trigger, untapping up to two lands.
+  Repeat.
+
+## Combo 101-1741-1987-5921
+Cards: Cloud of Faeries + Ghostly Flicker + Mirror Room // Fractured Realm + Vampire Charmseeker
+Color identity: UB | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}
+Produces: Infinite mana lands you control can produce; Infinite casts of any instants and/or sorcery cards in your hand or graveyard; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count
+Start: Cloud of Faeries (battlefield); Ghostly Flicker (hand); Mirror Room // Fractured Realm (battlefield); Vampire Charmseeker (battlefield)
+Prerequisites: Fractured Realm is unlocked.
+  You control up to two lands that can tap to produce at least {1}{U}.
+Steps: Activate up to two lands by tapping them, adding at least {1}{U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Vampire Charmseeker and Cloud of Faeries.
+  When Vampire Charmseeker and Cloud of Faeries enter the battlefield, their abilities trigger twice each due to Fractured Realm
+  Resolve the first Vampire Charmseeker trigger, returning Ghostly Flicker from your graveyard to your hand.
+  Resolve the second Vampire Charmseeker trigger, returning any other instant or sorcery card from your graveyard to your hand.
+  Resolve the first Cloud of Faeries trigger, untapping up to two lands.
+  Activate up to two lands by tapping them, adding at least {1}{U}.
+  Resolve the second Cloud of Faeries trigger, untapping up to two lands.
+  Repeat.
+
+## Combo 101-1741-1987-6751
+Cards: Cloud of Faeries + Ghostly Flicker + Starfield Vocalist + Vampire Charmseeker
+Color identity: UB | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}
+Produces: Infinite mana lands you control can produce; Infinite casts of any instants and/or sorcery cards in your hand or graveyard; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count
+Start: Cloud of Faeries (battlefield); Ghostly Flicker (hand); Starfield Vocalist (battlefield); Vampire Charmseeker (battlefield)
+Prerequisites: You control up to two lands that can tap to produce at least {1}{U}.
+Steps: Activate up to two lands by tapping them, adding at least {1}{U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Vampire Charmseeker and Cloud of Faeries.
+  When Vampire Charmseeker and Cloud of Faeries enter the battlefield, their abilities trigger twice each due to Starfield Vocalist
+  Resolve the first Vampire Charmseeker trigger, returning Ghostly Flicker from your graveyard to your hand.
+  Resolve the second Vampire Charmseeker trigger, returning any other instant or sorcery card from your graveyard to your hand.
+  Resolve the first Cloud of Faeries trigger, untapping up to two lands.
+  Activate up to two lands by tapping them, adding at least {1}{U}.
+  Resolve the second Cloud of Faeries trigger, untapping up to two lands.
   Repeat.
 
 ## Combo 101-1846-1987-2397
@@ -1286,6 +1392,33 @@ Steps: Activate any number of lands you control by tapping them, adding at least
   Repeat.
 Notes: You can use artifacts or creatures instead if they happen to produce the needed amount of mana.
   Should you make excess mana, you can cast another spell instead of Turnabout. You could also instead blink either Vampire Charmseeker or Mnemonic Wall and another applicable permanent.
+
+## Combo 101-1987-2821-6071
+Cards: Ghostly Flicker + Vampire Charmseeker + Minamo, School at Water's Edge + Matzalantli, the Great Door // The Core
+Color identity: UB | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite colored mana; Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite artifact ETB; Infinite artifact LTB; Infinite blinking of artifacts, creatures, and lands; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Vampire Charmseeker (battlefield); Minamo, School at Water's Edge (battlefield); Matzalantli, the Great Door // The Core (battlefield)
+Prerequisites: You have at least four permanent cards in your graveyard.
+Steps: Activate The Core by tapping it, adding {U} for each permanent card in your graveyard
+  Activate Minamo by paying {U} and tapping it, untapping The Core
+  Cast Ghostly Flicker by paying {2}{U}, blinking Minamo, School at Water's Edge and Vampire Charmseeker.
+  When Vampire Charmseeker enters, it triggers, returning Ghostly Flicker from your graveyard to your hand
+  Repeat
+Notes: With infinite mana, you can forego tapping The Core, thus also foregoing blinking Minamo, School at Water's Edge, in favor of blinking another applicable permanent.
+
+## Combo 101-1987-2821-6745
+Cards: Ghostly Flicker + Vampire Charmseeker + Minamo, School at Water's Edge + Uthros, Titanic Godcore
+Color identity: UB | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite artifact ETB; Infinite artifact LTB; Infinite blinking of artifacts, creatures, and lands; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Vampire Charmseeker (battlefield); Minamo, School at Water's Edge (battlefield); Uthros, Titanic Godcore (battlefield)
+Prerequisites: You control at least five artifacts.
+  Uthros has twelve or more charge counters on it
+Steps: Activate Uthros by paying {U} and tapping it, adding {U} for each artifact you control
+  Activate Minamo by paying {U} and tapping it, untapping Uthros, Titanic Godcore
+  Cast Ghostly Flicker by paying {2}{U}, blinking Minamo, School at Water's Edge and Vampire Charmseeker.
+  When Vampire Charmseeker enters, it triggers, returning Ghostly Flicker from your graveyard to your hand
+  Repeat
+Notes: With infinite mana, you can forego tapping Uthros, Titanic Godcore, thus also foregoing blinking Minamo, School at Water's Edge, in favor of blinking another applicable permanent.
 
 ## Combo 101-1987-3120
 Cards: Ghostly Flicker + Vampire Charmseeker + Mindsplice Apparatus
@@ -2191,7 +2324,7 @@ Steps: Cost Not Dead After All by paying {B}, targeting a creature you control.
 
 ## Combo 141-167-2034
 Cards: Naru Meha, Master Wizard + Not Dead After All + Ashnod's Altar
-Color identity: UB | Bracket: unknown | Popularity: 27 | Commander: legal | Mana needed: {2}{U}{U}{B}
+Color identity: UB | Bracket: unknown | Popularity: 28 | Commander: legal | Mana needed: {2}{U}{U}{B}
 Produces: Infinite colorless mana; Infinite lifeloss; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite magecraft triggers
 Start: Naru Meha, Master Wizard (hand); Not Dead After All (hand); Ashnod's Altar (battlefield)
 Steps: Cost Not Dead After All by paying {B}, targeting a creature you control.
@@ -2210,7 +2343,7 @@ Steps: Cost Not Dead After All by paying {B}, targeting a creature you control.
 
 ## Combo 141-167-2292
 Cards: Naru Meha, Master Wizard + Not Dead After All + Viscera Seer
-Color identity: UB | Bracket: unknown | Popularity: 30 | Commander: legal | Mana needed: {2}{U}{U}{B}
+Color identity: UB | Bracket: unknown | Popularity: 32 | Commander: legal | Mana needed: {2}{U}{U}{B}
 Produces: Infinite lifeloss; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite scry 1; Infinite magecraft triggers
 Start: Naru Meha, Master Wizard (hand); Not Dead After All (hand); Viscera Seer (battlefield)
 Steps: Cost Not Dead After All by paying {B}, targeting a creature you control.
@@ -3588,7 +3721,7 @@ Steps: Cast Supernatural Stamina by paying its mana cost.
 
 ## Combo 141-780-2292
 Cards: Supernatural Stamina + Naru Meha, Master Wizard + Viscera Seer
-Color identity: UB | Bracket: unknown | Popularity: 28 | Commander: legal | Mana needed: {2}{U}{U}{B}
+Color identity: UB | Bracket: unknown | Popularity: 29 | Commander: legal | Mana needed: {2}{U}{U}{B}
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite scry 1; Infinite magecraft triggers
 Start: Supernatural Stamina (hand); Naru Meha, Master Wizard (hand); Viscera Seer (battlefield)
 Steps: Cast Supernatural Stamina by paying its mana cost.
@@ -3685,7 +3818,7 @@ Steps: Cast Supernatural Stamina by paying its mana cost.
 
 ## Combo 141-780-6798
 Cards: Supernatural Stamina + Naru Meha, Master Wizard + Umbral Collar Zealot
-Color identity: UB | Bracket: unknown | Popularity: 8 | Commander: legal | Mana needed: {2}{U}{U}{B}
+Color identity: UB | Bracket: unknown | Popularity: 9 | Commander: legal | Mana needed: {2}{U}{U}{B}
 Produces: Infinite surveil; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite magecraft triggers
 Start: Supernatural Stamina (hand); Naru Meha, Master Wizard (hand); Umbral Collar Zealot (battlefield)
 Steps: Cast Supernatural Stamina by paying its mana cost.
@@ -3713,7 +3846,7 @@ Steps: Cast Rise Again by paying its mana cost.
 
 ## Combo 141-997-1223
 Cards: Naru Meha, Master Wizard + Fake Your Own Death + Woe Strider
-Color identity: UB | Bracket: unknown | Popularity: 12 | Commander: legal | Mana needed: {3}{U}{U}{B}
+Color identity: UB | Bracket: unknown | Popularity: 13 | Commander: legal | Mana needed: {3}{U}{U}{B}
 Produces: Infinite colored mana; Infinite Treasure tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite creature sacrifice triggers; Infinite scry 1
 Start: Naru Meha, Master Wizard (hand); Fake Your Own Death (hand); Woe Strider (battlefield)
 Prerequisites: There is at least one creature on the battlefield.
@@ -3911,7 +4044,7 @@ Steps: Cast Undying Malice by paying its mana cost.
 
 ## Combo 141-997-5188
 Cards: Naru Meha, Master Wizard + Dread Return + Woe Strider
-Color identity: UB | Bracket: unknown | Popularity: 6 | Commander: legal | Mana needed: {4}{U}{U}{B}{B}
+Color identity: UB | Bracket: unknown | Popularity: 7 | Commander: legal | Mana needed: {4}{U}{U}{B}{B}
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite magecraft triggers; Infinite creature sacrifice triggers; Infinite scry 1
 Start: Naru Meha, Master Wizard (hand); Dread Return (hand); Woe Strider (battlefield)
 Prerequisites: You have a creature card in your graveyard.
@@ -4276,7 +4409,7 @@ Steps: Cast Rise Again by paying its mana cost.
 
 ## Combo 141-1223-2034
 Cards: Naru Meha, Master Wizard + Fake Your Own Death + Ashnod's Altar
-Color identity: UB | Bracket: unknown | Popularity: 25 | Commander: legal | Mana needed: {3}{U}{U}{B}
+Color identity: UB | Bracket: unknown | Popularity: 26 | Commander: legal | Mana needed: {3}{U}{U}{B}
 Produces: Infinite colored mana; Infinite colorless mana; Infinite Treasure tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite creature sacrifice triggers
 Start: Naru Meha, Master Wizard (hand); Fake Your Own Death (hand); Ashnod's Altar (battlefield)
 Prerequisites: There is at least one creature on the battlefield.
@@ -4290,7 +4423,7 @@ Steps: Cast Fake Your Own Death by paying {1}{B}, targeting any creature.
 
 ## Combo 141-1223-2292
 Cards: Naru Meha, Master Wizard + Fake Your Own Death + Viscera Seer
-Color identity: UB | Bracket: unknown | Popularity: 24 | Commander: legal | Mana needed: {3}{U}{U}{B}
+Color identity: UB | Bracket: unknown | Popularity: 26 | Commander: legal | Mana needed: {3}{U}{U}{B}
 Produces: Infinite colored mana; Infinite Treasure tokens; Infinite artifact tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite creature sacrifice triggers; Infinite scry 1
 Start: Naru Meha, Master Wizard (hand); Fake Your Own Death (hand); Viscera Seer (battlefield)
 Prerequisites: There is at least one creature on the battlefield.
@@ -5005,7 +5138,7 @@ Steps: Cast Undying Malice by paying its mana cost.
 
 ## Combo 141-2034-5188
 Cards: Naru Meha, Master Wizard + Dread Return + Ashnod's Altar
-Color identity: UB | Bracket: unknown | Popularity: 30 | Commander: legal | Mana needed: {4}{U}{U}{B}{B}
+Color identity: UB | Bracket: unknown | Popularity: 31 | Commander: legal | Mana needed: {4}{U}{U}{B}{B}
 Produces: Infinite colorless mana; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite creature sacrifice triggers
 Start: Naru Meha, Master Wizard (hand); Dread Return (hand); Ashnod's Altar (battlefield)
 Prerequisites: You have a creature card in your graveyard.
@@ -5213,7 +5346,7 @@ Steps: Cast Living Death by paying its mana cost
 
 ## Combo 141-2292-3047
 Cards: Feign Death + Naru Meha, Master Wizard + Viscera Seer
-Color identity: UB | Bracket: unknown | Popularity: 27 | Commander: legal | Mana needed: {2}{U}{U}{B}
+Color identity: UB | Bracket: unknown | Popularity: 28 | Commander: legal | Mana needed: {2}{U}{U}{B}
 Produces: Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite creature sacrifice triggers; Infinite scry 1
 Start: Feign Death (hand); Naru Meha, Master Wizard (hand); Viscera Seer (battlefield)
 Steps: Cast Feign Death by paying its mana cost.
@@ -5340,7 +5473,7 @@ Steps: Cast Return Upon the Tide by paying its mana cost.
 
 ## Combo 141-2292-5117
 Cards: Undying Malice + Naru Meha, Master Wizard + Viscera Seer
-Color identity: UB | Bracket: unknown | Popularity: 36 | Commander: legal | Mana needed: {2}{U}{U}{B}
+Color identity: UB | Bracket: unknown | Popularity: 37 | Commander: legal | Mana needed: {2}{U}{U}{B}
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite scry 1; Infinite magecraft triggers
 Start: Undying Malice (hand); Naru Meha, Master Wizard (hand); Viscera Seer (battlefield)
 Steps: Cast Undying Malice by paying its mana cost.
@@ -5354,7 +5487,7 @@ Steps: Cast Undying Malice by paying its mana cost.
 
 ## Combo 141-2292-5188
 Cards: Naru Meha, Master Wizard + Dread Return + Viscera Seer
-Color identity: UB | Bracket: unknown | Popularity: 40 | Commander: legal | Mana needed: {4}{U}{U}{B}{B}
+Color identity: UB | Bracket: unknown | Popularity: 41 | Commander: legal | Mana needed: {4}{U}{U}{B}{B}
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite magecraft triggers; Infinite creature sacrifice triggers; Infinite scry 1
 Start: Naru Meha, Master Wizard (hand); Dread Return (hand); Viscera Seer (battlefield)
 Prerequisites: You have a creature card in your graveyard.
@@ -6314,7 +6447,7 @@ Steps: Cast Feign Death by paying its mana cost.
 
 ## Combo 141-3047-6798
 Cards: Feign Death + Naru Meha, Master Wizard + Umbral Collar Zealot
-Color identity: UB | Bracket: unknown | Popularity: 10 | Commander: legal | Mana needed: {2}{U}{U}{B}
+Color identity: UB | Bracket: unknown | Popularity: 11 | Commander: legal | Mana needed: {2}{U}{U}{B}
 Produces: Infinite surveil; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite magecraft triggers
 Start: Feign Death (hand); Naru Meha, Master Wizard (hand); Umbral Collar Zealot (battlefield)
 Steps: Cast Feign Death by paying its mana cost.
@@ -7635,7 +7768,7 @@ Steps: Cast Undying Malice by paying its mana cost.
 
 ## Combo 141-5117-6798
 Cards: Undying Malice + Naru Meha, Master Wizard + Umbral Collar Zealot
-Color identity: UB | Bracket: unknown | Popularity: 8 | Commander: legal | Mana needed: {2}{U}{U}{B}
+Color identity: UB | Bracket: unknown | Popularity: 9 | Commander: legal | Mana needed: {2}{U}{U}{B}
 Produces: Infinite surveil; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite magecraft triggers
 Start: Undying Malice (hand); Naru Meha, Master Wizard (hand); Umbral Collar Zealot (battlefield)
 Steps: Cast Undying Malice by paying its mana cost.
@@ -7677,7 +7810,7 @@ Steps: Cast Dread Return by paying its mana cost
 
 ## Combo 141-5188-6798
 Cards: Naru Meha, Master Wizard + Dread Return + Umbral Collar Zealot
-Color identity: UB | Bracket: unknown | Popularity: 10 | Commander: legal | Mana needed: {4}{U}{U}{B}{B}
+Color identity: UB | Bracket: unknown | Popularity: 11 | Commander: legal | Mana needed: {4}{U}{U}{B}{B}
 Produces: Infinite surveil; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite magecraft triggers; Infinite creature sacrifice triggers
 Start: Naru Meha, Master Wizard (hand); Dread Return (hand); Umbral Collar Zealot (battlefield)
 Prerequisites: You have a creature card in your graveyard.
@@ -10082,7 +10215,7 @@ Steps: Declare Great Whale and Ingenious Infiltrator as attackers.
 
 ## Combo 307-2792-3925
 Cards: Thousand-Faced Shadow + Great Whale + Biting-Palm Ninja
-Color identity: UB | Bracket: unknown | Popularity: 120 | Commander: legal
+Color identity: UB | Bracket: unknown | Popularity: 130 | Commander: legal
 Produces: Infinite combat damage to one opponent; Infinite creature tokens; Infinite creature ETB; Infinite creature LTB
 Start: Thousand-Faced Shadow (hand); Great Whale (battlefield); Biting-Palm Ninja (battlefield)
 Prerequisites: Biting-Palm Ninja and Great Whale do not have summoning sickness.
@@ -10136,7 +10269,7 @@ Steps: Declare Great Whale and Silver-Fur Master as attackers.
 
 ## Combo 307-2792-5262
 Cards: Thousand-Faced Shadow + Great Whale + Throat Slitter
-Color identity: UB | Bracket: unknown | Popularity: 190 | Commander: legal
+Color identity: UB | Bracket: unknown | Popularity: 200 | Commander: legal
 Produces: Infinite combat damage to one opponent; Infinite creature tokens; Infinite creature ETB; Infinite creature LTB
 Start: Thousand-Faced Shadow (hand); Great Whale (battlefield); Throat Slitter (battlefield)
 Prerequisites: Throat Slitter and Great Whale do not have summoning sickness.
@@ -10625,7 +10758,7 @@ Steps: Cast Sidisi by paying {0}.
 
 ## Combo 328-598-2452-5670
 Cards: Liliana, Untouched by Death + Gray Merchant of Asphodel + Rooftop Storm + Warren Soultrader
-Color identity: UB | Bracket: unknown | Popularity: 2600 | Commander: legal
+Color identity: UB | Bracket: unknown | Popularity: 2700 | Commander: legal
 Produces: Infinite lifegain; Infinite lifeloss; Infinite Treasure tokens; Infinite colored mana; Each opponent loses the game; Infinite artifact tokens; Infinite lifegain triggers; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite death triggers; Infinite storm count; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers
 Start: Liliana, Untouched by Death (battlefield: with at least three loyalty counters on it); Gray Merchant of Asphodel (graveyard); Rooftop Storm (battlefield); Warren Soultrader (battlefield)
 Steps: Activate Liliana's third loyalty ability by removing three loyalty counters from it, allowing you to cast Zombie spells from your graveyard this turn.
@@ -10673,7 +10806,7 @@ Steps: At the beginning of your end step, Thassa triggers, blinking Gray Merchan
 
 ## Combo 328-1056-2397
 Cards: Araumi of the Dead Tide + Panharmonicon + Gray Merchant of Asphodel
-Color identity: UB | Bracket: unknown | Popularity: 950 | Commander: legal | Mana needed: {3}{B}{B}
+Color identity: UB | Bracket: unknown | Popularity: 960 | Commander: legal | Mana needed: {3}{B}{B}
 Produces: Near-infinite lifegain; Near-infinite lifeloss; Near-infinite lifegain triggers
 Start: Araumi of the Dead Tide (battlefield); Panharmonicon (battlefield); Gray Merchant of Asphodel (battlefield)
 Prerequisites: Gray Merchant in your graveyard.Araumi does not have summoning sickness.
@@ -10810,7 +10943,7 @@ Steps: Activate Grimgrin by sacrificing the persist creature.
 
 ## Combo 364-1987-2187
 Cards: Ghostly Flicker + Possessed Skaab + Arcane Melee
-Color identity: UB | Bracket: unknown | Popularity: 19 | Commander: legal
+Color identity: UB | Bracket: unknown | Popularity: 18 | Commander: legal
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
 Start: Ghostly Flicker (hand); Possessed Skaab (battlefield); Arcane Melee (battlefield)
 Prerequisites: You control an artifact, creature or land that can enter and tap to produce at least {U}
@@ -11790,7 +11923,7 @@ Steps: Activate a permanent by tapping it, adding at least {B}.
 
 ## Combo 406-1742-8493
 Cards: Tinybones, Pocket Nuisance + Tandem Lookout + Skirge Familiar
-Color identity: UB | Bracket: unknown | Popularity: 28 | Commander: legal
+Color identity: UB | Bracket: unknown | Popularity: 29 | Commander: legal
 Produces: Near-infinite black mana; Near-infinite damage; Infinite looting; Infinite draw triggers; Infinite self-discard triggers
 Start: Tinybones, Pocket Nuisance (battlefield); Tandem Lookout (battlefield); Skirge Familiar (battlefield)
 Prerequisites: Tandem Lookout paired with [creature].
@@ -11804,7 +11937,7 @@ Steps: Activate Skirge Familiar by discarding a card, adding {B}
 
 ## Combo 406-3017-8493
 Cards: Tinybones, Pocket Nuisance + Tandem Lookout + Ghostly Pilferer
-Color identity: UB | Bracket: unknown | Popularity: 40 | Commander: legal
+Color identity: UB | Bracket: unknown | Popularity: 41 | Commander: legal
 Produces: Near-infinite damage; Infinite looting; Infinite draw triggers; Infinite self-discard triggers
 Start: Tinybones, Pocket Nuisance (battlefield); Tandem Lookout (battlefield); Ghostly Pilferer (battlefield)
 Prerequisites: Tandem Lookout paired with [creature].
@@ -11894,7 +12027,7 @@ Steps: Activate Prognostic Sphinx by discarding a card
 
 ## Combo 406-5636-8493
 Cards: Tinybones, Pocket Nuisance + Tandem Lookout + Psychic Frog
-Color identity: UB | Bracket: unknown | Popularity: 40 | Commander: legal
+Color identity: UB | Bracket: unknown | Popularity: 41 | Commander: legal
 Produces: Near-infinite damage; Infinite looting; Near-infinite +1/+1 counters on a creature; Infinite draw triggers; Infinite self-discard triggers
 Start: Tinybones, Pocket Nuisance (battlefield); Tandem Lookout (battlefield); Psychic Frog (battlefield)
 Prerequisites: Tandem Lookout paired with [creature].
@@ -11924,7 +12057,7 @@ Steps: Activate Iron-Shield Elf by discarding a card
 
 ## Combo 406-8242-8493
 Cards: Tinybones, Pocket Nuisance + Tandem Lookout + Songbird, Sonic Screamer
-Color identity: UB | Bracket: unknown | Popularity: 8 | Commander: legal
+Color identity: UB | Bracket: unknown | Popularity: 9 | Commander: legal
 Produces: Near-infinite damage; Infinite looting; Infinite draw triggers; Infinite self-discard triggers
 Start: Tinybones, Pocket Nuisance (battlefield); Tandem Lookout (battlefield); Songbird, Sonic Screamer (battlefield)
 Prerequisites: Tandem Lookout paired with [creature].
@@ -12611,7 +12744,7 @@ Steps: Activate Havengul Lich by paying {1}, allowing you to cast Shambling Ghas
 
 ## Combo 413-2452-4484
 Cards: Ebondeath, Dracolich + Rooftop Storm + Blasting Station
-Color identity: UB | Bracket: unknown | Popularity: 97 | Commander: legal
+Color identity: UB | Bracket: unknown | Popularity: 96 | Commander: legal
 Produces: Infinite damage; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite storm count
 Start: Ebondeath, Dracolich (graveyard); Rooftop Storm (battlefield); Blasting Station (battlefield)
 Prerequisites: A creature not named Ebondeath, Dracolich died this turn.
@@ -13741,7 +13874,7 @@ Notes: If you control an artifact creature, it can be untapped by the second Sew
 
 ## Combo 457-1329-6798-7340
 Cards: Emry, Lurker of the Loch + Sewer-veillance Cam + Urza, Lord High Artificer + Umbral Collar Zealot
-Color identity: UB | Bracket: unknown | Popularity: 30 | Commander: legal | Mana needed: {U}
+Color identity: UB | Bracket: unknown | Popularity: 31 | Commander: legal | Mana needed: {U}
 Produces: Cast all spells in your library; Infinite blue mana; Infinite mana creatures you control can produce; Infinite surveil; Infinite card draw; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Exile your library; Infinite storm count; Infinite untap of creatures you control; Infinite draw triggers
 Start: Emry, Lurker of the Loch (battlefield: without summoning sickness); Sewer-veillance Cam (graveyard); Urza, Lord High Artificer (battlefield); Umbral Collar Zealot (battlefield)
 Steps: Activate Emry by tapping it, allowing you to cast Sewer-veillance Cam from your graveyard this turn.
@@ -14480,7 +14613,7 @@ Steps: Cast Saw in Half by paying {2}{B}, destroying Possessed Skaab and creatin
 
 ## Combo 500-1181-2493
 Cards: Saw in Half + Sacrifice + Archaeomancer
-Color identity: UB | Bracket: unknown | Popularity: 730 | Commander: legal | Mana needed: {2}{B}{B}
+Color identity: UB | Bracket: unknown | Popularity: 740 | Commander: legal | Mana needed: {2}{B}{B}
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count; Infinite magecraft triggers
 Start: Saw in Half (hand); Sacrifice (graveyard); Archaeomancer (battlefield)
 Steps: Cast Saw in Half by paying {2}{B}, destroying Archaeomancer and creating two token copies of it with base power equal to half the destroyed creature's power and base toughness equal to half the destroyed creature's toughness, rounding up each time.
@@ -17126,7 +17259,7 @@ Steps: Activate Phyrexian Altar by sacrificing Phantasmal Image, adding {B}.
 
 ## Combo 624-3270-5220
 Cards: Gyruda, Doom of Depths + Mortuary + Phantasmal Image
-Color identity: UB | Bracket: unknown | Popularity: 920 | Commander: legal | Mana needed: {1}{U}
+Color identity: UB | Bracket: unknown | Popularity: 930 | Commander: legal | Mana needed: {1}{U}
 Produces: Infinite mill; Infinite self-mill; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Gyruda, Doom of Depths (battlefield); Mortuary (battlefield); Phantasmal Image (hand)
 Steps: Cast Phantasmal Image by paying {1}{U}, having it enter the battlefield as a copy of Gyruda.
@@ -17234,7 +17367,7 @@ Steps: Activate Phyrexian Altar by sacrificing Phantasmal Image, adding one mana
 
 ## Combo 624-4050-6981
 Cards: Perigee Beckoner + Phyrexian Altar + Phantasmal Image
-Color identity: UB | Bracket: unknown | Popularity: 7 | Commander: legal | Mana needed: {1}{B}
+Color identity: UB | Bracket: unknown | Popularity: 6 | Commander: legal | Mana needed: {1}{B}
 Produces: Infinite colored mana; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Perigee Beckoner (hand); Phyrexian Altar (battlefield); Phantasmal Image (battlefield)
 Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
@@ -19047,7 +19180,7 @@ Steps: Activate Walking Atlas by tapping it, putting Dimir Aqueduct from your ha
 
 ## Combo 654-1257-3478-4222
 Cards: Walking Atlas + Amulet of Vigor + Freed from the Real + Dimir Aqueduct
-Color identity: UB | Bracket: unknown | Popularity: 90 | Commander: legal
+Color identity: UB | Bracket: unknown | Popularity: 91 | Commander: legal
 Produces: Infinite black mana; Infinite landfall triggers
 Start: Walking Atlas (battlefield); Amulet of Vigor (battlefield); Freed from the Real (battlefield); Dimir Aqueduct (hand)
 Prerequisites: Freed from the Real attached to Walking Atlas.
@@ -19092,7 +19225,7 @@ Steps: At the beginning of your upkeep, Tamiyo's Journal triggers, creating thre
 
 ## Combo 661-2034-2456-3169--50
 Cards: Genesis Chamber + Tezzeret, Master of the Bridge + Sculpting Steel + Ashnod's Altar
-Color identity: UB | Bracket: unknown | Popularity: 64 | Commander: legal
+Color identity: UB | Bracket: unknown | Popularity: 65 | Commander: legal
 Produces: Infinite colorless mana; Infinite creature tokens; Infinite commander casts; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
 Requires: Legendary Artifact Creature with no colored cost (command zone: must be your commander)
 Start: Genesis Chamber (battlefield); Tezzeret, Master of the Bridge (battlefield); Sculpting Steel (battlefield: as a copy of Genesis Chamber); Ashnod's Altar (battlefield)
@@ -19105,7 +19238,7 @@ Steps: Cast your commander by paying {0} due to Tezzeret.
 
 ## Combo 661-2456-3169-4659
 Cards: Genesis Chamber + Tezzeret, Master of the Bridge + Sculpting Steel + Krark-Clan Ironworks
-Color identity: UB | Bracket: unknown | Popularity: 110 | Commander: legal
+Color identity: UB | Bracket: unknown | Popularity: 120 | Commander: legal
 Produces: Infinite creature tokens; Infinite commander casts; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
 Start: Genesis Chamber (battlefield); Tezzeret, Master of the Bridge (battlefield); Sculpting Steel (battlefield: as a copy of Genesis Chamber); Krark-Clan Ironworks (battlefield)
 Prerequisites: You are able to cast your commander by paying {0} due to Tezzeret.
@@ -19444,7 +19577,7 @@ Steps: Activate Elite Arcanist by paying {4} and tapping it, casting and resolvi
 
 ## Combo 703-1430-2896
 Cards: Astral Dragon + Necromancy + Mirror Image
-Color identity: UB | Bracket: unknown | Popularity: 25 | Commander: legal | Mana needed: {2}{B}
+Color identity: UB | Bracket: unknown | Popularity: 26 | Commander: legal | Mana needed: {2}{B}
 Produces: Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Astral Dragon (graveyard); Necromancy (hand); Mirror Image (graveyard)
 Steps: Cast Necromancy by paying {2}{B}.
@@ -19475,7 +19608,7 @@ Steps: Cast Evil Twin by paying its mana cost. Choose to have it enter as a copy
 
 ## Combo 703-2719-2896
 Cards: Sakashima of a Thousand Faces + Astral Dragon + Necromancy
-Color identity: UB | Bracket: unknown | Popularity: 180 | Commander: legal | Mana needed: {2}{B}
+Color identity: UB | Bracket: unknown | Popularity: 190 | Commander: legal | Mana needed: {2}{B}
 Produces: Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Sakashima of a Thousand Faces (graveyard); Astral Dragon (graveyard); Necromancy (hand)
 Steps: Cast Necromancy by paying {2}{B}.
@@ -19507,7 +19640,7 @@ Steps: Cast Necromancy by paying {2}{B}.
 
 ## Combo 703-2896-4284
 Cards: Astral Dragon + Necromancy + Clone
-Color identity: UB | Bracket: unknown | Popularity: 62 | Commander: legal | Mana needed: {2}{B}
+Color identity: UB | Bracket: unknown | Popularity: 65 | Commander: legal | Mana needed: {2}{B}
 Produces: Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Astral Dragon (graveyard); Necromancy (hand); Clone (graveyard)
 Steps: Cast Necromancy by paying {2}{B}.
@@ -23082,7 +23215,7 @@ Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
 
 ## Combo 745-4050-6981
 Cards: Perigee Beckoner + Phyrexian Altar + Mirrorhall Mimic // Ghastly Mimicry
-Color identity: UB | Bracket: unknown | Popularity: 3 | Commander: legal | Mana needed: {1}{B}
+Color identity: UB | Bracket: unknown | Popularity: 2 | Commander: legal | Mana needed: {1}{B}
 Produces: Infinite colored mana; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
 Start: Perigee Beckoner (hand); Phyrexian Altar (battlefield); Mirrorhall Mimic // Ghastly Mimicry (battlefield)
 Steps: Cast Perigee Beckoner for its warp cost by paying {1}{B}.
@@ -23570,7 +23703,7 @@ Steps: Activate Krark-Clan Ironworks by sacrificing The One Ring, adding {C}{C}.
 
 ## Combo 784-3492-3609
 Cards: Silas Renn, Seeker Adept + Coretapper + Magistrate's Scepter
-Color identity: UB | Bracket: unknown | Popularity: 15 | Commander: legal | Mana needed: {2} each turn
+Color identity: UB | Bracket: unknown | Popularity: 16 | Commander: legal | Mana needed: {2} each turn
 Produces: Infinite turns; Lock
 Start: Silas Renn, Seeker Adept (battlefield); Coretapper (battlefield); Magistrate's Scepter (battlefield)
 Prerequisites: Coretapper and SIlas Renn do not have summoning sickness.
@@ -24357,7 +24490,7 @@ Steps: Activate Yahenni by sacrificing any other creature.
 
 ## Combo 803-4050-4338
 Cards: Rotlung Reanimator + Arcane Adaptation + Phyrexian Altar
-Color identity: UB | Bracket: unknown | Popularity: 15 | Commander: legal
+Color identity: UB | Bracket: unknown | Popularity: 14 | Commander: legal
 Produces: Infinite colored mana; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers
 Start: Rotlung Reanimator (battlefield); Arcane Adaptation (battlefield: with "Cleric" chosen); Phyrexian Altar (battlefield)
 Prerequisites: You control an additional creature.
@@ -24841,7 +24974,7 @@ Steps: Cast Sacrifice by paying {B} and sacrificing Scholar of the Ages, adding 
 
 ## Combo 813-1181-6933
 Cards: Scholar of the Ages + Sacrifice + Incarnation Technique
-Color identity: UB | Bracket: unknown | Popularity: 31 | Commander: legal | Mana needed: {B}
+Color identity: UB | Bracket: unknown | Popularity: 32 | Commander: legal | Mana needed: {B}
 Produces: Infinite black mana; Infinite self-mill; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite magecraft triggers; Infinite storm count; Return all instant and sorcery cards from your graveyard to your hand
 Start: Scholar of the Ages (battlefield); Sacrifice (hand); Incarnation Technique (hand)
 Steps: Cast Sacrifice by paying {B} and sacrificing Scholar of the Ages, adding seven {B}.
@@ -24973,7 +25106,7 @@ Steps: Cast Culling the Weak by paying {B} and sacrificing Scholar of the Ages, 
 
 ## Combo 813-2081-8129
 Cards: Scholar of the Ages + Culling the Weak + Stitch Together
-Color identity: UB | Bracket: unknown | Popularity: 70 | Commander: legal | Mana needed: {B}
+Color identity: UB | Bracket: unknown | Popularity: 71 | Commander: legal | Mana needed: {B}
 Produces: Infinite black mana; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite magecraft triggers; Infinite storm count; Return all instant and sorcery cards from your graveyard to your hand
 Start: Scholar of the Ages (battlefield); Culling the Weak (hand); Stitch Together (hand)
 Prerequisites: There are at least seven cards in your graveyard.
@@ -25535,7 +25668,7 @@ Steps: Activate Myr Turbine by tapping it and five Myr, searching your library f
 
 ## Combo 893-1558-4840-5795
 Cards: Myr Turbine + Time Sieve + Myr Battlesphere + Barkform Harvester
-Color identity: UB | Bracket: unknown | Popularity: 6 | Commander: legal | Mana needed: {2} each turn
+Color identity: UB | Bracket: unknown | Popularity: 5 | Commander: legal | Mana needed: {2} each turn
 Produces: Infinite turns; Lock
 Start: Myr Turbine (battlefield); Time Sieve (battlefield); Myr Battlesphere (library); Barkform Harvester (battlefield)
 Prerequisites: You control at least five untapped Myr.
@@ -26204,6 +26337,33 @@ Steps: Activate Ashnod's Altar by sacrificing Marang River Prowler, adding {C}{C
   Cast Marang River Prowler from your graveyard by paying {2}{U}.
   Repeat.
 
+## Combo 943-1987-2187-6071
+Cards: Ghostly Flicker + Possessed Skaab + Deserted Temple + Matzalantli, the Great Door // The Core
+Color identity: UB | Bracket: unknown | Popularity: 0 | Commander: legal
+Produces: Infinite colored mana; Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite artifact ETB; Infinite artifact LTB; Infinite blinking of artifacts, creatures, and lands; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Possessed Skaab (battlefield); Deserted Temple (battlefield); Matzalantli, the Great Door // The Core (battlefield)
+Prerequisites: You have at least four permanent cards in your graveyard.
+Steps: Activate The Core by tapping it, adding {U} for each permanent card in your graveyard
+  Activate Deserted Temple by paying {1} and tapping it, untapping The Core
+  Cast Ghostly Flicker by paying {2}{U}, blinking Deserted Temple and Possessed Skaab.
+  When Possessed Skaab enters, it triggers, returning Ghostly Flicker from your graveyard to your hand
+  Repeat
+Notes: With infinite mana, you can forego tapping The Core, thus also foregoing blinking Deserted Temple, in favor of blinking another applicable permanent.
+
+## Combo 943-1987-2187-6745
+Cards: Ghostly Flicker + Possessed Skaab + Deserted Temple + Uthros, Titanic Godcore
+Color identity: UB | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {U}
+Produces: Infinite blue mana; Infinite mana permanents you control can produce; Infinite untap of permanents you control; Infinite artifact ETB; Infinite artifact LTB; Infinite blinking of artifacts, creatures, and lands; Infinite creature ETB; Infinite creature LTB; Infinite landfall triggers; Infinite magecraft triggers; Infinite storm count
+Start: Ghostly Flicker (hand); Possessed Skaab (battlefield); Deserted Temple (battlefield); Uthros, Titanic Godcore (battlefield)
+Prerequisites: You control at least five artifacts.
+  Uthros has twelve or more charge counters on it
+Steps: Activate Uthros by paying {U} and tapping it, adding {U} for each artifact you control
+  Activate Deserted Temple by paying {1} and tapping it, untapping Uthros, Titanic Godcore
+  Cast Ghostly Flicker by paying {2}{U}, blinking Deserted Temple and Possessed Skaab.
+  When Possessed Skaab enters, it triggers, returning Ghostly Flicker from your graveyard to your hand
+  Repeat
+Notes: With infinite mana, you can forego tapping Uthros, Titanic Godcore, thus also foregoing blinking Deserted Temple, in favor of blinking another applicable permanent.
+
 ## Combo 944-997-4484-4871-5643
 Cards: Geralf, the Fleshwright + Pitiless Plunderer + Ebondeath, Dracolich + Woe Strider + Planar Gate
 Color identity: UB | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {B}{B}
@@ -26864,7 +27024,7 @@ Steps: Cast Ugin's Nexus by paying {5}.
 
 ## Combo 970-1369-1742
 Cards: Asmodeus the Archfiend + Quicksilver Elemental + Skirge Familiar
-Color identity: UB | Bracket: unknown | Popularity: 95 | Commander: legal | Mana needed: {U}{B}{B}{B}
+Color identity: UB | Bracket: unknown | Popularity: 97 | Commander: legal | Mana needed: {U}{B}{B}{B}
 Produces: Near-infinite black mana; Near-infinite card draw; Infinite looting; Infinite self-discard triggers; Infinite draw triggers
 Start: Asmodeus the Archfiend (battlefield); Quicksilver Elemental (battlefield); Skirge Familiar (battlefield)
 Prerequisites: You have a way to remove Asmodeus from the battlefield.
@@ -28838,7 +28998,7 @@ Steps: If you have six or more cards in hand, activate Iron-Shield Elf by discar
 
 ## Combo 1017-2498-6980
 Cards: Fetid Gargantua + Wizard Class + Sheoldred, the Apocalypse
-Color identity: UB | Bracket: unknown | Popularity: 12 | Commander: legal
+Color identity: UB | Bracket: unknown | Popularity: 13 | Commander: legal
 Produces: Infinite card draw; Near-infinite lifegain; Near-infinite +1/+1 counters on creatures you control; Near-infinite lifegain triggers; Infinite draw triggers
 Start: Fetid Gargantua (battlefield); Wizard Class (battlefield: is level 3); Sheoldred, the Apocalypse (battlefield)
 Prerequisites: You have a way to draw a card.
@@ -29241,7 +29401,7 @@ Notes: This combo can be repeated each turn as mana allows.
 
 ## Combo 1055-3525-7059
 Cards: Phenax, God of Deception + The Walls of Ba Sing Se + Pemmin's Aura
-Color identity: UB | Bracket: unknown | Popularity: 310 | Commander: legal | Mana needed: {U} at least
+Color identity: UB | Bracket: unknown | Popularity: 320 | Commander: legal | Mana needed: {U} at least
 Produces: Near-infinite mill; Near-infinite self-mill
 Start: Phenax, God of Deception (battlefield); The Walls of Ba Sing Se (battlefield: without summoning sickness); Pemmin's Aura (battlefield: attached to The Walls of Ba Sing Se)
 Steps: Activate The Walls of Ba Sing Se by tapping it, causing a player to mill thirty cards.
@@ -29379,7 +29539,7 @@ Steps: Activate Araumi by tapping it and exiling another card from your graveyar
 
 ## Combo 1056-1719-4684
 Cards: Araumi of the Dead Tide + Vizier of Tumbling Sands + Mesmeric Orb
-Color identity: UB | Bracket: unknown | Popularity: 470 | Commander: legal | Mana needed: {2}{U}
+Color identity: UB | Bracket: unknown | Popularity: 480 | Commander: legal | Mana needed: {2}{U}
 Produces: Infinite self-mill
 Start: Araumi of the Dead Tide (battlefield); Vizier of Tumbling Sands (graveyard); Mesmeric Orb (battlefield)
 Prerequisites: Araumi does not have summoning sickness.
@@ -29403,7 +29563,7 @@ Steps: Activate Araumi by tapping it and exiling cards from your graveyard equal
 
 ## Combo 1056-2085-4639
 Cards: Araumi of the Dead Tide + Unctus, Grand Metatect + Kelpie Guide
-Color identity: UB | Bracket: unknown | Popularity: 30 | Commander: legal | Mana needed: {2}{U}
+Color identity: UB | Bracket: unknown | Popularity: 29 | Commander: legal | Mana needed: {2}{U}
 Produces: Infinite looting; Infinite draw triggers; Infinite self-discard triggers
 Start: Araumi of the Dead Tide (battlefield); Unctus, Grand Metatect (battlefield); Kelpie Guide (graveyard)
 Prerequisites: Araumi does not have summoning sickness.
@@ -29649,7 +29809,7 @@ Steps: Activate King Macar using Clever Conjurer's ability by tapping it, untapp
 
 ## Combo 1074-3525-4474
 Cards: King Macar, the Gold-Cursed + Pemmin's Aura + Paradise Mantle
-Color identity: UB | Bracket: unknown | Popularity: 70 | Commander: legal
+Color identity: UB | Bracket: unknown | Popularity: 69 | Commander: legal
 Produces: Near-infinite colored mana; Near-infinite Gold tokens; Near-infinite artifact ETB; Near-infinite artifact LTB; Near-infinite artifact sacrifice triggers; Exile all creatures opponents control
 Start: King Macar, the Gold-Cursed (battlefield: without summoning sickness); Pemmin's Aura (battlefield: attached to King Macar); Paradise Mantle (battlefield: attached to King Macar)
 Steps: Activate King Macar by tapping it, adding {U}.
@@ -29798,7 +29958,7 @@ Steps: Donate Blightbeetle to an opponent
 
 ## Combo 1077-3221-3283
 Cards: Consecrated Sphinx + Notion Thief + Wrong Turn
-Color identity: UB | Bracket: unknown | Popularity: 81 | Commander: legal | Mana needed: {2}{U}
+Color identity: UB | Bracket: unknown | Popularity: 82 | Commander: legal | Mana needed: {2}{U}
 Produces: Infinite card draw for target opponent; Target opponent loses the game; Infinite draw triggers for target opponent
 Start: Consecrated Sphinx (battlefield); Notion Thief (battlefield); Wrong Turn (hand)
 Steps: Cast Wrong Turn by paying {2}{U}, giving control of Notion Thief to an opponent.
@@ -30539,7 +30699,7 @@ Steps: Cast Dark Ritual by paying {B}.
 
 ## Combo 1170-2196-2556-2701
 Cards: Displacer Kitten + Frantic Search + Dark Ritual + Mnemonic Wall
-Color identity: UB | Bracket: unknown | Popularity: 67 | Commander: legal | Mana needed: {B}
+Color identity: UB | Bracket: unknown | Popularity: 68 | Commander: legal | Mana needed: {B}
 Produces: Near-infinite mana lands you control can produce; Near-infinite black mana; Infinite looting; Near-infinite untap of lands you control; Infinite self-discard triggers; Near-infinite creature ETB; Infinite draw triggers; Near-infinite storm count; Near-infinite creature LTB; Near-infinite magecraft triggers
 Start: Displacer Kitten (battlefield); Frantic Search (graveyard); Dark Ritual (hand); Mnemonic Wall (battlefield)
 Prerequisites: You control up to three lands that can tap to produce at least {U}.
@@ -30633,7 +30793,7 @@ Steps: Cast Dark Ritual by paying {B}.
 
 ## Combo 1170-2556-2701-4923
 Cards: Displacer Kitten + Mnemonic Wall + Cabal Ritual + Dark Ritual
-Color identity: UB | Bracket: unknown | Popularity: 59 | Commander: legal | Mana needed: {B}
+Color identity: UB | Bracket: unknown | Popularity: 60 | Commander: legal | Mana needed: {B}
 Produces: Infinite black mana; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count
 Start: Displacer Kitten (battlefield); Mnemonic Wall (battlefield); Cabal Ritual (graveyard); Dark Ritual (hand)
 Steps: Cast Dark Ritual by paying {B}.
@@ -31755,7 +31915,7 @@ Steps: Cast Rot Hulk by paying {5}{B}{B}.
 
 ## Combo 1303-1769-2292
 Cards: Necroduality + Rot Hulk + Viscera Seer
-Color identity: UB | Bracket: unknown | Popularity: 370 | Commander: legal | Mana needed: {5}{B}{B}
+Color identity: UB | Bracket: unknown | Popularity: 380 | Commander: legal | Mana needed: {5}{B}{B}
 Produces: Infinite creature tokens; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite scry 1; Return some creature cards from your graveyard to the battlefield
 Start: Necroduality (battlefield); Rot Hulk (hand); Viscera Seer (battlefield)
 Steps: Cast Rot Hulk by paying {5}{B}{B}.
@@ -32429,229 +32589,5 @@ Steps: Activate Emry by tapping it, allowing you to cast Memnite from your grave
   Cast Memnite from your graveyard by paying {0}.
   Activate Phantom Train by sacrificing Memnite.
   When Memnite dies, Emry triggers, untapping Emry.
-  Resolve the Phantom Train ability.
-  Repeat.
-
-## Combo 1329-1778-2178-6798
-Cards: Emry, Lurker of the Loch + Thornbite Staff + Memnite + Umbral Collar Zealot
-Color identity: UB | Bracket: unknown | Popularity: 1 | Commander: legal
-Produces: Infinite surveil; Infinite artifact ETB; Infinite artifact LTB; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
-Start: Emry, Lurker of the Loch (battlefield); Thornbite Staff (battlefield); Memnite (graveyard); Umbral Collar Zealot (battlefield)
-Prerequisites: Thornbite Staff attached to Emry.
-  Emry does not have summoning sickness.
-Steps: Activate Emry by tapping it, allowing you to cast Memnite from your graveyard this turn.
-  Cast Memnite from your graveyard by paying {0}.
-  Activate Umbral Collar Zealot by sacrificing Memnite.
-  When Memnite dies, Emry triggers, untapping Emry.
-  Resolve the Umbral Collar Zealot ability.
-  Repeat.
-
-## Combo 1329-1778-2178-8095
-Cards: Emry, Lurker of the Loch + Thornbite Staff + Memnite + Hammerhead, Maggia Boss
-Color identity: UB | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count; Infinite artifact ETB; Infinite artifact LTB
-Start: Emry, Lurker of the Loch (battlefield); Thornbite Staff (battlefield); Memnite (graveyard); Hammerhead, Maggia Boss (battlefield)
-Prerequisites: Thornbite Staff attached to Emry.
-  Emry does not have summoning sickness.
-Steps: Activate Emry by tapping it, allowing you to cast Memnite from your graveyard this turn.
-  Cast Memnite from your graveyard by paying {0}.
-  Activate Hammerhead by sacrificing Memnite.
-  When Memnite dies, Emry triggers, untapping Emry.
-  Resolve the Hammerhead ability.
-  Repeat.
-
-## Combo 1329-2178-2292-3652
-Cards: Emry, Lurker of the Loch + Thornbite Staff + Ornithopter + Viscera Seer
-Color identity: UB | Bracket: unknown | Popularity: 6 | Commander: legal
-Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite scry 1; Infinite storm count
-Start: Emry, Lurker of the Loch (battlefield); Thornbite Staff (battlefield); Ornithopter (graveyard); Viscera Seer (battlefield)
-Prerequisites: Thornbite Staff attached to Emry.
-  Emry does not have summoning sickness.
-Steps: Activate Emry by tapping it, allowing you to cast Ornithopter from your graveyard this turn.
-  Cast Ornithopter from your graveyard by paying {0}.
-  Activate Viscera Seer by sacrificing Ornithopter.
-  When Ornithopter dies, Emry triggers, untapping Emry.
-  Resolve the Viscera Seer ability.
-  Repeat.
-
-## Combo 1329-2178-2292-3661
-Cards: Emry, Lurker of the Loch + Thornbite Staff + Shield Sphere + Viscera Seer
-Color identity: UB | Bracket: unknown | Popularity: 3 | Commander: legal
-Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite scry 1; Infinite storm count
-Start: Emry, Lurker of the Loch (battlefield); Thornbite Staff (battlefield); Shield Sphere (graveyard); Viscera Seer (battlefield)
-Prerequisites: Thornbite Staff attached to Emry.
-  Emry does not have summoning sickness.
-Steps: Activate Emry by tapping it, allowing you to cast Shield Sphere from your graveyard this turn.
-  Cast Shield Sphere from your graveyard by paying {0}.
-  Activate Viscera Seer by sacrificing Shield Sphere.
-  When Shield Sphere dies, Emry triggers, untapping Emry.
-  Resolve the Viscera Seer ability.
-  Repeat.
-
-## Combo 1329-2178-2438-3652
-Cards: Emry, Lurker of the Loch + Thornbite Staff + Ornithopter + Carrion Feeder
-Color identity: UB | Bracket: unknown | Popularity: 3 | Commander: legal
-Produces: Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
-Start: Emry, Lurker of the Loch (battlefield); Thornbite Staff (battlefield); Ornithopter (graveyard); Carrion Feeder (battlefield)
-Prerequisites: Thornbite Staff attached to Emry.
-  Emry does not have summoning sickness.
-Steps: Activate Emry by tapping it, allowing you to cast Ornithopter from your graveyard this turn.
-  Cast Ornithopter from your graveyard by paying {0}.
-  Activate Carrion Feeder by sacrificing Ornithopter.
-  When Ornithopter dies, Emry triggers, untapping Emry.
-  Resolve the Carrion Feeder ability.
-  Repeat.
-
-## Combo 1329-2178-2438-3661
-Cards: Emry, Lurker of the Loch + Thornbite Staff + Shield Sphere + Carrion Feeder
-Color identity: UB | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
-Start: Emry, Lurker of the Loch (battlefield); Thornbite Staff (battlefield); Shield Sphere (graveyard); Carrion Feeder (battlefield)
-Prerequisites: Thornbite Staff attached to Emry.
-  Emry does not have summoning sickness.
-Steps: Activate Emry by tapping it, allowing you to cast Shield Sphere from your graveyard this turn.
-  Cast Shield Sphere from your graveyard by paying {0}.
-  Activate Carrion Feeder by sacrificing Shield Sphere.
-  When Shield Sphere dies, Emry triggers, untapping Emry.
-  Resolve the Carrion Feeder ability.
-  Repeat.
-
-## Combo 1329-2178-2511-3652
-Cards: Emry, Lurker of the Loch + Thornbite Staff + Ornithopter + Bloodflow Connoisseur
-Color identity: UB | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
-Start: Emry, Lurker of the Loch (battlefield); Thornbite Staff (battlefield); Ornithopter (graveyard); Bloodflow Connoisseur (battlefield)
-Prerequisites: Thornbite Staff attached to Emry.
-  Emry does not have summoning sickness.
-Steps: Activate Emry by tapping it, allowing you to cast Ornithopter from your graveyard this turn.
-  Cast Ornithopter from your graveyard by paying {0}.
-  Activate Bloodflow Connoisseur by sacrificing Ornithopter.
-  When Ornithopter dies, Emry triggers, untapping Emry.
-  Resolve the Bloodflow Connoisseur ability.
-  Repeat.
-
-## Combo 1329-2178-2511-3661
-Cards: Emry, Lurker of the Loch + Thornbite Staff + Shield Sphere + Bloodflow Connoisseur
-Color identity: UB | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
-Start: Emry, Lurker of the Loch (battlefield); Thornbite Staff (battlefield); Shield Sphere (graveyard); Bloodflow Connoisseur (battlefield)
-Prerequisites: Thornbite Staff attached to Emry.
-  Emry does not have summoning sickness.
-Steps: Activate Emry by tapping it, allowing you to cast Shield Sphere from your graveyard this turn.
-  Cast Shield Sphere from your graveyard by paying {0}.
-  Activate Bloodflow Connoisseur by sacrificing Shield Sphere.
-  When Shield Sphere dies, Emry triggers, untapping Emry.
-  Resolve the Bloodflow Connoisseur ability.
-  Repeat.
-
-## Combo 1329-2178-3652-3967
-Cards: Emry, Lurker of the Loch + Thornbite Staff + Ornithopter + Yahenni, Undying Partisan
-Color identity: UB | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
-Start: Emry, Lurker of the Loch (battlefield); Thornbite Staff (battlefield); Ornithopter (graveyard); Yahenni, Undying Partisan (battlefield)
-Prerequisites: Thornbite Staff attached to Emry.
-  Emry does not have summoning sickness.
-Steps: Activate Emry by tapping it, allowing you to cast Ornithopter from your graveyard this turn.
-  Cast Ornithopter from your graveyard by paying {0}.
-  Activate Yahenni by sacrificing Ornithopter.
-  When Ornithopter dies, Emry triggers, untapping Emry.
-  Resolve the Yahenni ability.
-  Repeat.
-
-## Combo 1329-2178-3652-4247
-Cards: Emry, Lurker of the Loch + Thornbite Staff + Ornithopter + Bloodthrone Vampire
-Color identity: UB | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinitely large creature until end of turn; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count; Infinite artifact ETB; Infinite artifact LTB
-Start: Emry, Lurker of the Loch (battlefield); Thornbite Staff (battlefield); Ornithopter (graveyard); Bloodthrone Vampire (battlefield)
-Prerequisites: Thornbite Staff attached to Emry.
-  Emry does not have summoning sickness.
-Steps: Activate Emry by tapping it, allowing you to cast Ornithopter from your graveyard this turn.
-  Cast Ornithopter from your graveyard by paying {0}.
-  Activate Bloodthrone Vampire by sacrificing Ornithopter.
-  When Ornithopter dies, Emry triggers, untapping Emry.
-  Resolve the Bloodthrone Vampire ability.
-  Repeat.
-
-## Combo 1329-2178-3652-6797
-Cards: Emry, Lurker of the Loch + Thornbite Staff + Ornithopter + Phantom Train
-Color identity: UB | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
-Start: Emry, Lurker of the Loch (battlefield); Thornbite Staff (battlefield); Ornithopter (graveyard); Phantom Train (battlefield)
-Prerequisites: Thornbite Staff attached to Emry.
-  Emry does not have summoning sickness.
-Steps: Activate Emry by tapping it, allowing you to cast Ornithopter from your graveyard this turn.
-  Cast Ornithopter from your graveyard by paying {0}.
-  Activate Phantom Train by sacrificing Ornithopter.
-  When Ornithopter dies, Emry triggers, untapping Emry.
-  Resolve the Phantom Train ability.
-  Repeat.
-
-## Combo 1329-2178-3652-6798
-Cards: Emry, Lurker of the Loch + Thornbite Staff + Ornithopter + Umbral Collar Zealot
-Color identity: UB | Bracket: unknown | Popularity: 1 | Commander: legal
-Produces: Infinite surveil; Infinite artifact ETB; Infinite artifact LTB; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
-Start: Emry, Lurker of the Loch (battlefield); Thornbite Staff (battlefield); Ornithopter (graveyard); Umbral Collar Zealot (battlefield)
-Prerequisites: Thornbite Staff attached to Emry.
-  Emry does not have summoning sickness.
-Steps: Activate Emry by tapping it, allowing you to cast Ornithopter from your graveyard this turn.
-  Cast Ornithopter from your graveyard by paying {0}.
-  Activate Umbral Collar Zealot by sacrificing Ornithopter.
-  When Ornithopter dies, Emry triggers, untapping Emry.
-  Resolve the Umbral Collar Zealot ability.
-  Repeat.
-
-## Combo 1329-2178-3652-8095
-Cards: Emry, Lurker of the Loch + Thornbite Staff + Ornithopter + Hammerhead, Maggia Boss
-Color identity: UB | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count; Infinite artifact ETB; Infinite artifact LTB
-Start: Emry, Lurker of the Loch (battlefield); Thornbite Staff (battlefield); Ornithopter (graveyard); Hammerhead, Maggia Boss (battlefield)
-Prerequisites: Thornbite Staff attached to Emry.
-  Emry does not have summoning sickness.
-Steps: Activate Emry by tapping it, allowing you to cast Ornithopter from your graveyard this turn.
-  Cast Ornithopter from your graveyard by paying {0}.
-  Activate Hammerhead by sacrificing Ornithopter.
-  When Ornithopter dies, Emry triggers, untapping Emry.
-  Resolve the Hammerhead ability.
-  Repeat.
-
-## Combo 1329-2178-3661-3967
-Cards: Emry, Lurker of the Loch + Thornbite Staff + Shield Sphere + Yahenni, Undying Partisan
-Color identity: UB | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
-Start: Emry, Lurker of the Loch (battlefield); Thornbite Staff (battlefield); Shield Sphere (graveyard); Yahenni, Undying Partisan (battlefield)
-Prerequisites: Thornbite Staff attached to Emry.
-  Emry does not have summoning sickness.
-Steps: Activate Emry by tapping it, allowing you to cast Shield Sphere from your graveyard this turn.
-  Cast Shield Sphere from your graveyard by paying {0}.
-  Activate Yahenni by sacrificing Shield Sphere.
-  When Shield Sphere dies, Emry triggers, untapping Emry.
-  Resolve the Yahenni ability.
-  Repeat.
-
-## Combo 1329-2178-3661-4247
-Cards: Emry, Lurker of the Loch + Thornbite Staff + Shield Sphere + Bloodthrone Vampire
-Color identity: UB | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinitely large creature until end of turn; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count; Infinite artifact ETB; Infinite artifact LTB
-Start: Emry, Lurker of the Loch (battlefield); Thornbite Staff (battlefield); Shield Sphere (graveyard); Bloodthrone Vampire (battlefield)
-Prerequisites: Thornbite Staff attached to Emry.
-  Emry does not have summoning sickness.
-Steps: Activate Emry by tapping it, allowing you to cast Shield Sphere from your graveyard this turn.
-  Cast Shield Sphere from your graveyard by paying {0}.
-  Activate Bloodthrone Vampire by sacrificing Shield Sphere.
-  When Shield Sphere dies, Emry triggers, untapping Emry.
-  Resolve the Bloodthrone Vampire ability.
-  Repeat.
-
-## Combo 1329-2178-3661-6797
-Cards: Emry, Lurker of the Loch + Thornbite Staff + Shield Sphere + Phantom Train
-Color identity: UB | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite +1/+1 counters on a creature; Infinite artifact ETB; Infinite artifact LTB; Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
-Start: Emry, Lurker of the Loch (battlefield); Thornbite Staff (battlefield); Shield Sphere (graveyard); Phantom Train (battlefield)
-Prerequisites: Thornbite Staff attached to Emry.
-  Emry does not have summoning sickness.
-Steps: Activate Emry by tapping it, allowing you to cast Shield Sphere from your graveyard this turn.
-  Cast Shield Sphere from your graveyard by paying {0}.
-  Activate Phantom Train by sacrificing Shield Sphere.
-  When Shield Sphere dies, Emry triggers, untapping Emry.
   Resolve the Phantom Train ability.
   Repeat.

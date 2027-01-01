@@ -1082,7 +1082,7 @@ Notes: Once you have infinite mana, you may untap any other land except Golgari 
 
 ## Combo 81-800-4116
 Cards: Volrath, the Shapestealer + Knacksaw Clique + Kami of Whispered Hopes
-Color identity: BGU | Bracket: unknown | Popularity: 46 | Commander: legal | Mana needed: {1}
+Color identity: BGU | Bracket: unknown | Popularity: 47 | Commander: legal | Mana needed: {1}
 Produces: Infinite colored mana; Exile each opponent's library with the ability to play the exiled cards until end of turn
 Start: Volrath, the Shapestealer (battlefield: without summoning sickness); Knacksaw Clique (battlefield); Kami of Whispered Hopes (battlefield)
 Steps: Activate Volrath by paying {1}, causing it to become a copy of Kami of Whispered Hopes.
@@ -1424,6 +1424,22 @@ Steps: Activate any number of basic lands by tapping them, adding at least {2}{G
   Resolve the Deadeye Navigator trigger, repairing it and Vampire Charmseeker
   Repeat
 Notes: If you net mana each loop, you can eventually return other instants/sorceries as desired. Assuming the mana you create can be used to cast those cards, you can then cast them infinitely.
+
+## Combo 101-1741-1987-2499
+Cards: Cloud of Faeries + Ghostly Flicker + Yarok, the Desecrated + Vampire Charmseeker
+Color identity: BGU | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}
+Produces: Infinite mana lands you control can produce; Infinite casts of any instants and/or sorcery cards in your hand or graveyard; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count
+Start: Cloud of Faeries (battlefield); Ghostly Flicker (hand); Yarok, the Desecrated (battlefield); Vampire Charmseeker (battlefield)
+Prerequisites: You control up to two lands that can tap to produce at least {1}{U}.
+Steps: Activate up to two lands by tapping them, adding at least {1}{U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Vampire Charmseeker and Cloud of Faeries.
+  When Vampire Charmseeker and Cloud of Faeries enter the battlefield, their abilities trigger twice each due to Yarok
+  Resolve the first Vampire Charmseeker trigger, returning Ghostly Flicker from your graveyard to your hand.
+  Resolve the second Vampire Charmseeker trigger, returning any other instant or sorcery card from your graveyard to your hand.
+  Resolve the first Cloud of Faeries trigger, untapping up to two lands.
+  Activate up to two lands by tapping them, adding at least {1}{U}.
+  Resolve the second Cloud of Faeries trigger, untapping up to two lands.
+  Repeat.
 
 ## Combo 101-1846-1987-2499
 Cards: High Tide + Ghostly Flicker + Vampire Charmseeker + Yarok, the Desecrated
@@ -2694,7 +2710,7 @@ Steps: Activate Zimone's first ability by paying {1} and tapping it, putting Gol
 
 ## Combo 224-280-872
 Cards: Golgari Rot Farm + Scaled Herbalist + Retreat to Coralhelm
-Color identity: BGU | Bracket: unknown | Popularity: 1300 | Commander: legal
+Color identity: BGU | Bracket: unknown | Popularity: 1400 | Commander: legal
 Produces: Infinite landfall triggers
 Start: Golgari Rot Farm (hand); Scaled Herbalist (battlefield: without summoning sickness); Retreat to Coralhelm (battlefield)
 Steps: Activate Scaled Herbalist by tapping it, putting Golgari Rot Farm from your hand onto the battlefield.
@@ -2966,7 +2982,7 @@ Steps: Activate Bog Glider by tapping it and sacrificing Dryad Arbor.
 
 ## Combo 224-654-1772-3478
 Cards: Zimone, Quandrix Prodigy + Retreat to Coralhelm + Amulet of Vigor + Dimir Aqueduct
-Color identity: BGU | Bracket: unknown | Popularity: 260 | Commander: legal | Mana needed: {1}
+Color identity: BGU | Bracket: unknown | Popularity: 270 | Commander: legal | Mana needed: {1}
 Produces: Infinite blue mana; Infinite black mana; Infinite landfall triggers
 Start: Zimone, Quandrix Prodigy (battlefield: without summoning sickness); Retreat to Coralhelm (battlefield); Amulet of Vigor (battlefield); Dimir Aqueduct (hand)
 Steps: Activate Zimone's first ability by paying {1} and tapping it, putting Dimir Aqueduct from your hand onto the battlefield untapped due to
@@ -3070,7 +3086,7 @@ Steps: Play Dryad Arbor.
 
 ## Combo 224-1315-4913-5310-7084
 Cards: Zimone and Dina + Beifong's Bounty Hunters + Bloodghast + Zuran Orb + Retreat to Coralhelm
-Color identity: BGU | Bracket: unknown | Popularity: 8 | Commander: legal
+Color identity: BGU | Bracket: unknown | Popularity: 9 | Commander: legal
 Produces: Infinite card draw; Put all lands from your hand and library onto the battlefield; Infinite draw triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite landfall triggers
 Start: Zimone and Dina (battlefield); Beifong's Bounty Hunters (battlefield); Bloodghast (battlefield); Zuran Orb (battlefield); Retreat to Coralhelm (battlefield)
 Prerequisites: Zimone and Dina doesn't have summoning sickness.
@@ -3173,7 +3189,7 @@ Steps: Activate Zimone and Dina by tapping it and sacrificing Bloodghast, causin
 
 ## Combo 224-1525-1659-4913
 Cards: Zimone and Dina + Abundance + Retreat to Coralhelm + Seed the Land
-Color identity: BGU | Bracket: unknown | Popularity: 23 | Commander: legal
+Color identity: BGU | Bracket: unknown | Popularity: 24 | Commander: legal
 Produces: Arrange your library in any order; Put all lands from your hand and library onto the battlefield tapped
 Start: Zimone and Dina (battlefield); Abundance (battlefield); Retreat to Coralhelm (battlefield); Seed the Land (battlefield)
 Prerequisites: Zimone and Dina does not have summoning sickness.
@@ -3316,7 +3332,7 @@ Steps: Activate Zimone and Dina by tapping it and sacrificing another creature, 
 
 ## Combo 224-1525-4913-7201
 Cards: Zimone and Dina + Abundance + Retreat to Coralhelm + Sapling Nursery
-Color identity: BGU | Bracket: unknown | Popularity: 48 | Commander: legal
+Color identity: BGU | Bracket: unknown | Popularity: 50 | Commander: legal
 Produces: Arrange your library in any order; Put all lands from your hand and library onto the battlefield tapped
 Start: Zimone and Dina (battlefield); Abundance (battlefield); Retreat to Coralhelm (battlefield); Sapling Nursery (battlefield)
 Prerequisites: Zimone and Dina does not have summoning sickness.
@@ -3329,7 +3345,7 @@ Steps: Activate Zimone and Dina by tapping it and sacrificing another creature, 
 
 ## Combo 224-1525-4913-7705
 Cards: Zimone and Dina + Abundance + Retreat to Coralhelm + Mole Man, Moloid Master
-Color identity: BGU | Bracket: unknown | Popularity: 110 | Commander: legal
+Color identity: BGU | Bracket: unknown | Popularity: 120 | Commander: legal
 Produces: Arrange your library in any order; Put all lands from your hand and library onto the battlefield tapped
 Start: Zimone and Dina (battlefield); Abundance (battlefield); Retreat to Coralhelm (battlefield); Mole Man, Moloid Master (battlefield)
 Prerequisites: Zimone and Dina does not have summoning sickness.
@@ -3342,7 +3358,7 @@ Steps: Activate Zimone and Dina by tapping it and sacrificing another creature, 
 
 ## Combo 224-1525-4913-7885
 Cards: Zimone and Dina + Abundance + Retreat to Coralhelm + Down in the Valley
-Color identity: BGU | Bracket: unknown | Popularity: 1 | Commander: legal
+Color identity: BGU | Bracket: unknown | Popularity: 2 | Commander: legal
 Produces: Arrange your library in any order; Put all lands from your hand and library onto the battlefield tapped
 Start: Zimone and Dina (battlefield); Abundance (battlefield); Retreat to Coralhelm (battlefield); Down in the Valley (battlefield: with two or more lore counters on it)
 Prerequisites: Zimone and Dina does not have summoning sickness.
@@ -3355,7 +3371,7 @@ Steps: Activate Zimone and Dina by tapping it and sacrificing another creature, 
 
 ## Combo 224-1525-4913-7889
 Cards: Zimone and Dina + Abundance + Retreat to Coralhelm + Dancing from Dark to Dawn
-Color identity: BGU | Bracket: unknown | Popularity: 11 | Commander: legal
+Color identity: BGU | Bracket: unknown | Popularity: 12 | Commander: legal
 Produces: Arrange your library in any order; Put all lands from your hand and library onto the battlefield tapped
 Start: Zimone and Dina (battlefield); Abundance (battlefield); Retreat to Coralhelm (battlefield); Dancing from Dark to Dawn (battlefield)
 Prerequisites: Zimone and Dina does not have summoning sickness.
@@ -3368,7 +3384,7 @@ Steps: Activate Zimone and Dina by tapping it and sacrificing another creature, 
 
 ## Combo 224-1525-4913-7892
 Cards: Zimone and Dina + Abundance + Retreat to Coralhelm + Thranduil the Strategist
-Color identity: BGU | Bracket: unknown | Popularity: 6 | Commander: legal
+Color identity: BGU | Bracket: unknown | Popularity: 7 | Commander: legal
 Produces: Arrange your library in any order; Put all lands from your hand and library onto the battlefield tapped
 Start: Zimone and Dina (battlefield); Abundance (battlefield); Retreat to Coralhelm (battlefield); Thranduil the Strategist (battlefield)
 Prerequisites: Zimone and Dina does not have summoning sickness.
@@ -3381,7 +3397,7 @@ Steps: Activate Zimone and Dina by tapping it and sacrificing another creature, 
 
 ## Combo 224-1525-4913-7893
 Cards: Zimone and Dina + Abundance + Retreat to Coralhelm + Thranduil, Sindarin Liege // Silvan Rally
-Color identity: BGU | Bracket: unknown | Popularity: 46 | Commander: legal
+Color identity: BGU | Bracket: unknown | Popularity: 47 | Commander: legal
 Produces: Arrange your library in any order; Put all lands from your hand and library onto the battlefield tapped
 Start: Zimone and Dina (battlefield); Abundance (battlefield); Retreat to Coralhelm (battlefield); Thranduil, Sindarin Liege // Silvan Rally (battlefield)
 Prerequisites: Zimone and Dina does not have summoning sickness.
@@ -3540,7 +3556,7 @@ Steps: Activate Budoka Gardener by tapping it, putting Dimir Aqueduct from your 
 
 ## Combo 224-2167-4913-5310-7084
 Cards: Zimone and Dina + Beifong's Bounty Hunters + Bloodghast + Squandered Resources + Retreat to Coralhelm
-Color identity: BGU | Bracket: unknown | Popularity: 1 | Commander: legal
+Color identity: BGU | Bracket: unknown | Popularity: 2 | Commander: legal
 Produces: Infinite card draw; Put all lands from your hand and library onto the battlefield; Infinite draw triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite landfall triggers
 Start: Zimone and Dina (battlefield); Beifong's Bounty Hunters (battlefield); Bloodghast (battlefield); Squandered Resources (battlefield); Retreat to Coralhelm (battlefield)
 Prerequisites: Zimone and Dina doesn't have summoning sickness.
@@ -3657,7 +3673,7 @@ Steps: Activate Wight of the Reliquary by tapping it and sacrificing another cre
 
 ## Combo 224-4165-4826-4967
 Cards: Archelos, Lagoon Mystic + Thawing Glaciers + Retreat to Coralhelm + Wind Zendikon
-Color identity: BGU | Bracket: unknown | Popularity: 4 | Commander: legal
+Color identity: BGU | Bracket: unknown | Popularity: 3 | Commander: legal
 Produces: Near-infinite landfall triggers; Put all basic lands from your library onto the battlefield tapped
 Start: Archelos, Lagoon Mystic (battlefield); Thawing Glaciers (battlefield); Retreat to Coralhelm (battlefield); Wind Zendikon (battlefield)
 Prerequisites: Wind Zendikon attached to Thawing Glaciers.
@@ -3670,7 +3686,7 @@ Steps: Activate Thawing Glaciers by paying {1} and tapping it, searching your li
 
 ## Combo 224-4300-4826-4913
 Cards: Zimone and Dina + Archelos, Lagoon Mystic + Meloku the Clouded Mirror + Retreat to Coralhelm
-Color identity: BGU | Bracket: unknown | Popularity: 150 | Commander: legal
+Color identity: BGU | Bracket: unknown | Popularity: 160 | Commander: legal
 Produces: Infinite card draw; Put all lands from your hand and library onto the battlefield; Infinite draw triggers; Near-infinite death triggers; Near-infinite creature ETB; Near-infinite landfall triggers; Near-infinite creature LTB; Near-infinite creature sacrifice triggers
 Start: Zimone and Dina (battlefield); Archelos, Lagoon Mystic (battlefield); Meloku the Clouded Mirror (battlefield); Retreat to Coralhelm (battlefield)
 Prerequisites: Zimone and Dina does not have summoning sickness.
@@ -3710,7 +3726,7 @@ Steps: Activate Wight of the Reliquary by tapping it and sacrificing another cre
 
 ## Combo 224-4913-5310-5412-7084
 Cards: Zimone and Dina + Beifong's Bounty Hunters + Bloodghast + Coastal Hornclaw + Retreat to Coralhelm
-Color identity: BGU | Bracket: unknown | Popularity: 0 | Commander: legal
+Color identity: BGU | Bracket: unknown | Popularity: 1 | Commander: legal
 Produces: Infinite card draw; Put all lands from your hand and library onto the battlefield; Infinite draw triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite landfall triggers
 Start: Zimone and Dina (battlefield); Beifong's Bounty Hunters (battlefield); Bloodghast (battlefield); Coastal Hornclaw (battlefield); Retreat to Coralhelm (battlefield)
 Prerequisites: Zimone and Dina doesn't have summoning sickness.
@@ -3740,7 +3756,7 @@ Steps: Activate Zimone and Dina by tapping it and sacrificing Bloodghast, causin
 
 ## Combo 224-4913-5310-6620-7084
 Cards: Zimone and Dina + Beifong's Bounty Hunters + Bloodghast + Sylvan Safekeeper + Retreat to Coralhelm
-Color identity: BGU | Bracket: unknown | Popularity: 10 | Commander: legal
+Color identity: BGU | Bracket: unknown | Popularity: 11 | Commander: legal
 Produces: Infinite card draw; Put all lands from your hand and library onto the battlefield; Infinite draw triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite landfall triggers
 Start: Zimone and Dina (battlefield); Beifong's Bounty Hunters (battlefield); Bloodghast (battlefield); Sylvan Safekeeper (battlefield); Retreat to Coralhelm (battlefield)
 Prerequisites: Zimone and Dina doesn't have summoning sickness.
@@ -4999,7 +5015,7 @@ Steps: Put a +1/+1 counter on a creature you control.
 
 ## Combo 277-280-774
 Cards: Patron of the Moon + Golgari Rot Farm + Tiller Engine
-Color identity: BGU | Bracket: unknown | Popularity: 91 | Commander: legal | Mana needed: {1}
+Color identity: BGU | Bracket: unknown | Popularity: 92 | Commander: legal | Mana needed: {1}
 Produces: Infinite black mana; Infinite green mana; Infinite landfall triggers
 Start: Patron of the Moon (battlefield); Golgari Rot Farm (hand); Tiller Engine (battlefield)
 Steps: Pay {1} to activate Patron of the Moon, putting Golgari Rot Farm from your hand onto the battlefield.
@@ -5369,7 +5385,7 @@ Steps: Activate Unnatural Selection by paying {1}, causing Ley Weaver to become 
 
 ## Combo 280-654-774
 Cards: Patron of the Moon + Golgari Rot Farm + Amulet of Vigor
-Color identity: BGU | Bracket: unknown | Popularity: 280 | Commander: legal | Mana needed: {1}
+Color identity: BGU | Bracket: unknown | Popularity: 290 | Commander: legal | Mana needed: {1}
 Produces: Infinite black mana; Infinite green mana; Infinite landfall triggers
 Start: Patron of the Moon (battlefield); Golgari Rot Farm (hand); Amulet of Vigor (battlefield)
 Steps: Activate Patron of the Moon by paying {1}, putting Golgari Rot Farm from your hand onto the battlefield.
@@ -5391,7 +5407,7 @@ Steps: Activate Golgari Rot Farm by tapping it, adding {B}{G}.
 
 ## Combo 280-774-2653
 Cards: Patron of the Moon + Nissa, Resurgent Animist + Golgari Rot Farm
-Color identity: BGU | Bracket: unknown | Popularity: 110 | Commander: legal | Mana needed: {1}
+Color identity: BGU | Bracket: unknown | Popularity: 120 | Commander: legal | Mana needed: {1}
 Produces: Infinite landfall triggers
 Start: Patron of the Moon (battlefield); Nissa, Resurgent Animist (battlefield); Golgari Rot Farm (hand)
 Steps: Activate Patron of the Moon by paying {1}, putting Golgari Rot Farm from your hand onto the battlefield tapped.
@@ -5402,7 +5418,7 @@ Steps: Activate Patron of the Moon by paying {1}, putting Golgari Rot Farm from 
 
 ## Combo 280-774-3470
 Cards: Patron of the Moon + Lotus Cobra + Golgari Rot Farm
-Color identity: BGU | Bracket: unknown | Popularity: 650 | Commander: legal | Mana needed: {1}
+Color identity: BGU | Bracket: unknown | Popularity: 660 | Commander: legal | Mana needed: {1}
 Produces: Infinite landfall triggers
 Start: Patron of the Moon (battlefield); Lotus Cobra (battlefield); Golgari Rot Farm (hand)
 Steps: Activate Patron of the Moon by paying {1}, putting Golgari Rot Farm from your hand onto the battlefield tapped.
@@ -5413,7 +5429,7 @@ Steps: Activate Patron of the Moon by paying {1}, putting Golgari Rot Farm from 
 
 ## Combo 280-774-3875
 Cards: Patron of the Moon + Tireless Provisioner + Golgari Rot Farm
-Color identity: BGU | Bracket: unknown | Popularity: 610 | Commander: legal | Mana needed: {1}
+Color identity: BGU | Bracket: unknown | Popularity: 620 | Commander: legal | Mana needed: {1}
 Produces: Infinite landfall triggers
 Start: Patron of the Moon (battlefield); Tireless Provisioner (battlefield); Golgari Rot Farm (hand)
 Steps: Activate Patron of the Moon by paying {1}, putting Golgari Rot Farm from your hand onto the battlefield tapped.
@@ -6127,7 +6143,7 @@ Steps: Play Golgari Rot Farm. When it enters untapped due to Archelos, Golgari R
 
 ## Combo 280-4826-5451-5702
 Cards: Springheart Nantuko + Golgari Rot Farm + Wayward Swordtooth + Archelos, Lagoon Mystic
-Color identity: BGU | Bracket: unknown | Popularity: 56 | Commander: legal
+Color identity: BGU | Bracket: unknown | Popularity: 55 | Commander: legal
 Produces: Infinite creature tokens; Infinite landfall triggers; Infinite creature ETB
 Start: Springheart Nantuko (battlefield: attached to Wayward Swordtooth); Golgari Rot Farm (hand); Wayward Swordtooth (battlefield); Archelos, Lagoon Mystic (battlefield: untapped)
 Prerequisites: You are able to play a land this turn
@@ -9129,7 +9145,7 @@ Steps: At the beginning of your upkeep, Mechanized Production triggers.
 
 ## Combo 500-851-2743
 Cards: Biovisionary + Saw in Half + Adrix and Nev, Twincasters
-Color identity: BGU | Bracket: unknown | Popularity: 79 | Commander: legal | Mana needed: {2}{B}
+Color identity: BGU | Bracket: unknown | Popularity: 80 | Commander: legal | Mana needed: {2}{B}
 Produces: Win the game
 Start: Biovisionary (battlefield); Saw in Half (hand); Adrix and Nev, Twincasters (battlefield)
 Steps: Cast Saw in Half by paying {2}{B}, destroying Biovisionary and creating four token copies of it with base power equal to half the destroyed creature's power and base toughness equal to half the destroyed creature's toughness, rounding up each time.
@@ -9175,7 +9191,7 @@ Steps: Cast Saw in Half by paying {2}{B}, destroying Verdurous Gearhulk and crea
 
 ## Combo 500-2021-3112
 Cards: Slurrk, All-Ingesting + Simic Ascendancy + Saw in Half
-Color identity: BGU | Bracket: unknown | Popularity: 50 | Commander: legal | Mana needed: {2}{B}
+Color identity: BGU | Bracket: unknown | Popularity: 49 | Commander: legal | Mana needed: {2}{B}
 Produces: Win the game
 Start: Slurrk, All-Ingesting (battlefield); Simic Ascendancy (battlefield); Saw in Half (hand)
 Prerequisites: You control at least four other creatures with +1/+1 counters on them.
@@ -9392,7 +9408,7 @@ Steps: Activate Selvala by paying {G} and tapping it, adding at least {1}{G}{G}{
 
 ## Combo 527-800-4116
 Cards: Volrath, the Shapestealer + Knacksaw Clique + Selvala, Heart of the Wilds
-Color identity: BGU | Bracket: unknown | Popularity: 24 | Commander: legal | Mana needed: {1}{G}
+Color identity: BGU | Bracket: unknown | Popularity: 25 | Commander: legal | Mana needed: {1}{G}
 Produces: Infinite colored mana; Exile each opponent's library with the ability to play the exiled cards until end of turn
 Start: Volrath, the Shapestealer (battlefield: without summoning sickness); Knacksaw Clique (battlefield); Selvala, Heart of the Wilds (battlefield)
 Steps: Activate Volrath by paying {1}, causing it to become a copy of Selvala.
@@ -9415,7 +9431,7 @@ Steps: Activate Likeness Looter by paying {3}, causing it to become a copy of Se
 
 ## Combo 527-979-3995
 Cards: Likeness Looter + Selvala, Heart of the Wilds + Horseshoe Crab
-Color identity: BGU | Bracket: unknown | Popularity: 210 | Commander: legal | Mana needed: {3}{G}
+Color identity: BGU | Bracket: unknown | Popularity: 200 | Commander: legal | Mana needed: {3}{G}
 Produces: Infinite colored mana
 Start: Likeness Looter (battlefield); Selvala, Heart of the Wilds (graveyard); Horseshoe Crab (graveyard)
 Prerequisites: You control a creature with power 9 or greater.
@@ -9552,7 +9568,7 @@ Steps: Activate Mimeoplasm by paying {2}, causing it to become a copy of Selvala
 
 ## Combo 527-3995-6287
 Cards: Mimeoplasm, Revered One + Selvala, Heart of the Wilds + Horseshoe Crab
-Color identity: BGU | Bracket: unknown | Popularity: 460 | Commander: legal | Mana needed: {2}{G}
+Color identity: BGU | Bracket: unknown | Popularity: 450 | Commander: legal | Mana needed: {2}{G}
 Produces: Infinite colored mana
 Start: Mimeoplasm, Revered One (battlefield); Selvala, Heart of the Wilds (exile); Horseshoe Crab (exile)
 Prerequisites: You control a creature with power 7 or greater.
@@ -12443,7 +12459,7 @@ Steps: Activate Skyshroud Ranger by tapping it, putting Dimir Aqueduct onto the 
 
 ## Combo 654-2248-3478-4222
 Cards: Skyshroud Ranger + Amulet of Vigor + Freed from the Real + Dimir Aqueduct
-Color identity: BGU | Bracket: unknown | Popularity: 49 | Commander: legal
+Color identity: BGU | Bracket: unknown | Popularity: 50 | Commander: legal
 Produces: Infinite black mana; Infinite landfall triggers
 Start: Skyshroud Ranger (battlefield); Amulet of Vigor (battlefield); Freed from the Real (battlefield); Dimir Aqueduct (hand)
 Prerequisites: Freed from the Real attached to Skyshroud Ranger.
@@ -13467,7 +13483,7 @@ Notes: If the chosen land can enter untapped and produce mana, you may do so eac
 
 ## Combo 725-3143-4762
 Cards: Xavier Sal, Infested Captain + Devoted Druid + Aura of Dominion
-Color identity: BGU | Bracket: unknown | Popularity: 50 | Commander: legal
+Color identity: BGU | Bracket: unknown | Popularity: 49 | Commander: legal
 Produces: Infinite tapped creature tokens
 Start: Xavier Sal, Infested Captain (battlefield); Devoted Druid (battlefield); Aura of Dominion (battlefield)
 Prerequisites: You control at least one creature token.
@@ -19087,7 +19103,7 @@ Steps: Cast Lion's Eye Diamond from your graveyard using Muldrotha by paying {0}
 
 ## Combo 745-3518-4812-5131
 Cards: Muldrotha, the Gravetide + Lion's Eye Diamond + Animate Dead + Mirrorhall Mimic // Ghastly Mimicry
-Color identity: BGU | Bracket: unknown | Popularity: 6 | Commander: legal
+Color identity: BGU | Bracket: unknown | Popularity: 7 | Commander: legal
 Produces: Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite storm count
 Start: Muldrotha, the Gravetide (battlefield); Lion's Eye Diamond (hand, graveyard); Animate Dead (hand, graveyard); Mirrorhall Mimic // Ghastly Mimicry (hand, graveyard)
 Steps: Cast Lion's Eye Diamond from your graveyard using Muldrotha by paying {0}.
@@ -19171,7 +19187,7 @@ Notes: If you control a second land that produces two or more mana, this also pr
 
 ## Combo 751-2499-2792
 Cards: Great Whale + Shrieking Drake + Yarok, the Desecrated
-Color identity: BGU | Bracket: unknown | Popularity: 31 | Commander: legal | Mana needed: {3}
+Color identity: BGU | Bracket: unknown | Popularity: 32 | Commander: legal | Mana needed: {3}
 Produces: Infinite mana lands you control can produce; Infinite untap of lands you control; Infinite creature LTB; Infinite creature ETB; Infinite storm count
 Start: Great Whale (hand); Shrieking Drake (hand); Yarok, the Desecrated (battlefield)
 Prerequisites: You control up to seven lands that can tap to produce at least {2}{U}{U}.
@@ -19427,7 +19443,7 @@ Steps: Play Guildless Commons.
 
 ## Combo 765-1636-4913-5310
 Cards: Zimone and Dina + Bloodghast + Intruder Alarm + Guildless Commons
-Color identity: BGU | Bracket: unknown | Popularity: 310 | Commander: legal
+Color identity: BGU | Bracket: unknown | Popularity: 320 | Commander: legal
 Produces: Infinite card draw; Near-infinite untap of all creatures; Put all lands from your hand and library onto the battlefield; Infinite draw triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite landfall triggers
 Start: Zimone and Dina (battlefield); Bloodghast (battlefield); Intruder Alarm (battlefield); Guildless Commons (hand)
 Prerequisites: Zimone and Dina does not have summoning sickness.
@@ -19440,7 +19456,7 @@ Steps: Activate Zimone and Dina by tapping it and sacrificing Bloodghast, causin
 
 ## Combo 765-4913-5310-7857
 Cards: Zimone and Dina + Bloodghast + Guildless Commons + Elven Raft-Steerer
-Color identity: BGU | Bracket: unknown | Popularity: 91 | Commander: legal
+Color identity: BGU | Bracket: unknown | Popularity: 92 | Commander: legal
 Produces: Infinite card draw; Put all lands from your hand and library onto the battlefield; Infinite draw triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite death triggers; Near-infinite landfall triggers; Near-infinite creature sacrifice triggers
 Start: Zimone and Dina (battlefield: without summoning sickness); Bloodghast (battlefield); Guildless Commons (hand); Elven Raft-Steerer (battlefield)
 Steps: Activate Zimone and Dina by tapping it and sacrificing Bloodghast, causing you to draw a card and put Guildless Commons from your hand onto the battlefield, and then repeat this process once if you control eight or more lands, putting any other land from your hand onto the battlefield instead.
@@ -19588,7 +19604,7 @@ Steps: Activate Patron of the Moon by paying {1}, putting two nonartifact lands 
 
 ## Combo 774-2653-3478
 Cards: Patron of the Moon + Nissa, Resurgent Animist + Dimir Aqueduct
-Color identity: BGU | Bracket: unknown | Popularity: 87 | Commander: legal | Mana needed: {1}
+Color identity: BGU | Bracket: unknown | Popularity: 88 | Commander: legal | Mana needed: {1}
 Produces: Infinite landfall triggers
 Start: Patron of the Moon (battlefield); Nissa, Resurgent Animist (battlefield); Dimir Aqueduct (hand)
 Steps: Activate Patron of the Moon by paying {1}, putting Dimir Aqueduct from your hand onto the battlefield tapped.
@@ -19599,7 +19615,7 @@ Steps: Activate Patron of the Moon by paying {1}, putting Dimir Aqueduct from yo
 
 ## Combo 774-2841-4826
 Cards: Archelos, Lagoon Mystic + Patron of the Moon + Ghost Town
-Color identity: BGU | Bracket: unknown | Popularity: 42 | Commander: legal
+Color identity: BGU | Bracket: unknown | Popularity: 41 | Commander: legal
 Produces: Infinite landfall triggers
 Start: Archelos, Lagoon Mystic (battlefield); Patron of the Moon (battlefield); Ghost Town (battlefield)
 Prerequisites: Archelos is untapped.
@@ -19925,7 +19941,7 @@ Steps: Activate Volrath by paying {1}, causing it to become a copy of Sanctum We
 
 ## Combo 800-1656-3181
 Cards: Necrotic Ooze + Knacksaw Clique + Krosan Restorer
-Color identity: BGU | Bracket: unknown | Popularity: 29 | Commander: legal
+Color identity: BGU | Bracket: unknown | Popularity: 30 | Commander: legal
 Produces: Exile each opponent's library; Infinite colored mana
 Start: Necrotic Ooze (battlefield); Knacksaw Clique (graveyard); Krosan Restorer (graveyard)
 Prerequisites: Necrotic Ooze does not have summoning sickness.
@@ -19986,7 +20002,7 @@ Steps: Activate Volrath by paying {1}, causing it to become a copy of Accomplish
 
 ## Combo 800-4116-5168
 Cards: Volrath, the Shapestealer + Knacksaw Clique + Bloom Tender
-Color identity: BGU | Bracket: unknown | Popularity: 11 | Commander: legal | Mana needed: {1}
+Color identity: BGU | Bracket: unknown | Popularity: 12 | Commander: legal | Mana needed: {1}
 Produces: Infinite red mana; Infinite green mana; Infinite black mana; Infinite white mana; Exile each opponent's library with the ability to play the exiled cards until end of turn
 Start: Volrath, the Shapestealer (battlefield: without summoning sickness); Knacksaw Clique (battlefield); Bloom Tender (battlefield: without summoning sickness)
 Prerequisites: There are at least four colors among permanents you control.
@@ -20649,6 +20665,22 @@ Prerequisites: Sakashima the Impostor is a copy of Carth the Lion.
 Steps: Cast Beacon of Tomorrows by paying {6}{U}{U}, causing you to take an extra turn after this one and shuffle Beacon of Tomorrows into your library.
   Activate Liliana Vess's second loyalty ability by removing zero loyalty counters from it, searching your library for Beacon of Tomorrows, then shuffling your library and putting it on top.
   Move to your next turn, drawing Beacon of Tomorrows during your draw step.
+  Repeat.
+
+## Combo 813-1741-1987-2499
+Cards: Cloud of Faeries + Ghostly Flicker + Yarok, the Desecrated + Scholar of the Ages
+Color identity: BGU | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}
+Produces: Infinite mana lands you control can produce; Infinite casts of any instants and/or sorcery cards in your hand or graveyard; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count; Return all instant and sorcery cards from your graveyard to your hand
+Start: Cloud of Faeries (battlefield); Ghostly Flicker (hand); Yarok, the Desecrated (battlefield); Scholar of the Ages (battlefield)
+Prerequisites: You control up to two lands that can tap to produce at least {1}{U}.
+Steps: Activate up to two lands by tapping them, adding at least {1}{U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Scholar of the Ages and Cloud of Faeries.
+  When Scholar of the Ages and Cloud of Faeries enter the battlefield, their abilities trigger twice each due to Yarok
+  Resolve the first Scholar of the Ages trigger, returning Ghostly Flicker from your graveyard to your hand.
+  Resolve the second Scholar of the Ages trigger, returning any other instant or sorcery card from your graveyard to your hand.
+  Resolve the first Cloud of Faeries trigger, untapping up to two lands.
+  Activate up to two lands by tapping them, adding at least {1}{U}.
+  Resolve the second Cloud of Faeries trigger, untapping up to two lands.
   Repeat.
 
 ## Combo 813-1987-2187-5148
@@ -21978,7 +22010,7 @@ Steps: Activate Simic Ascendancy by paying {1}{G}{U}, putting four +1/+1 counter
 
 ## Combo 855-2021-2060-3062
 Cards: Crystalline Crawler + Simic Ascendancy + Corpsejack Menace + Pir, Imaginative Rascal
-Color identity: BGU | Bracket: unknown | Popularity: 310 | Commander: legal | Mana needed: {1}{G}{U}
+Color identity: BGU | Bracket: unknown | Popularity: 320 | Commander: legal | Mana needed: {1}{G}{U}
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Win the game at the beginning of your next upkeep
 Start: Crystalline Crawler (battlefield); Simic Ascendancy (battlefield); Corpsejack Menace (battlefield); Pir, Imaginative Rascal (battlefield)
 Steps: Activate Simic Ascendancy by paying {1}{G}{U}, putting four +1/+1 counters on Crystalline Crawler.
@@ -22000,7 +22032,7 @@ Steps: Activate Simic Ascendancy by paying {1}{G}{U}, putting four +1/+1 counter
 
 ## Combo 855-2021-2060-3921
 Cards: Crystalline Crawler + Simic Ascendancy + Corpsejack Menace + Winding Constrictor
-Color identity: BGU | Bracket: unknown | Popularity: 830 | Commander: legal | Mana needed: {1}{G}{U}
+Color identity: BGU | Bracket: unknown | Popularity: 840 | Commander: legal | Mana needed: {1}{G}{U}
 Produces: Infinite +1/+1 counters on creatures you control; Infinite colored mana; Win the game at the beginning of your next upkeep
 Start: Crystalline Crawler (battlefield); Simic Ascendancy (battlefield); Corpsejack Menace (battlefield); Winding Constrictor (battlefield)
 Steps: Activate Simic Ascendancy by paying {1}{G}{U}, putting four +1/+1 counters on Crystalline Crawler.
@@ -23095,7 +23127,7 @@ Steps: Cast Eternal Witness from your graveyard by paying {1}{G}{G}.
 
 ## Combo 864-2034-4872-5131
 Cards: Muldrotha, the Gravetide + Eternal Witness + Ashnod's Altar + Time Warp
-Color identity: BGU | Bracket: unknown | Popularity: 71 | Commander: legal | Mana needed: {2}{G}{G}{U}{U} each turn
+Color identity: BGU | Bracket: unknown | Popularity: 70 | Commander: legal | Mana needed: {2}{G}{G}{U}{U} each turn
 Produces: Infinite turns; Lock
 Start: Muldrotha, the Gravetide (battlefield); Eternal Witness (graveyard); Ashnod's Altar (battlefield); Time Warp (graveyard)
 Prerequisites: You have not cast a creature spell using Muldrotha this turn.
@@ -23161,7 +23193,7 @@ Steps: Cast Spellseeker by paying {2}{U}.
 
 ## Combo 864-2103-5626
 Cards: Chthonian Nightmare + Capture of Jingzhou + Eternal Witness
-Color identity: BGU | Bracket: unknown | Popularity: 9 | Commander: legal | Mana needed: {3}{U}{U} the first turn, with {5}{U}{U}{B}{B} each extra turn
+Color identity: BGU | Bracket: unknown | Popularity: 10 | Commander: legal | Mana needed: {3}{U}{U} the first turn, with {5}{U}{U}{B}{B} each extra turn
 Produces: Infinite turns; Lock
 Start: Chthonian Nightmare (hand); Capture of Jingzhou (hand); Eternal Witness (graveyard)
 Prerequisites: You control a nontoken creature with mana value 3 or less.
@@ -23178,7 +23210,7 @@ Steps: Cast Capture of Jingzhou by paying {3}{U}{U}, causing you to take an extr
 
 ## Combo 864-2104-5626
 Cards: Chthonian Nightmare + Temporal Manipulation + Eternal Witness
-Color identity: BGU | Bracket: unknown | Popularity: 23 | Commander: legal | Mana needed: {3}{U}{U} the first turn, with {5}{U}{U}{B}{B} each extra turn
+Color identity: BGU | Bracket: unknown | Popularity: 24 | Commander: legal | Mana needed: {3}{U}{U} the first turn, with {5}{U}{U}{B}{B} each extra turn
 Produces: Infinite turns; Lock
 Start: Chthonian Nightmare (hand); Temporal Manipulation (hand); Eternal Witness (graveyard)
 Prerequisites: You control a nontoken creature with mana value 3 or less.
@@ -23256,7 +23288,7 @@ Notes: If you can generate infinite {C} once you have all the lands on the battl
 
 ## Combo 864-4872-5626
 Cards: Chthonian Nightmare + Time Warp + Eternal Witness
-Color identity: BGU | Bracket: unknown | Popularity: 30 | Commander: legal | Mana needed: {3}{U}{U} the first turn, with {5}{U}{U}{B}{B} each extra turn
+Color identity: BGU | Bracket: unknown | Popularity: 31 | Commander: legal | Mana needed: {3}{U}{U} the first turn, with {5}{U}{U}{B}{B} each extra turn
 Produces: Infinite turns; Lock
 Start: Chthonian Nightmare (hand); Time Warp (hand); Eternal Witness (graveyard)
 Prerequisites: You control a nontoken creature with mana value 3 or less.
@@ -24892,7 +24924,7 @@ Steps: Cast Infested Thrinax by paying {3}{B}{G}.
 
 ## Combo 997-5058-6351
 Cards: Screams from Within + Woe Strider + Teval, the Balanced Scale
-Color identity: BGU | Bracket: unknown | Popularity: 45 | Commander: legal
+Color identity: BGU | Bracket: unknown | Popularity: 46 | Commander: legal
 Produces: Infinite creature LTB; Infinite creature ETB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite scry 1
 Start: Screams from Within (battlefield: attached to another creature you control); Woe Strider (battlefield); Teval, the Balanced Scale (battlefield)
 Prerequisites: You control an additional creature.
@@ -24965,7 +24997,7 @@ Steps: Activate Woe Strider by sacrificing another nonland creature.
 
 ## Combo 997-6351-7084
 Cards: Beifong's Bounty Hunters + Woe Strider + Teval, the Balanced Scale
-Color identity: BGU | Bracket: unknown | Popularity: 92 | Commander: legal
+Color identity: BGU | Bracket: unknown | Popularity: 94 | Commander: legal
 Produces: Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Infinite creature sacrifice triggers; Infinite scry 1
 Start: Beifong's Bounty Hunters (battlefield); Woe Strider (battlefield); Teval, the Balanced Scale (battlefield)
 Prerequisites: You control a land.
@@ -25433,6 +25465,22 @@ Steps: Cast Dark Ritual by paying {B}.
   Resolve Frantic Search, causing you to loot twice and untap up to three lands.
   Repeat.
 
+## Combo 1018-1741-1987-2499
+Cards: Cloud of Faeries + Ghostly Flicker + Yarok, the Desecrated + Skullwinder
+Color identity: BGU | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}
+Produces: Infinite mana lands you control can produce; Infinite casts of any instants and/or sorcery cards in your hand or graveyard; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count; Target opponent returns all cards in their graveyard to their hand
+Start: Cloud of Faeries (battlefield); Ghostly Flicker (hand); Yarok, the Desecrated (battlefield); Skullwinder (battlefield)
+Prerequisites: You control up to two lands that can tap to produce at least {1}{U}.
+Steps: Activate up to two lands by tapping them, adding at least {1}{U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Skullwinder and Cloud of Faeries.
+  When Skullwinder and Cloud of Faeries enter the battlefield, their abilities trigger twice each due to Yarok
+  Resolve the first Skullwinder trigger, returning Ghostly Flicker from your graveyard to your hand.
+  Resolve the second Skullwinder trigger, returning any other instant or sorcery card from your graveyard to your hand.
+  Resolve the first Cloud of Faeries trigger, untapping up to two lands.
+  Activate up to two lands by tapping them, adding at least {1}{U}.
+  Resolve the second Cloud of Faeries trigger, untapping up to two lands.
+  Repeat.
+
 ## Combo 1018-1846-1987-2499
 Cards: High Tide + Ghostly Flicker + Skullwinder + Yarok, the Desecrated
 Color identity: BGU | Bracket: unknown | Popularity: 2 | Commander: legal | Mana needed: {U}
@@ -25633,7 +25681,7 @@ Steps: Deal combat damage using a Rogue
 
 ## Combo 1021-1315-3430-4826
 Cards: Archelos, Lagoon Mystic + Drownyard Temple + Zuran Orb + Nyxbloom Ancient
-Color identity: BGU | Bracket: unknown | Popularity: 3 | Commander: legal
+Color identity: BGU | Bracket: unknown | Popularity: 2 | Commander: legal
 Produces: Infinite lifegain; Infinite lifegain triggers; Infinite landfall triggers
 Start: Archelos, Lagoon Mystic (battlefield); Drownyard Temple (battlefield); Zuran Orb (battlefield); Nyxbloom Ancient (battlefield)
 Prerequisites: Archelos is untapped.
@@ -26342,7 +26390,7 @@ Steps: Activate Grim Poppet by removing a -1/-1 counter from it, putting a -1/-1
 
 ## Combo 1084-3108-4116
 Cards: Volrath, the Shapestealer + Grim Poppet + Flourishing Defenses
-Color identity: BGU | Bracket: unknown | Popularity: 83 | Commander: legal | Mana needed: {1}
+Color identity: BGU | Bracket: unknown | Popularity: 84 | Commander: legal | Mana needed: {1}
 Produces: Infinite creature tokens; Infinite creature ETB
 Start: Volrath, the Shapestealer (battlefield); Grim Poppet (battlefield: with a -1/-1 counter on it); Flourishing Defenses (battlefield)
 Steps: Activate Volrath by paying {1}, causing it to become a copy of Grim Poppet until your next turn.
@@ -27932,7 +27980,7 @@ Steps: Cast the artifact from your graveyard using Muldrotha's ability by paying
 
 ## Combo 1170-3698-5034-5131
 Cards: Muldrotha, the Gravetide + Displacer Kitten + Sol Ring + Grinding Station
-Color identity: BGU | Bracket: unknown | Popularity: 92 | Commander: legal
+Color identity: BGU | Bracket: unknown | Popularity: 91 | Commander: legal
 Produces: Infinite mill; Infinite self-mill; Infinite creature LTB; Infinite creature ETB; Infinite storm count
 Start: Muldrotha, the Gravetide (battlefield); Displacer Kitten (battlefield); Sol Ring (graveyard, library); Grinding Station (battlefield)
 Prerequisites: You have not cast an artifact spell using Muldrotha this turn.
@@ -28145,7 +28193,7 @@ Notes: If the artifact can be cast using {C} or less, this combo nets infinite c
 
 ## Combo 1170-4786-5034-5131
 Cards: Muldrotha, the Gravetide + Displacer Kitten + Sol Ring + Claws of Gix
-Color identity: BGU | Bracket: unknown | Popularity: 46 | Commander: legal
+Color identity: BGU | Bracket: unknown | Popularity: 47 | Commander: legal
 Produces: Infinite lifegain; Infinite lifegain triggers; Infinite creature ETB; Infinite creature LTB; Infinite storm count
 Start: Muldrotha, the Gravetide (battlefield); Displacer Kitten (battlefield); Sol Ring (graveyard, library); Claws of Gix (graveyard, library)
 Prerequisites: You have not cast an artifact spell using Muldrotha this turn.
@@ -29435,6 +29483,22 @@ Steps: Activate Altar of Dementia by sacrificing Salvager of Secrets, causing ta
   Repeat step 10 until you have at least six creature cards in your graveyard.
   Repeat.
 
+## Combo 1309-1741-1987-2499
+Cards: Cloud of Faeries + Ghostly Flicker + Yarok, the Desecrated + Salvager of Secrets
+Color identity: BGU | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {1}
+Produces: Infinite mana lands you control can produce; Infinite casts of any instants and/or sorcery cards in your hand or graveyard; Infinite creature ETB; Infinite creature LTB; Infinite magecraft triggers; Infinite storm count
+Start: Cloud of Faeries (battlefield); Ghostly Flicker (hand); Yarok, the Desecrated (battlefield); Salvager of Secrets (battlefield)
+Prerequisites: You control up to two lands that can tap to produce at least {1}{U}.
+Steps: Activate up to two lands by tapping them, adding at least {1}{U}.
+  Cast Ghostly Flicker by paying {2}{U}, blinking Salvager of Secrets and Cloud of Faeries.
+  When Salvager of Secrets and Cloud of Faeries enter the battlefield, their abilities trigger twice each due to Yarok
+  Resolve the first Salvager of Secrets trigger, returning Ghostly Flicker from your graveyard to your hand.
+  Resolve the second Salvager of Secrets trigger, returning any other instant or sorcery card from your graveyard to your hand.
+  Resolve the first Cloud of Faeries trigger, untapping up to two lands.
+  Activate up to two lands by tapping them, adding at least {1}{U}.
+  Resolve the second Cloud of Faeries trigger, untapping up to two lands.
+  Repeat.
+
 ## Combo 1309-1846-1987-2499
 Cards: High Tide + Ghostly Flicker + Salvager of Secrets + Yarok, the Desecrated
 Color identity: BGU | Bracket: unknown | Popularity: 0 | Commander: legal | Mana needed: {U}
@@ -29723,7 +29787,7 @@ Steps: Activate Zuran Orb by sacrificing any land, causing you to gain 2 life.
 
 ## Combo 1315-4913-5310-7084-7857
 Cards: Zimone and Dina + Beifong's Bounty Hunters + Bloodghast + Zuran Orb + Elven Raft-Steerer
-Color identity: BGU | Bracket: unknown | Popularity: 3 | Commander: legal
+Color identity: BGU | Bracket: unknown | Popularity: 4 | Commander: legal
 Produces: Infinite card draw; Put all lands from your hand and library onto the battlefield; Infinite draw triggers; Near-infinite creature ETB; Near-infinite creature LTB; Near-infinite creature sacrifice triggers; Near-infinite death triggers; Near-infinite landfall triggers
 Start: Zimone and Dina (battlefield); Beifong's Bounty Hunters (battlefield); Bloodghast (battlefield); Zuran Orb (battlefield); Elven Raft-Steerer (battlefield)
 Prerequisites: Zimone and Dina doesn't have summoning sickness.
@@ -31409,7 +31473,7 @@ Steps: Activate Tortured Existence by paying {B} and discarding a creature card,
 
 ## Combo 1445-6462
 Cards: Kheru Goldkeeper + Tortured Existence
-Color identity: BGU | Bracket: unknown | Popularity: 11000 | Commander: legal | Mana needed: {B}
+Color identity: BGU | Bracket: unknown | Popularity: 12000 | Commander: legal | Mana needed: {B}
 Produces: Infinite self-discard triggers
 Start: Kheru Goldkeeper (battlefield); Tortured Existence (battlefield)
 Prerequisites: You have a creature card in hand and a creature card in your graveyard.
@@ -31417,63 +31481,3 @@ Steps: Activate Tortured Existence by paying {B} and discarding a creature card,
   Kheru Goldkeeper triggers, creating a Treasure token.
   Activate the Treasure by tapping and sacrificing it, adding {B}.
   Repeat.
-
-## Combo 1453-1636-3143
-Cards: Xavier Sal, Infested Captain + Intruder Alarm + Arwen, Weaver of Hope
-Color identity: BGU | Bracket: unknown | Popularity: 170 | Commander: legal
-Produces: Infinite creature tokens; Infinite mana creatures you control can produce; Infinite untap of creatures; Infinite creature ETB
-Start: Xavier Sal, Infested Captain (battlefield); Intruder Alarm (battlefield); Arwen, Weaver of Hope (battlefield)
-Prerequisites: Xavier Sal does not have summoning sickness.
-  You control at least one nonlegendary creature token.
-  There is at least one counter on a permanent you control.
-Steps: Activate Xavier Sal's first ability by removing a counter from a permanent you control, creating a copy of a creature token you control that enters the battlefield with at least one +1/+1 counter on it due to Arwen.
-  When the creature token enters the battlefield, Intruder Alarm triggers, untapping all creatures.
-  Repeat.
-
-## Combo 1453-2292-4694-7306
-Cards: The Ooze + Viscera Seer + March of the Machines + Arwen, Weaver of Hope
-Color identity: BGU | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite creature tokens; Infinite artifact tokens; Infinite Mutagen tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers; Infinite scry 1
-Start: The Ooze (battlefield); Viscera Seer (battlefield); March of the Machines (battlefield); Arwen, Weaver of Hope (battlefield)
-Prerequisites: You control at least one additional creature with a +1/+1 counter on it.
-Steps: Activate Viscera Seer by sacrificing a creature with a +1/+1 counter on it.
-  When that creature dies, The Ooze triggers, creating a Mutagen artifact token for each +1/+1 counter on the sacrificed creature. These artifacts are also 0/0 creatures due to March of the Machines.
-  Each Mutagen artifact creature token enters with at least one +1/+1 counter on it due to Arwen.
-  Resolve the Viscera Seer ability, scrying 1.
-  Repeat from step 1.
-
-## Combo 1453-2438-4694-7306
-Cards: The Ooze + Carrion Feeder + March of the Machines + Arwen, Weaver of Hope
-Color identity: BGU | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite creature tokens; Infinite +1/+1 counters on a creature; Infinite artifact tokens; Infinite Mutagen tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: The Ooze (battlefield); Carrion Feeder (battlefield); March of the Machines (battlefield); Arwen, Weaver of Hope (battlefield)
-Prerequisites: You control at least one additional creature with a +1/+1 counter on it.
-Steps: Activate Carrion Feeder by sacrificing a creature with a +1/+1 counter on it.
-  When that creature dies, The Ooze triggers, creating a Mutagen artifact token for each +1/+1 counter on the sacrificed creature. These artifacts are also 0/0 creatures due to March of the Machines.
-  Each Mutagen artifact creature token enters with at least one +1/+1 counter on it due to Arwen.
-  Resolve the Carrion Feeder ability, putting a +1/+1 counter on it.
-  Repeat from step 1.
-
-## Combo 1453-2511-4694-7306
-Cards: The Ooze + Bloodflow Connoisseur + March of the Machines + Arwen, Weaver of Hope
-Color identity: BGU | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite creature tokens; Infinite +1/+1 counters on a creature; Infinite artifact tokens; Infinite Mutagen tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: The Ooze (battlefield); Bloodflow Connoisseur (battlefield); March of the Machines (battlefield); Arwen, Weaver of Hope (battlefield)
-Prerequisites: You control at least one additional creature with a +1/+1 counter on it.
-Steps: Activate Bloodflow Connoisseur by sacrificing a creature with a +1/+1 counter on it.
-  When that creature dies, The Ooze triggers, creating a Mutagen artifact token for each +1/+1 counter on the sacrificed creature. These artifacts are also 0/0 creatures due to March of the Machines.
-  Each Mutagen artifact creature token enters with at least one +1/+1 counter on it due to Arwen.
-  Resolve the Bloodflow Connoisseur ability, putting a +1/+1 counter on it.
-  Repeat from step 1.
-
-## Combo 1453-3967-4694-7306
-Cards: The Ooze + Yahenni, Undying Partisan + March of the Machines + Arwen, Weaver of Hope
-Color identity: BGU | Bracket: unknown | Popularity: 0 | Commander: legal
-Produces: Infinite creature tokens; Infinite artifact tokens; Infinite Mutagen tokens; Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite death triggers
-Start: The Ooze (battlefield); Yahenni, Undying Partisan (battlefield); March of the Machines (battlefield); Arwen, Weaver of Hope (battlefield)
-Prerequisites: You control at least one additional creature with a +1/+1 counter on it.
-Steps: Activate Yahenni by sacrificing a creature with a +1/+1 counter on it.
-  When that creature dies, The Ooze triggers, creating a Mutagen artifact token for each +1/+1 counter on the sacrificed creature. These artifacts are also 0/0 creatures due to March of the Machines.
-  Each Mutagen artifact creature token enters with at least one +1/+1 counter on it due to Arwen.
-  Resolve the Yahenni ability, giving them indestructible until end of turn.
-  Repeat from step 1.
