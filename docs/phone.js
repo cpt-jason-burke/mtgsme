@@ -301,6 +301,8 @@
       if (e.target.closest("[data-art-close]")) return closeArt();
       const tb = e.target.closest("[data-ptab]");
       if (tb) return showPane(tb.dataset.ptab);
+      const pl = e.target.closest("button[data-plook]");
+      if (pl) return plookSend(pl.dataset.plook, pl.dataset.v);
       const tn = e.target.closest("[data-turn]");
       if (tn) { lookSet("turn", +tn.dataset.turn * 90); return send({ a: "art", k: "turn", d: +tn.dataset.turn }); }
       if (e.target.closest("[data-partner]")) {
@@ -358,6 +360,7 @@
       const v = +e.target.value; lookSet("gb", v); huePreview();
       later("gb", () => send({ a: "art", k: "gb", d: v - 50 }));
     });
+    artBox.querySelectorAll("select[data-plook]").forEach((el) => el.addEventListener("change", () => plookSend(el.dataset.plook, el.value)));
     artBox.querySelector("#ptilt").addEventListener("change", (e) => { lookSet("toff", !e.target.checked); send({ a: "art", k: "tilt", d: e.target.checked ? 1 : 0 }); });
     const pn = artBox.querySelector("#pname");
     pn.addEventListener("change", () => {
@@ -387,11 +390,24 @@
       '<input type="range" id="pbc" class="hue" min="0" max="100" step="1" aria-label="Your border color">' +
       '<label for="pgb" class="lk">Turn glow brightness</label><input type="range" id="pgb" class="hue lvl" min="0" max="100" step="1" aria-label="Turn glow brightness">' +
       '<div class="lvlends mute small"><span>Dim</span><span>Bright</span></div>' +
+      '<label class="sw" for="pgl"><span><b>Turn glow color</b></span>' + pick("gl") + "</label>" +
+      '<label class="lk">Life number</label>' +
+      '<div class="seg two" role="radiogroup" aria-label="Life number size">' + PLOOK.ls.map(([v, l]) => '<button role="radio" data-plook="ls" data-v="' + v + '">' + l + "</button>").join("") + "</div>" +
+      '<div class="seg two" role="radiogroup" aria-label="Where the life number sits">' + PLOOK.lp.map(([v, l]) => '<button role="radio" data-plook="lp" data-v="' + v + '">' + l + "</button>").join("") + "</div>" +
+      '<label class="sw" for="plc"><span><b>Life number color</b></span>' + pick("lc") + "</label>" +
       '<div id="seatctl"><label class="lk">Panel direction</label><div class="mute small">Turn your panel on the table until its numbers face you.</div>' +
       '<div class="seg" role="radiogroup">' + TURNS.map(([l, i], n) => '<button role="radio" data-turn="' + n + '"><b>' + i + "</b>" + l + "</button>").join("") + "</div>" +
       '<label class="sw" id="tiltrow"><span><b>Tilt my panel</b><span class="mute small">Leans your panel toward your seat.</span></span><input type="checkbox" class="switch" id="ptilt" role="switch"></label></div>' +
       '<p class="mute small" id="tvnote" hidden>The table is showing the TV view, so panels don\'t turn or tilt right now.</p>';
   }
+  // Each player's own life number and turn glow: the index into each list is what the table gets.
+  const PLOOK = {
+    ls: [["small", "Smaller"], ["big", "Big"]], lp: [["middle", "In the middle"], ["top", "Under the name"]],
+    lc: [["player", "Panel color"], ["white", "White"], ["gold", "Gold"]],
+    gl: [["ember", "Ember"], ["player", "Panel color"], ["red", "Red"], ["blue", "Blue"], ["yellow", "Yellow"], ["green", "Green"], ["white", "White"], ["off", "Off"]],
+  };
+  const pick = (k) => '<select id="p' + k + '" class="psel" data-plook="' + k + '">' + PLOOK[k].map(([v, l]) => '<option value="' + v + '">' + l + "</option>").join("") + "</select>";
+  function plookSend(k, v) { const i = PLOOK[k].findIndex((x) => x[0] === v); if (i < 0) return; lookSet(k, v); send({ a: "art", k, d: i }); }
   // A change on this phone counts for a few seconds, until the table has it.
   let lookLocal = {}, hueSend = 0; const sendLater = {};
   function lookSet(k, v) { lookLocal[k] = { v, seat: mySeat(), until: Date.now() + 5000 }; lookSync(P(mySeat())); }
@@ -428,6 +444,11 @@
     if (document.activeElement !== bs && !lookLocal.bc) bs.value = bcv === "" ? hue : bcv;
     const gbv = lookVal(me, "gb", me.gb == null ? 50 : me.gb), gs = box.querySelector("#pgb");
     if (document.activeElement !== gs && !lookLocal.gb) gs.value = gbv;
+    ["ls", "lp", "lc", "gl"].forEach((k) => {
+      const v = lookVal(me, k, me[k] || PLOOK[k][0][0]);
+      box.querySelectorAll('button[data-plook="' + k + '"]').forEach((b) => { const on = b.dataset.v === v; b.classList.toggle("on", on); b.setAttribute("aria-checked", on); });
+      const sl = box.querySelector('select[data-plook="' + k + '"]'); if (sl && document.activeElement !== sl) sl.value = v;
+    });
     huePreview();
     box.querySelector("#seatctl").hidden = !!look.tv;
     box.querySelector("#tvnote").hidden = !look.tv;
