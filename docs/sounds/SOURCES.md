@@ -13,8 +13,8 @@ which keeps each upstream source's license text, and then trimmed, faded, made m
 | tick.mp3 | Rad (played at a Geiger counter's random pace) | tick by malle99, Freesound 384187, through https://github.com/Barty-Bart/motion-graphics | CC0 1.0 |
 | energy.mp3 | Energy | digital-zap.wav | SoundKit by Soundza | CC0 1.0 |
 | exp.mp3 | Experience | magic-shimmer-burst.wav | SoundKit by Soundza | CC0 1.0 |
-| treasure.mp3 | Treasure | cash-register-closing.wav | SoundKit by Soundza | CC0 1.0 |
+| treasure.mp3 | Treasure | coin-double-1.wav (plinkfx), money-coins-pour.wav (sfx-kit by Wyzowl) and item_coins_01.ogg (80 CC0 RPG SFX), layered: a bright coin ring, then coins pouring | via Robj1925/free-sfx-library | CC0 1.0 |
 | tax.mp3 | Commander tax | money-coin-drop.wav | sfx-kit by Wyzowl | CC0 1.0 |
 | fart.mp3 | Fart reaction | Two Prayers to the Wind Goddess - Farts.wav (2HTC Samples Vol 4, Ben Burnes) | https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds | CC0 1.0 |
 
-The Boo reaction stays made on the spot: no free-to-use recording of a booing crowd was found.
+boo.mp3 is a small crowd built from 16 layered, pitch-shifted copies of two single-voice "booo" recordings (warfork-cc0 `sounds/vsay/booo.ogg` and `sounds/vsay/vsay Boo.wav`, Team Forbidden, CC0 1.0, via lavenderdotpet/CC0-Public-Domain-Sounds), since no free recording of a booing crowd was found.

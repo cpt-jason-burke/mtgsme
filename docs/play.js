@@ -412,7 +412,7 @@
       '<button class="pname" data-menu="' + p.id + '">' + banner(p) + "</button>" +
       '<div class="plife" data-life="' + p.id + '"></div><div class="pdelta" data-delta="' + p.id + '"></div>' +
       '<div class="pbadges" data-badges="' + p.id + '"></div>' +
-      '<div class="pthreat" data-threat="' + p.id + '"><i></i><span></span></div>' +
+      '<div class="pthreat" data-threat="' + p.id + '"><i></i></div>' +
       '<div class="ptiles">' + tiles + "</div>" +
       (game.clock.on ? '<button class="pclock" data-clock="' + p.id + '"><b data-ct="' + p.id + '">0:00</b><i data-cs="' + p.id + '"></i></button>' : "") +
       '<div class="pdead" aria-hidden="true">☠</div>' +
@@ -478,7 +478,7 @@
     for (const p of game.players) {
       const life = $('[data-life="' + p.id + '"]'); if (life) life.textContent = p.life;
       const th = $('[data-threat="' + p.id + '"]'), n = votes[p.id] || 0;
-      if (th) { th.classList.toggle("on", n > 0); th.style.setProperty("--th", Math.min(1, n / voters)); th.lastChild.textContent = "🎯 Threat " + n + (n === 1 ? " vote" : " votes"); }
+      if (th) { th.classList.toggle("on", n > 0); th.style.setProperty("--th", Math.min(1, n / voters)); th.title = n ? "Threat: " + n + (n === 1 ? " vote" : " votes") : ""; }
       const inner = $('.pinner[data-pid="' + p.id + '"]');
       if (inner) {
         inner.classList.toggle("ko", p.ko);
@@ -987,6 +987,8 @@
       // the phone's partner commander; an empty name removes it
       const n = Array.from(String(op.n || "").replace(/[\u0000-\u001f]/g, "").trim()).slice(0, 150).join("") || null;
       if (n === (P(pid).art2 || null)) return;
+      const base = (v) => String(v || "").replace(/@[^@]*$/, "");
+      if (n && base(n) === base(P(pid).art)) return;   // the same card as the main commander isn't a partner
       P(pid).art2 = n; save(); render(); flashPanel(pid);
     } else if (op.a === "art") {
       // a card name from the phone's search; an empty one clears the background

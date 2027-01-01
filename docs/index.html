@@ -508,12 +508,21 @@ body.ingame{overflow:hidden}
 @keyframes pbleed{0%{opacity:0}12%{opacity:1}100%{opacity:0}}
 .pinner.holder{box-shadow:inset 0 0 0 4px #6fa8ff}
 .pinner.ko{background:#111}.pinner.ko>*:not(.pscoop):not(.pko):not(.pdead){filter:grayscale(1) brightness(.45)}
-.pthreat{display:none;position:absolute;left:50px;right:50px;bottom:12px;z-index:3;height:22px;border-radius:999px;background:rgba(0,0,0,.55);border:1px solid rgba(255,90,60,.6);overflow:hidden;pointer-events:none}
+/* threat lives in the panel's edge: a hazard-striped ring just inside the turn border, filled clockwise from the top by the share of votes */
+@property --th{syntax:"<number>";inherits:true;initial-value:0}
+.pthreat{display:none;position:absolute;inset:6px;z-index:3;border-radius:13px;pointer-events:none;transition:--th .5s;-webkit-mask:conic-gradient(#000 calc(var(--th,0) * 360deg),transparent 0);mask:conic-gradient(#000 calc(var(--th,0) * 360deg),transparent 0)}
 .pthreat.on{display:block}
-.pthreat i{position:absolute;inset:0;right:auto;width:calc(var(--th,0) * 100%);background:linear-gradient(90deg,#f0c24b,#e8541f,#c0151a);transition:width .4s}
-.pthreat span{position:relative;display:block;text-align:center;font-size:12px;font-weight:800;line-height:22px;color:#fff;text-shadow:0 1px 3px #000}
+.pthreat i{position:absolute;inset:0;border-radius:inherit;padding:6px;background:repeating-linear-gradient(135deg,#ffd23f 0 7px,#1a0a06 7px 9px,#e0261a 9px 16px,#1a0a06 16px 18px);background-size:25.46px 25.46px;animation:pthreat 1.6s linear infinite;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.pthreat i::before,.pthreat i::after{content:"";position:absolute;border-radius:inherit;border:1px solid rgba(0,0,0,.85)}
+.pthreat i::before{inset:0}.pthreat i::after{inset:5px;border-radius:8px}
+@keyframes pthreat{to{background-position:25.46px 0}}
+@media (prefers-reduced-motion:reduce){.pthreat i{animation:none}}
 .pinner.ko .pthreat{display:none}
-.pko{position:absolute;left:8px;bottom:8px;z-index:4;width:34px;height:34px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(0,0,0,.45);color:#fff;font-size:17px;display:grid;place-items:center;padding:0;opacity:.75}
+/* the bottom strip: the art stops above it, and the dead button and commander damage boxes sit in it */
+.pinner{--sb:46px}
+#game:not([data-tvfx="on"]) .pbg{bottom:var(--sb)}
+#game[data-tvfx="on"] .pinner{--db:clamp(44px,15%,62px);--sb:var(--db)}
+.pko{position:absolute;left:12px;bottom:calc((var(--sb) - 30px) / 2 + 2px);z-index:4;width:30px;height:30px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(0,0,0,.45);color:#fff;font-size:17px;display:grid;place-items:center;padding:0;opacity:.75}
 .pinner.ko .pko{opacity:1;background:#f0c24b;color:#1a1300;border-color:#f0c24b}
 .pscoop{display:none;position:absolute;left:6%;right:6%;top:58%;z-index:3;text-align:center;font-weight:900;font-size:clamp(16px,4.2vmin,40px);line-height:1.15;color:#fff;text-shadow:0 2px 10px #000,0 0 3px #000;pointer-events:none}
 .pinner.scooped .pscoop{display:block;animation:pfloat 3.2s ease-in-out infinite}
@@ -541,11 +550,12 @@ body.ingame{overflow:hidden}
 .pbadges{position:absolute;top:calc(var(--bh) + 6px);right:12px;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;max-width:40%;pointer-events:none}
 .pbadges span{background:rgba(0,0,0,.6);border-radius:8px;padding:3px 7px;font-size:15px;color:#fff;display:flex;gap:3px;align-items:center}
 .pbadges b{font-size:13px}
-.ptiles{position:absolute;left:50px;bottom:10px;display:flex;gap:6px;z-index:2;max-width:60%;flex-wrap:wrap}
-.ctile2{width:46px;height:52px;border-radius:9px;border:2px solid color-mix(in srgb,var(--pc) 70%,transparent);background:#222 center/cover;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;font:inherit;padding:0;opacity:.75}
-.ctile2::before{content:"";position:absolute;inset:0;border-radius:7px;background:rgba(0,0,0,.45)}
-.ctile2 b{position:relative;font-size:18px}
-.ctile2 i{position:relative;font-style:normal;font-size:9px;opacity:.85;max-width:42px;overflow:hidden;white-space:nowrap}
+.ptiles{position:absolute;left:50px;right:14px;bottom:12px;height:calc(var(--sb) - 20px);display:flex;gap:3px;z-index:4;flex-wrap:nowrap;overflow:hidden}
+.ctile2{flex:0 1 54px;min-width:24px;height:100%;border-radius:7px;border:2px solid color-mix(in srgb,var(--pc) 70%,transparent);background:#222 center/cover;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;font:inherit;padding:0;opacity:.75}
+.ctile2::before{content:"";position:absolute;inset:0;border-radius:5px;background:rgba(0,0,0,.45)}
+.ctile2 b{position:relative;font-size:15px;line-height:1}
+#game[data-tvfx="on"] .ctile2 b{font-size:clamp(15px,2.4vmin,26px)}
+.ctile2 i{position:relative;font-style:normal;font-size:9px;line-height:1.1;opacity:.85;max-width:100%;overflow:hidden;white-space:nowrap}
 .ctile2.some{opacity:1}
 .ctile2.lethal{border-color:#ff5a4a;box-shadow:0 0 12px rgba(255,90,74,.7)}
 /* the turn clock sits in the right end of the player's banner */

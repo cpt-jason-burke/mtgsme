@@ -35,8 +35,8 @@
   function wake() { if (ctx && awake && ctx.state !== "running" && ctx.state !== "closed") resume().catch(() => {}); }
 
   // ---------- recordings ----------
-  const FILES = ["monarch", "initiative", "blessing", "poison", "tick", "energy", "exp", "treasure", "tax", "fart"];
-  const VER = "45", bufs = {}; let loading = false;
+  const FILES = ["monarch", "initiative", "blessing", "poison", "tick", "energy", "exp", "treasure", "tax", "fart", "boo"];
+  const VER = "45.1", bufs = {}; let loading = false;
   function loadAll() {
     if (loading || !ctx || !window.fetch) return; loading = true;
     FILES.forEach((n) => {
@@ -220,6 +220,7 @@
     treasure: (t) => smp("treasure", t),                     // a cash register, ka-ching
     tax: (t) => smp("tax", t),                               // a coin dropping
     fart: (t) => smp("fart", t),
+    boo: (t) => smp("boo", t),
   };
   const SOUNDS = {};
   Object.keys(SYNTH).forEach((k) => { SOUNDS[k] = (t) => { if (!(REAL[k] && REAL[k](t))) SYNTH[k](t); }; });

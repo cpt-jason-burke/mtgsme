@@ -108,6 +108,7 @@ async function until(fn, what, ms) {
     await p2.fill("#code", code.toLowerCase());
     await p2.click('[data-a="join"]');
     await until(() => p2.$$eval(".seat", (s) => s.length === 3), "seats on phone 2");
+    await p2.waitForTimeout(3000);   // on a busy test machine a page just brought to the front gets no animation frames for a moment, and clicks wait on those
     eq(await p2.$eval('.seat[data-seat="0"]', (e) => e.classList.contains("taken")), true, "player 1 shown as taken");
     if (process.env.DBG) { await p2.evaluate(() => { window.__r = 0; new MutationObserver(() => window.__r++).observe(document.querySelector("#app"), { childList: true, subtree: true }); }); await p2.waitForTimeout(3000); console.log("DBG seat rerenders in 3s", await p2.evaluate(() => window.__r)); }
     await p2.click('.seat[data-seat="0"]');
@@ -295,7 +296,7 @@ async function until(fn, what, ms) {
     await until(() => p1.$('[data-threat="1"]'), "phone 1 can vote for player 2");
     eq(await table.$eval('[data-threat="1"]', (e) => e.classList.contains("on")), false, "no meter before a vote");
     await p1.click('[data-threat="1"]');
-    await until(() => table.$eval('[data-threat="1"]', (e) => e.classList.contains("on") && e.textContent.includes("1 vote")), "table shows 1 vote on player 2");
+    await until(() => table.$eval('[data-threat="1"]', (e) => e.classList.contains("on") && e.title.includes("1 vote")), "table shows 1 vote on player 2");
     await until(() => p1.$eval('[data-threat="1"]', (e) => e.classList.contains("on")), "phone 1 shows its vote");
     await until(() => p2.$('[data-threat="1"]'), "phone 2 can vote for itself");
     await p2.click('[data-threat="0"]');
@@ -368,6 +369,8 @@ async function until(fn, what, ms) {
     eq(await table.$eval('.pinner[data-pid="0"] .pbg', (e) => e.dataset.art), "Solemn Simulacrum@sld/3", "the first commander keeps its half of the background");
     eq(await table.$eval('.pinner[data-pid="0"] .pbg2', (e) => e.dataset.art), "Sol Ring", "the partner gets the other half");
     await until(() => p1.$eval("#pnote", (e) => e.textContent.includes("✓")), "the phone says the table has the partner");
+    await until(() => p1.$eval(".me .bg2", (e) => e.dataset.art === "Sol Ring"), "the phone's own panel splits with the partner");
+    await until(() => p1.$eval(".mycmd", (e) => e.textContent.includes("Sol Ring")), "and names both commanders");
     await p1.click("[data-partner-clear]");
     await until(async () => !(await table.$('[data-cmd="1:0:1"]')), "partner removed");
     eq(await table.$('.pinner[data-pid="0"] .pbg2'), null, "and the background is whole again");

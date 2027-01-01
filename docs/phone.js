@@ -154,6 +154,12 @@
   // Each opponent's commander (and partner) with its colors, when they've marked their art as their commander.
   const PIP = { W: "White", U: "Blue", B: "Black", R: "Red", G: "Green" };
   const cmdName = (v) => String(v || "").replace(/@[^@]*$/, "");
+  // my own partner and commander names, counting a change the table hasn't confirmed yet
+  const myArt2 = (me) => { const a = (waits.art2 ? waits.art2.v : me.art2) || ""; return a && (waits.art ? waits.art.v : me.art) ? a : ""; };
+  const myCmdLine = (me) => {
+    const art = waits.art ? waits.art.v : me.art, on = waits.isCmd ? !!waits.isCmd.v : !!me.isCmd;
+    return on && art ? [art, myArt2(me)].filter(Boolean).map(cmdName).join(" & ") : "";
+  };
   function oppCmdsHTML(opps) {
     const list = opps.filter((q) => q.isCmd && q.art);
     if (!list.length) return "";
@@ -192,8 +198,10 @@
     const c = me.c || {};
     const keepScroll = window.scrollY;
     app.innerHTML =
-      '<div class="me" style="--pc:' + me.color + '"><div class="bg" data-art="' + esc(waits.art ? waits.art.v : me.art) + '" style="background-position:' + posCss(me) + '"></div>' +
+      '<div class="me" style="--pc:' + me.color + '"><div class="bg' + (myArt2(me) ? " split" : "") + '" data-art="' + esc(waits.art ? waits.art.v : me.art) + '" style="background-position:' + posCss(me) + '"></div>' +
+        (myArt2(me) ? '<div class="bg2" data-art="' + esc(myArt2(me)) + '"></div>' : "") +
         '<div class="top"><button class="name" data-a="rename">' + esc(waits.name ? waits.name.v : me.name) + ' ✎</button><span class="topr"><button class="artbtn" data-a="art">🎨 My panel</button><span class="dot' + (online ? "" : " off") + '" title="' + (online ? "Connected" : "Reconnecting") + '"></span></span></div>' +
+        (myCmdLine(me) ? '<div class="mycmd">' + esc(myCmdLine(me)) + "</div>" : "") +
         '<div id="lost">' + lostHTML(me, why) + "</div>" +
         '<div class="liferow"><button class="lb" data-d="-1" aria-label="Lose 1 life. Hold to lose 10 at a time.">−</button><div class="life"><span id="life">' + esc(me.life) + '</span><span class="delta" id="delta"></span></div><button class="lb" data-d="1" aria-label="Gain 1 life. Hold to gain 10 at a time.">+</button></div>' +
         (msg ? '<p class="err" id="pmsg">' + esc(msg) + "</p>" : "") +
@@ -295,7 +303,7 @@
       const tn = e.target.closest("[data-turn]");
       if (tn) { lookSet("turn", +tn.dataset.turn * 90); return send({ a: "art", k: "turn", d: +tn.dataset.turn }); }
       if (e.target.closest("[data-partner]")) {
-        partnerMode = true; res.innerHTML = '<p class="artname">Search your partner commander <button class="addpartner" data-partner-cancel>Cancel</button></p>';
+        clearTimeout(artTimer); artSeq++; partnerMode = true; res.innerHTML = '<p class="artname">Search your partner commander <button class="addpartner" data-partner-cancel>Cancel</button></p>';
         q.value = ""; q.placeholder = "Search your partner's name"; q.focus(); return;
       }
       if (e.target.closest("[data-partner-clear]")) { sendPartner(""); return; }
@@ -433,6 +441,7 @@
   }
   function sendPartner(n) {
     const me = P(mySeat()); if (!me) return;
+    if (n && cmdName(n) === cmdName(waits.art ? waits.art.v : me.art)) { setNote("That card is already your main commander. Search the other one.", 4000); patchTop(); return; }
     if ((me.art2 || "") === n && !waits.art2) return;
     expect("art2", n, n ? "partner commander" : "commander list");
     send({ a: "art", k: "p", n });
@@ -695,9 +704,11 @@
     : (why.length ? '<button class="lostbtn" data-a="dead">☠ I\'m dead<small>' + esc(why[0][0]) + " · rule " + esc(why[0][1]) + "</small></button>" : "") +
       '<div class="korow"><button class="kob" data-a="die">☠ Dead</button><button class="kob" data-a="scoop">🏳 Scoop</button></div>';
   function hydrateArt() {
-    const el = $("[data-art]"); if (!el || !el.dataset.art || !window.Scry) return;
-    const v = el.dataset.art;
-    Scry.art(v, (img) => { if (img && el.dataset.art === v) el.style.backgroundImage = 'url("' + img.art + '")'; });
+    if (!window.Scry) return;
+    document.querySelectorAll(".me .bg[data-art], .me .bg2[data-art]").forEach((el) => {
+      const v = el.dataset.art; if (!v) return;
+      Scry.art(v, (img) => { if (img && el.dataset.art === v) el.style.backgroundImage = 'url("' + img.art + '")'; });
+    });
   }
 
   // Running total of your last few taps, shown next to the life number until the table catches up.
