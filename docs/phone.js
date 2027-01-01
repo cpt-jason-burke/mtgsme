@@ -499,7 +499,7 @@
     const cb = box.querySelector("#iscmd"); if (cb.checked !== on) cb.checked = on;
     const p2 = waits.art2 ? waits.art2.v : me && me.art2 || "";
     const row = box.querySelector("#partnerrow");
-    const html = p2 ? '<div class="partner">Partner: <b>' + esc(p2) + '</b> <button data-partner-clear>Remove</button></div>' : (on ? '<button class="addpartner" data-partner>+ Add a partner commander</button>' : "");
+    const html = p2 ? '<div class="partner"><span>Partner: <b>' + esc(p2) + '</b></span><button data-partner-clear>Remove</button></div>' : (on ? '<button class="addpartner" data-partner>+ Add a partner commander</button>' : "");
     if (row.innerHTML !== html) row.innerHTML = html;
   }
   // Which part of the art shows: 0 is the top, 100 the bottom. The slider's value counts until the table has it.
