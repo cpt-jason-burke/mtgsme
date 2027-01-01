@@ -287,6 +287,65 @@ async function until(fn, what, ms) {
     await until(() => p1.$eval('details[data-wf="1,2"]', (e) => e.querySelectorAll(".wmsg.out").length === 1), "phone 1 sees it once");
     await until(async () => (await table.evaluate(() => (JSON.parse(localStorage.getItem("game-v1")).whispers || []).filter((w) => w.g).length)) === 2, "the table keeps one entry for each player it went to");
   });
+  await t("deals: offer, counter and accept, secret on both sides shows nothing on the table", async () => {
+    await p1.click('[data-a="whisper"]');
+    await p1.click('[data-wto="1"]');
+    await until(() => p1.$eval(".dmode", (e) => !e.hidden), "the deal switch shows with one player picked");
+    await p1.check("#wdeal");
+    await until(() => p1.$eval("[data-wgo]", (e) => e.textContent === "Offer deal"), "the button becomes Offer deal");
+    await p1.check('[data-dsec="new"]');
+    await p1.fill("#wtext", "I leave you alone for two turns");
+    await p1.click("[data-wgo]");
+    await until(() => p2.$(".dcue"), "phone 2 gets a quiet cue at the top");
+    await p2.click(".dcue");
+    await until(() => p2.$eval('details[data-wf="0"] .deal.open.theirs', (e) => e.textContent.includes("two turns")), "phone 2 sees the offer with its answers");
+    eq(await p2.$eval('details[data-wf="0"] .deal.open [type=checkbox]', (e) => e.checked), false, "phone 2 can't see phone 1's secret tick");
+    await p2.click("[data-dctr]");
+    await p2.fill("#wtext", "Three turns and you skip my commander");
+    await p2.check('[data-dsec="c"]');
+    await p2.click("[data-dsend]");
+    await until(() => p1.$eval('details[data-wf="1"] .deal.open.theirs', (e) => e.textContent.includes("Their counter") && e.textContent.includes("Three turns")), "phone 1 gets the counter");
+    eq(await p1.$eval('details[data-wf="1"] .deal.open [type=checkbox]', (e) => e.checked), true, "phone 1's tick carries through the counter");
+    await p1.click("[data-dyes]");
+    await until(() => p2.$eval('details[data-wf="0"]', (e) => e.textContent.includes("Deal made")), "both phones show the deal made");
+    await until(() => p1.$eval('details[data-wf="1"]', (e) => e.textContent.includes("Deal made")), "on phone 1 too");
+    await table.waitForTimeout(9800);
+    eq(await table.$(".gdeal"), null, "a deal both kept secret shows nothing on the table");
+    const g = await table.evaluate(() => JSON.parse(localStorage.getItem("game-v1")));
+    eq(g.deals[0].sa && g.deals[0].sb, true, "the table kept both ticks");
+    eq(JSON.stringify(g.log).includes("deal"), false, "no deal goes in the game log");
+    eq(await table.evaluate(() => document.getElementById("game").textContent.includes("Three turns")), false, "the table never shows the words");
+  });
+  await t("deals: one side not secret gets an anonymous 🤝 on the table; a rejected offer gets nothing", async () => {
+    await p2.click('details[data-wf="0"] [data-dmake]');
+    await until(() => p2.$eval("#wdeal", (e) => e.checked), "Make a deal opens the sheet set to a deal");
+    await p2.fill("#wtext", "Take my treasure, spare my board");
+    await p2.click("[data-wgo]");
+    await until(() => p1.$('details[data-wf="1"] .deal.open.theirs'), "phone 1 gets the second offer");
+    await p1.click('details[data-wf="1"] [data-dno]');
+    await until(() => p1.$eval('details[data-wf="1"]', (e) => e.textContent.includes("You rejected it")), "phone 1 rejects it");
+    await table.waitForTimeout(9800);
+    eq(await table.$(".gdeal"), null, "a rejected offer shows nothing");
+    await p2.click('details[data-wf="0"] [data-dmake]');
+    await p2.fill("#wtext", "Fine, just spare my board");
+    await p2.click("[data-wgo]");
+    await until(() => p1.$('details[data-wf="1"] .deal.open.theirs'), "phone 1 gets the third offer");
+    await p1.check('details[data-wf="1"] .deal.open [type=checkbox]');
+    await p1.click('details[data-wf="1"] [data-dyes]');
+    await until(() => table.$(".gdeal"), "the table shows 🤝 within 9 seconds", 12000);
+    const txt = await table.$eval(".gdeal", (e) => e.textContent);
+    const names = await table.evaluate(() => JSON.parse(localStorage.getItem("game-v1")).players.map((q) => q.name));
+    eq(names.some((n) => txt.includes(n)) || txt.includes("spare"), false, "with no names or terms");
+    eq(await table.$eval(".gdeal", (e) => !e.closest(".pinner")), true, "and not on anyone's panel");
+  });
+  await t("deals: an offer can stay open (a new game drops it, checked below)", async () => {
+    await p1.click('details[data-wf="1"] [data-dmake]');
+    await p1.fill("#wtext", "One more offer");
+    await p1.click("[data-wgo]");
+    await until(() => p2.$('details[data-wf="0"] .deal.open.theirs'), "phone 2 gets an open offer");
+    const before = await table.evaluate(() => (JSON.parse(localStorage.getItem("game-v1")).deals || []).length);
+    eq(before > 0, true, "the table has deals");
+  });
   await t("reactions: a boo from a phone shows on the table", async () => {
     await p2.click('[data-react="boo"]');
     await until(() => table.$('.pinner[data-pid="1"] .preact'), "a boo shows on player 2's panel");
@@ -630,6 +689,8 @@ async function until(fn, what, ms) {
     const before = await tlife(0);
     await p1.click('.lb[data-d="1"]');
     await until(async () => (await tlife(0)) === before + 1, "phone 1 still works");
+    eq(await table.evaluate(() => (JSON.parse(localStorage.getItem("game-v1")).deals || []).length), 0, "the new game has no deals");
+    await until(async () => !(await p1.$(".deal.open")) && !(await p1.$(".dcue")), "phone 1 shows no open deal from the old game");
   });
   await t("stopping disconnects the phones", async () => {
     await table.click('[data-g="phones"]');

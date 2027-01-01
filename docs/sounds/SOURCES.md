@@ -18,3 +18,5 @@ which keeps each upstream source's license text, and then trimmed, faded, made m
 | fart.mp3 | Fart reaction | Two Prayers to the Wind Goddess - Farts.wav (2HTC Samples Vol 4, Ben Burnes) | https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds | CC0 1.0 |
 
 boo.mp3 is a small crowd built from 16 layered, pitch-shifted copies of two single-voice "booo" recordings (warfork-cc0 `sounds/vsay/booo.ogg` and `sounds/vsay/vsay Boo.wav`, Team Forbidden, CC0 1.0, via lavenderdotpet/CC0-Public-Domain-Sounds), since no free recording of a booing crowd was found.
+
+shush.mp3 (the deal announcement) was made for this app from shaped noise with ffmpeg, since no free-to-reuse recording of a shush was found. It has no outside source.

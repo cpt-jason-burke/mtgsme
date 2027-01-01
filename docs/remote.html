@@ -112,6 +112,31 @@ input.switch:checked{background:var(--ember)!important}input.switch:checked::bef
 .wfold[open] summary::before{transform:rotate(90deg)}
 .wfold .wname{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .wfold .wcount{font-size:12px;color:var(--mute);font-weight:600}
+.wfold .wdeal{font-size:16px;line-height:1}
+.wfold .wdeal.wait{animation:dpulse 1.6s ease-in-out infinite}
+@keyframes dpulse{50%{transform:scale(1.25);filter:drop-shadow(0 0 6px #ffd36b)}}
+.dcue{width:100%;margin:0 0 8px;border:1px solid #ffd36b;background:#2a2410;color:#ffe9b0;border-radius:12px;padding:12px;font:inherit;font-weight:700;text-align:left;animation:dglow 1.6s ease-in-out infinite}
+@keyframes dglow{50%{box-shadow:0 0 0 3px rgba(255,211,107,.35)}}
+.deal{border-radius:12px;padding:10px 12px;background:#17150f;border:1px solid rgba(255,211,107,.35);overflow-wrap:anywhere}
+.deal>b{display:block;font-size:13px;color:#ffd36b;margin-bottom:4px}
+.deal p{margin:0 0 8px;font-size:16px;font-weight:600}
+.deal.new{box-shadow:0 0 0 2px #ffd36b;background:#2a2410}
+.deal.shut{opacity:.72;border-color:rgba(255,255,255,.12);background:#141416;font-size:14px}
+.deal.shut>b{color:var(--mute)}
+.deal.shut.done>b{color:#8fe3a6}
+.dwait{font-size:13px;color:var(--mute);margin-bottom:8px}
+.dbtns{display:flex;gap:8px;margin-bottom:6px}
+.dbtns button{flex:1;min-height:42px;border:1px solid rgba(255,255,255,.2);background:#222126;color:inherit;border-radius:10px;font:inherit;font-weight:700}
+.dbtns .dyes{background:#1f5c34;border-color:#2f8a4f}
+.dmake{width:100%;min-height:42px;border:1px dashed rgba(255,211,107,.5);background:transparent;color:#ffd36b;border-radius:10px;font:inherit;font-weight:700}
+.dsec{display:flex!important;gap:10px;align-items:flex-start;margin:6px 0 0!important;font-weight:400!important;cursor:pointer}
+.dsec input{width:22px!important;height:22px;flex:none;margin:2px 0 0;accent-color:#ffd36b;padding:0!important}
+.dsec span{display:flex;flex-direction:column;gap:2px}
+.dsec b{font-size:14px}
+.dsec small{font-size:12px;color:var(--mute);line-height:1.35}
+.artcard .dnew{margin-top:10px}
+.artcard .dnew[hidden],.artcard .dmode[hidden]{display:none!important}
+.dwas{margin:0 0 8px}
 .wbody{display:flex;flex-direction:column;gap:6px;padding:0 10px 10px}
 .wpager{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;color:var(--mute)}
 .wpager button{border:1px solid var(--line2);background:#252322;color:inherit;border-radius:10px;padding:8px 10px;font:inherit}
@@ -206,11 +231,11 @@ body.yourturn::before{content:"";position:fixed;inset:0;z-index:59;pointer-event
   <p id="ideamsg" class="small" role="status"></p>
 </section>
 <p id="vtag" class="mute small vtag"></p>
-<script src="version.js?v=45"></script>
-<script src="play-shared.js?v=45"></script>
-<script src="firebase-config.js?v=45"></script>
-<script src="remote.js?v=45"></script>
-<script src="scry.js?v=45"></script>
-<script src="phone.js?v=45"></script>
+<script src="version.js?v=46"></script>
+<script src="play-shared.js?v=46"></script>
+<script src="firebase-config.js?v=46"></script>
+<script src="remote.js?v=46"></script>
+<script src="scry.js?v=46"></script>
+<script src="phone.js?v=46"></script>
 </body>
 </html>
