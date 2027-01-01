@@ -19,7 +19,7 @@ window.MTGSME_FIREBASE_EMU = { auth: "127.0.0.1:9099", dbHost: "127.0.0.1", dbPo
 window.MTGSME_NTFY = "https://ntfy.test/topic";`;
 
 let pass = 0, fail = 0;
-async function t(name, fn) { try { await fn(); pass++; } catch (e) { fail++; console.log("FAIL " + name + ": " + String(e.message).split("\n")[0]); } }
+async function t(name, fn) { try { await fn(); pass++; } catch (e) { fail++; console.log("FAIL " + name + ": " + String(e.message).split("\n").slice(0, process.env.DBG ? 8 : 1).join(" | ")); } }
 const eq = (a, b, what) => { if (a !== b) throw new Error((what || "value") + ": expected " + JSON.stringify(b) + ", got " + JSON.stringify(a)); };
 async function until(fn, what, ms) {
   const end = Date.now() + (ms || 8000); let last;
@@ -52,7 +52,6 @@ async function until(fn, what, ms) {
   const tlife = (pid) => table.$eval('[data-life="' + pid + '"]', (e) => +e.textContent);
 
   let code;
-  if (process.env.SHOTS) await table.screenshot({ path: path.join(process.env.SHOTS, "table-plain.png") });
   await t("table opens the phone window and makes a code", async () => {
     await table.click('[data-g="phones"]');
     await table.click("[data-rstart]");
@@ -104,11 +103,13 @@ async function until(fn, what, ms) {
     await p1.click('.lb[data-d="-1"]'); await until(async () => (await tlife(0)) === life - 1, "a quick tap still counts 1");
   });
   await t("phone 2 joins by typing the code and can't take player 1", async () => {
+    await p2.bringToFront();   // a page in the background gets no animation frames, so clicks there wait forever
     await p2.goto(base + "remote.html");
     await p2.fill("#code", code.toLowerCase());
     await p2.click('[data-a="join"]');
     await until(() => p2.$$eval(".seat", (s) => s.length === 3), "seats on phone 2");
     eq(await p2.$eval('.seat[data-seat="0"]', (e) => e.classList.contains("taken")), true, "player 1 shown as taken");
+    if (process.env.DBG) { await p2.evaluate(() => { window.__r = 0; new MutationObserver(() => window.__r++).observe(document.querySelector("#app"), { childList: true, subtree: true }); }); await p2.waitForTimeout(3000); console.log("DBG seat rerenders in 3s", await p2.evaluate(() => window.__r)); }
     await p2.click('.seat[data-seat="0"]');
     await until(() => p2.$eval(".err", (e) => e.textContent.includes("tap Free next to")), "taken seat explains how to free it");
     eq(await p2.$("#life"), null, "a taken seat isn't joined");
@@ -158,10 +159,8 @@ async function until(fn, what, ms) {
     });
     if (r.life < 10 || r.life % 10 || r.exp !== 1) throw new Error(JSON.stringify(r));
   });
-  if (process.env.SHOTS) {   // SHOTS=folder saves pictures of both screens to look at
-    await p2.screenshot({ path: path.join(process.env.SHOTS, "phone.png"), fullPage: true });
-    await p1.screenshot({ path: path.join(process.env.SHOTS, "phone-top.png") });
-    await table.screenshot({ path: path.join(process.env.SHOTS, "table.png") });
+  if (process.env.SHOTS) {   // SHOTS=folder saves pictures of the phones (a table picture here stalls the test browser)
+    await p2.screenshot({ path: path.join(process.env.SHOTS, "phone.png"), fullPage: true, timeout: 10000 }).catch(() => {});
   }
   await t("phone 1 starts the clock and passes the turn", async () => {
     await until(() => p1.$('[data-a="clock"]'), "clock button");
@@ -201,7 +200,6 @@ async function until(fn, what, ms) {
     await until(() => table.$eval('.pinner[data-pid="1"]', (e) => e.classList.contains("active")), "player 2's turn");
     await until(() => table.$eval('[data-undo="0"]', (e) => !e.classList.contains("hidden")), "button on player 1's panel");
     eq(await table.$eval('[data-undo="1"]', (e) => e.classList.contains("hidden")), true, "not on player 2's panel");
-    if (process.env.SHOTS) await table.screenshot({ path: path.join(process.env.SHOTS, "table-undo.png") });
     await tap('[data-undo="0"]');
     await until(() => table.$eval('.pinner[data-pid="0"]', (e) => e.classList.contains("active")), "player 1's turn again");
     eq(await table.$eval('[data-undo="0"]', (e) => e.classList.contains("hidden")), true, "button gone");
@@ -408,7 +406,12 @@ async function until(fn, what, ms) {
     await until(async () => (await sv()).off === true, "the table stops tilting that panel");
     await p1.click("#ptilt");
     await until(async () => (await sv()).off === false, "and tilts it again");
-    if (process.env.SHOTS) await p1.screenshot({ path: path.join(process.env.SHOTS, "phone-look.png") });
+    if (process.env.SHOTS) {
+      await p1.screenshot({ path: path.join(process.env.SHOTS, "phone-look.png"), timeout: 10000 }).catch(() => {});
+      await p1.click('[data-ptab="art"]'); await p1.waitForTimeout(300);
+      await p1.screenshot({ path: path.join(process.env.SHOTS, "phone-art.png"), timeout: 10000 }).catch(() => {});
+      await p1.click('[data-ptab="look"]');
+    }
     await table.bringToFront();
     await table.click('[data-g="menu"]');
     await table.click("[data-tilt]");
@@ -457,8 +460,7 @@ async function until(fn, what, ms) {
       await p2.click("#ideasend");
       await until(() => p2.$eval("#ideamsg", (e) => e.textContent.includes("aren't switched on")), "phone explains suggestions are off");
       eq(await p2.$eval("#ideatext", (e) => e.value), "Rules test", "text kept");
-      await table.$eval('[data-g="menu"]', (e) => e.click());
-      await table.$eval("[data-ideas]", (e) => e.click());
+      await table.$eval('[data-g="phones"]', (e) => e.click());
       await until(() => table.$eval("#gmodal", (e) => e.textContent.includes("Suggestions are off")), "table says suggestions are off");
       await table.$eval("#gmodal [data-x]", (e) => e.click());
     } finally { await putRules(full); }
@@ -483,19 +485,47 @@ async function until(fn, what, ms) {
     eq(pushes[0].method + " " + pushes[0].body, "POST Add a <b>dark</b> mode", "notification carries the text");
     eq(decodeURIComponent(pushes[0].url.split("title=")[1]), "Magic suggestion from Player 2", "and who sent it");
     await until(async () => { const j = await (await fetch("http://127.0.0.1:9000/suggestions.json?ns=demo-mtg-default-rtdb")).json(); return j && Object.values(j).some((v) => v.text === "Add a <b>dark</b> mode" && !v.uid && !v.code && v.t > 0); }, "a public copy with no room code or device id");
-    await until(() => table.$eval('[data-g="menu"] .gbadge', (e) => e.textContent === "1"), "table shows 1 new suggestion");
-    await table.$eval('[data-g="menu"]', (e) => e.click());
-    await table.$eval("[data-ideas]", (e) => e.click());
-    await until(() => table.$eval(".gm-idea p", (e) => e.textContent === "Add a <b>dark</b> mode"), "the suggestion, shown as plain text");
-    eq(await table.$eval(".gm-idea b", (e) => e.textContent), "Player 2", "with who sent it");
-    await table.evaluate(() => { window.__shared = []; navigator.share = (d) => { window.__shared.push(d.text); return Promise.resolve(); }; });
-    await table.click("[data-shareidea]");
-    await until(() => table.evaluate(() => window.__shared.length === 1), "Share opens the share sheet");
-    eq(await table.evaluate(() => window.__shared[0]), "Suggestion from Player 2 in the Play phone remotes:\nAdd a <b>dark</b> mode", "with the suggestion");
-    eq(await table.$('[data-g="menu"] .gbadge'), null, "badge goes once read");
-    eq(await table.evaluate(() => JSON.parse(localStorage.getItem("play-ideas-v1")).length), 1, "kept on the table");
+    await until(() => table.evaluate(() => (JSON.parse(localStorage.getItem("play-ideas-v1") || "[]")).length === 1), "kept on the table");
+    eq(await table.$("[data-ideas]"), null, "no suggestion box in the table's menu");
+    eq(await p1.$("#admin"), null, "no admin section before the table picks an admin");
+    // the table marks Jason's phone as admin, and that phone gets the suggestion box
+    await table.evaluate(() => { const m = document.querySelector("#gmodal"); if (m) m.innerHTML = ""; });
+    await table.$eval('[data-g="phones"]', (e) => e.click());
+    await table.evaluate(() => [...document.querySelectorAll("#gmodal .gm-seat")].find((r) => r.textContent.includes("Jason")).querySelector("[data-radmin]").click());
+    await until(() => table.$eval("#gmodal", (e) => e.textContent.includes("★ Admin")), "the table shows Jason's phone as admin");
+    await p1.bringToFront();
+    await until(() => p1.$eval("#admin", (e) => e.textContent.includes("Add a <b>dark</b> mode")), "the admin phone shows the suggestion as plain text");
+    eq(await p1.$eval("#admin .idea b", (e) => e.textContent), "Player 2", "with who sent it");
+    eq(await p2.$("#admin"), null, "other phones don't get it");
+    await p1.click("#admin [data-idel]");
+    await until(() => table.evaluate(() => JSON.parse(localStorage.getItem("play-ideas-v1")).length === 0), "deleting on the admin phone removes it from the table");
+    await until(() => p1.$eval("#admin", (e) => e.textContent.includes("No suggestions yet")), "and from the phone");
+    // the admin phone locks and unlocks joining
+    await p1.click("#admjoin");
+    await until(() => table.$eval("#gmodal", (e) => e.textContent.includes("Joining is locked")), "the admin phone locks joining");
+    await p1.click("#admjoin");
+    await until(() => table.$eval("#gmodal", (e) => e.textContent.includes("New phones can join")), "and opens it again");
     await table.$eval("#gmodal [data-x]", (e) => e.click());
     await table.$eval('[data-g="phones"]', (e) => e.click());   // later tests use the phone window
+  });
+  await t("phone dice roll on the table, and phones show the game log", async () => {
+    await p2.bringToFront();
+    await p2.click('[data-roll="20"]');
+    await until(() => table.$('.pinner[data-pid="1"] .proll'), "the roll shows on that player's panel on the table");
+    const v = await table.$eval('.pinner[data-pid="1"] .proll', (e) => e.textContent);
+    if (!/^d20([1-9]|1[0-9]|20)$/.test(v)) throw new Error("not a d20 result: " + v);
+    const want = "Player 2 rolled a d20: " + v.slice(3);
+    await until(async () => (await p1.$eval("#rollres", (e) => e.textContent)) === want, "every phone sees the same result");
+    await p2.waitForTimeout(1600);
+    await p2.click('[data-roll="p"]');
+    await until(() => p2.$eval("#rollres", (e) => e.textContent.startsWith("Player 2 used the Randomizer: ")), "the Randomizer picks a player");
+    await p1.bringToFront();
+    await p1.click("#glog summary");
+    await until(() => p1.$eval("#logbody", (e) => e.querySelectorAll(".lge").length > 0), "the game log opens with entries");
+    await p1.click('.liferow [data-d="-1"]');
+    await until(() => p1.$eval("#logbody .lge", (e) => e.textContent.startsWith("Jason life −1") || e.textContent.startsWith("Jason life -1")), "a new life change shows at the top");
+    eq(await p1.$eval("#glog", (e) => e.open), true, "the log stays open");
+    if (process.env.SHOTS) await p1.screenshot({ path: path.join(process.env.SHOTS, "phone-full.png"), fullPage: true, timeout: 10000 }).catch(() => {});
   });
   await t("move players: drag one onto another, or tap two, to swap seats and turns", async () => {
     await table.evaluate(() => { const m = document.querySelector("#gmodal"); if (m) m.innerHTML = ""; });
@@ -653,7 +683,6 @@ async function until(fn, what, ms) {
       await tv.evaluate(() => window.__real.forEach(([k, d]) => { if (d) Object.defineProperty(window, k, d); else delete window[k]; }));
       eq(await tv.evaluate(() => innerWidth), 1180, "real width back");
       await until(async () => (await tv.$$eval("#game .pcell", (cs) => cs.map((c) => c.dataset.rot).join())) === "180,180,0,0" && (await inside()), "panels laid out for the turned screen", 5000);
-      if (process.env.SHOTS) await tv.screenshot({ path: path.join(process.env.SHOTS, "table-turned.png") });
       // a menu left open through a turn still works
       await tv.click('[data-g="menu"]');
       await tv.setViewportSize({ width: 820, height: 1180 });
@@ -673,7 +702,6 @@ async function until(fn, what, ms) {
       });
       const depth = () => tv.$eval("#game .pbg", (el) => { const n = el.querySelector(".pdep.near"); const c = getComputedStyle(n); return c.display === "block" && c.backgroundImage === getComputedStyle(el).backgroundImage && c.animationName === "dnear"; });
       await until(depth, "the art has its depth layers on the TV", 5000);
-      if (process.env.SHOTS) await tv.screenshot({ path: path.join(process.env.SHOTS, "table-tv.png") });
       await tv.click("button[data-depth]");
       await until(async () => !(await depth()), "3D art turns off", 5000);
       await tv.click("button[data-depth]");

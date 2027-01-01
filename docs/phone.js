@@ -214,7 +214,7 @@
           : '<div class="ct' + (v ? " on" : "") + '"><span class="ic">' + d.icon + '</span><span class="l">' + esc(d.label) + '</span><button data-ct="' + d.k + ':-1" aria-label="Less">−</button><b data-ctv="' + d.k + '">' + v + '</b><button data-ct="' + d.k + ':1" aria-label="More">+</button></div>';
       }).join("") + "</div>" +
       threatRow(me) +
-      whisperRow(me) + reactRow() +
+      diceRow() + whisperRow(me) + reactRow() + logRow() + adminRow() +
       "<h2>Table</h2><div class=\"table\">" + players().map((q) => '<div class="tp' + (q.ko ? " ko" : "") + (q.id === me.id ? " mine" : "") + '" style="--pc:' + q.color + '"><span>' + esc(q.name) + "</span><b data-tl=\"" + q.id + "\">" + esc(q.life) + "</b></div>").join("") + "</div>" +
       '<div class="foot"><button class="link" data-a="seats">Switch player</button><button class="link" data-a="leave">Leave this game</button></div>';
     window.scrollTo(0, keepScroll);
@@ -334,6 +334,21 @@
       lookSet("hue", +e.target.value); huePreview();
       clearTimeout(hueSend); hueSend = setTimeout(() => send({ a: "art", k: "hue", d: +e.target.value - 50 }), 250);
     });
+    // Border color: match the panel, or pick one; turn glow: how bright your turn ring shines.
+    const later = (k, f) => { clearTimeout(sendLater[k]); sendLater[k] = setTimeout(f, 250); };
+    artBox.querySelector("#pbcm").addEventListener("change", (e) => {
+      const v = e.target.checked ? "" : +artBox.querySelector("#pbc").value;
+      lookSet("bc", v); huePreview();
+      send(v === "" ? { a: "art", k: "bc0", d: 0 } : { a: "art", k: "bc", d: v - 50 });
+    });
+    artBox.querySelector("#pbc").addEventListener("input", (e) => {
+      const v = +e.target.value; lookSet("bc", v); huePreview();
+      later("bc", () => send({ a: "art", k: "bc", d: v - 50 }));
+    });
+    artBox.querySelector("#pgb").addEventListener("input", (e) => {
+      const v = +e.target.value; lookSet("gb", v); huePreview();
+      later("gb", () => send({ a: "art", k: "gb", d: v - 50 }));
+    });
     artBox.querySelector("#ptilt").addEventListener("change", (e) => { lookSet("toff", !e.target.checked); send({ a: "art", k: "tilt", d: e.target.checked ? 1 : 0 }); });
     const pn = artBox.querySelector("#pname");
     pn.addEventListener("change", () => {
@@ -359,13 +374,17 @@
     return '<label for="pname">Name</label><input id="pname" maxlength="40" autocomplete="off" enterkeyhint="done">' +
       '<label for="phue" class="lk">Color</label><div class="hueprev" id="hueprev"><span></span></div>' +
       '<input type="range" id="phue" class="hue" min="0" max="100" step="1" aria-label="Your panel color">' +
+      '<label class="lk">Border color</label><label class="sw" id="bcrow"><span><b>Match my panel color</b></span><input type="checkbox" class="switch" id="pbcm" role="switch"></label>' +
+      '<input type="range" id="pbc" class="hue" min="0" max="100" step="1" aria-label="Your border color">' +
+      '<label for="pgb" class="lk">Turn glow brightness</label><input type="range" id="pgb" class="hue lvl" min="0" max="100" step="1" aria-label="Turn glow brightness">' +
+      '<div class="lvlends mute small"><span>Dim</span><span>Bright</span></div>' +
       '<div id="seatctl"><label class="lk">Panel direction</label><div class="mute small">Turn your panel on the table until its numbers face you.</div>' +
       '<div class="seg" role="radiogroup">' + TURNS.map(([l, i], n) => '<button role="radio" data-turn="' + n + '"><b>' + i + "</b>" + l + "</button>").join("") + "</div>" +
       '<label class="sw" id="tiltrow"><span><b>Tilt my panel</b><span class="mute small">Leans your panel toward your seat.</span></span><input type="checkbox" class="switch" id="ptilt" role="switch"></label></div>' +
       '<p class="mute small" id="tvnote" hidden>The table is showing the TV view, so panels don\'t turn or tilt right now.</p>';
   }
   // A change on this phone counts for a few seconds, until the table has it.
-  let lookLocal = {}, hueSend = 0;
+  let lookLocal = {}, hueSend = 0; const sendLater = {};
   function lookSet(k, v) { lookLocal[k] = { v, seat: mySeat(), until: Date.now() + 5000 }; lookSync(P(mySeat())); }
   function lookVal(me, k, real) {
     const l = lookLocal[k];
@@ -383,6 +402,9 @@
   function huePreview() {
     const el = artBox && artBox.querySelector("#hueprev"), hs = artBox && artBox.querySelector("#phue"); if (!el || !hs) return;
     el.style.setProperty("--pc", "hsl(" + Math.round(+hs.value * 3.6) + " 58% 55%)");
+    const m = artBox.querySelector("#pbcm"), bc = artBox.querySelector("#pbc"), gb = artBox.querySelector("#pgb");
+    if (m && bc) el.style.setProperty("--bc", m.checked ? "transparent" : "hsl(" + Math.round(+bc.value * 3.6) + " 58% 55%)");
+    if (gb) el.style.setProperty("--gk", (0.3 + 1.4 * +gb.value / 100).toFixed(2));
     el.firstChild.textContent = (artBox.querySelector("#pname").value || "").trim() || "Your panel";
   }
   function lookSync(me) {
@@ -392,6 +414,11 @@
     if (document.activeElement !== pn && pn.value !== name) pn.value = name;
     const hs = box.querySelector("#phue"), hue = lookVal(me, "hue", hexHue(me.color));
     if (document.activeElement !== hs && !lookLocal.hue) hs.value = hue;
+    const bcv = lookVal(me, "bc", me.bc ? hexHue(me.bc) : ""), bm = box.querySelector("#pbcm"), bs = box.querySelector("#pbc");
+    bm.checked = bcv === ""; bs.hidden = bcv === "";
+    if (document.activeElement !== bs && !lookLocal.bc) bs.value = bcv === "" ? hue : bcv;
+    const gbv = lookVal(me, "gb", me.gb == null ? 50 : me.gb), gs = box.querySelector("#pgb");
+    if (document.activeElement !== gs && !lookLocal.gb) gs.value = gbv;
     huePreview();
     box.querySelector("#seatctl").hidden = !!look.tv;
     box.querySelector("#tvnote").hidden = !look.tv;
@@ -573,6 +600,45 @@
   // ---------- reactions ----------
   // A boo or a fart for a move you don't like. It plays on the table, not on the phones.
   let reactUntil = 0;
+  // ---------- dice: the table rolls, so everyone sees the same result ----------
+  let rollUntil = 0;
+  const DICE = [[2, "Coin flip"], [4, "d4"], [6, "d6"], [8, "d8"], [10, "d10"], [12, "d12"], [20, "d20"]];
+  function rollText() {
+    const r = (st() || {}).roll; if (!r) return "Rolls show on the table and on every phone.";
+    const who = (P(r.by) || {}).name || "Someone";
+    if (!r.sides) return esc(who) + " used the Randomizer: <b>" + esc((P(r.v) || {}).name || "?") + "</b>";
+    return esc(who) + (r.sides === 2 ? " flipped a coin: <b>" + (r.v === 1 ? "Heads" : "Tails") : " rolled a d" + r.sides + ": <b>" + r.v) + "</b>";
+  }
+  const diceRow = () => { const off = Date.now() < rollUntil ? " disabled" : "";
+    return '<h2>Dice</h2><div class="dice">' + DICE.map(([n, l]) => '<button data-roll="' + n + '"' + off + ">" + l + "</button>").join("") + '<button class="rnd" data-roll="p"' + off + '>🎯 Randomizer</button></div><p class="rollres" id="rollres">' + rollText() + "</p>"; };
+  // ---------- game log, newest first ----------
+  let logOpen = false;
+  function logText() {
+    const L = (st() || {}).log || [], name = (id) => esc((P(id) || {}).name || "?");
+    if (!L.length) return '<p class="mute small">Nothing has happened yet.</p>';
+    const label = (e) => e.kind === "life" ? "life " + (e.d > 0 ? "+" : "") + e.d + " → " + e.v
+      : e.kind === "cmd" ? "commander damage from " + name(e.from) + " " + (e.d > 0 ? "+" : "") + e.d + " → " + e.v
+      : e.kind === "counter" ? esc((COUNTERS.find((d) => d.k === e.k) || { label: e.k }).label) + (e.d ? " " + (e.d > 0 ? "+" : "") + e.d + " → " + e.v : e.v ? " gained" : " lost")
+      : e.kind === "ko" ? (e.v ? "knocked out ☠" : "back in") : "";
+    let out = "", key = "";
+    for (const e of L.slice().reverse()) {
+      const k = e.turn + ":" + e.active;
+      if (k !== key) { key = k; out += '<div class="lgt">Turn ' + (e.turn || 1) + (e.active >= 0 ? " · " + name(e.active) : "") + "</div>"; }
+      if (e.kind !== "turn") out += '<div class="lge"><b style="color:' + esc((P(e.pid) || {}).color || "inherit") + '">' + name(e.pid) + "</b> " + label(e) + "</div>";
+    }
+    return out;
+  }
+  const logRow = () => '<details class="glog" id="glog"' + (logOpen ? " open" : "") + '><summary>Game log</summary><div id="logbody">' + logText() + "</div></details>";
+  // ---------- admin: only the phone the table marked as admin ----------
+  const isAdmin = () => !!(phone && st() && st().admin && st().admin === phone.uid);
+  function adminText() {
+    const s = st() || {}, ideas = (s.ideas || []).slice().reverse();
+    return '<label class="sw"><span><b>New phones can join</b><span class="mute small">Switch off once everyone is in.</span></span><input type="checkbox" class="switch" id="admjoin" role="switch"' + (s.join ? " checked" : "") + "></label>" +
+      '<div class="admh">Suggestion box · ' + ideas.length + "</div>" +
+      (ideas.length ? ideas.map((x) => '<div class="idea"><div><b>' + esc(x.who || "A player") + "</b> " + esc(x.text) + '</div><button data-idel="' + esc(String(x.t)) + '" aria-label="Delete this suggestion">✕</button></div>').join("") +
+        '<div class="admbtns"><button data-icopy>Copy all</button><button data-iclr>Clear all</button></div>' : '<p class="mute small">No suggestions yet.</p>');
+  }
+  const adminRow = () => isAdmin() ? '<h2>★ Admin</h2><div class="admin" id="admin">' + adminText() + "</div>" : "";
   const reactRow = () => { const off = Date.now() < reactUntil ? " disabled" : ""; return '<h2>React</h2><div class="reacts"><button class="rbtn" data-react="boo"' + off + '>👎 Boo</button><button class="rbtn" data-react="fart"' + off + ">💨 Fart</button></div><p class=\"mute small\">Plays on the table.</p>"; };
   // Called after each redraw: a whisper that's new to this phone gets the turn sound or a buzz, and a highlight.
   function whisperFx(me) {
@@ -785,7 +851,7 @@
   let shape = "";
   function shapeKey() {
     const s = st(), me = mySeat();
-    return JSON.stringify([me, online, msg, note, picking, players().map((p) => [p.id, p.name, p.color, p.art, p.art2, !!p.isCmd, p.ci]), room.seats || {}, s.clock || {}, s.threat || {}, P(me) ? myWhispers(P(me)).map((w) => w.i) : []]);
+    return JSON.stringify([me, online, msg, note, picking, players().map((p) => [p.id, p.name, p.color, p.art, p.art2, !!p.isCmd, p.ci]), room.seats || {}, s.clock || {}, s.threat || {}, isAdmin(), P(me) ? myWhispers(P(me)).map((w) => w.i) : []]);
   }
   const sameShape = () => shapeKey() === shape;
   function patch() {
@@ -802,6 +868,9 @@
     const c = me.c || {};
     document.querySelectorAll("[data-ctv]").forEach((el) => { const v = ctShown(c, el.dataset.ctv); el.textContent = v; el.parentElement.classList.toggle("on", !!v); });
     document.querySelectorAll(".ct.flag").forEach((el) => el.classList.toggle("on", !!ctShown(c, el.dataset.ct.split(":")[0])));
+    const rr = $("#rollres"), rt = rollText(); if (rr && rr.innerHTML !== rt) rr.innerHTML = rt;
+    const lb2 = $("#logbody"), lt = logText(); if (lb2 && lb2.innerHTML !== lt) lb2.innerHTML = lt;
+    const ad = $("#admin"); if (ad) { const at = adminText(); if (ad.dataset.h !== at) { ad.innerHTML = at; ad.dataset.h = at; } }
     document.querySelectorAll("[data-tl]").forEach((el) => { const q = P(+el.dataset.tl); if (q) { el.textContent = q.life; el.parentElement.classList.toggle("ko", !!q.ko); } });
   }
   function send(op) {
@@ -854,6 +923,8 @@
   }, true);
   app.addEventListener("contextmenu", (e) => { if (e.target.closest("button")) e.preventDefault(); });
 
+  app.addEventListener("toggle", (e) => { if (e.target.id === "glog") logOpen = e.target.open; }, true);
+  app.addEventListener("change", (e) => { if (e.target.id === "admjoin") send({ a: "counter", k: "adm-lock", d: e.target.checked ? 1 : 0 }); });
   app.addEventListener("click", async (e) => {
     if (swallow) {
       const sw = swallow; swallow = null;
@@ -889,6 +960,21 @@
     if (b.dataset.wpg) {
       const i = b.dataset.wpg.lastIndexOf(":"), key = b.dataset.wpg.slice(0, i);
       wPage[key] = Math.max(0, (wPage[key] || 0) + +b.dataset.wpg.slice(i + 1)); haptic(); return render();
+    }
+    if (b.dataset.roll) {
+      const now = Date.now(); if (now < rollUntil) return;
+      rollUntil = now + 1500; haptic();
+      send(b.dataset.roll === "p" ? { a: "counter", k: "rollp" } : { a: "counter", k: "roll", d: +b.dataset.roll });
+      document.querySelectorAll("[data-roll]").forEach((x) => { x.disabled = true; setTimeout(() => { x.disabled = false; }, 1500); });
+      return;
+    }
+    if (b.dataset.idel) return send({ a: "counter", k: "adm-idel", s: b.dataset.idel });
+    if (b.dataset.iclr !== undefined) { if (confirm("Delete every suggestion?")) send({ a: "counter", k: "adm-iclr" }); return; }
+    if (b.dataset.icopy !== undefined) {
+      const text = "Suggestions from the Play phone remotes:\n" + ((st() || {}).ideas || []).map((x) => "- " + (x.who ? x.who + ": " : "") + x.text.replace(/\s+/g, " ").trim()).join("\n");
+      try { await navigator.clipboard.writeText(text); b.textContent = "✓ Copied"; } catch (err) { b.textContent = "Couldn't copy"; }
+      setTimeout(() => { if (b.isConnected) b.textContent = "Copy all"; }, 2000);
+      return;
     }
     if (b.dataset.react) {
       const now = Date.now(); if (now < reactUntil) return;

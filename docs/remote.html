@@ -67,6 +67,9 @@ h2{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute
 .hue::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:#fff;border:3px solid #1b1b1f}
 .hueprev{height:44px;border-radius:12px;display:flex;align-items:center;padding:0 14px;font-weight:800;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.6);background:linear-gradient(90deg,var(--pc),color-mix(in srgb,var(--pc) 35%,#000));border:1px solid color-mix(in srgb,var(--pc) 60%,#fff)}
 .hueprev span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hueprev{box-shadow:inset 0 0 0 3px var(--bc,transparent),0 0 calc(18px * var(--gk,1)) color-mix(in srgb,var(--pc) min(100%,calc(65% * var(--gk,1))),transparent);margin-bottom:6px}
+.hue.lvl{background:linear-gradient(90deg,#2a2a2e,#fff6d0)!important}
+.lvlends{display:flex;justify-content:space-between;margin-top:4px}
 .seg{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;background:#0f0f12;border-radius:12px;padding:4px;margin-top:8px}
 .seg button{border:0;border-radius:9px;background:none;color:var(--mute);padding:8px 2px;font-size:12px;line-height:1.2}
 .seg button b{display:block;font-size:20px;margin-bottom:2px}
@@ -111,6 +114,21 @@ input.switch:checked{background:var(--ember)!important}input.switch:checked::bef
 .wpager button:disabled{opacity:.35}
 .wall{border-style:dashed}
 .reacts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.dice{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.dice button{background:#1a1918;border:1px solid var(--line2);border-radius:12px;color:inherit;padding:12px 4px;font-weight:800;font-size:15px}
+.dice button:first-child{grid-column:span 2}.dice button.rnd{grid-column:span 2;background:var(--ember-soft);border-color:var(--ember)}
+.dice button:disabled{opacity:.45}
+.rollres{margin:10px 2px 0;font-size:15px}.rollres b{color:var(--ember-hi);font-size:18px}
+.glog{margin-top:20px;background:#141417;border:1px solid var(--line);border-radius:14px;padding:4px 12px}
+.glog summary{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);padding:10px 0;cursor:pointer;font-weight:700}
+#logbody{max-height:50vh;overflow:auto;padding-bottom:10px}
+.lgt{font-size:12px;font-weight:800;color:var(--ember-hi);margin:10px 0 4px}.lge{font-size:14px;padding:2px 0}
+.admin{background:#141417;border:1px solid rgba(255,216,77,.35);border-radius:14px;padding:12px}
+.admin label.sw{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0}
+.admh{margin:16px 0 8px;font-weight:800}
+.idea{display:flex;gap:10px;align-items:flex-start;justify-content:space-between;padding:8px 0;border-top:1px solid var(--line);font-size:14px}
+.idea button{background:none;border:1px solid var(--line2);border-radius:8px;color:var(--mute);padding:4px 9px;flex:none}
+.admbtns{display:flex;gap:8px;margin-top:10px}.admbtns button{flex:1;background:#1a1918;border:1px solid var(--line2);border-radius:10px;color:inherit;padding:9px}
 .rbtn{border:1px solid rgba(255,255,255,.2);background:#171617;color:inherit;border-radius:12px;padding:14px;font:inherit;font-weight:700;font-size:17px}
 .rbtn:active{background:rgba(255,255,255,.18)}
 .rbtn:disabled{opacity:.4}
