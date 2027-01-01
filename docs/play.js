@@ -482,6 +482,7 @@
       const inner = $('.pinner[data-pid="' + p.id + '"]');
       if (inner) {
         inner.classList.toggle("ko", p.ko);
+        inner.classList.toggle("threatened", !p.ko && (votes[p.id] || 0) > 0);
         inner.classList.toggle("scooped", !!(p.ko && p.scoop));
         inner.classList.toggle("active", c.on && c.active === p.id);
         inner.classList.toggle("holder", c.on && c.holder === p.id && c.holder !== c.active);
