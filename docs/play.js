@@ -20,6 +20,7 @@
   const opts = Object.assign({ count: 4, life: 40, clock: true, limit: 0, random: false, haptics: true }, store.get(OPTS, {}));
   let game = store.get(SAVE, null);
   let open = false, tickTimer = null, wake = null;
+  const dealWaits = [];   // deal announcements still waiting to show, dropped when a new game starts
   let host = null;   // phone remotes (remote.js), once started
 
   // ---------- sounds (play-sounds.js; the table only, never the phones) ----------
@@ -51,6 +52,7 @@
 
   // ---------- game state ----------
   function newGame(o) {
+    dealWaits.splice(0).forEach(clearTimeout);
     const seats = (o.seats || []).slice(0, o.count);
     const prev = game ? game.players.map((p) => p.id) : [];   // seats are passed in the current players' order
     let players = Array.from({ length: o.count }, (_, i) => ({
@@ -177,6 +179,54 @@
     });
     game.whispers = list.slice(-WKEEP);
     save(); update();
+  }
+  // Deals (Jason's idea, like a game-show offer): a player offers another a deal from their phone, and the other
+  // accepts, turns it down or counters, back and forth. Each side can tick "keep it secret". If both do, nothing
+  // shows anywhere. If not, an accepted deal gets a shush and a 🤝 in the middle of the table with no names, a
+  // few seconds later so nobody can tell who tapped. The ticks stay here and never go to the phones, so nobody
+  // learns the other side's choice. Deals never go in the game log.
+  const DKEEP = 40;
+  const dealText = (v) => Array.from(String(v || "").trim()).slice(0, 150).join("");
+  function dealOp(pid, op, d) {
+    const list = game.deals || (game.deals = []), now = Date.now();
+    if (op.k === "deal") {
+      const to = +op.from, n = dealText(op.n);
+      if (!P(to) || to === pid || !n) return;
+      // a new offer between the same two players replaces one still open
+      list.forEach((x) => { if (x.st === "open" && ((x.a === pid && x.b === to) || (x.a === to && x.b === pid))) { x.st = "void"; x.u = now; } });
+      game.dseq = (game.dseq || 0) + 1;
+      list.push({ i: game.dseq, a: pid, b: to, by: pid, n, r: 0, st: "open", t: now, u: now, sa: d > 0, sb: false });
+      game.deals = list.slice(-DKEEP); save(); update(); return;
+    }
+    // the others name the deal and the version of it the phone was showing, "id:version"
+    const m = /^(\d{1,6}):(\d{1,4})$/.exec(String(op.s || "")); if (!m) return;
+    const x = list.find((y) => y.i === +m[1]);
+    if (!x || x.st !== "open" || (x.a !== pid && x.b !== pid)) return;
+    const mine = x.a === pid ? "sa" : "sb";
+    if (op.k === "dsecret") { x[mine] = d > 0; save(); return; }
+    if (+m[2] !== x.r) return;   // the offer changed since that phone looked
+    if (op.k === "dcounter") {
+      const n = dealText(op.n); if (x.by === pid || !n) return;
+      if (d) x[mine] = d > 0;
+      Object.assign(x, { n, by: pid, r: x.r + 1, u: now });
+    } else if (op.k === "daccept") {
+      if (x.by === pid) return;
+      if (d) x[mine] = d > 0;
+      x.st = "done"; x.u = now;
+      if (!(x.sa && x.sb)) announceDeal();
+    } else if (op.k === "dreject") { x.st = x.by === pid ? "off" : "no"; x.u = now; }   // the one waiting takes it back, or the other says no
+    else return;
+    save(); update();
+  }
+  function announceDeal() {
+    dealWaits.push(setTimeout(() => {
+      if (!open) return;
+      sound("shush");
+      const g = $("#game"); if (!g) return;
+      const f = document.createElement("div"); f.className = "gdeal"; f.setAttribute("role", "status"); f.setAttribute("aria-label", "A deal was made");
+      f.innerHTML = "<span>🤝</span><b>A deal was made</b>";
+      g.appendChild(f); setTimeout(() => f.remove(), 3400);
+    }, 3000 + Math.random() * 6000));   // 3 to 9 seconds after the tap
   }
   // Reactions from the phones (a boo or a fart for a move someone doesn't like): a sound and an emoji on the
   // table, at most once every 3 seconds per player so nobody can drown the table out.
@@ -867,6 +917,8 @@
       players: game.players.map((p, i) => ({ id: p.id, name: p.name, color: p.color, bc: p.bc || "", gb: p.gb == null ? 50 : p.gb, turn: seatView(i).turn, toff: seatView(i).off, art: p.art || "", art2: p.art2 || "", artY: artY(p), isCmd: !!p.isCmd, ci: cmdColors(p), life: p.life, c: p.c, cmd: p.cmd, ko: !!p.ko, scoop: !!(p.ko && p.scoop) })),
       threat: Object.assign({}, game.threat || {}),
       whispers: (game.whispers || []).slice(-WKEEP),
+      // the secret ticks (sa, sb) stay on the table
+      deals: (game.deals || []).filter((x) => P(x.a) && P(x.b)).map((x) => ({ i: x.i, a: x.a, b: x.b, by: x.by, n: x.n, r: x.r, st: x.st, t: x.t, u: x.u })),
       clock: { on: !!c.on, active: c.active, holder: c.holder, running: !!c.running, turn: c.turn, undo: undoOpen() ? undoPass.by : -1, tot: Math.round(totalMark().tot), since: c.running ? totalMark().at : 0 },
     };
   }
@@ -941,6 +993,7 @@
         if (tos.length && n) addWhisper(pid, tos, n);
         return;
       }
+      if (/^(deal|dcounter|daccept|dreject|dsecret)$/.test(op.k || "")) return dealOp(pid, op, d);
       if (op.k === "boo" || op.k === "fart") return react(pid, op.k);
       if (op.k === "roll") return phoneRoll(pid, d);
       if (op.k === "rollp") return phoneRandomizer(pid);

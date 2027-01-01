@@ -230,6 +230,7 @@
     hydrateArt(); hydrateOppCmds();
     koFx(me);
     whisperFx(me);
+    dealFx(me);
     wOpen.forEach((k) => { if (document.querySelector('[data-wf="' + k + '"]')) markRead(k); });   // an open folder's new whispers are seen
     posSync(me);
     ideaBox.hidden = false;
@@ -555,13 +556,17 @@
   };
   function wFolders(me) {
     const seenG = new Set(), map = new Map();
+    const get = (ids) => { const key = ids.join(","); if (!map.has(key)) map.set(key, { key, ids, list: [], deals: [] }); return map.get(key); };
     for (const w of myWhispers(me)) {
       if (w.f === me.id && w.g) { if (seenG.has(w.g)) continue; seenG.add(w.g); }   // a group whisper you sent shows once
-      const ids = wWith(w, me), key = ids.join(",");
-      if (!map.has(key)) map.set(key, { key, ids, list: [] });
-      map.get(key).list.push(w);
+      get(wWith(w, me)).list.push(w);
     }
-    return [...map.values()].map((f) => Object.assign(f, { list: f.list.sort((a, b) => b.i - a.i) })).sort((a, b) => b.list[0].i - a.list[0].i);
+    for (const x of myDeals(me)) get([x.a === me.id ? x.b : x.a]).deals.push(x);   // deals share the one-to-one folder
+    return [...map.values()].map((f) => {
+      f.list.sort((a, b) => b.i - a.i); f.deals.sort((a, b) => b.u - a.u);
+      f.top = Math.max(f.list.length ? f.list[0].t || 0 : 0, f.deals.length ? f.deals[0].u : 0);
+      return f;
+    }).sort((a, b) => b.top - a.top);
   }
   function wRead() {
     const code = phone && phone.code, r = store.get(WREAD, null);
@@ -569,11 +574,12 @@
     const top = (st().whispers || []).reduce((m, w) => Math.max(m, (w && w.i) || 0), 0);   // a new game or first look: old whispers count as read
     const fresh = { code, base: top, m: {} }; store.set(WREAD, fresh); return fresh;
   }
-  const unread = (f, me, r) => f.list.filter((w) => w.to === me.id && w.i > Math.max(r.base, r.m[f.key] || 0)).length;
+  // new whispers to you, and each deal waiting on your answer
+  const unread = (f, me, r) => f.list.filter((w) => w.to === me.id && w.i > Math.max(r.base, r.m[f.key] || 0)).length + f.deals.filter((x) => dealWaitsOnMe(x, me)).length;
   function markRead(key) {
     const me = P(mySeat()); if (!me) return;
     const f = wFolders(me).find((x) => x.key === key); if (!f) return;
-    const r = wRead(); r.m[key] = Math.max(r.m[key] || 0, f.list[0].i); store.set(WREAD, r);
+    const r = wRead(); if (f.list.length) { r.m[key] = Math.max(r.m[key] || 0, f.list[0].i); store.set(WREAD, r); }
     paintBadges(me);
   }
   const badge = (n, cls) => '<span class="wbadge' + (cls ? " " + cls : "") + '"' + (n ? "" : " hidden") + ">" + (n > 99 ? "99+" : n) + "</span>";
@@ -590,21 +596,95 @@
     const nm = (id) => esc((P(id) || {}).name || "a player");
     const folders = wFolders(me), r = wRead();
     const total = folders.reduce((s, f) => s + unread(f, me, r), 0);
+    const waiting = folders.filter((f) => f.deals.some((x) => dealWaitsOnMe(x, me)));
     return '<h2 class="wh">Whispers ' + badge(total, "tot").replace("<span", '<span id="wtotal"') + "</h2>" +
-      '<button class="wsend" data-a="whisper">🤫 Send a whisper</button>' +
+      waiting.map((f) => '<button class="dcue" data-dopen="' + f.key + '">🤝 ' + nm(f.ids[0]) + "'s deal is waiting on your answer</button>").join("") +
+      '<button class="wsend" data-a="whisper">🤫 Send a whisper or make a deal</button>' +
       (folders.length ? '<div class="wlist">' + folders.map((f) => {
         const pages = Math.ceil(f.list.length / WPAGE), pg = Math.min(wPage[f.key] || 0, pages - 1);
         const shown = f.list.slice(pg * WPAGE, (pg + 1) * WPAGE), group = f.ids.length > 1;
         const name = (group ? "👥 " : "") + f.ids.map(nm).join(" & ");
         return '<details class="wfold" data-wf="' + f.key + '"' + (wOpen.has(f.key) ? " open" : "") + ' style="--pc:' + (group ? "#a98bff" : (P(f.ids[0]) || {}).color || "#888") + '">' +
-          '<summary><span class="wname">' + name + '</span><span class="wcount">' + f.list.length + "</span>" + badge(unread(f, me, r)) + "</summary>" +
-          '<div class="wbody">' + shown.map((w) => w.to === me.id
+          '<summary><span class="wname">' + name + "</span>" + (f.deals.some((x) => x.st === "open") ? '<span class="wdeal' + (f.deals.some((x) => dealWaitsOnMe(x, me)) ? " wait" : "") + '" aria-label="A deal is open">🤝</span>' : "") +
+          (f.list.length ? '<span class="wcount">' + f.list.length + "</span>" : "") + badge(unread(f, me, r)) + "</summary>" +
+          '<div class="wbody">' + (group ? "" : dealsHTML(f, me)) + shown.map((w) => w.to === me.id
             ? '<div class="wmsg in' + (wFresh.has(w.i) ? " new" : "") + '" data-wi="' + w.i + '" style="--pc:' + ((P(w.f) || {}).color || "#888") + '"><b>' + (group ? "From " + nm(w.f) : "From them") + "</b>" + esc(w.n) + "</div>"
             : '<div class="wmsg out"><b>' + (group ? "You, to everyone here" : "You") + "</b>" + esc(w.n) + "</div>").join("") +
           (pages > 1 ? '<div class="wpager"><button data-wpg="' + f.key + ':-1"' + (pg ? "" : " disabled") + '>‹ Newer</button><span>Page ' + (pg + 1) + " of " + pages + '</span><button data-wpg="' + f.key + ':1"' + (pg < pages - 1 ? "" : " disabled") + ">Older ›</button></div>" : "") +
           "</div></details>";
       }).join("") + "</div>"
       : '<p class="mute small">Only the players you pick see your whisper.</p>');
+  }
+  // ---------- deals ----------
+  // An offer to one other player, who can accept, reject or counter. Deal steps make no sound or buzz on
+  // either phone. Each side can tick "keep it secret": the tick stays on this phone and the table, never on the
+  // other phone, so the other side can't tell. If both tick it nothing shows; if not, the table shows 🤝 with no names.
+  const DSEC = "phone-deal-secret-v1";   // { code, m: { "id:t": true } }: this phone's "keep it secret" ticks
+  const DISC = "Secret only if you both tick this. If not, the table plays a shush and shows 🤝, with no names.";
+  const myDeals = (me) => ((st() || {}).deals || []).filter((x) => x && (x.a === me.id || x.b === me.id));
+  const dealWaitsOnMe = (x, me) => x.st === "open" && x.by !== me.id;
+  const dKey = (x) => x.i + ":" + x.t;
+  const dVer = (x) => x.i + ":" + x.r;
+  function dSec() { const code = phone && phone.code, r = store.get(DSEC, null); return r && r.code === code ? r : { code, m: {} }; }
+  const secretOf = (x) => !!dSec().m[dKey(x)];
+  function setSecret(x, v) { const r = dSec(); if (v) r.m[dKey(x)] = true; else delete r.m[dKey(x)]; store.set(DSEC, r); }
+  let dPend = null;   // an offer just sent, whose tick waits until the table lists it: { to, v, after }
+  const dSeen = new Set(), dFresh = new Set(); let dInit = false, dFreshTimer = 0;
+  const secretBox = (id, on) => '<label class="dsec"><input type="checkbox" data-dsec="' + id + '"' + (on ? " checked" : "") + '><span><b>Keep it secret</b><small>' + DISC + "</small></span></label>";
+  function dealCard(x, me) {
+    const mine = x.by === me.id;
+    if (x.st !== "open") {
+      const lbl = x.st === "done" ? "🤝 Deal made" : x.st === "no" ? (mine ? "They rejected your offer" : "You rejected it")
+        : x.st === "off" ? (mine ? "You took your offer back" : "They took their offer back") : "Replaced by a newer offer";
+      return '<div class="deal shut ' + x.st + '"><b>' + lbl + (x.st === "done" && secretOf(x) ? " · you kept it secret" : "") + "</b>" + esc(x.n) + "</div>";
+    }
+    const k = dVer(x), head = "🤝 " + (mine ? "Your " : "Their ") + (x.r ? "counter" : "offer");
+    return '<div class="deal open ' + (mine ? "mine" : "theirs") + (dFresh.has(k) ? " new" : "") + '" data-dk="' + k + '"><b>' + head + "</b><p>" + esc(x.n) + "</p>" +
+      (mine ? '<div class="dwait">Waiting for their answer</div><div class="dbtns"><button data-dno="' + k + '">Take it back</button></div>'
+        : '<div class="dbtns"><button class="dyes" data-dyes="' + k + '">Accept</button><button data-dctr="' + k + '">Counter</button><button data-dno="' + k + '">Reject</button></div>') +
+      secretBox(k, secretOf(x)) + "</div>";
+  }
+  function dealsHTML(f, me) {
+    const live = f.deals.filter((x) => x.st === "open"), past = f.deals.filter((x) => x.st !== "open" && x.st !== "void").slice(0, 3);
+    return live.map((x) => dealCard(x, me)).join("") +
+      (live.length ? "" : '<button class="dmake" data-dmake="' + f.ids[0] + '">🤝 Make a deal</button>') +
+      past.map((x) => dealCard(x, me)).join("");
+  }
+  const findDeal = (k) => { const [i, r] = String(k).split(":").map(Number); return ((st() || {}).deals || []).find((x) => x.i === i && (r == null || x.r === r)); };
+  // After each redraw: gives a just-sent offer its tick, and quietly highlights an offer that's new to this phone.
+  function dealFx(me) {
+    const mine = myDeals(me);
+    if (dPend) {
+      const x = mine.find((y) => y.i > dPend.after && y.a === me.id && y.b === dPend.to);
+      if (x) { setSecret(x, dPend.v); dPend = null; if (x.st === "open") { const el = document.querySelector('[data-dsec="' + dVer(x) + '"]'); if (el) el.checked = secretOf(x); } }
+    }
+    const now = mine.filter((x) => dealWaitsOnMe(x, me)).map(dVer);
+    if (!dInit) { dInit = true; now.forEach((k) => dSeen.add(k)); return; }   // the first look: nothing counts as new
+    const fresh = now.filter((k) => !dSeen.has(k)); if (!fresh.length) return;
+    fresh.forEach((k) => { dSeen.add(k); dFresh.add(k); const el = document.querySelector('[data-dk="' + k + '"]'); if (el) el.classList.add("new"); });
+    clearTimeout(dFreshTimer);
+    dFreshTimer = setTimeout(() => { dFresh.clear(); document.querySelectorAll(".deal.new").forEach((el) => el.classList.remove("new")); }, 20000);
+  }
+  function openCounter(x) {
+    const me = P(mySeat()); if (!me || !x || x.st !== "open" || x.by === me.id) return;
+    closeWhisper();
+    wBox = document.createElement("div"); wBox.className = "artpick";
+    wBox.innerHTML = '<div class="artcard" role="dialog" aria-label="Counter the deal"><label>🤝 Your counter to ' + esc((P(x.by) || {}).name || "them") + "</label>" +
+      '<p class="mute small dwas">They offered: ' + esc(x.n) + "</p>" +
+      '<textarea id="wtext" maxlength="150" rows="3"></textarea>' + secretBox("c", secretOf(x)) +
+      '<div class="artfoot"><button data-wclose>Cancel</button><button data-dsend>Send counter</button></div></div>';
+    document.body.appendChild(wBox);
+    const ta = wBox.querySelector("#wtext"); ta.value = x.n;
+    wBox.addEventListener("click", (e) => {
+      if (e.target.closest("[data-wclose]")) return closeWhisper();
+      if (!e.target.closest("[data-dsend]")) return;
+      const n = cut(ta.value.trim(), 150); if (!n) { ta.focus(); return; }
+      const sec = wBox.querySelector('[data-dsec="c"]').checked;
+      setSecret(x, sec);
+      send({ a: "counter", k: "dcounter", s: dVer(x), n, d: sec ? 1 : -1 }, true);
+      closeWhisper();
+    });
+    ta.focus();
   }
   // ---------- reactions ----------
   // A boo or a fart for a move you don't like. It plays on the table, not on the phones.
@@ -667,24 +747,39 @@
     fresh.forEach((w) => { const el = document.querySelector('.wmsg[data-wi="' + w.i + '"]'); if (el) el.classList.add("new"); });
   }
   function closeWhisper() { if (wBox) wBox.remove(); wBox = null; wTo = new Set(); }
-  function openWhisper() {
+  function openWhisper(o) {
+    o = o || {};
     const me = P(mySeat()); if (!me) return;
     closeWhisper();
     const opps = players().filter((q) => q.id !== me.id);
     if (!opps.length) return;
     if (opps.length === 1) wTo = new Set([opps[0].id]);
+    if (o.to != null && P(o.to) && o.to !== me.id) wTo = new Set([o.to]);
     wBox = document.createElement("div");
     wBox.className = "artpick";
     wBox.innerHTML = '<div class="artcard" role="dialog" aria-label="Send a whisper"><label>Whisper to' + (opps.length > 1 ? " (pick one or more)" : "") + "</label>" +
       '<div class="threat wpick">' + opps.map((q) => '<button class="thb' + (wTo.has(q.id) ? " on" : "") + '" data-wto="' + q.id + '" aria-pressed="' + wTo.has(q.id) + '" style="--pc:' + q.color + '">' + esc(q.name) + "</button>").join("") +
       (opps.length > 2 ? '<button class="thb wall" data-wall>👥 Everyone</button>' : "") + "</div>" +
+      '<label class="sw dmode"><span><b>🤝 Make it a deal</b><span class="mute small">They can accept, reject or counter. No sound or buzz on either phone.</span></span><input type="checkbox" class="switch" id="wdeal" role="switch"' + (o.deal ? " checked" : "") + "></label>" +
       '<textarea id="wtext" maxlength="150" rows="3" placeholder="Only they will see this"></textarea>' +
+      '<div class="dnew">' + secretBox("new", false) + "</div>" +
       '<div class="artfoot"><button data-wclose>Cancel</button><button data-wgo>Send</button></div></div>';
     document.body.appendChild(wBox);
-    const ta = wBox.querySelector("#wtext");
+    const ta = wBox.querySelector("#wtext"), dsw = wBox.querySelector("#wdeal");
+    // a deal goes to one player, so the switch shows only with one picked
+    const dealMode = () => {
+      const one = wTo.size === 1, on = one && dsw.checked;
+      wBox.querySelector(".dmode").hidden = !one;
+      wBox.querySelector(".dnew").hidden = !on;
+      ta.placeholder = on ? "What's your offer?" : "Only they will see this";
+      wBox.querySelector("[data-wgo]").textContent = on ? "Offer deal" : "Send";
+      return on;
+    };
+    dealMode();
+    dsw.addEventListener("change", dealMode);
     wBox.addEventListener("click", (e) => {
       if (e.target.closest("[data-wclose]")) return closeWhisper();
-      const paint = () => wBox.querySelectorAll("[data-wto]").forEach((b) => { const on = wTo.has(+b.dataset.wto); b.classList.toggle("on", on); b.setAttribute("aria-pressed", on); });
+      const paint = () => { wBox.querySelectorAll("[data-wto]").forEach((b) => { const on = wTo.has(+b.dataset.wto); b.classList.toggle("on", on); b.setAttribute("aria-pressed", on); }); dealMode(); };
       const pick = e.target.closest("[data-wto]");
       if (pick) { const id = +pick.dataset.wto; if (wTo.has(id)) wTo.delete(id); else wTo.add(id); return paint(); }
       if (e.target.closest("[data-wall]")) { const all = wTo.size === opps.length; wTo = new Set(all ? [] : opps.map((q) => q.id)); return paint(); }
@@ -692,6 +787,13 @@
         const n = cut(ta.value.trim(), 150), ids = [...wTo].filter((id) => P(id) && id !== me.id);
         if (!ids.length) { wBox.querySelector("label").textContent = "Pick who gets it"; return; }
         if (!n) { ta.focus(); return; }
+        if (dealMode()) {   // no haptic: deal steps stay silent
+          const all = (st().deals || []).reduce((m, x) => Math.max(m, x.i || 0), 0);
+          dPend = { to: ids[0], v: wBox.querySelector('[data-dsec="new"]').checked, after: all };
+          send({ a: "counter", k: "deal", from: ids[0], n, d: dPend.v ? 1 : -1 }, true);
+          wOpen.add(String(ids[0]));
+          return closeWhisper();
+        }
         haptic();
         send(ids.length === 1 ? { a: "counter", k: "whisper", from: ids[0], n } : { a: "counter", k: "whisper", from: ids[0], s: ids.join(","), n });
         closeWhisper();
@@ -862,7 +964,7 @@
   let shape = "";
   function shapeKey() {
     const s = st(), me = mySeat();
-    return JSON.stringify([me, online, msg, note, picking, players().map((p) => [p.id, p.name, p.color, p.art, p.art2, !!p.isCmd, p.ci]), room.seats || {}, s.clock || {}, s.threat || {}, isAdmin(), P(me) ? myWhispers(P(me)).map((w) => w.i) : []]);
+    return JSON.stringify([me, online, msg, note, picking, players().map((p) => [p.id, p.name, p.color, p.art, p.art2, !!p.isCmd, p.ci]), room.seats || {}, s.clock || {}, s.threat || {}, isAdmin(), P(me) ? myWhispers(P(me)).map((w) => w.i) : [], P(me) ? myDeals(P(me)).map((x) => [x.i, x.r, x.st]) : []]);
   }
   const sameShape = () => shapeKey() === shape;
   function patch() {
@@ -884,9 +986,10 @@
     const ad = $("#admin"); if (ad) { const at = adminText(); if (ad.dataset.h !== at) { ad.innerHTML = at; ad.dataset.h = at; } }
     document.querySelectorAll("[data-tl]").forEach((el) => { const q = P(+el.dataset.tl); if (q) { el.textContent = q.life; el.parentElement.classList.toggle("ko", !!q.ko); } });
   }
-  function send(op) {
+  // quiet: a deal step, which makes no buzz so nobody at the table can tell who's dealing
+  function send(op, quiet) {
     if (!phone || mySeat() == null) return;
-    haptic();
+    if (!quiet) haptic();
     phone.send(op).catch(() => {
       clearWaits();
       const m = msg = "That change didn't go through. Try again."; render();
@@ -935,7 +1038,14 @@
   app.addEventListener("contextmenu", (e) => { if (e.target.closest("button")) e.preventDefault(); });
 
   app.addEventListener("toggle", (e) => { if (e.target.id === "glog") logOpen = e.target.open; }, true);
-  app.addEventListener("change", (e) => { if (e.target.id === "admjoin") send({ a: "counter", k: "adm-lock", d: e.target.checked ? 1 : 0 }); });
+  app.addEventListener("change", (e) => {
+    if (e.target.id === "admjoin") send({ a: "counter", k: "adm-lock", d: e.target.checked ? 1 : 0 });
+    if (e.target.dataset && e.target.dataset.dsec) {   // a deal's "keep it secret" tick, kept on this phone and the table
+      const x = findDeal(e.target.dataset.dsec); if (!x || x.st !== "open") return;
+      setSecret(x, e.target.checked);
+      send({ a: "counter", k: "dsecret", s: dVer(x), d: e.target.checked ? 1 : -1 }, true);
+    }
+  });
   app.addEventListener("click", async (e) => {
     if (swallow) {
       const sw = swallow; swallow = null;
@@ -968,6 +1078,18 @@
     if (a === "back") { picking = false; msg = ""; return render(); }
     if (a === "art") return openArt();
     if (a === "whisper") return openWhisper();
+    // deal buttons: no haptic, so the phone stays silent
+    if (b.dataset.dmake) return openWhisper({ to: +b.dataset.dmake, deal: true });
+    if (b.dataset.dopen) { wOpen.add(b.dataset.dopen); render(); const el = document.querySelector('[data-wf="' + b.dataset.dopen + '"]'); if (el) el.scrollIntoView({ block: "start", behavior: "smooth" }); return; }
+    if (b.dataset.dctr) return openCounter(findDeal(b.dataset.dctr));
+    if (b.dataset.dyes || b.dataset.dno) {
+      const k = b.dataset.dyes || b.dataset.dno, x = findDeal(k), me = P(mySeat()); if (!x || !me || x.st !== "open") return;
+      const yes = !!b.dataset.dyes;
+      if (!confirm(yes ? "Accept this deal?" : x.by === me.id ? "Take your offer back?" : "Reject this deal?")) return;
+      const sec = document.querySelector('[data-dsec="' + k + '"]');
+      if (yes && sec) setSecret(x, sec.checked);
+      return send(yes ? { a: "counter", k: "daccept", s: k, d: secretOf(x) ? 1 : -1 } : { a: "counter", k: "dreject", s: k }, true);
+    }
     if (b.dataset.wpg) {
       const i = b.dataset.wpg.lastIndexOf(":"), key = b.dataset.wpg.slice(0, i);
       wPage[key] = Math.max(0, (wPage[key] || 0) + +b.dataset.wpg.slice(i + 1)); haptic(); return render();

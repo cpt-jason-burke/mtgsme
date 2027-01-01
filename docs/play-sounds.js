@@ -35,8 +35,8 @@
   function wake() { if (ctx && awake && ctx.state !== "running" && ctx.state !== "closed") resume().catch(() => {}); }
 
   // ---------- recordings ----------
-  const FILES = ["monarch", "initiative", "blessing", "poison", "tick", "energy", "exp", "treasure", "tax", "fart", "boo"];
-  const VER = "45.1", bufs = {}; let loading = false;
+  const FILES = ["monarch", "initiative", "blessing", "poison", "tick", "energy", "exp", "treasure", "tax", "fart", "boo", "shush"];
+  const VER = "46.1", bufs = {}; let loading = false;
   function loadAll() {
     if (loading || !ctx || !window.fetch) return; loading = true;
     FILES.forEach((n) => {
@@ -198,6 +198,12 @@
       });
       noise(t, d, filter("bandpass", 600, 0.8, env(t, 0.2, d, 0.05)));
     },
+    // A shush: a long "shhh", for a deal made at the table.
+    shush(t) {
+      const d = 1.3;
+      noise(t, d, filter("bandpass", 3000, 1.3, env(t, 0.08, d, 0.5)));
+      noise(t, d, filter("bandpass", 5200, 2.5, env(t, 0.08, d, 0.18)));
+    },
   };
 
   // The recordings, each falling back to its made-on-the-spot sound.
@@ -221,6 +227,7 @@
     tax: (t) => smp("tax", t),                               // a coin dropping
     fart: (t) => smp("fart", t),
     boo: (t) => smp("boo", t),
+    shush: (t) => smp("shush", t),                           // a long "shhh" (made for the app from shaped noise)
   };
   const SOUNDS = {};
   Object.keys(SYNTH).forEach((k) => { SOUNDS[k] = (t) => { if (!(REAL[k] && REAL[k](t))) SYNTH[k](t); }; });
