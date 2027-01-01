@@ -540,12 +540,17 @@ body.ingame{overflow:hidden}
 /* the + and − stay above the threat meter in the strip (the damage boxes still sit on top); a dark edge keeps them readable on the bright fill */
 .pzone span{position:relative;z-index:4;text-shadow:0 0 3px rgba(0,0,0,.9),0 1px 2px rgba(0,0,0,.8)}
 /* life total: smaller and a little low by default, so it covers less of the art; ☰ > Life numbers changes it */
-.pinner{--lfs:clamp(34px,11vmin,100px);--ly:60%;--lt:-50%;--lk:.5;--bh:34px}
+.pinner{--lz:1;--lfs:clamp(calc(34px * var(--lz)),calc(11vmin * var(--lz)),calc(100px * var(--lz)));--ly:clamp(50%,calc(60% - (var(--lz) - 1) * 15%),60%);--lt:-50%;--lk:.5;--bh:34px}
 .pinner.hascmd{--bh:50px}
-.pinner[data-ls="big"]{--lfs:clamp(48px,18vmin,150px);--ly:50%}
 .pinner[data-lp="top"]{--ly:calc(var(--bh) + 6px);--lt:0%;--lk:1}
 .pinner[data-lp="top"] .pbadges{top:calc(var(--ly) + var(--lfs) + 8px)}
-.pinner[data-lp="top"] .pzone.plus{align-items:center;justify-content:flex-end;padding:0 18px 0 0}
+/* with the number under the name, + and − both sit at the right edge, one above the other, so they line up */
+.pinner[data-lp="top"] .pzone.plus{align-items:center;justify-content:flex-end;padding:var(--bh) 18px 0 0}
+.pinner[data-lp="top"] .pzone.minus{align-items:center;justify-content:flex-end;padding:0 18px calc(var(--sb,46px) + 2px) 0}
+/* a player can pick left and right halves: + on their right, − on their left, turned with the panel */
+.pinner[data-tz="lr"] .pzone,.pinner[data-tz="lr"][data-lp] .pzone{top:0;bottom:0;height:auto;width:50%;align-items:center;padding:0}
+.pinner[data-tz="lr"] .pzone.plus{left:auto;right:0;justify-content:flex-end;padding-right:16px}
+.pinner[data-tz="lr"] .pzone.minus{left:0;right:auto;justify-content:flex-start;padding-left:16px}
 .plife{position:absolute;left:0;right:0;top:var(--ly);transform:translateY(var(--lt));text-align:center;font-size:var(--lfs);font-weight:800;line-height:1;color:#fff;color:var(--lc,color-mix(in srgb,var(--pc) 35%,#fff));text-shadow:0 2px 10px rgba(0,0,0,.85),0 0 2px rgba(0,0,0,.9);pointer-events:none;font-variant-numeric:tabular-nums}
 .pinner[data-lc="white"] .plife{--lc:#fff}
 .pinner[data-lc="gold"] .plife{--lc:#ffd27a}
@@ -624,7 +629,7 @@ body.ingame{overflow:hidden}
 .gm-rulebox p{margin:6px 0 0}
 .gm-note{color:var(--mute);font-size:13px;margin-top:10px}
 .gm-note.bad{color:var(--bad,#ff8a7a)}
-.gm-ver{font-weight:700;color:var(--text,#fff)}
+.gm-ver{font-weight:700;color:var(--text,#fff)}.gm-verbox .gm-f+.gm-f{justify-content:flex-end}.gm-verbox #gvernew{margin:0;text-align:right}
 #game.arranging .pinner>*:not(.pbg):not(.pname):not(.pflash){pointer-events:none}
 #game.arranging .pinner{cursor:grab;touch-action:none;outline:3px dashed rgba(255,255,255,.55);outline-offset:-8px}
 #game.arranging .pinner .pname{pointer-events:none}
@@ -638,7 +643,15 @@ body.ingame{overflow:hidden}
 .gm-range{width:100%;margin:6px 0 0;accent-color:var(--ember)}
 /* the Game menu: one card per setting, cards in columns, buttons in an even grid */
 .gm.gm-wide{width:min(980px,100%)}
-.gm-wide .gm-body{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;align-items:start}
+.gm-wide .gm-body{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:stretch}
+@media (max-width:640px){.gm-wide .gm-body{grid-template-columns:minmax(0,1fr)}}
+.gm-wide .gm-full,.gm-wide .gm-foot{grid-column:1/-1}
+.gm-wide .gm-foot{margin:0;text-align:center}
+.gm-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px}
+.gm-two>.gm-lbl{grid-column:1/-1}
+@media (max-width:640px){.gm-two{grid-template-columns:minmax(0,1fr)}}
+.gm-b3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}
+.gm-sec .gm-b3 .gm-chip{height:44px;min-height:0;padding:0 6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:14px}
 .gm-sec{background:#1a1919;border:1px solid var(--line);border-radius:14px;padding:12px;min-width:0}
 .gm-sec>.gm-lbl:first-child{margin-top:0;color:var(--ember-hi)}
 .gm-sub{display:block;color:var(--mute);font-size:11px;margin:10px 0 0}
@@ -647,13 +660,24 @@ body.ingame{overflow:hidden}
 .gm-sec .gm-chip{text-align:center;border-radius:12px;padding:9px 8px;min-height:40px;display:flex;align-items:center;justify-content:center;line-height:1.2}
 .gm-sec .gm-note{font-size:12px;margin-top:8px}
 /* compact Game menu rows: a label with its dropdown or switch at the right */
-.gm-f{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px;margin-top:10px;min-height:40px}
+.gm-f{display:flex;flex-wrap:nowrap;align-items:center;justify-content:space-between;gap:12px;margin-top:10px;height:44px}
 /* the label keeps room for a word or two; a long choice drops the dropdown onto its own line instead of cutting it off */
-.gm-f>span{font-size:15px;flex:1 1 96px;min-width:0}
-.gm-f>span em{display:block;font-style:normal;color:var(--mute);font-size:12px;margin-top:1px}
-select.gm-sel{flex:none;max-width:100%;margin-left:auto;font-size:15px!important;padding:8px 32px 8px 12px;border-radius:10px;background:#1c1b1b url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23bbb' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 11px center;color:var(--text)}
-.gm-f>select.gm-sel:first-child{flex:1;max-width:none}
+.gm-f>span{font-size:15px;flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gm-f>span em{display:block;font-style:normal;color:var(--mute);font-size:12px;margin-top:1px;overflow:hidden;text-overflow:ellipsis}
+select.gm-sel{flex:none;width:160px;max-width:60%;margin-left:auto;font-size:15px!important;padding:8px 32px 8px 12px;border-radius:10px;background:#1c1b1b url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23bbb' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 11px center;color:var(--text)}
+.gm-f>select.gm-sel:first-child,.gm-f>.gm-grow{flex:1;width:auto;max-width:none}
+.gm-f .gm-play{width:96px;height:44px;justify-content:center}
+.gm-f.gm-new{height:auto;min-height:44px}
+.gm-fr{height:auto}
+/* a switch between two named choices: the chosen name lights up */
+.sw2{flex:none;display:inline-flex;align-items:center;gap:8px;background:none;border:0;padding:0;color:var(--mute);font:inherit;font-size:14px;cursor:pointer}
+.sw2>span{min-width:0;white-space:nowrap}
+.sw2>span.on{color:var(--text);font-weight:700}
+.sw2 .switch{display:inline-block;pointer-events:none}
+.sw2 .switch.on{background:#555}
+.gm .lvlends{display:flex;justify-content:space-between;margin-top:2px;color:var(--mute);font-size:12px}
 .gm-fr{flex-wrap:wrap}.gm-fr>input{flex-basis:100%;margin:0}
+.gm-f>.gm-range.gm-grow{flex:1;margin:0}
 .gm-sec .gm-f .gm-chip{flex:none}
 .gm-ideas{display:grid;gap:8px;max-height:50vh;overflow:auto}
 .gm-idea{border:1px solid var(--line2);border-radius:12px;padding:10px 12px;background:#1c1b1b;user-select:text;-webkit-user-select:text}

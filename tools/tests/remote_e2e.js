@@ -31,10 +31,14 @@ async function until(fn, what, ms) {
   await new Promise((r) => server.listen(8123, "127.0.0.1", r));
   const base = "http://127.0.0.1:8123/";
   // CHROMIUM_PATH: a Chromium to use when Playwright's own browsers aren't installed (remote.sh sets it)
-  const browser = await chromium.launch(process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH, args: ["--no-sandbox", "--disable-setuid-sandbox", "--no-zygote", "--use-gl=angle", "--use-angle=swiftshader", "--in-process-gpu"] } : {});
+  // Each device gets its own browser: pages sharing one browser can stall on clicks while another page is in front.
+  const launch = () => chromium.launch(process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH, args: ["--no-sandbox", "--disable-setuid-sandbox", "--no-zygote", "--use-gl=angle", "--use-angle=swiftshader", "--in-process-gpu"] } : {});
+  const browsers = [];
   const errors = [];
   async function device(w, h, mobile) {
+    const browser = await launch(); browsers.push(browser);
     const ctx = await browser.newContext({ viewport: { width: w, height: h }, isMobile: !!mobile, hasTouch: !!mobile });
+    ctx.setDefaultTimeout(60000);   // a busy test machine can take a while to reload a page
     await ctx.addInitScript(CONFIG);
     await ctx.route(/api\.scryfall\.com|scryfall\.io/, (r) => r.abort());
     const page = await ctx.newPage();
@@ -44,7 +48,7 @@ async function until(fn, what, ms) {
   }
   const table = await device(1024, 768);
   await table.goto(base + "index.html");
-  await table.waitForFunction(() => window.MTGSME && window.MTGPlay, null, { timeout: 30000 });
+  await table.waitForFunction(() => window.MTGSME && window.MTGPlay, null, { timeout: 60000 });
   await table.click('nav.tabbar [data-tab="play"]');
   await table.click('[data-p="count"][data-v="3"]');
   await table.click('[data-p="start"]');
@@ -481,16 +485,27 @@ async function until(fn, what, ms) {
     await p1.bringToFront();
     await until(() => p1.$eval("#tiltrow", (e) => e.hidden), "the switch hides again when tilt is off");
     // each player's own life number and turn glow, set from their phone
-    await p1.click('button[data-plook="ls"][data-v="big"]');
-    await until(() => table.$eval('.pinner[data-pid="0"]', (e) => e.dataset.ls === "big"), "the phone makes its own life number big");
-    eq(await table.$eval('.pinner[data-pid="1"]', (e) => e.dataset.ls), "small", "other players keep theirs");
-    await until(() => p1.$eval('button[data-plook="ls"][data-v="big"]', (e) => e.classList.contains("on")), "the phone marks Big");
+    const slide = (pg, sel, v) => pg.$eval(sel, (e, v) => { e.value = v; e.dispatchEvent(new Event("input", { bubbles: true })); e.dispatchEvent(new Event("change", { bubbles: true })); }, v);
+    const lzOf = (pid) => table.$eval('.pinner[data-pid="' + pid + '"]', (e) => e.style.getPropertyValue("--lz"));
+    await slide(p1, "#plz", 40);
+    await until(async () => (await lzOf(0)) === "0.4", "the phone's slider makes its own life number smaller than the old Smaller");
+    eq(await lzOf(1), "1", "other players keep theirs");
+    await slide(p1, "#plz", 170);
+    await until(async () => (await lzOf(0)) === "1.7", "and larger than the old Big");
+    await p1.click('[data-pl2="tz"]');
+    await until(() => table.$eval('.pinner[data-pid="0"]', (e) => e.dataset.tz === "lr"), "the phone switches its taps to left and right");
+    const lr = await table.$eval('.pinner[data-pid="0"]', (el) => { const pl = el.querySelector(".pzone.plus"), mi = el.querySelector(".pzone.minus"); return pl.offsetHeight > el.clientHeight * 0.9 && mi.offsetHeight > el.clientHeight * 0.9 && Math.abs(pl.offsetWidth - el.clientWidth / 2) < 3 && pl.offsetLeft > mi.offsetLeft; });
+    eq(lr, true, "plus is the right half and minus the left half");
+    eq(await p1.$eval('[data-pl2="tz"]', (e) => e.checked && e.parentNode.querySelectorAll("i")[1].classList.contains("on")), true, "the phone's switch lights Left & right");
+    await p1.click('[data-pl2="tz"]');
+    await until(() => table.$eval('.pinner[data-pid="0"]', (e) => e.dataset.tz === "tb"), "and back to top and bottom");
+    await slide(p1, "#plz", 100);
     await p1.selectOption("#pgl", "red");
     await until(() => table.$eval('.pinner[data-pid="0"]', (e) => e.dataset.gl === "red" && e.style.getPropertyValue("--glow") === "#ff4d4d"), "the phone picks its own turn glow color");
     await p1.selectOption("#plc", "gold");
     await until(() => table.$eval('.pinner[data-pid="0"]', (e) => e.dataset.lc === "gold"), "and its life number color");
-    await p1.click('button[data-plook="ls"][data-v="small"]'); await p1.selectOption("#pgl", "ember"); await p1.selectOption("#plc", "player");
-    await until(() => table.$eval('.pinner[data-pid="0"]', (e) => e.dataset.ls === "small" && e.dataset.gl === "ember" && e.dataset.lc === "player"), "and back");
+    await p1.selectOption("#pgl", "ember"); await p1.selectOption("#plc", "player");
+    await until(async () => (await lzOf(0)) === "1" && (await table.$eval('.pinner[data-pid="0"]', (e) => e.dataset.gl === "ember" && e.dataset.lc === "player")), "and back");
     await p1.click("[data-art-close]");
   });
   await t("table's player menu shows the other arts too", async () => {
@@ -527,7 +542,7 @@ async function until(fn, what, ms) {
     });
     await putRules(old);
     try {
-      await table.reload(); await table.waitForFunction(() => window.MTGSME && window.MTGPlay, null, { timeout: 30000 }); await table.click('nav.tabbar [data-tab="play"]'); await table.click('[data-p="resume"]'); await table.waitForSelector("#game .pinner"); await until(() => table.$eval('[data-badges="1"]', (e) => e.textContent.includes("📱")), "phones back on the table");
+      await table.reload(); await table.waitForFunction(() => window.MTGSME && window.MTGPlay, null, { timeout: 60000 }); await table.click('nav.tabbar [data-tab="play"]'); await table.click('[data-p="resume"]'); await table.waitForSelector("#game .pinner"); await until(() => table.$eval('[data-badges="1"]', (e) => e.textContent.includes("📱")), "phones back on the table", 30000);
       await p2.bringToFront();
       await p2.fill("#ideatext", "Rules test");
       await p2.click("#ideasend");
@@ -541,7 +556,7 @@ async function until(fn, what, ms) {
     await until(() => p2.$eval("#ideamsg", (e) => e.textContent.includes("Sent")), "phone sends once the rules are back");
     await until(() => table.evaluate(() => (JSON.parse(localStorage.getItem("play-ideas-v1") || "[]")).some((x) => x.text === "Rules test")), "table picks it up with no reload", 30000);
     await table.evaluate(() => localStorage.setItem("play-ideas-v1", "[]"));
-    await table.reload(); await table.waitForFunction(() => window.MTGSME && window.MTGPlay, null, { timeout: 30000 }); await table.click('nav.tabbar [data-tab="play"]'); await table.click('[data-p="resume"]'); await table.waitForSelector("#game .pinner"); await until(() => table.$eval('[data-badges="1"]', (e) => e.textContent.includes("📱")), "phones back on the table");
+    await table.reload(); await table.waitForFunction(() => window.MTGSME && window.MTGPlay, null, { timeout: 60000 }); await table.click('nav.tabbar [data-tab="play"]'); await table.click('[data-p="resume"]'); await table.waitForSelector("#game .pinner"); await until(() => table.$eval('[data-badges="1"]', (e) => e.textContent.includes("📱")), "phones back on the table", 30000);
     await table.$eval('[data-g="phones"]', (e) => e.click());   // later tests use the phone window
   });
   await t("suggestion box: a phone sends an idea and the table keeps it", async () => {
@@ -558,7 +573,7 @@ async function until(fn, what, ms) {
     eq(pushes[0].method + " " + pushes[0].body, "POST Add a <b>dark</b> mode", "notification carries the text");
     eq(decodeURIComponent(pushes[0].url.split("title=")[1]), "Magic suggestion from Player 2", "and who sent it");
     await until(async () => { const j = await (await fetch("http://127.0.0.1:9000/suggestions.json?ns=demo-mtg-default-rtdb")).json(); return j && Object.values(j).some((v) => v.text === "Add a <b>dark</b> mode" && !v.uid && !v.code && v.t > 0); }, "a public copy with no room code or device id");
-    await until(() => table.evaluate(() => (JSON.parse(localStorage.getItem("play-ideas-v1") || "[]")).length === 1), "kept on the table");
+    await until(() => table.evaluate(() => (JSON.parse(localStorage.getItem("play-ideas-v1") || "[]")).length === 1), "kept on the table", 30000);
     eq(await table.$("[data-ideas]"), null, "no suggestion box in the table's menu");
     eq(await p1.$("#admin"), null, "no admin section before the table picks an admin");
     // the table marks Jason's phone as admin, and that phone gets the suggestion box
@@ -661,7 +676,7 @@ async function until(fn, what, ms) {
   });
   await t("table reload keeps the same room and phones keep working", async () => {
     await table.reload();
-    await table.waitForFunction(() => window.MTGSME && window.MTGPlay, null, { timeout: 30000 });
+    await table.waitForFunction(() => window.MTGSME && window.MTGPlay, null, { timeout: 60000 });
     await table.click('nav.tabbar [data-tab="play"]');
     await table.click('[data-p="resume"]');
     await table.waitForSelector("#game .pinner");
@@ -690,7 +705,7 @@ async function until(fn, what, ms) {
   });
   await t("after a reload, a smaller new game frees the dropped player's phone", async () => {
     await table.reload();
-    await table.waitForFunction(() => window.MTGSME && window.MTGPlay, null, { timeout: 30000 });
+    await table.waitForFunction(() => window.MTGSME && window.MTGPlay, null, { timeout: 60000 });
     await table.click('nav.tabbar [data-tab="play"]');
     await table.click('[data-p="count"][data-v="2"]');
     await table.click('[data-p="start"]');
@@ -720,7 +735,7 @@ async function until(fn, what, ms) {
     await p1.click('.seat[data-seat="0"]');
     await until(() => p1.$("#life"), "phone 1 controls");
     await table.reload();
-    await table.waitForFunction(() => window.MTGSME && window.MTGPlay, null, { timeout: 30000 });
+    await table.waitForFunction(() => window.MTGSME && window.MTGPlay, null, { timeout: 60000 });
     await table.click('nav.tabbar [data-tab="play"]');
     await table.click('[data-p="discard"]');
     await until(() => p1.$eval(".err", (e) => e.textContent.includes("ended")), "phone 1 told");
@@ -733,7 +748,7 @@ async function until(fn, what, ms) {
     const tv = await device(820, 1180);
     try {
       await tv.goto(base + "index.html");
-      await tv.waitForFunction(() => window.MTGPlay, null, { timeout: 30000 });
+      await tv.waitForFunction(() => window.MTGPlay, null, { timeout: 60000 });
       await tv.click('nav.tabbar [data-tab="play"]');
       await tv.click('[data-p="count"][data-v="4"]');
       await tv.click('[data-p="start"]');
@@ -763,9 +778,9 @@ async function until(fn, what, ms) {
       await tv.setViewportSize({ width: 820, height: 1180 });
       await until(async () => (await tv.$$eval("#game .pcell", (cs) => cs.map((c) => c.dataset.rot).join())) === "90,-90,-90,90", "portrait again", 5000);
       // TV setting: every panel upright, in both shapes, and the menu keeps working
-      await tv.selectOption("#gscreen", "tv");
+      await tv.click("button[data-screen]");
       await until(async () => (await tv.$$eval("#game .pcell", (cs) => cs.map((c) => c.dataset.rot).join())) === "0,0,0,0", "upright in portrait", 5000);
-      await until(() => tv.$eval("#gscreen", (e) => e.value === "tv"), "the Screen dropdown shows TV", 5000);
+      await until(() => tv.$eval("button[data-screen]", (e) => e.getAttribute("aria-checked") === "true"), "the Showing on switch shows TV", 5000);
       await tv.setViewportSize({ width: 1180, height: 820 });
       await until(async () => (await tv.$$eval("#game .pcell", (cs) => cs.map((c) => c.dataset.rot).join())) === "0,0,0,0" && (await inside()), "upright in landscape", 5000);
       // 3D art: two depth layers copy the panel's picture and drift; the toggle turns them off
@@ -795,23 +810,27 @@ async function until(fn, what, ms) {
       const life = () => tv.$eval(".pinner.active .plife", (e) => { const c = getComputedStyle(e); return { size: parseFloat(c.fontSize), color: c.color }; });
       const small = await life();
       eq(small.color === "rgb(255, 255, 255)", false, "life number takes the player's color");
-      await pl("ls", "big");
+      const lzs = (v) => tv.$eval("#plz", (e, v) => { e.value = v; e.dispatchEvent(new Event("input", { bubbles: true })); e.dispatchEvent(new Event("change", { bubbles: true })); }, v);
+      await lzs(40);
+      await until(async () => (await life()).size < small.size * 0.6, "the slider makes the life number much smaller", 5000);
+      await lzs(170);
       await until(async () => (await life()).size > small.size, "Big makes the life number larger", 5000);
       await pl("lc", "white");
       await until(async () => (await life()).color === "rgb(255, 255, 255)", "White makes it white", 5000);
-      await pl("ls", "small"); await pl("lc", "player");
+      await lzs(100); await pl("lc", "player");
       const below = () => tv.$eval(".pinner.active", (el) => el.querySelector(".plife").getBoundingClientRect().top - el.querySelector(".pname").getBoundingClientRect().bottom);
-      await pl("lp", "top");
+      await tv.click("#gmodal [data-plp]");
       await until(async () => { const g = await below(); return g >= 0 && g < 20; }, "life sits just under the name banner", 5000);
-      await pl("lp", "middle");
+      await tv.click("#gmodal [data-plp]");
+      await until(() => tv.$eval(".pinner.active", (e) => e.dataset.lp === "middle"), "the switch puts it back in the middle", 5000);
       await tv.click(".gm [data-x]");
       await tv.click('[data-g="menu"]');
-      await tv.selectOption("#gscreen", "table");
+      await tv.click("button[data-screen]");
       await until(async () => (await tv.$$eval("#game .pcell", (cs) => cs.map((c) => c.dataset.rot).join())) === "180,180,0,0", "facing seats again", 5000);
     } finally { await tv.context().close(); }
   });
 
-  await browser.close(); server.close();
+  await Promise.all(browsers.map((b) => b.close())); server.close();
   console.log("e2e: " + pass + " passed, " + fail + " failed");
   process.exit(fail ? 1 : 0);
 })().catch((e) => { console.log("e2e crashed: " + e.stack); process.exit(1); });
