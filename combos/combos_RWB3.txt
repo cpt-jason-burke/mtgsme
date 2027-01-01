@@ -6791,14 +6791,18 @@ Notes: If you have a way to kill Evereth and {1}{B/R} available, you can do so a
 Cards: All-Out Assault + Appa, Loyal Sky Bison
 Color identity: RWB | Bracket: unknown | Popularity: 140 | Commander: legal
 Produces: Infinite combat phases; Infinite mana creatures you control can produce; Infinite storm count; Infinite untap of creatures you control
-Start: All-Out Assault (hand, battlefield); Appa, Loyal Sky Bison (battlefield: without summoning sickness and cannot be blocked and killed by an opponent)
-Prerequisites: Creatures you control can tap to produce at least {2}.
-Steps: Declare Appa as an attacker, triggering its ability, airbending All-Out Assault.
-  Move to your postcombat main phase, and activate any number of creatures by tapping them, adding at least {2}.
+Start: All-Out Assault (hand, battlefield); Appa, Loyal Sky Bison (battlefield)
+Prerequisites: Appa does not have summoning sickness.
+  An opponent cannot both block and kill Appa.
+  Creatures you control can tap to produce at least {2}.
+Steps: Declare Appa as an attacker.
+  Appa's ability triggers, and All-Out Assault's delayed ability triggers if this is the first time you attacked since it entered this turn.
+  Resolve the All-Out Assault trigger if applicable, untapping each creature you control.
+  Resolve Appa's ability, airbending All-Out Assault.
+  During your postcombat main phase, activate any number of creatures by tapping them, adding at least {2}.
   Cast All-Out Assault from exile by paying {2}.
-  When All-Out Assault enters, it triggers, causing you to get an additional combat and main phase after this one.
-  Move to your next combat phase. At the beginning of that phase, All-Out Assault triggers, untapping each creature you control.
-  Repeat.
+  When All-Out Assault enters, it triggers, causing you to get an additional combat and main phase after this one, then setting up a delayed triggered ability.
+  Move to your next combat phase and repeat.
 
 ## Combo 6676-7046
 Cards: Demonic Pact + Iroh, Tea Master

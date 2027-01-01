@@ -7539,7 +7539,7 @@ Steps: Activate Hulking Metamorph by paying {1}{U}, shuffling Hulking Metamorph 
 ## Combo 390-4004-7149
 Cards: Princess Yue + Wormfang Turtle + Hulking Metamorph
 Color identity: U | Bracket: unknown | Popularity: 370 | Commander: legal
-Produces: Infinite card draw; Near-infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Near-infinite draw triggers
+Produces: Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers
 Start: Princess Yue (battlefield: is not a land); Wormfang Turtle (battlefield); Hulking Metamorph (hand)
 Steps: Cast Hulking Metamorph by paying its mana cost. Choose to have it enter as a copy of Princess Yue.
   Put Hulking Metamorph into your graveyard due to the legend rule.
@@ -7551,7 +7551,7 @@ Steps: Cast Hulking Metamorph by paying its mana cost. Choose to have it enter a
 ## Combo 390-5282-7149
 Cards: Princess Yue + Wormfang Newt + Hulking Metamorph
 Color identity: U | Bracket: unknown | Popularity: 440 | Commander: legal | Mana needed: {2}{U}{U}
-Produces: Infinite card draw; Near-infinite +1/+1 counters on a creature; Near-infinite draw triggers; Infinite creature LTB; Infinite creature ETB; Infinite death triggers; Infinite landfall triggers
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite death triggers; Infinite landfall triggers
 Start: Princess Yue (battlefield: is not a land); Wormfang Newt (battlefield); Hulking Metamorph (hand)
 Steps: Cast Hulking Metamorph for its prototype cost by paying {2}{U}{U}. Choose to have it enter as a copy of Princess Yue.
   Put Hulking Metamorph into your graveyard due to the legend rule.
@@ -13457,7 +13457,7 @@ Steps: Activate up to seven lands you control by tapping them, adding at least {
 ## Combo 624-4004-7149
 Cards: Princess Yue + Wormfang Turtle + Phantasmal Image
 Color identity: U | Bracket: unknown | Popularity: 630 | Commander: legal
-Produces: Infinite card draw; Near-infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Near-infinite draw triggers
+Produces: Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers
 Start: Princess Yue (battlefield: is not a land); Wormfang Turtle (battlefield); Phantasmal Image (hand)
 Steps: Cast Phantasmal Image by paying its mana cost. Choose to have it enter as a copy of Princess Yue.
   Put Phantasmal Image into your graveyard due to the legend rule.
@@ -13469,7 +13469,7 @@ Steps: Cast Phantasmal Image by paying its mana cost. Choose to have it enter as
 ## Combo 624-5282-7149
 Cards: Princess Yue + Wormfang Newt + Phantasmal Image
 Color identity: U | Bracket: unknown | Popularity: 790 | Commander: legal | Mana needed: {1}{U}
-Produces: Infinite card draw; Near-infinite +1/+1 counters on a creature; Near-infinite draw triggers; Infinite creature LTB; Infinite creature ETB; Infinite death triggers; Infinite landfall triggers
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite death triggers; Infinite landfall triggers
 Start: Princess Yue (battlefield: is not a land); Wormfang Newt (battlefield); Phantasmal Image (hand)
 Steps: Cast Phantasmal Image by paying its mana cost. Choose to have it enter as a copy of Princess Yue.
   Put Phantasmal Image into your graveyard due to the legend rule.
@@ -15313,7 +15313,7 @@ Steps: At the beginning of your upkeep, Ghastly Mimicry triggers, creating a tok
 ## Combo 745-4004-7149
 Cards: Princess Yue + Wormfang Turtle + Mirrorhall Mimic // Ghastly Mimicry
 Color identity: U | Bracket: unknown | Popularity: 520 | Commander: legal
-Produces: Infinite card draw; Near-infinite +1/+1 counters on a creature; Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers; Near-infinite draw triggers
+Produces: Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite landfall triggers
 Start: Princess Yue (battlefield: is not a land); Wormfang Turtle (battlefield); Mirrorhall Mimic // Ghastly Mimicry (hand)
 Steps: Cast Mirrorhall Mimic by paying its mana cost. Choose to have it enter as a copy of Princess Yue.
   Put Mirrorhall Mimic into your graveyard due to the legend rule.
@@ -15325,7 +15325,7 @@ Steps: Cast Mirrorhall Mimic by paying its mana cost. Choose to have it enter as
 ## Combo 745-5282-7149
 Cards: Princess Yue + Wormfang Newt + Mirrorhall Mimic // Ghastly Mimicry
 Color identity: U | Bracket: unknown | Popularity: 610 | Commander: legal | Mana needed: {3}{U}
-Produces: Infinite card draw; Near-infinite +1/+1 counters on a creature; Near-infinite draw triggers; Infinite creature LTB; Infinite creature ETB; Infinite death triggers; Infinite landfall triggers
+Produces: Infinite creature LTB; Infinite creature ETB; Infinite death triggers; Infinite landfall triggers
 Start: Princess Yue (battlefield: is not a land); Wormfang Newt (battlefield); Mirrorhall Mimic // Ghastly Mimicry (hand)
 Steps: Cast Mirrorhall Mimic by paying its mana cost. Choose to have it enter as a copy of Princess Yue.
   Put Mirrorhall Mimic into your graveyard due to the legend rule.
@@ -33293,3 +33293,18 @@ Steps: Activate any number of lands by tapping them, adding at least {3}{U}{U}{U
   Repeat
 Notes: You can use artifacts or creatures instead if they happen to produce the needed amount of mana.
   If you net mana each loop, you can eventually return other instants/sorceries as desired. Assuming the mana you create can be used to cast those cards, you can then cast them infinitely.
+
+## Combo 1409-3542
+Cards: Palinchron + Deadeye Navigator
+Color identity: U | Bracket: unknown | Popularity: 7700 | Commander: legal
+Produces: Infinite mana lands you control can produce; Infinite untap of lands you control; Infinite creature ETB; Infinite creature LTB; Infinite blinking
+Start: Palinchron (battlefield); Deadeye Navigator (battlefield)
+Prerequisites: Deadeye Navigator paired with Palinchron.
+  You control up to seven lands that can tap to produce at least {1}{U}.
+Steps: Activate up to seven lands by tapping them, adding at least {1}{U}.
+  Activate Palinchron by paying {1}{U}, blinking it.
+  When Palinchron enters the battlefield, it and Deadeye Navigator's soulbond ability trigger.
+  Resolve the Palinchron trigger, untapping up to seven lands.
+  Resolve the Deadeye Navigator trigger, repairing it and Palinchron.
+  Repeat.
+Notes: If up to seven lands you control can tap to produce at least {2}{U}, this combo nets infinite mana.
