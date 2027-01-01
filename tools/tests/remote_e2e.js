@@ -480,6 +480,17 @@ async function until(fn, what, ms) {
     await table.click(".gm [data-x]");
     await p1.bringToFront();
     await until(() => p1.$eval("#tiltrow", (e) => e.hidden), "the switch hides again when tilt is off");
+    // each player's own life number and turn glow, set from their phone
+    await p1.click('button[data-plook="ls"][data-v="big"]');
+    await until(() => table.$eval('.pinner[data-pid="0"]', (e) => e.dataset.ls === "big"), "the phone makes its own life number big");
+    eq(await table.$eval('.pinner[data-pid="1"]', (e) => e.dataset.ls), "small", "other players keep theirs");
+    await until(() => p1.$eval('button[data-plook="ls"][data-v="big"]', (e) => e.classList.contains("on")), "the phone marks Big");
+    await p1.selectOption("#pgl", "red");
+    await until(() => table.$eval('.pinner[data-pid="0"]', (e) => e.dataset.gl === "red" && e.style.getPropertyValue("--glow") === "#ff4d4d"), "the phone picks its own turn glow color");
+    await p1.selectOption("#plc", "gold");
+    await until(() => table.$eval('.pinner[data-pid="0"]', (e) => e.dataset.lc === "gold"), "and its life number color");
+    await p1.click('button[data-plook="ls"][data-v="small"]'); await p1.selectOption("#pgl", "ember"); await p1.selectOption("#plc", "player");
+    await until(() => table.$eval('.pinner[data-pid="0"]', (e) => e.dataset.ls === "small" && e.dataset.gl === "ember" && e.dataset.lc === "player"), "and back");
     await p1.click("[data-art-close]");
   });
   await t("table's player menu shows the other arts too", async () => {
@@ -752,9 +763,9 @@ async function until(fn, what, ms) {
       await tv.setViewportSize({ width: 820, height: 1180 });
       await until(async () => (await tv.$$eval("#game .pcell", (cs) => cs.map((c) => c.dataset.rot).join())) === "90,-90,-90,90", "portrait again", 5000);
       // TV setting: every panel upright, in both shapes, and the menu keeps working
-      await tv.click('[data-screen="tv"]');
+      await tv.selectOption("#gscreen", "tv");
       await until(async () => (await tv.$$eval("#game .pcell", (cs) => cs.map((c) => c.dataset.rot).join())) === "0,0,0,0", "upright in portrait", 5000);
-      eq(await tv.$eval('[data-screen="tv"]', (e) => e.classList.contains("on")), true, "TV chip on");
+      await until(() => tv.$eval("#gscreen", (e) => e.value === "tv"), "the Screen dropdown shows TV", 5000);
       await tv.setViewportSize({ width: 1180, height: 820 });
       await until(async () => (await tv.$$eval("#game .pcell", (cs) => cs.map((c) => c.dataset.rot).join())) === "0,0,0,0" && (await inside()), "upright in landscape", 5000);
       // 3D art: two depth layers copy the panel's picture and drift; the toggle turns them off
@@ -770,25 +781,32 @@ async function until(fn, what, ms) {
       await until(async () => !(await depth()), "3D art turns off", 5000);
       await tv.click("button[data-depth]");
       await until(depth, "and back on", 5000);
-      await tv.click('[data-glow="red"]');
-      await until(() => tv.$eval("#game", (e) => e.dataset.glow === "red" && getComputedStyle(e.querySelector(".pinner.active") || e).boxShadow.includes("255, 77, 77")), "red turn glow", 5000);
+      // turn glow and life numbers are each player's own now, set here from that player's panel menu
+      await tv.click(".gm [data-x]");
+      const apid = await tv.$eval(".pinner.active", (e) => e.dataset.pid);
+      await tv.$eval('[data-menu="' + apid + '"]', (e) => e.click());
+      const pl = (k, v) => tv.selectOption('#gmodal select[data-plook="' + k + '"]', v);
+      await pl("gl", "red");
+      await until(() => tv.$eval(".pinner.active", (e) => e.dataset.gl === "red" && getComputedStyle(e).boxShadow.includes("255, 77, 77")), "red turn glow", 5000);
       eq(await tv.$eval(".pinner.active", (e) => getComputedStyle(e, "::before").boxShadow.includes("255, 77, 77") && getComputedStyle(e, "::before").zIndex === "1"), true, "turn ring sits above the background art");
-      await tv.click('[data-glow="off"]');
+      await pl("gl", "off");
       await until(() => tv.$eval(".pinner.active", (e) => getComputedStyle(e).boxShadow === "none"), "glow off", 5000);
-      await tv.click('[data-glow="ember"]');
-      const life = () => tv.$eval(".plife", (e) => { const c = getComputedStyle(e); return { size: parseFloat(c.fontSize), color: c.color }; });
+      await pl("gl", "ember");
+      const life = () => tv.$eval(".pinner.active .plife", (e) => { const c = getComputedStyle(e); return { size: parseFloat(c.fontSize), color: c.color }; });
       const small = await life();
       eq(small.color === "rgb(255, 255, 255)", false, "life number takes the player's color");
-      await tv.click('[data-lsize="big"]');
+      await pl("ls", "big");
       await until(async () => (await life()).size > small.size, "Big makes the life number larger", 5000);
-      await tv.click('[data-lcolor="white"]');
+      await pl("lc", "white");
       await until(async () => (await life()).color === "rgb(255, 255, 255)", "White makes it white", 5000);
-      await tv.click('[data-lsize="small"]'); await tv.click('[data-lcolor="player"]');
-      const below = () => tv.$eval(".pinner", (el) => el.querySelector(".plife").getBoundingClientRect().top - el.querySelector(".pname").getBoundingClientRect().bottom);
-      await tv.click('[data-lpos="top"]');
+      await pl("ls", "small"); await pl("lc", "player");
+      const below = () => tv.$eval(".pinner.active", (el) => el.querySelector(".plife").getBoundingClientRect().top - el.querySelector(".pname").getBoundingClientRect().bottom);
+      await pl("lp", "top");
       await until(async () => { const g = await below(); return g >= 0 && g < 20; }, "life sits just under the name banner", 5000);
-      await tv.click('[data-lpos="middle"]');
-      await tv.click('[data-screen="table"]');
+      await pl("lp", "middle");
+      await tv.click(".gm [data-x]");
+      await tv.click('[data-g="menu"]');
+      await tv.selectOption("#gscreen", "table");
       await until(async () => (await tv.$$eval("#game .pcell", (cs) => cs.map((c) => c.dataset.rot).join())) === "180,180,0,0", "facing seats again", 5000);
     } finally { await tv.context().close(); }
   });
