@@ -378,6 +378,45 @@ async function until(fn, what, ms) {
     await p1.click("[data-art-close]");
     await until(async () => !(await p1.$(".artpick")), "Done closes it");
   });
+  await t("phone's Look & seat tab sets color, panel direction and tilt", async () => {
+    const sv = () => table.evaluate(() => { const o = JSON.parse(localStorage.getItem("play-opts-v1") || "{}"), k = (innerHeight >= innerWidth ? "p" : "l") + JSON.parse(localStorage.getItem("game-v1")).players.length; return ((o.seatView || {})[k] || [])[0] || {}; });
+    await p1.bringToFront();
+    await p1.click('[data-a="art"]');
+    await p1.click('[data-ptab="look"]');
+    await until(() => p1.$eval('[data-pane="look"]', (e) => !e.hidden), "the Look tab opens");
+    eq(await p1.$eval('[data-pane="art"]', (e) => e.hidden), true, "the Art tab hides");
+    eq(await p1.$eval("#pname", (e) => e.value), "Jason", "name filled in");
+    eq(await p1.$eval("#tiltrow", (e) => e.hidden), true, "no tilt switch while the table has tilt off");
+    await p1.$eval("#phue", (e) => { e.value = 60; e.dispatchEvent(new Event("input", { bubbles: true })); });
+    await until(() => table.$eval('.pinner[data-pid="0"]', (e) => e.style.getPropertyValue("--pc") === "#4a7fcf"), "the table panel takes the new color");
+    await p1.waitForTimeout(400);
+    eq(await p1.$eval("#phue", (e) => +e.value), 60, "the color slider stays where it was put");
+    await p1.click('[data-turn="2"]');
+    await until(async () => (await sv()).turn === 180, "the table turns the panel upside down");
+    await until(() => p1.$eval('[data-turn="2"]', (e) => e.classList.contains("on")), "the phone marks Upside down");
+    await p1.click('[data-turn="0"]');
+    await until(async () => !(await sv()).turn, "and back to its seat");
+    // the tilt switch shows once the table has tilted panels on
+    await table.bringToFront();
+    await table.click('[data-g="menu"]');
+    await table.click("[data-tilt]");
+    await table.click(".gm [data-x]");
+    await p1.bringToFront();
+    await until(() => p1.$eval("#tiltrow", (e) => !e.hidden), "the tilt switch shows");
+    eq(await p1.$eval("#ptilt", (e) => e.checked), true, "tilted by default");
+    await p1.click("#ptilt");
+    await until(async () => (await sv()).off === true, "the table stops tilting that panel");
+    await p1.click("#ptilt");
+    await until(async () => (await sv()).off === false, "and tilts it again");
+    if (process.env.SHOTS) await p1.screenshot({ path: path.join(process.env.SHOTS, "phone-look.png") });
+    await table.bringToFront();
+    await table.click('[data-g="menu"]');
+    await table.click("[data-tilt]");
+    await table.click(".gm [data-x]");
+    await p1.bringToFront();
+    await until(() => p1.$eval("#tiltrow", (e) => e.hidden), "the switch hides again when tilt is off");
+    await p1.click("[data-art-close]");
+  });
   await t("table's player menu shows the other arts too", async () => {
     const pr = (set, num, ill) => ({ name: "Solemn Simulacrum", set, set_name: set.toUpperCase() + " set", collector_number: num, released_at: "2020-01-01", illustration_id: ill,
       image_uris: { art_crop: "data:image/gif;base64,R0lGODlhAQABAAAAACw=", small: "", normal: "" }, prices: {} });

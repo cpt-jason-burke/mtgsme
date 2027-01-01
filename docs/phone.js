@@ -193,7 +193,7 @@
     const keepScroll = window.scrollY;
     app.innerHTML =
       '<div class="me" style="--pc:' + me.color + '"><div class="bg" data-art="' + esc(waits.art ? waits.art.v : me.art) + '" style="background-position:' + posCss(me) + '"></div>' +
-        '<div class="top"><button class="name" data-a="rename">' + esc(waits.name ? waits.name.v : me.name) + ' ✎</button><span class="topr"><button class="artbtn" data-a="art">🖼 Background</button><span class="dot' + (online ? "" : " off") + '" title="' + (online ? "Connected" : "Reconnecting") + '"></span></span></div>' +
+        '<div class="top"><button class="name" data-a="rename">' + esc(waits.name ? waits.name.v : me.name) + ' ✎</button><span class="topr"><button class="artbtn" data-a="art">🎨 My panel</button><span class="dot' + (online ? "" : " off") + '" title="' + (online ? "Connected" : "Reconnecting") + '"></span></span></div>' +
         '<div id="lost">' + lostHTML(me, why) + "</div>" +
         '<div class="liferow"><button class="lb" data-d="-1" aria-label="Lose 1 life. Hold to lose 10 at a time.">−</button><div class="life"><span id="life">' + esc(me.life) + '</span><span class="delta" id="delta"></span></div><button class="lb" data-d="1" aria-label="Gain 1 life. Hold to gain 10 at a time.">+</button></div>' +
         (msg ? '<p class="err" id="pmsg">' + esc(msg) + "</p>" : "") +
@@ -266,14 +266,15 @@
     closeArt();
     artBox = document.createElement("div");
     artBox.className = "artpick";
-    artBox.innerHTML = '<div class="artcard" role="dialog" aria-label="Background art"><label for="artq">Background art</label>' +
+    artBox.innerHTML = '<div class="artcard" role="dialog" aria-label="My panel"><div class="ptabs" role="tablist"><button role="tab" data-ptab="art" class="on" aria-selected="true">🖼 Art</button><button role="tab" data-ptab="look" aria-selected="false">🎨 Look &amp; seat</button></div>' +
+      '<div class="ppane" data-pane="look" hidden>' + lookHTML() + '</div><div class="ppane" data-pane="art"><label for="artq">Background art</label>' +
       '<input id="artq" placeholder="Search any card name" autocomplete="off" autocapitalize="none" spellcheck="false">' +
       '<div class="artres" id="artres"></div>' +
       '<div class="artpos" id="artpos" hidden><label for="arty">Picture position</label><div class="mute small">Slide to choose which part of the art shows on the table.</div>' +
       '<div class="artprev" id="artprev"></div><input type="range" id="arty" min="0" max="100" step="5" aria-label="Move the picture up or down"></div>' +
-      '<div class="artcmd" id="artcmd" hidden><label class="cmdtoggle"><input type="checkbox" id="iscmd"> This card is my commander</label>' +
+      '<div class="artcmd" id="artcmd" hidden><label class="sw"><span><b>This card is my commander</b></span><input type="checkbox" class="switch" id="iscmd" role="switch"></label>' +
       '<div class="mute small">Your commander\'s name shows under your name on the table.</div><div id="partnerrow"></div></div>' +
-      '<div class="artfoot"><button data-art-clear>Remove background</button><button data-art-close>Done</button></div></div>';
+      '</div><div class="artfoot"><button data-art-clear>Remove background</button><button data-art-close>Done</button></div></div>';
     document.body.appendChild(artBox);
     const q = artBox.querySelector("#artq"), res = artBox.querySelector("#artres");
     q.addEventListener("input", () => {
@@ -289,6 +290,10 @@
       // Only Done closes it. On iPhone and iPad, the tap on a result first hides the keyboard, the
       // page moves, and the tap can land on the dimmed area beside the list.
       if (e.target.closest("[data-art-close]")) return closeArt();
+      const tb = e.target.closest("[data-ptab]");
+      if (tb) return showPane(tb.dataset.ptab);
+      const tn = e.target.closest("[data-turn]");
+      if (tn) { lookSet("turn", +tn.dataset.turn * 90); return send({ a: "art", k: "turn", d: +tn.dataset.turn }); }
       if (e.target.closest("[data-partner]")) {
         partnerMode = true; res.innerHTML = '<p class="artname">Search your partner commander <button class="addpartner" data-partner-cancel>Cancel</button></p>';
         q.value = ""; q.placeholder = "Search your partner's name"; q.focus(); return;
@@ -325,8 +330,75 @@
       expect("isCmd", on ? true : "", on ? "commander" : "commander setting");
       send({ a: "art", k: "c", d: on ? 1 : 0 });
     });
+    artBox.querySelector("#phue").addEventListener("input", (e) => {
+      lookSet("hue", +e.target.value); huePreview();
+      clearTimeout(hueSend); hueSend = setTimeout(() => send({ a: "art", k: "hue", d: +e.target.value - 50 }), 250);
+    });
+    artBox.querySelector("#ptilt").addEventListener("change", (e) => { lookSet("toff", !e.target.checked); send({ a: "art", k: "tilt", d: e.target.checked ? 1 : 0 }); });
+    const pn = artBox.querySelector("#pname");
+    pn.addEventListener("change", () => {
+      const me = P(mySeat()); if (!me) return;
+      const v = cut(pn.value.trim(), 40);
+      if (!v || v === me.name) { pn.value = me.name; return; }
+      expect("name", v, "name"); send({ a: "name", s: v });
+    });
+    pn.addEventListener("keydown", (e) => { if (e.key === "Enter") pn.blur(); });
     posSync(P(mySeat()));
     q.focus();
+  }
+  function showPane(k) {
+    if (!artBox) return;
+    artBox.querySelectorAll("[data-ptab]").forEach((b) => { const on = b.dataset.ptab === k; b.classList.toggle("on", on); b.setAttribute("aria-selected", on); });
+    artBox.querySelectorAll("[data-pane]").forEach((el) => { el.hidden = el.dataset.pane !== k; });
+    if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+    if (k === "look") lookSync(P(mySeat()));
+  }
+  // ---------- look & seat: name, color, and which way the panel faces on the table ----------
+  const TURNS = [["As seated", "⬆"], ["Turn right", "➡"], ["Upside down", "⬇"], ["Turn left", "⬅"]];
+  function lookHTML() {
+    return '<label for="pname">Name</label><input id="pname" maxlength="40" autocomplete="off" enterkeyhint="done">' +
+      '<label for="phue" class="lk">Color</label><div class="hueprev" id="hueprev"><span></span></div>' +
+      '<input type="range" id="phue" class="hue" min="0" max="100" step="1" aria-label="Your panel color">' +
+      '<div id="seatctl"><label class="lk">Panel direction</label><div class="mute small">Turn your panel on the table until its numbers face you.</div>' +
+      '<div class="seg" role="radiogroup">' + TURNS.map(([l, i], n) => '<button role="radio" data-turn="' + n + '"><b>' + i + "</b>" + l + "</button>").join("") + "</div>" +
+      '<label class="sw" id="tiltrow"><span><b>Tilt my panel</b><span class="mute small">Leans your panel toward your seat.</span></span><input type="checkbox" class="switch" id="ptilt" role="switch"></label></div>' +
+      '<p class="mute small" id="tvnote" hidden>The table is showing the TV view, so panels don\'t turn or tilt right now.</p>';
+  }
+  // A change on this phone counts for a few seconds, until the table has it.
+  let lookLocal = {}, hueSend = 0;
+  function lookSet(k, v) { lookLocal[k] = { v, seat: mySeat(), until: Date.now() + 5000 }; lookSync(P(mySeat())); }
+  function lookVal(me, k, real) {
+    const l = lookLocal[k];
+    if (l && (l.seat !== mySeat() || Date.now() > l.until || l.v === real)) delete lookLocal[k];
+    return lookLocal[k] ? lookLocal[k].v : real;
+  }
+  // The color's place on the slider, read back from its hex.
+  function hexHue(c) {
+    const m = /^#([0-9a-f]{6})$/i.exec(c || ""); if (!m) return 0;
+    const [r, g, b] = [0, 2, 4].map((i) => parseInt(m[1].slice(i, i + 2), 16) / 255), mx = Math.max(r, g, b), mn = Math.min(r, g, b), d = mx - mn;
+    if (!d) return 0;
+    const h = mx === r ? ((g - b) / d) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4;
+    return Math.round((((h * 60) + 360) % 360) / 3.6);
+  }
+  function huePreview() {
+    const el = artBox && artBox.querySelector("#hueprev"), hs = artBox && artBox.querySelector("#phue"); if (!el || !hs) return;
+    el.style.setProperty("--pc", "hsl(" + Math.round(+hs.value * 3.6) + " 58% 55%)");
+    el.firstChild.textContent = (artBox.querySelector("#pname").value || "").trim() || "Your panel";
+  }
+  function lookSync(me) {
+    const box = artBox && artBox.querySelector('[data-pane="look"]'); if (!box || !me) return;
+    const look = (st() || {}).look || {};
+    const pn = box.querySelector("#pname"), name = waits.name ? waits.name.v : me.name;
+    if (document.activeElement !== pn && pn.value !== name) pn.value = name;
+    const hs = box.querySelector("#phue"), hue = lookVal(me, "hue", hexHue(me.color));
+    if (document.activeElement !== hs && !lookLocal.hue) hs.value = hue;
+    huePreview();
+    box.querySelector("#seatctl").hidden = !!look.tv;
+    box.querySelector("#tvnote").hidden = !look.tv;
+    const turn = lookVal(me, "turn", me.turn || 0);
+    box.querySelectorAll("[data-turn]").forEach((b) => { const on = +b.dataset.turn * 90 === turn; b.classList.toggle("on", on); b.setAttribute("aria-checked", on); });
+    box.querySelector("#tiltrow").hidden = !look.tilt;
+    const off = lookVal(me, "toff", !!me.toff), cb = box.querySelector("#ptilt"); if (cb.checked !== !off) cb.checked = !off;
   }
   function endPartner() {
     partnerMode = false;
@@ -362,7 +434,7 @@
   }
   const posCss = (me) => { const y = yOf(me); return yLocal || (me && me.artY != null) ? y + "% " + y + "%" : "center 30%"; };
   function posSync(me) {
-    cmdSync(me);
+    cmdSync(me); lookSync(me);
     const box = artBox && artBox.querySelector("#artpos"); if (!box) return;
     const art = waits.art ? waits.art.v : me && me.art || "";
     box.hidden = !art;

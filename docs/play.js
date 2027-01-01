@@ -377,6 +377,7 @@
   function setSeatView(i, ch) {
     const all = opts.seatView = opts.seatView || {}, list = all[viewKey()] = all[viewKey()] || [];
     list[i] = { ...seatView(i), ...ch }; store.set(OPTS, opts);
+    if (host && host.code && game) host.publish();   // phones show each player's panel direction
   }
   // A spot's turn of its panel, in quarter turns, kept between -90 and 180.
   const turnRot = (r) => { r = ((r % 360) + 360) % 360; return r > 180 ? r - 360 : r; };
@@ -771,7 +772,7 @@
       if (t.dataset.lsize) { opts.lsize = t.dataset.lsize === "big" ? "big" : "small"; store.set(OPTS, opts); setGlow(); return gameMenu(); }
       if (t.dataset.lpos) { opts.lpos = t.dataset.lpos === "top" ? "top" : "middle"; store.set(OPTS, opts); setGlow(); return gameMenu(); }
       if (t.dataset.lcolor) { opts.lcolor = ["player", "white", "gold"].includes(t.dataset.lcolor) ? t.dataset.lcolor : "player"; store.set(OPTS, opts); setGlow(); return gameMenu(); }
-      if (t.dataset.screen) { opts.screen = t.dataset.screen; store.set(OPTS, opts); render(); return gameMenu(); }
+      if (t.dataset.screen) { opts.screen = t.dataset.screen; store.set(OPTS, opts); render(); if (host && host.code && game) host.publish(); return gameMenu(); }
       if (t.dataset.snd !== undefined) {
         opts.sounds = opts.sounds === false; store.set(OPTS, opts);
         if (window.MTGPlaySounds) { if (opts.sounds) MTGPlaySounds.unlock(); else MTGPlaySounds.sleep(); }
@@ -783,7 +784,7 @@
       if (t.dataset.tvfx !== undefined) { opts.tvfx = opts.tvfx === false; store.set(OPTS, opts); setGlow(); return gameMenu(); }
       if (t.dataset.depth !== undefined) { opts.depth = opts.depth === false; store.set(OPTS, opts); setGlow(); return gameMenu(); }
       if (t.dataset.tlook) { opts.tlook = t.dataset.tlook === "plain" ? "plain" : "bold"; store.set(OPTS, opts); setGlow(); return gameMenu(); }
-      if (t.dataset.tilt !== undefined) { opts.tilt = !opts.tilt; store.set(OPTS, opts); sizePanels(); return gameMenu(); }
+      if (t.dataset.tilt !== undefined) { opts.tilt = !opts.tilt; store.set(OPTS, opts); sizePanels(); if (host && host.code && game) host.publish(); return gameMenu(); }
     }, "gm-wide");
     const tr = $("#gtilt");
     if (tr) tr.addEventListener("input", () => { opts.tiltAmt = +tr.value; store.set(OPTS, opts); sizePanels(); });
@@ -855,11 +856,18 @@
     const c = game.clock;
     return {
       life: game.life, day: game.day || "",
-      players: game.players.map((p) => ({ id: p.id, name: p.name, color: p.color, art: p.art || "", art2: p.art2 || "", artY: artY(p), isCmd: !!p.isCmd, ci: cmdColors(p), life: p.life, c: p.c, cmd: p.cmd, ko: !!p.ko, scoop: !!(p.ko && p.scoop) })),
+      look: { tv: opts.screen === "tv", tilt: !!opts.tilt },
+      players: game.players.map((p, i) => ({ id: p.id, name: p.name, color: p.color, turn: seatView(i).turn, toff: seatView(i).off, art: p.art || "", art2: p.art2 || "", artY: artY(p), isCmd: !!p.isCmd, ci: cmdColors(p), life: p.life, c: p.c, cmd: p.cmd, ko: !!p.ko, scoop: !!(p.ko && p.scoop) })),
       threat: Object.assign({}, game.threat || {}),
       whispers: (game.whispers || []).slice(-WKEEP),
       clock: { on: !!c.on, active: c.active, holder: c.holder, running: !!c.running, turn: c.turn, undo: undoOpen() ? undoPass.by : -1, tot: Math.round(totalMark().tot), since: c.running ? totalMark().at : 0 },
     };
+  }
+  // A color from the phone's slider, as a hex like the table's own swatches.
+  function hueHex(h) {
+    const s = 0.58, l = 0.55, k = (n) => (n + h / 30) % 12, a = s * Math.min(l, 1 - l);
+    const f = (n) => Math.round(255 * (l - a * Math.max(-1, Math.min(k(n) - 3, 9 - k(n), 1)))).toString(16).padStart(2, "0");
+    return "#" + f(0) + f(8) + f(4);
   }
   function applyRemote(op, pid) {
     if (!game || !P(pid)) return;
@@ -905,6 +913,17 @@
       // the phone's "this is my commander" switch
       const on = d > 0; if (on === !!P(pid).isCmd) return;
       P(pid).isCmd = on; save(); setBanner(pid); flashPanel(pid);
+    } else if (op.a === "art" && op.k === "hue") {
+      // the phone's color slider: d is -50..50, round the color wheel
+      const c = hueHex(Math.round((d + 50) * 3.6)); if (c === P(pid).color) return;
+      P(pid).color = c; save(); render();
+    } else if (op.a === "art" && (op.k === "turn" || op.k === "tilt")) {
+      // the phone's panel direction and tilt; they belong to the spot on the table, like the table's own buttons
+      if (opts.screen === "tv") return;
+      const seat = game.players.indexOf(P(pid)), sv = seatView(seat);
+      if (op.k === "turn") { const t = (((d % 4) + 4) % 4) * 90; if (t === sv.turn) return; setSeatView(seat, { turn: t }); render(); }
+      else { if (!opts.tilt) return; const off = d <= 0; if (off === sv.off) return; setSeatView(seat, { off }); sizePanels(); }
+      flashPanel(pid); save();
     } else if (op.a === "art" && op.k === "p") {
       // the phone's partner commander; an empty name removes it
       const n = Array.from(String(op.n || "").replace(/[\u0000-\u001f]/g, "").trim()).slice(0, 150).join("") || null;

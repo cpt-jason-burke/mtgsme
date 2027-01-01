@@ -58,6 +58,24 @@ h2{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute
 .artres{display:flex;flex-direction:column;gap:6px;margin-top:10px;max-height:50vh;overflow:auto}
 .artres button{text-align:left;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:10px 12px}.artres button:active{background:rgba(143,224,166,.25);border-color:#8fe0a6}
 .artfoot{display:flex;justify-content:space-between;margin-top:12px}
+.ptabs{display:flex;gap:6px;background:#0f0f12;border-radius:12px;padding:4px;margin-bottom:14px}
+.ptabs button{flex:1;border:0;border-radius:9px;background:none;color:var(--mute);padding:9px 6px;font-weight:700}
+.ptabs button.on{background:#2a2a31;color:inherit;box-shadow:0 1px 0 rgba(255,255,255,.08)}
+.artcard label.lk{margin-top:16px}
+.hue{-webkit-appearance:none;appearance:none;width:100%;height:30px;border-radius:15px;padding:0!important;margin-top:8px;border:1px solid rgba(255,255,255,.2)!important;background:linear-gradient(90deg,hsl(0 58% 55%),hsl(60 58% 55%),hsl(120 58% 55%),hsl(180 58% 55%),hsl(240 58% 55%),hsl(300 58% 55%),hsl(360 58% 55%))!important}
+.hue::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;border-radius:50%;background:#fff;border:3px solid #1b1b1f;box-shadow:0 1px 4px rgba(0,0,0,.6)}
+.hue::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:#fff;border:3px solid #1b1b1f}
+.hueprev{height:44px;border-radius:12px;display:flex;align-items:center;padding:0 14px;font-weight:800;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.6);background:linear-gradient(90deg,var(--pc),color-mix(in srgb,var(--pc) 35%,#000));border:1px solid color-mix(in srgb,var(--pc) 60%,#fff)}
+.hueprev span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.seg{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;background:#0f0f12;border-radius:12px;padding:4px;margin-top:8px}
+.seg button{border:0;border-radius:9px;background:none;color:var(--mute);padding:8px 2px;font-size:12px;line-height:1.2}
+.seg button b{display:block;font-size:20px;margin-bottom:2px}
+.seg button.on{background:var(--ember);color:#fff}
+.artcard label.sw{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:14px 0 0;font-weight:400}
+.sw>span{display:flex;flex-direction:column;gap:2px}
+input.switch{-webkit-appearance:none;appearance:none;flex:none;width:52px!important;height:30px;padding:0!important;border-radius:15px!important;background:#3a3a42!important;border:0!important;position:relative;transition:background .2s;margin:0}
+input.switch::before{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.5);transition:transform .2s}
+input.switch:checked{background:var(--ember)!important}input.switch:checked::before{transform:translateX(22px)}
 .artname{margin:2px 0 8px}
 .artgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
 .artres .alt{position:relative;aspect-ratio:4/3;padding:0;border:2px solid transparent;border-radius:10px;background:#222 center/cover;overflow:hidden}
