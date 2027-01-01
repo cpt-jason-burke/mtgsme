@@ -247,7 +247,7 @@
       const nt = window.MTGSME_NTFY;
       if (nt) fetch(nt + "?title=" + encodeURIComponent("Magic suggestion" + (who ? " from " + who : "")), { method: "POST", body: text }).catch(() => {});
     };
-    p.send = (op) => c.F.push(roomRef(c, p.code, "ops"), Object.assign({ uid: c.uid, t: c.F.serverTimestamp() }, op));
+    p.send = (op) => c.F.push(roomRef(c, p.code, "ops"), Object.assign({}, op, { uid: c.uid, t: c.F.serverTimestamp() }));
     p.leave = async (room) => {
       stopListening();
       if (!c || !p.code) return;

@@ -1,5 +1,6 @@
 /* MTGSME Play: themed sound effects for the table (host) screen only. Phones never load this file.
- * Every sound is made on the spot with the Web Audio API, so there are no sound files to download.
+ * Most sounds are real recordings (docs/sounds/, all CC0, sources in docs/sounds/SOURCES.md), loaded after the
+ * first tap. Until a recording has loaded, or if it can't load, the sound made on the spot with Web Audio plays.
  * A counter's sound plays when it goes up, or when a flag (Monarch, Initiative, City's blessing) is gained,
  * whether the tap came from the table or from a phone remote.
  * Browsers only allow sound after someone has tapped the page, so the table unlocks it on the first tap. */
@@ -23,7 +24,7 @@
   const resume = () => ctx.resume().then(() => { if (!awake) ctx.suspend().catch(() => {}); });
   function unlock() {
     const c = ac(); if (!c) return Promise.resolve();
-    awake = true;
+    awake = true; loadAll();
     if (c.state === "running") return Promise.resolve();
     return resume().catch(() => {});
   }
@@ -32,6 +33,25 @@
   function sleep() { awake = false; if (ctx && ctx.state === "running") ctx.suspend().catch(() => {}); }
   // After a sleep or a call, tries to start again; only works where the browser allows it without a tap.
   function wake() { if (ctx && awake && ctx.state !== "running" && ctx.state !== "closed") resume().catch(() => {}); }
+
+  // ---------- recordings ----------
+  const FILES = ["monarch", "initiative", "blessing", "poison", "tick", "energy", "exp", "treasure", "tax", "fart", "boo"];
+  const VER = "45.1", bufs = {}; let loading = false;
+  function loadAll() {
+    if (loading || !ctx || !window.fetch) return; loading = true;
+    FILES.forEach((n) => {
+      fetch(new URL("sounds/" + n + ".mp3?v=" + VER, document.baseURI)).then((r) => (r.ok ? r.arrayBuffer() : Promise.reject()))
+        .then((a) => new Promise((ok, no) => ctx.decodeAudioData(a, ok, no))).then((b) => { bufs[n] = b; }).catch(() => {});
+    });
+  }
+  // Plays a recording at t; rate changes its speed and pitch. Returns false when it isn't loaded yet.
+  function smp(n, t, rate, gain) {
+    const b = bufs[n]; if (!b) return false;
+    const s = ctx.createBufferSource(), g = ctx.createGain();
+    s.buffer = b; s.playbackRate.value = rate || 1; g.gain.value = gain == null ? 1 : gain;
+    s.connect(g); g.connect(out); s.start(t);
+    return true;
+  }
 
   // ---------- building blocks ----------
   // A gain envelope: silent, up to peak in a, then down to nothing by the end.
@@ -89,7 +109,7 @@
   }
 
   // ---------- the sounds ----------
-  const SOUNDS = {
+  const SYNTH = {
     // Monarch: a short royal trumpet fanfare
     monarch(t) {
       [[67, 0, 0.13], [67, 0.15, 0.13], [67, 0.3, 0.13], [72, 0.45, 0.75]].forEach(([n, at, d]) => brass(n, t + at, d));
@@ -180,6 +200,31 @@
     },
   };
 
+  // The recordings, each falling back to its made-on-the-spot sound.
+  const REAL = {
+    monarch: (t) => smp("monarch", t),                       // a brass fanfare
+    initiative: (t) => smp("initiative", t),                 // a big war drum
+    blessing: (t) => smp("blessing", t, 0.5) && (smp("blessing", t + 0.45, 0.63, 0.7), smp("blessing", t + 0.9, 0.75, 0.55), true),   // one real bell, rung at three sizes
+    poison: (t) => smp("poison", t),                         // a pot bubbling
+    rad: (t) => {                                            // a real click, at a Geiger counter's random pace, faster and faster
+      if (!bufs.tick) return false;
+      for (let at = t, i = 0; at < t + 1.5 && i < 60; i++) {
+        smp("tick", at, 0.85 + Math.random() * 0.35, 0.5 + Math.random() * 0.5);
+        const mean = Math.max(0.018, 0.16 - (at - t) * 0.11);
+        at += -Math.log(1 - Math.random()) * mean + 0.004;
+      }
+      return true;
+    },
+    energy: (t) => smp("energy", t) && (smp("energy", t + 0.13, 1.15, 0.7), true),
+    exp: (t) => smp("exp", t),                               // a magic shimmer
+    treasure: (t) => smp("treasure", t),                     // a cash register, ka-ching
+    tax: (t) => smp("tax", t),                               // a coin dropping
+    fart: (t) => smp("fart", t),
+    boo: (t) => smp("boo", t),
+  };
+  const SOUNDS = {};
+  Object.keys(SYNTH).forEach((k) => { SOUNDS[k] = (t) => { if (!(REAL[k] && REAL[k](t))) SYNTH[k](t); }; });
+
   // Plays a counter's sound. Returns false if sound isn't unlocked yet or the counter has none.
   // force: a preview from the menu, which always plays. who: the player, so two players' gains both sound.
   function play(k, force, who) {
@@ -194,5 +239,11 @@
     resume().then(() => { if (Date.now() - now < 800 && ready()) go(); }).catch(() => {});
     return false;
   }
-  window.MTGPlaySounds = { play, unlock, ready, sleep, wake, has: (k) => !!SOUNDS[k] };
+  // For the sound preview page: plays the made-on-the-spot version, or the recording, of one sound.
+  function preview(k, which) {
+    if (!ctx || !SYNTH[k]) return false; const t = ctx.currentTime + 0.02;
+    if (which === "synth") SYNTH[k](t); else if (!(REAL[k] && REAL[k](t))) return false;
+    return true;
+  }
+  window.MTGPlaySounds = { play, unlock, ready, sleep, wake, has: (k) => !!SOUNDS[k], preview, loaded: (n) => !!bufs[n] };
 })();

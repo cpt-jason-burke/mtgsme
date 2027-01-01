@@ -154,6 +154,12 @@
   // Each opponent's commander (and partner) with its colors, when they've marked their art as their commander.
   const PIP = { W: "White", U: "Blue", B: "Black", R: "Red", G: "Green" };
   const cmdName = (v) => String(v || "").replace(/@[^@]*$/, "");
+  // my own partner and commander names, counting a change the table hasn't confirmed yet
+  const myArt2 = (me) => { const a = (waits.art2 ? waits.art2.v : me.art2) || ""; return a && (waits.art ? waits.art.v : me.art) ? a : ""; };
+  const myCmdLine = (me) => {
+    const art = waits.art ? waits.art.v : me.art, on = waits.isCmd ? !!waits.isCmd.v : !!me.isCmd;
+    return on && art ? [art, myArt2(me)].filter(Boolean).map(cmdName).join(" & ") : "";
+  };
   function oppCmdsHTML(opps) {
     const list = opps.filter((q) => q.isCmd && q.art);
     if (!list.length) return "";
@@ -192,8 +198,10 @@
     const c = me.c || {};
     const keepScroll = window.scrollY;
     app.innerHTML =
-      '<div class="me" style="--pc:' + me.color + '"><div class="bg" data-art="' + esc(waits.art ? waits.art.v : me.art) + '" style="background-position:' + posCss(me) + '"></div>' +
-        '<div class="top"><button class="name" data-a="rename">' + esc(waits.name ? waits.name.v : me.name) + ' ✎</button><span class="topr"><button class="artbtn" data-a="art">🖼 Background</button><span class="dot' + (online ? "" : " off") + '" title="' + (online ? "Connected" : "Reconnecting") + '"></span></span></div>' +
+      '<div class="me" style="--pc:' + me.color + '"><div class="bg' + (myArt2(me) ? " split" : "") + '" data-art="' + esc(waits.art ? waits.art.v : me.art) + '" style="background-position:' + posCss(me) + '"></div>' +
+        (myArt2(me) ? '<div class="bg2" data-art="' + esc(myArt2(me)) + '"></div>' : "") +
+        '<div class="top"><button class="name" data-a="rename">' + esc(waits.name ? waits.name.v : me.name) + ' ✎</button><span class="topr"><button class="artbtn" data-a="art">🎨 My panel</button><span class="dot' + (online ? "" : " off") + '" title="' + (online ? "Connected" : "Reconnecting") + '"></span></span></div>' +
+        (myCmdLine(me) ? '<div class="mycmd">' + esc(myCmdLine(me)) + "</div>" : "") +
         '<div id="lost">' + lostHTML(me, why) + "</div>" +
         '<div class="liferow"><button class="lb" data-d="-1" aria-label="Lose 1 life. Hold to lose 10 at a time.">−</button><div class="life"><span id="life">' + esc(me.life) + '</span><span class="delta" id="delta"></span></div><button class="lb" data-d="1" aria-label="Gain 1 life. Hold to gain 10 at a time.">+</button></div>' +
         (msg ? '<p class="err" id="pmsg">' + esc(msg) + "</p>" : "") +
@@ -214,7 +222,7 @@
           : '<div class="ct' + (v ? " on" : "") + '"><span class="ic">' + d.icon + '</span><span class="l">' + esc(d.label) + '</span><button data-ct="' + d.k + ':-1" aria-label="Less">−</button><b data-ctv="' + d.k + '">' + v + '</b><button data-ct="' + d.k + ':1" aria-label="More">+</button></div>';
       }).join("") + "</div>" +
       threatRow(me) +
-      whisperRow(me) + reactRow() +
+      diceRow() + whisperRow(me) + reactRow() + logRow() + adminRow() +
       "<h2>Table</h2><div class=\"table\">" + players().map((q) => '<div class="tp' + (q.ko ? " ko" : "") + (q.id === me.id ? " mine" : "") + '" style="--pc:' + q.color + '"><span>' + esc(q.name) + "</span><b data-tl=\"" + q.id + "\">" + esc(q.life) + "</b></div>").join("") + "</div>" +
       '<div class="foot"><button class="link" data-a="seats">Switch player</button><button class="link" data-a="leave">Leave this game</button></div>';
     window.scrollTo(0, keepScroll);
@@ -266,14 +274,15 @@
     closeArt();
     artBox = document.createElement("div");
     artBox.className = "artpick";
-    artBox.innerHTML = '<div class="artcard" role="dialog" aria-label="Background art"><label for="artq">Background art</label>' +
+    artBox.innerHTML = '<div class="artcard" role="dialog" aria-label="My panel"><div class="ptabs" role="tablist"><button role="tab" data-ptab="art" class="on" aria-selected="true">🖼 Art</button><button role="tab" data-ptab="look" aria-selected="false">🎨 Look &amp; seat</button></div>' +
+      '<div class="ppane" data-pane="look" hidden>' + lookHTML() + '</div><div class="ppane" data-pane="art"><label for="artq">Background art</label>' +
       '<input id="artq" placeholder="Search any card name" autocomplete="off" autocapitalize="none" spellcheck="false">' +
       '<div class="artres" id="artres"></div>' +
       '<div class="artpos" id="artpos" hidden><label for="arty">Picture position</label><div class="mute small">Slide to choose which part of the art shows on the table.</div>' +
       '<div class="artprev" id="artprev"></div><input type="range" id="arty" min="0" max="100" step="5" aria-label="Move the picture up or down"></div>' +
-      '<div class="artcmd" id="artcmd" hidden><label class="cmdtoggle"><input type="checkbox" id="iscmd"> This card is my commander</label>' +
+      '<div class="artcmd" id="artcmd" hidden><label class="sw"><span><b>This card is my commander</b></span><input type="checkbox" class="switch" id="iscmd" role="switch"></label>' +
       '<div class="mute small">Your commander\'s name shows under your name on the table.</div><div id="partnerrow"></div></div>' +
-      '<div class="artfoot"><button data-art-clear>Remove background</button><button data-art-close>Done</button></div></div>';
+      '</div><div class="artfoot"><button data-art-clear>Remove background</button><button data-art-close>Done</button></div></div>';
     document.body.appendChild(artBox);
     const q = artBox.querySelector("#artq"), res = artBox.querySelector("#artres");
     q.addEventListener("input", () => {
@@ -289,8 +298,12 @@
       // Only Done closes it. On iPhone and iPad, the tap on a result first hides the keyboard, the
       // page moves, and the tap can land on the dimmed area beside the list.
       if (e.target.closest("[data-art-close]")) return closeArt();
+      const tb = e.target.closest("[data-ptab]");
+      if (tb) return showPane(tb.dataset.ptab);
+      const tn = e.target.closest("[data-turn]");
+      if (tn) { lookSet("turn", +tn.dataset.turn * 90); return send({ a: "art", k: "turn", d: +tn.dataset.turn }); }
       if (e.target.closest("[data-partner]")) {
-        partnerMode = true; res.innerHTML = '<p class="artname">Search your partner commander <button class="addpartner" data-partner-cancel>Cancel</button></p>';
+        clearTimeout(artTimer); artSeq++; partnerMode = true; res.innerHTML = '<p class="artname">Search your partner commander <button class="addpartner" data-partner-cancel>Cancel</button></p>';
         q.value = ""; q.placeholder = "Search your partner's name"; q.focus(); return;
       }
       if (e.target.closest("[data-partner-clear]")) { sendPartner(""); return; }
@@ -325,8 +338,102 @@
       expect("isCmd", on ? true : "", on ? "commander" : "commander setting");
       send({ a: "art", k: "c", d: on ? 1 : 0 });
     });
+    artBox.querySelector("#phue").addEventListener("input", (e) => {
+      lookSet("hue", +e.target.value); huePreview();
+      clearTimeout(hueSend); hueSend = setTimeout(() => send({ a: "art", k: "hue", d: +e.target.value - 50 }), 250);
+    });
+    // Border color: match the panel, or pick one; turn glow: how bright your turn ring shines.
+    const later = (k, f) => { clearTimeout(sendLater[k]); sendLater[k] = setTimeout(f, 250); };
+    artBox.querySelector("#pbcm").addEventListener("change", (e) => {
+      const v = e.target.checked ? "" : +artBox.querySelector("#pbc").value;
+      lookSet("bc", v); huePreview();
+      send(v === "" ? { a: "art", k: "bc0", d: 0 } : { a: "art", k: "bc", d: v - 50 });
+    });
+    artBox.querySelector("#pbc").addEventListener("input", (e) => {
+      const v = +e.target.value; lookSet("bc", v); huePreview();
+      later("bc", () => send({ a: "art", k: "bc", d: v - 50 }));
+    });
+    artBox.querySelector("#pgb").addEventListener("input", (e) => {
+      const v = +e.target.value; lookSet("gb", v); huePreview();
+      later("gb", () => send({ a: "art", k: "gb", d: v - 50 }));
+    });
+    artBox.querySelector("#ptilt").addEventListener("change", (e) => { lookSet("toff", !e.target.checked); send({ a: "art", k: "tilt", d: e.target.checked ? 1 : 0 }); });
+    const pn = artBox.querySelector("#pname");
+    pn.addEventListener("change", () => {
+      const me = P(mySeat()); if (!me) return;
+      const v = cut(pn.value.trim(), 40);
+      if (!v || v === me.name) { pn.value = me.name; return; }
+      expect("name", v, "name"); send({ a: "name", s: v });
+    });
+    pn.addEventListener("keydown", (e) => { if (e.key === "Enter") pn.blur(); });
     posSync(P(mySeat()));
     q.focus();
+  }
+  function showPane(k) {
+    if (!artBox) return;
+    artBox.querySelectorAll("[data-ptab]").forEach((b) => { const on = b.dataset.ptab === k; b.classList.toggle("on", on); b.setAttribute("aria-selected", on); });
+    artBox.querySelectorAll("[data-pane]").forEach((el) => { el.hidden = el.dataset.pane !== k; });
+    if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+    if (k === "look") lookSync(P(mySeat()));
+  }
+  // ---------- look & seat: name, color, and which way the panel faces on the table ----------
+  const TURNS = [["As seated", "⬆"], ["Turn right", "➡"], ["Upside down", "⬇"], ["Turn left", "⬅"]];
+  function lookHTML() {
+    return '<label for="pname">Name</label><input id="pname" maxlength="40" autocomplete="off" enterkeyhint="done">' +
+      '<label for="phue" class="lk">Color</label><div class="hueprev" id="hueprev"><span></span></div>' +
+      '<input type="range" id="phue" class="hue" min="0" max="100" step="1" aria-label="Your panel color">' +
+      '<label class="lk">Border color</label><label class="sw" id="bcrow"><span><b>Match my panel color</b></span><input type="checkbox" class="switch" id="pbcm" role="switch"></label>' +
+      '<input type="range" id="pbc" class="hue" min="0" max="100" step="1" aria-label="Your border color">' +
+      '<label for="pgb" class="lk">Turn glow brightness</label><input type="range" id="pgb" class="hue lvl" min="0" max="100" step="1" aria-label="Turn glow brightness">' +
+      '<div class="lvlends mute small"><span>Dim</span><span>Bright</span></div>' +
+      '<div id="seatctl"><label class="lk">Panel direction</label><div class="mute small">Turn your panel on the table until its numbers face you.</div>' +
+      '<div class="seg" role="radiogroup">' + TURNS.map(([l, i], n) => '<button role="radio" data-turn="' + n + '"><b>' + i + "</b>" + l + "</button>").join("") + "</div>" +
+      '<label class="sw" id="tiltrow"><span><b>Tilt my panel</b><span class="mute small">Leans your panel toward your seat.</span></span><input type="checkbox" class="switch" id="ptilt" role="switch"></label></div>' +
+      '<p class="mute small" id="tvnote" hidden>The table is showing the TV view, so panels don\'t turn or tilt right now.</p>';
+  }
+  // A change on this phone counts for a few seconds, until the table has it.
+  let lookLocal = {}, hueSend = 0; const sendLater = {};
+  function lookSet(k, v) { lookLocal[k] = { v, seat: mySeat(), until: Date.now() + 5000 }; lookSync(P(mySeat())); }
+  function lookVal(me, k, real) {
+    const l = lookLocal[k];
+    if (l && (l.seat !== mySeat() || Date.now() > l.until || l.v === real)) delete lookLocal[k];
+    return lookLocal[k] ? lookLocal[k].v : real;
+  }
+  // The color's place on the slider, read back from its hex.
+  function hexHue(c) {
+    const m = /^#([0-9a-f]{6})$/i.exec(c || ""); if (!m) return 0;
+    const [r, g, b] = [0, 2, 4].map((i) => parseInt(m[1].slice(i, i + 2), 16) / 255), mx = Math.max(r, g, b), mn = Math.min(r, g, b), d = mx - mn;
+    if (!d) return 0;
+    const h = mx === r ? ((g - b) / d) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4;
+    return Math.round((((h * 60) + 360) % 360) / 3.6);
+  }
+  function huePreview() {
+    const el = artBox && artBox.querySelector("#hueprev"), hs = artBox && artBox.querySelector("#phue"); if (!el || !hs) return;
+    el.style.setProperty("--pc", "hsl(" + Math.round(+hs.value * 3.6) + " 58% 55%)");
+    const m = artBox.querySelector("#pbcm"), bc = artBox.querySelector("#pbc"), gb = artBox.querySelector("#pgb");
+    if (m && bc) el.style.setProperty("--bc", m.checked ? "transparent" : "hsl(" + Math.round(+bc.value * 3.6) + " 58% 55%)");
+    if (gb) el.style.setProperty("--gk", (0.3 + 1.4 * +gb.value / 100).toFixed(2));
+    el.firstChild.textContent = (artBox.querySelector("#pname").value || "").trim() || "Your panel";
+  }
+  function lookSync(me) {
+    const box = artBox && artBox.querySelector('[data-pane="look"]'); if (!box || !me) return;
+    const look = (st() || {}).look || {};
+    const pn = box.querySelector("#pname"), name = waits.name ? waits.name.v : me.name;
+    if (document.activeElement !== pn && pn.value !== name) pn.value = name;
+    const hs = box.querySelector("#phue"), hue = lookVal(me, "hue", hexHue(me.color));
+    if (document.activeElement !== hs && !lookLocal.hue) hs.value = hue;
+    const bcv = lookVal(me, "bc", me.bc ? hexHue(me.bc) : ""), bm = box.querySelector("#pbcm"), bs = box.querySelector("#pbc");
+    bm.checked = bcv === ""; bs.hidden = bcv === "";
+    if (document.activeElement !== bs && !lookLocal.bc) bs.value = bcv === "" ? hue : bcv;
+    const gbv = lookVal(me, "gb", me.gb == null ? 50 : me.gb), gs = box.querySelector("#pgb");
+    if (document.activeElement !== gs && !lookLocal.gb) gs.value = gbv;
+    huePreview();
+    box.querySelector("#seatctl").hidden = !!look.tv;
+    box.querySelector("#tvnote").hidden = !look.tv;
+    const turn = lookVal(me, "turn", me.turn || 0);
+    box.querySelectorAll("[data-turn]").forEach((b) => { const on = +b.dataset.turn * 90 === turn; b.classList.toggle("on", on); b.setAttribute("aria-checked", on); });
+    box.querySelector("#tiltrow").hidden = !look.tilt;
+    const off = lookVal(me, "toff", !!me.toff), cb = box.querySelector("#ptilt"); if (cb.checked !== !off) cb.checked = !off;
   }
   function endPartner() {
     partnerMode = false;
@@ -334,6 +441,7 @@
   }
   function sendPartner(n) {
     const me = P(mySeat()); if (!me) return;
+    if (n && cmdName(n) === cmdName(waits.art ? waits.art.v : me.art)) { setNote("That card is already your main commander. Search the other one.", 4000); patchTop(); return; }
     if ((me.art2 || "") === n && !waits.art2) return;
     expect("art2", n, n ? "partner commander" : "commander list");
     send({ a: "art", k: "p", n });
@@ -362,7 +470,7 @@
   }
   const posCss = (me) => { const y = yOf(me); return yLocal || (me && me.artY != null) ? y + "% " + y + "%" : "center 30%"; };
   function posSync(me) {
-    cmdSync(me);
+    cmdSync(me); lookSync(me);
     const box = artBox && artBox.querySelector("#artpos"); if (!box) return;
     const art = waits.art ? waits.art.v : me && me.art || "";
     box.hidden = !art;
@@ -501,6 +609,45 @@
   // ---------- reactions ----------
   // A boo or a fart for a move you don't like. It plays on the table, not on the phones.
   let reactUntil = 0;
+  // ---------- dice: the table rolls, so everyone sees the same result ----------
+  let rollUntil = 0;
+  const DICE = [[2, "Coin flip"], [4, "d4"], [6, "d6"], [8, "d8"], [10, "d10"], [12, "d12"], [20, "d20"]];
+  function rollText() {
+    const r = (st() || {}).roll; if (!r) return "Rolls show on the table and on every phone.";
+    const who = (P(r.by) || {}).name || "Someone";
+    if (!r.sides) return esc(who) + " used the Randomizer: <b>" + esc((P(r.v) || {}).name || "?") + "</b>";
+    return esc(who) + (r.sides === 2 ? " flipped a coin: <b>" + (r.v === 1 ? "Heads" : "Tails") : " rolled a d" + r.sides + ": <b>" + r.v) + "</b>";
+  }
+  const diceRow = () => { const off = Date.now() < rollUntil ? " disabled" : "";
+    return '<h2>Dice</h2><div class="dice">' + DICE.map(([n, l]) => '<button data-roll="' + n + '"' + off + ">" + l + "</button>").join("") + '<button class="rnd" data-roll="p"' + off + '>🎯 Randomizer</button></div><p class="rollres" id="rollres">' + rollText() + "</p>"; };
+  // ---------- game log, newest first ----------
+  let logOpen = false;
+  function logText() {
+    const L = (st() || {}).log || [], name = (id) => esc((P(id) || {}).name || "?");
+    if (!L.length) return '<p class="mute small">Nothing has happened yet.</p>';
+    const label = (e) => e.kind === "life" ? "life " + (e.d > 0 ? "+" : "") + e.d + " → " + e.v
+      : e.kind === "cmd" ? "commander damage from " + name(e.from) + " " + (e.d > 0 ? "+" : "") + e.d + " → " + e.v
+      : e.kind === "counter" ? esc((COUNTERS.find((d) => d.k === e.k) || { label: e.k }).label) + (e.d ? " " + (e.d > 0 ? "+" : "") + e.d + " → " + e.v : e.v ? " gained" : " lost")
+      : e.kind === "ko" ? (e.v ? "knocked out ☠" : "back in") : "";
+    let out = "", key = "";
+    for (const e of L.slice().reverse()) {
+      const k = e.turn + ":" + e.active;
+      if (k !== key) { key = k; out += '<div class="lgt">Turn ' + (e.turn || 1) + (e.active >= 0 ? " · " + name(e.active) : "") + "</div>"; }
+      if (e.kind !== "turn") out += '<div class="lge"><b style="color:' + esc((P(e.pid) || {}).color || "inherit") + '">' + name(e.pid) + "</b> " + label(e) + "</div>";
+    }
+    return out;
+  }
+  const logRow = () => '<details class="glog" id="glog"' + (logOpen ? " open" : "") + '><summary>Game log</summary><div id="logbody">' + logText() + "</div></details>";
+  // ---------- admin: only the phone the table marked as admin ----------
+  const isAdmin = () => !!(phone && st() && st().admin && st().admin === phone.uid);
+  function adminText() {
+    const s = st() || {}, ideas = (s.ideas || []).slice().reverse();
+    return '<label class="sw"><span><b>New phones can join</b><span class="mute small">Switch off once everyone is in.</span></span><input type="checkbox" class="switch" id="admjoin" role="switch"' + (s.join ? " checked" : "") + "></label>" +
+      '<div class="admh">Suggestion box · ' + ideas.length + "</div>" +
+      (ideas.length ? ideas.map((x) => '<div class="idea"><div><b>' + esc(x.who || "A player") + "</b> " + esc(x.text) + '</div><button data-idel="' + esc(String(x.t)) + '" aria-label="Delete this suggestion">✕</button></div>').join("") +
+        '<div class="admbtns"><button data-icopy>Copy all</button><button data-iclr>Clear all</button></div>' : '<p class="mute small">No suggestions yet.</p>');
+  }
+  const adminRow = () => isAdmin() ? '<h2>★ Admin</h2><div class="admin" id="admin">' + adminText() + "</div>" : "";
   const reactRow = () => { const off = Date.now() < reactUntil ? " disabled" : ""; return '<h2>React</h2><div class="reacts"><button class="rbtn" data-react="boo"' + off + '>👎 Boo</button><button class="rbtn" data-react="fart"' + off + ">💨 Fart</button></div><p class=\"mute small\">Plays on the table.</p>"; };
   // Called after each redraw: a whisper that's new to this phone gets the turn sound or a buzz, and a highlight.
   function whisperFx(me) {
@@ -557,9 +704,11 @@
     : (why.length ? '<button class="lostbtn" data-a="dead">☠ I\'m dead<small>' + esc(why[0][0]) + " · rule " + esc(why[0][1]) + "</small></button>" : "") +
       '<div class="korow"><button class="kob" data-a="die">☠ Dead</button><button class="kob" data-a="scoop">🏳 Scoop</button></div>';
   function hydrateArt() {
-    const el = $("[data-art]"); if (!el || !el.dataset.art || !window.Scry) return;
-    const v = el.dataset.art;
-    Scry.art(v, (img) => { if (img && el.dataset.art === v) el.style.backgroundImage = 'url("' + img.art + '")'; });
+    if (!window.Scry) return;
+    document.querySelectorAll(".me .bg[data-art], .me .bg2[data-art]").forEach((el) => {
+      const v = el.dataset.art; if (!v) return;
+      Scry.art(v, (img) => { if (img && el.dataset.art === v) el.style.backgroundImage = 'url("' + img.art + '")'; });
+    });
   }
 
   // Running total of your last few taps, shown next to the life number until the table catches up.
@@ -713,7 +862,7 @@
   let shape = "";
   function shapeKey() {
     const s = st(), me = mySeat();
-    return JSON.stringify([me, online, msg, note, picking, players().map((p) => [p.id, p.name, p.color, p.art, p.art2, !!p.isCmd, p.ci]), room.seats || {}, s.clock || {}, s.threat || {}, P(me) ? myWhispers(P(me)).map((w) => w.i) : []]);
+    return JSON.stringify([me, online, msg, note, picking, players().map((p) => [p.id, p.name, p.color, p.art, p.art2, !!p.isCmd, p.ci]), room.seats || {}, s.clock || {}, s.threat || {}, isAdmin(), P(me) ? myWhispers(P(me)).map((w) => w.i) : []]);
   }
   const sameShape = () => shapeKey() === shape;
   function patch() {
@@ -730,6 +879,9 @@
     const c = me.c || {};
     document.querySelectorAll("[data-ctv]").forEach((el) => { const v = ctShown(c, el.dataset.ctv); el.textContent = v; el.parentElement.classList.toggle("on", !!v); });
     document.querySelectorAll(".ct.flag").forEach((el) => el.classList.toggle("on", !!ctShown(c, el.dataset.ct.split(":")[0])));
+    const rr = $("#rollres"), rt = rollText(); if (rr && rr.innerHTML !== rt) rr.innerHTML = rt;
+    const lb2 = $("#logbody"), lt = logText(); if (lb2 && lb2.innerHTML !== lt) lb2.innerHTML = lt;
+    const ad = $("#admin"); if (ad) { const at = adminText(); if (ad.dataset.h !== at) { ad.innerHTML = at; ad.dataset.h = at; } }
     document.querySelectorAll("[data-tl]").forEach((el) => { const q = P(+el.dataset.tl); if (q) { el.textContent = q.life; el.parentElement.classList.toggle("ko", !!q.ko); } });
   }
   function send(op) {
@@ -782,6 +934,8 @@
   }, true);
   app.addEventListener("contextmenu", (e) => { if (e.target.closest("button")) e.preventDefault(); });
 
+  app.addEventListener("toggle", (e) => { if (e.target.id === "glog") logOpen = e.target.open; }, true);
+  app.addEventListener("change", (e) => { if (e.target.id === "admjoin") send({ a: "counter", k: "adm-lock", d: e.target.checked ? 1 : 0 }); });
   app.addEventListener("click", async (e) => {
     if (swallow) {
       const sw = swallow; swallow = null;
@@ -817,6 +971,21 @@
     if (b.dataset.wpg) {
       const i = b.dataset.wpg.lastIndexOf(":"), key = b.dataset.wpg.slice(0, i);
       wPage[key] = Math.max(0, (wPage[key] || 0) + +b.dataset.wpg.slice(i + 1)); haptic(); return render();
+    }
+    if (b.dataset.roll) {
+      const now = Date.now(); if (now < rollUntil) return;
+      rollUntil = now + 1500; haptic();
+      send(b.dataset.roll === "p" ? { a: "counter", k: "rollp" } : { a: "counter", k: "roll", d: +b.dataset.roll });
+      document.querySelectorAll("[data-roll]").forEach((x) => { x.disabled = true; setTimeout(() => { x.disabled = false; }, 1500); });
+      return;
+    }
+    if (b.dataset.idel) return send({ a: "counter", k: "adm-idel", s: b.dataset.idel });
+    if (b.dataset.iclr !== undefined) { if (confirm("Delete every suggestion?")) send({ a: "counter", k: "adm-iclr" }); return; }
+    if (b.dataset.icopy !== undefined) {
+      const text = "Suggestions from the Play phone remotes:\n" + ((st() || {}).ideas || []).map((x) => "- " + (x.who ? x.who + ": " : "") + x.text.replace(/\s+/g, " ").trim()).join("\n");
+      try { await navigator.clipboard.writeText(text); b.textContent = "✓ Copied"; } catch (err) { b.textContent = "Couldn't copy"; }
+      setTimeout(() => { if (b.isConnected) b.textContent = "Copy all"; }, 2000);
+      return;
     }
     if (b.dataset.react) {
       const now = Date.now(); if (now < reactUntil) return;

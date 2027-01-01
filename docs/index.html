@@ -422,6 +422,14 @@ body.ingame{overflow:hidden}
 #game[data-depth="on"] .pcell:nth-child(2n) .pdep{animation-delay:-5s}#game[data-depth="on"] .pcell:nth-child(3n) .pdep{animation-delay:-9s}
 #game[data-depth="on"] .pinner.ko .pdep{animation:none}
 @media (prefers-reduced-motion:reduce){#game[data-depth="on"] .pdep{animation:none}}
+/* With a cut-out (depth.js): the near layer is just the subject, with its shadow, so it floats in front of a
+   softer, darker copy of the picture. On the TV the two move further apart, for a bigger 3D look. */
+#game[data-depth="on"] .cut>.pdep.near{-webkit-mask-image:none;mask-image:none;background-image:var(--cut)}
+#game[data-depth="on"] .cut>.pdep.far{filter:blur(1.2px) brightness(.8) saturate(.85)}
+#game[data-depth="on"][data-view="tv"] .cut>.pdep.far{filter:blur(2.5px) brightness(.68) saturate(.8);animation-name:tvfar}
+#game[data-depth="on"][data-view="tv"] .cut>.pdep.near{animation-name:tvnear}
+@keyframes tvfar{0%{transform:scale(1.05) translate(1.8%,.8%)}50%{transform:scale(1.06) translate(-.5%,-1%)}100%{transform:scale(1.05) translate(-1.8%,.5%)}}
+@keyframes tvnear{0%{transform:scale(1.09) translate(-2.6%,-1.2%)}50%{transform:scale(1.11) translate(.8%,1.5%)}100%{transform:scale(1.1) translate(2.6%,-.7%)}}
 .pseam{position:absolute;inset:0;background:color-mix(in srgb,var(--pc) 70%,#fff);clip-path:polygon(55.4% 0,56.6% 0,44.6% 100%,43.4% 100%);opacity:.9}
 .pflash{position:absolute;inset:0;border-radius:inherit;border:4px solid #fff;pointer-events:none;z-index:5;animation:pflash 1.2s ease-out forwards}
 /* Tilted panels, bold look: each panel reads as a lit slab standing up off the table. The tilt map
@@ -478,7 +486,7 @@ body.ingame{overflow:hidden}
 #game[data-tvfx="on"] .pdelta.on{animation:tvburst .9s cubic-bezier(.2,.8,.3,1)}
 @keyframes tvburst{0%{scale:.6;opacity:0}35%{scale:1.6;opacity:1}100%{scale:1;opacity:1}}
 #game[data-tvfx="on"]:not([data-glow=off]) .pinner.active .pfx .wb{background:linear-gradient(0deg,color-mix(in srgb,var(--g,var(--pc)) 35%,#000),color-mix(in srgb,var(--g,var(--pc)) 85%,#000))}
-#game[data-tvfx="on"]:not([data-glow=off]) .pinner.active .pbg{box-shadow:0 0 0 2px color-mix(in srgb,var(--g,var(--pc)) 75%,#fff),0 0 40px color-mix(in srgb,var(--g,var(--pc)) 70%,transparent)}
+#game[data-tvfx="on"]:not([data-glow=off]) .pinner.active .pbg{box-shadow:0 0 0 calc(2px * var(--gk,1)) color-mix(in srgb,var(--g,var(--pc)) 75%,#fff),0 0 calc(40px * var(--gk,1)) color-mix(in srgb,var(--g,var(--pc)) min(100%,calc(70% * var(--gk,1))),transparent)}
 #game[data-tvfx="on"] .pinner.ko .pfx::after{display:none}#game[data-tvfx="on"] .pinner.ko .plife{animation:none}
 @media (prefers-reduced-motion:reduce){#game[data-tvfx="on"] .pfx::after{display:none}#game[data-tvfx="on"] .pfx i,#game[data-tvfx="on"] .plife,#game[data-tvfx="on"] .pdelta.on{animation:none}}
 @keyframes pflash{from{opacity:1}to{opacity:0}}
@@ -486,8 +494,11 @@ body.ingame{overflow:hidden}
 @keyframes preact{0%{opacity:0;transform:translate(-50%,-30%) scale(.4)}15%{opacity:1;transform:translate(-50%,-50%) scale(1.15)}30%{transform:translate(-50%,-50%) scale(1)}80%{opacity:1}100%{opacity:0;transform:translate(-50%,-110%) scale(.9)}}
 @media (prefers-reduced-motion:reduce){.preact{animation:pflash 1.8s ease-in forwards}}
 .pbg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,.15) 40%,rgba(0,0,0,.55))}
-.pinner.active{--g:var(--glow,color-mix(in srgb,var(--pc) 70%,#fff));box-shadow:inset 0 0 0 4px var(--g),0 0 34px color-mix(in srgb,var(--g) 60%,transparent)}
-.pinner.active::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;border-radius:inherit;box-shadow:inset 0 0 0 4px var(--g),inset 0 0 40px color-mix(in srgb,var(--g) 45%,transparent)}
+.pinner.active{--g:var(--glow,color-mix(in srgb,var(--pc) 70%,#fff));box-shadow:inset 0 0 0 calc(4px * var(--gk,1)) var(--g),0 0 calc(34px * var(--gk,1)) color-mix(in srgb,var(--g) min(100%,calc(60% * var(--gk,1))),transparent)}
+/* the player's own border color, from their phone */
+.pinner.hasbc::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;border-radius:inherit;box-shadow:inset 0 0 0 3px var(--bc),inset 0 0 14px color-mix(in srgb,var(--bc) 55%,transparent)}
+.pinner.hasbc.threatened::after{inset:5px;border-radius:14px}
+.pinner.active::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;border-radius:inherit;box-shadow:inset 0 0 0 calc(4px * var(--gk,1)) var(--g),inset 0 0 calc(40px * var(--gk,1)) color-mix(in srgb,var(--g) min(100%,calc(45% * var(--gk,1))),transparent);opacity:min(1,calc(.35 + .65 * var(--gk,1)))}
 #game[data-glow=off] .pinner.active{box-shadow:none}#game[data-glow=off] .pinner.active::before{display:none}
 .gm-dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1px solid rgba(255,255,255,.3)}
 .pdead{display:none;position:absolute;inset:0;z-index:2;align-items:center;justify-content:center;font-size:min(40vh,30vw);line-height:1;color:rgba(255,255,255,.8);pointer-events:none;text-shadow:0 6px 30px #000}
@@ -498,12 +509,25 @@ body.ingame{overflow:hidden}
 @keyframes pbleed{0%{opacity:0}12%{opacity:1}100%{opacity:0}}
 .pinner.holder{box-shadow:inset 0 0 0 4px #6fa8ff}
 .pinner.ko{background:#111}.pinner.ko>*:not(.pscoop):not(.pko):not(.pdead){filter:grayscale(1) brightness(.45)}
-.pthreat{display:none;position:absolute;left:50px;right:50px;bottom:12px;z-index:3;height:22px;border-radius:999px;background:rgba(0,0,0,.55);border:1px solid rgba(255,90,60,.6);overflow:hidden;pointer-events:none}
+/* threat lives in the panel's outer edge: a hazard-striped ring filled clockwise from the top by the share of votes. It stays in the outer 5px, clear of the name,
+   clock and boxes; on the player's turn the turn border moves just inside it so both show */
+@property --th{syntax:"<number>";inherits:true;initial-value:0}
+.pthreat{display:none;position:absolute;inset:0;z-index:5;border-radius:inherit;pointer-events:none;transition:--th .5s;-webkit-mask:conic-gradient(#000 calc(var(--th,0) * 360deg),transparent 0);mask:conic-gradient(#000 calc(var(--th,0) * 360deg),transparent 0)}
 .pthreat.on{display:block}
-.pthreat i{position:absolute;inset:0;right:auto;width:calc(var(--th,0) * 100%);background:linear-gradient(90deg,#f0c24b,#e8541f,#c0151a);transition:width .4s}
-.pthreat span{position:relative;display:block;text-align:center;font-size:12px;font-weight:800;line-height:22px;color:#fff;text-shadow:0 1px 3px #000}
+.pthreat i{position:absolute;inset:0;border-radius:inherit;padding:5px;background:repeating-linear-gradient(135deg,#ffd23f 0 7px,#1a0a06 7px 9px,#e0261a 9px 16px,#1a0a06 16px 18px);background-size:25.46px 25.46px;animation:pthreat 1.6s linear infinite;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.pthreat i::before,.pthreat i::after{content:"";position:absolute;border-radius:inherit;border:1px solid rgba(0,0,0,.85)}
+.pthreat i::before{inset:0;border:0}.pthreat i::after{inset:4px;border-radius:14px}
+.pinner.active.threatened{box-shadow:inset 0 0 0 calc(4px * var(--gk,1) + 5px) var(--g)}
+.pinner.active.threatened::before{box-shadow:inset 0 0 0 calc(4px * var(--gk,1) + 5px) var(--g),inset 0 0 calc(40px * var(--gk,1)) color-mix(in srgb,var(--g) min(100%,calc(45% * var(--gk,1))),transparent)}
+#game[data-glow=off] .pinner.active.threatened{box-shadow:none}
+@keyframes pthreat{to{background-position:25.46px 0}}
+@media (prefers-reduced-motion:reduce){.pthreat i{animation:none}}
 .pinner.ko .pthreat{display:none}
-.pko{position:absolute;left:8px;bottom:8px;z-index:4;width:34px;height:34px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(0,0,0,.45);color:#fff;font-size:17px;display:grid;place-items:center;padding:0;opacity:.75}
+/* the bottom strip: the art stops above it, and the dead button and commander damage boxes sit in it */
+.pinner{--sb:46px}
+#game:not([data-tvfx="on"]) .pbg{bottom:var(--sb)}
+#game[data-tvfx="on"] .pinner{--db:clamp(44px,15%,62px);--sb:var(--db)}
+.pko{position:absolute;left:12px;bottom:calc((var(--sb) - 30px) / 2 + 2px);z-index:4;width:30px;height:30px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(0,0,0,.45);color:#fff;font-size:17px;display:grid;place-items:center;padding:0;opacity:.75}
 .pinner.ko .pko{opacity:1;background:#f0c24b;color:#1a1300;border-color:#f0c24b}
 .pscoop{display:none;position:absolute;left:6%;right:6%;top:58%;z-index:3;text-align:center;font-weight:900;font-size:clamp(16px,4.2vmin,40px);line-height:1.15;color:#fff;text-shadow:0 2px 10px #000,0 0 3px #000;pointer-events:none}
 .pinner.scooped .pscoop{display:block;animation:pfloat 3.2s ease-in-out infinite}
@@ -531,11 +555,12 @@ body.ingame{overflow:hidden}
 .pbadges{position:absolute;top:calc(var(--bh) + 6px);right:12px;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;max-width:40%;pointer-events:none}
 .pbadges span{background:rgba(0,0,0,.6);border-radius:8px;padding:3px 7px;font-size:15px;color:#fff;display:flex;gap:3px;align-items:center}
 .pbadges b{font-size:13px}
-.ptiles{position:absolute;left:50px;bottom:10px;display:flex;gap:6px;z-index:2;max-width:60%;flex-wrap:wrap}
-.ctile2{width:46px;height:52px;border-radius:9px;border:2px solid color-mix(in srgb,var(--pc) 70%,transparent);background:#222 center/cover;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;font:inherit;padding:0;opacity:.75}
-.ctile2::before{content:"";position:absolute;inset:0;border-radius:7px;background:rgba(0,0,0,.45)}
-.ctile2 b{position:relative;font-size:18px}
-.ctile2 i{position:relative;font-style:normal;font-size:9px;opacity:.85;max-width:42px;overflow:hidden;white-space:nowrap}
+.ptiles{position:absolute;left:50px;right:14px;bottom:12px;height:calc(var(--sb) - 20px);display:flex;gap:3px;z-index:4;flex-wrap:nowrap;overflow:hidden}
+.ctile2{flex:0 1 54px;min-width:24px;height:100%;border-radius:7px;border:2px solid color-mix(in srgb,var(--pc) 70%,transparent);background:#222 center/cover;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;font:inherit;padding:0 1px;opacity:.75}
+.ctile2::before{content:"";position:absolute;inset:0;border-radius:5px;background:rgba(0,0,0,.45)}
+.ctile2 b{position:relative;font-size:15px;line-height:1}
+#game[data-tvfx="on"] .ctile2 b{font-size:clamp(15px,2.4vmin,26px)}
+.ctile2 i{position:relative;font-style:normal;font-size:8px;line-height:1.1;letter-spacing:-.2px;opacity:.85;max-width:100%;overflow:hidden;white-space:nowrap}
 .ctile2.some{opacity:1}
 .ctile2.lethal{border-color:#ff5a4a;box-shadow:0 0 12px rgba(255,90,74,.7)}
 /* the turn clock sits in the right end of the player's banner */
@@ -556,6 +581,13 @@ body.ingame{overflow:hidden}
 .gbar.vertical{flex-direction:column}
 .gbar button{width:44px;height:44px;border-radius:12px;border:1px solid var(--line2);background:#1a1918;color:var(--text);font-size:20px;display:grid;place-items:center;padding:0}
 .gbar .gturn{font-weight:800;color:var(--ember-hi);font-size:14px}
+.gbar{justify-content:space-between;padding:0 10px}.gbar.vertical{padding:10px 0}
+.gbar .gmidb{display:flex;align-items:center;gap:10px}.gbar.vertical .gmidb{flex-direction:column}
+.gbar .gend{flex:1;display:flex;align-items:center;gap:8px;min-width:0;min-height:0}.gbar .gend:last-child{justify-content:flex-end}
+.gbar.vertical .gend{flex-direction:column}.gbar.vertical .gend:last-child{justify-content:flex-end}
+.proll{position:absolute;left:50%;top:42%;z-index:6;transform:translate(-50%,-50%);pointer-events:none;background:rgba(10,8,14,.82);border:2px solid var(--pc);border-radius:18px;padding:8px 22px 12px;text-align:center;font:900 min(16vmin,84px)/1 system-ui,sans-serif;color:#fff;box-shadow:0 0 30px color-mix(in srgb,var(--pc) 55%,transparent);animation:proll 3.5s ease-out forwards}
+.proll small{display:block;font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:color-mix(in srgb,var(--pc) 60%,#fff);margin-bottom:4px}
+@keyframes proll{0%{opacity:0;transform:translate(-50%,-50%) scale(.6) rotate(-8deg)}12%{opacity:1;transform:translate(-50%,-50%) scale(1.08) rotate(2deg)}20%{transform:translate(-50%,-50%) scale(1)}85%{opacity:1}100%{opacity:0;transform:translate(-50%,-50%) scale(1)}}
 .gbar .gtotal{font-weight:700;color:var(--muted,#bbb);font-size:13px;font-variant-numeric:tabular-nums;white-space:nowrap}
 .gm-bg{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;padding:calc(env(safe-area-inset-top) + 12px) 16px calc(env(safe-area-inset-bottom) + 12px);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
 .gm{background:#141414;border:1px solid var(--line2);border-radius:18px;width:min(560px,100%);max-height:88vh;max-height:calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 28px);display:flex;flex-direction:column;box-shadow:0 30px 70px rgba(0,0,0,.6)}
@@ -796,21 +828,22 @@ a.spot{text-decoration:none;color:inherit}#chase:empty{display:none}
 </nav>
 <div id="sheet-root"></div>
 <datalist id="ctypes"></datalist>
-<script src="engine.js?v=44"></script>
-<script src="effects.js?v=44"></script>
-<script src="layers.js?v=44"></script>
-<script src="synergy.js?v=44"></script>
-<script src="deck.js?v=44"></script>
-<script src="combos.js?v=44"></script>
-<script src="timeline.js?v=44"></script>
-<script src="scry.js?v=44"></script>
-<script src="ring.js?v=44"></script>
-<script src="version.js?v=44"></script>
-<script src="play-shared.js?v=44"></script>
-<script src="firebase-config.js?v=44"></script>
-<script src="remote.js?v=44"></script>
-<script src="play-sounds.js?v=44"></script>
-<script src="play.js?v=44"></script>
-<script src="app.js?v=44"></script>
+<script src="engine.js?v=45"></script>
+<script src="effects.js?v=45"></script>
+<script src="layers.js?v=45"></script>
+<script src="synergy.js?v=45"></script>
+<script src="deck.js?v=45"></script>
+<script src="combos.js?v=45"></script>
+<script src="timeline.js?v=45"></script>
+<script src="scry.js?v=45"></script>
+<script src="depth.js?v=45"></script>
+<script src="ring.js?v=45"></script>
+<script src="version.js?v=45"></script>
+<script src="play-shared.js?v=45"></script>
+<script src="firebase-config.js?v=45"></script>
+<script src="remote.js?v=45"></script>
+<script src="play-sounds.js?v=45"></script>
+<script src="play.js?v=45"></script>
+<script src="app.js?v=45"></script>
 </body>
 </html>

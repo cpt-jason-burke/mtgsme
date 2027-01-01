@@ -325,7 +325,7 @@
     else if (g.dataset.pick) { const t = g.querySelector('.pinner[data-pid="' + g.dataset.pick + '"]'); if (t) t.classList.add("picked"); }
     if (menu) g.appendChild(menu);
     lastPortrait = portrait;
-    setGlow(); ideaBadge(); sizePanels(); hydrateArt(g); update();
+    setGlow(); sizePanels(); hydrateArt(g); update();
     // iPad Safari can finish laying out a turned screen after the resize event, so each panel is
     // sized again whenever its space changes. Otherwise a panel keeps its old size and its corners
     // (name, clock, commander damage) end up clipped off.
@@ -377,6 +377,7 @@
   function setSeatView(i, ch) {
     const all = opts.seatView = opts.seatView || {}, list = all[viewKey()] = all[viewKey()] || [];
     list[i] = { ...seatView(i), ...ch }; store.set(OPTS, opts);
+    if (host && host.code && game) host.publish();   // phones show each player's panel direction
   }
   // A spot's turn of its panel, in quarter turns, kept between -90 and 180.
   const turnRot = (r) => { r = ((r % 360) + 360) % 360; return r > 180 ? r - 360 : r; };
@@ -402,7 +403,7 @@
       '<button class="ctile2" data-cmd="' + p.id + ":" + q.id + ":" + slot + '" style="--pc:' + q.color + '" data-art="' + esc(slot ? q.art2 : q.art) + '"><b data-cv="' + p.id + ":" + q.id + ":" + slot + '">0</b><i>' + esc(shortName(q.name)) + "</i></button>").join("")).join("");
     const seat = game.players.indexOf(p);
     if (opts.screen !== "tv") rot = turnRot(rot + seatView(seat).turn);
-    return '<div class="pcell" data-rot="' + rot + '" data-seat="' + seat + '" style="--pc:' + p.color + ";" + pos + '"><div class="pinner' + (cmdLine(p) ? " hascmd" : "") + (game.clock.on ? " hasclock" : "") + '" data-pid="' + p.id + '" style="--pc:' + p.color + '">' +
+    return '<div class="pcell" data-rot="' + rot + '" data-seat="' + seat + '" style="--pc:' + p.color + ";" + pos + '"><div class="pinner' + (cmdLine(p) ? " hascmd" : "") + (game.clock.on ? " hasclock" : "") + (p.bc ? " hasbc" : "") + '" data-pid="' + p.id + '" style="--pc:' + p.color + (p.bc ? ";--bc:" + p.bc : "") + ";--gk:" + glowK(p) + '">' +
       // with a partner, the background splits on a slant: the first commander on the left, the partner on the right
       // the two depth layers copy their picture's art; on the TV they drift at different speeds so the art looks 3D
       '<div class="pbg' + (p.art2 ? " split" : "") + '" data-art="' + esc(p.art) + '" style="background-position:' + artPos(p) + '"><i class="pdep far"></i><i class="pdep near"></i>' + (p.art2 ? '<div class="pbg2" data-art="' + esc(p.art2) + '"><i class="pdep far"></i><i class="pdep near"></i></div><i class="pseam"></i>' : "") + "</div>" +
@@ -411,7 +412,7 @@
       '<button class="pname" data-menu="' + p.id + '">' + banner(p) + "</button>" +
       '<div class="plife" data-life="' + p.id + '"></div><div class="pdelta" data-delta="' + p.id + '"></div>' +
       '<div class="pbadges" data-badges="' + p.id + '"></div>' +
-      '<div class="pthreat" data-threat="' + p.id + '"><i></i><span></span></div>' +
+      '<div class="pthreat" data-threat="' + p.id + '"><i></i></div>' +
       '<div class="ptiles">' + tiles + "</div>" +
       (game.clock.on ? '<button class="pclock" data-clock="' + p.id + '"><b data-ct="' + p.id + '">0:00</b><i data-cs="' + p.id + '"></i></button>' : "") +
       '<div class="pdead" aria-hidden="true">☠</div>' +
@@ -424,17 +425,29 @@
   const shortName = (n) => (/^Player \d+$/.test(n) ? "P" + n.slice(7) : n.split(" ")[0].slice(0, 7));
   function toolbar() {
     const c = game.clock;
-    return '<button data-g="menu" aria-label="Game menu">☰</button>' +
-      (c.on ? '<button data-g="clock" aria-label="Start or pause the clock" id="gplay"></button><span class="gturn" id="gturn"></span><span class="gtotal" id="gtotal" title="Total game time, every player\'s time added up"></span>' : "") +
-      '<button data-g="phones" aria-label="Phone remotes" id="gphones">📱</button><button data-g="dice" aria-label="Dice and coins">⚄</button><button data-g="mana" aria-label="Mana and storm">●</button>' +
-      '<button data-g="log" aria-label="Game log">≡</button><button data-g="exit" aria-label="Leave the table">✕</button>';
+    // the game clock sits at one end of the strip and the turn count at the other
+    return '<span class="gend">' + (c.on ? '<button data-g="clock" aria-label="Start or pause the clock" id="gplay"></button><span class="gtotal" id="gtotal" title="Total game time, every player\'s time added up"></span>' : "") + "</span>" +
+      '<span class="gmidb"><button data-g="menu" aria-label="Game menu">☰</button><button data-g="phones" aria-label="Phone remotes" id="gphones">📱</button><button data-g="dice" aria-label="Dice and coins">⚄</button>' +
+      '<button data-g="exit" aria-label="Leave the table">✕</button></span>' +
+      '<span class="gend">' + (c.on ? '<span class="gturn" id="gturn"></span>' : "") + "</span>";
   }
   function hydrateArt(root) {
     root.querySelectorAll("[data-art]").forEach((el) => {
       const n = el.dataset.art; if (!n || !window.Scry) return;
-      Scry.art(n, (img) => { if (img && el.dataset.art === n) el.style.backgroundImage = 'url("' + img.art + '")'; });
+      Scry.art(n, (img) => { if (img && el.dataset.art === n) { el.style.backgroundImage = 'url("' + img.art + '")'; cutArt(el); } });
     });
   }
+  // 3D art on the TV: a panel background gets a cut-out of its subject, laid over the rest (see depth.js).
+  function cutArt(el) {
+    if (!el.classList || !(el.classList.contains("pbg") || el.classList.contains("pbg2"))) return;
+    const m = /url\("?([^")]+)"?\)/.exec(el.style.backgroundImage || ""), n = el.dataset.art;
+    if (!m || !window.MTGDepth || opts.depth === false || opts.screen !== "tv") return;
+    MTGDepth.cut(m[1]).then((u) => {
+      if (el.dataset.art !== n) return;
+      if (u) { el.style.setProperty("--cut", 'url("' + u + '")'); el.classList.add("cut"); } else el.classList.remove("cut");
+    });
+  }
+  const cutAll = () => document.querySelectorAll("#game .pbg, #game .pbg2").forEach(cutArt);
   // A background's card name, without the printing it picks ("Sol Ring@c21/263" reads "Sol Ring").
   // The full card name, and a short one for the banner ("Zimone, Infinite Analyst" shows as "Zimone").
   const artFull = (v) => String(v || "").replace(/@[^@]*$/, "");
@@ -465,10 +478,11 @@
     for (const p of game.players) {
       const life = $('[data-life="' + p.id + '"]'); if (life) life.textContent = p.life;
       const th = $('[data-threat="' + p.id + '"]'), n = votes[p.id] || 0;
-      if (th) { th.classList.toggle("on", n > 0); th.style.setProperty("--th", Math.min(1, n / voters)); th.lastChild.textContent = "🎯 Threat " + n + (n === 1 ? " vote" : " votes"); }
+      if (th) { th.classList.toggle("on", n > 0); th.style.setProperty("--th", Math.min(1, n / voters)); th.title = n ? "Threat: " + n + (n === 1 ? " vote" : " votes") : ""; }
       const inner = $('.pinner[data-pid="' + p.id + '"]');
       if (inner) {
         inner.classList.toggle("ko", p.ko);
+        inner.classList.toggle("threatened", !p.ko && (votes[p.id] || 0) > 0);
         inner.classList.toggle("scooped", !!(p.ko && p.scoop));
         inner.classList.toggle("active", c.on && c.active === p.id);
         inner.classList.toggle("holder", c.on && c.holder === p.id && c.holder !== c.active);
@@ -600,7 +614,6 @@
       if (a === "clock") { haptic(); return setRunning(!game.clock.running); }
       if (a === "menu") return gameMenu();
       if (a === "dice") return diceMenu();
-      if (a === "mana") return manaMenu();
       if (a === "log") return logView();
       if (a === "phones") return phonesMenu();
     });
@@ -720,12 +733,13 @@
     g.dataset.tlook = opts.tlook === "plain" ? "plain" : "bold";
     g.dataset.tvfx = opts.screen === "tv" && opts.tvfx !== false ? "on" : "off";
     g.dataset.depth = opts.depth !== false ? "on" : "off";
+    g.dataset.view = opts.screen === "tv" ? "tv" : "table";
   }
   function gameMenu() {
     const c = game.clock;
     const body = '<section class="gm-sec"><label class="gm-lbl">New game</label><div class="gm-row">' + [2, 3, 4, 5, 6].map((n) => '<button class="gm-chip' + (n === game.players.length ? " on" : "") + '" data-n="' + n + '">' + n + " players</button>").join("") + "</div>" +
       '<div class="gm-row">' + [20, 25, 30, 40].map((l) => '<button class="gm-chip' + (l === game.life ? " on" : "") + '" data-life="' + l + '">' + l + " life</button>").join("") + "</div>" +
-      '<div class="gm-row"><button class="gm-chip on" data-restart>Restart with the same players</button><button class="gm-chip" data-seat>Randomize seating</button><button class="gm-chip" data-gmrp>Random player</button><button class="gm-chip" data-arrange>Move players to match your table</button></div>' +
+      '<div class="gm-row"><button class="gm-chip on" data-restart>Restart with the same players</button><button class="gm-chip" data-seat>Randomize seating</button><button class="gm-chip" data-gmrp>Randomizer</button><button class="gm-chip" data-arrange>Move players to match your table</button></div>' +
       '</section><section class="gm-sec"><label class="gm-lbl">Chess clock</label><div class="gm-row"><button class="gm-chip' + (c.on ? " on" : "") + '" data-clockon>' + (c.on ? "On" : "Off") + "</button>" +
       [0, 1, 2, 3, 5].map((m) => '<button class="gm-chip' + (c.limit === m ? " on" : "") + '" data-limit="' + m + '">' + (m ? m + " min turns" : "No turn limit") + "</button>").join("") + "</div>" +
       '<div class="gm-row"><button class="gm-chip" data-resetclock>Reset all clocks</button></div>' +
@@ -740,7 +754,7 @@
         (opts.tilt ? '<label class="gm-lbl" for="gtilt">How strong</label><input type="range" class="gm-range" id="gtilt" min="10" max="40" step="5" value="' + (opts.tiltAmt == null ? 25 : opts.tiltAmt) + '" aria-label="How strong the tilt is">' : "") +
         '<div class="gm-note">Each panel is stretched away from its own player so it reads better from their seat at a low angle. Players farther from the tablet need a stronger tilt. Turn a panel or switch its tilt off in that player\'s menu.</div>' : "") +
       '</section><section class="gm-sec"><label class="gm-lbl">Turn glow</label><div class="gm-row">' + GLOWS.map(([k, l, c]) => '<button class="gm-chip' + ((opts.glow || "ember") === k ? " on" : "") + '" data-glow="' + k + '">' + (c ? '<i class="gm-dot" style="background:' + c + '"></i>' : "") + l + "</button>").join("") + "</div>" +
-      '</section><section class="gm-sec"><label class="gm-lbl">Suggestion box</label><div class="gm-row"><button class="gm-chip" data-ideas>Read suggestions (' + store.get(IDEAS, []).length + ")</button></div>" +
+      '</section><section class="gm-sec"><label class="gm-lbl">Game log</label><div class="gm-row"><button class="gm-chip" data-glog>Show the game log</button></div><div class="gm-note">Players also see it on their phones.</div>' +
       '</section><section class="gm-sec"><label class="gm-lbl">Table sounds</label><div class="gm-row"><button class="gm-chip' + (opts.sounds !== false ? " on" : "") + '" data-snd>Sounds ' + (opts.sounds !== false ? "on" : "off") + "</button></div>" +
       (opts.sounds !== false ? '<div class="gm-row">' + COUNTERS.filter((d) => window.MTGPlaySounds && MTGPlaySounds.has(d.k)).map((d) => '<button class="gm-chip" data-hear="' + d.k + '">' + d.icon + " " + d.label + "</button>").join("") +
         '<button class="gm-chip" data-hear="boo">👎 Boo</button><button class="gm-chip" data-hear="fart">💨 Fart</button>' + "</div>" : "") +
@@ -766,12 +780,12 @@
       if (t.dataset.limit) { c.limit = +t.dataset.limit; c.warned = 0; opts.limit = c.limit; store.set(OPTS, opts); save(); return gameMenu(); }
       if (t.dataset.resetthreat !== undefined) { game.threat = {}; save(); closeModal(); return; }
       if (t.dataset.resetclock !== undefined) { game.players.forEach((p) => (p.time = 0)); Object.assign(c, { turn: 1, turnUsed: 0, running: false, active: game.players[0].id, holder: game.players[0].id, first: game.players[0].id, started: false, warned: 0 }); save(); closeModal(); return; }
-      if (t.dataset.ideas !== undefined) return ideasMenu();
+      if (t.dataset.glog !== undefined) return logView();
       if (t.dataset.glow) { opts.glow = t.dataset.glow; store.set(OPTS, opts); setGlow(); return gameMenu(); }
       if (t.dataset.lsize) { opts.lsize = t.dataset.lsize === "big" ? "big" : "small"; store.set(OPTS, opts); setGlow(); return gameMenu(); }
       if (t.dataset.lpos) { opts.lpos = t.dataset.lpos === "top" ? "top" : "middle"; store.set(OPTS, opts); setGlow(); return gameMenu(); }
       if (t.dataset.lcolor) { opts.lcolor = ["player", "white", "gold"].includes(t.dataset.lcolor) ? t.dataset.lcolor : "player"; store.set(OPTS, opts); setGlow(); return gameMenu(); }
-      if (t.dataset.screen) { opts.screen = t.dataset.screen; store.set(OPTS, opts); render(); return gameMenu(); }
+      if (t.dataset.screen) { opts.screen = t.dataset.screen; store.set(OPTS, opts); render(); if (host && host.code && game) host.publish(); return gameMenu(); }
       if (t.dataset.snd !== undefined) {
         opts.sounds = opts.sounds === false; store.set(OPTS, opts);
         if (window.MTGPlaySounds) { if (opts.sounds) MTGPlaySounds.unlock(); else MTGPlaySounds.sleep(); }
@@ -781,21 +795,21 @@
       if (t.dataset.hap !== undefined) { opts.haptics = !opts.haptics; store.set(OPTS, opts); haptic(); return gameMenu(); }
       if (t.dataset.gmrp !== undefined) { haptic(); return diceMenu(randomPlayer()); }
       if (t.dataset.tvfx !== undefined) { opts.tvfx = opts.tvfx === false; store.set(OPTS, opts); setGlow(); return gameMenu(); }
-      if (t.dataset.depth !== undefined) { opts.depth = opts.depth === false; store.set(OPTS, opts); setGlow(); return gameMenu(); }
+      if (t.dataset.depth !== undefined) { opts.depth = opts.depth === false; store.set(OPTS, opts); setGlow(); cutAll(); return gameMenu(); }
       if (t.dataset.tlook) { opts.tlook = t.dataset.tlook === "plain" ? "plain" : "bold"; store.set(OPTS, opts); setGlow(); return gameMenu(); }
-      if (t.dataset.tilt !== undefined) { opts.tilt = !opts.tilt; store.set(OPTS, opts); sizePanels(); return gameMenu(); }
+      if (t.dataset.tilt !== undefined) { opts.tilt = !opts.tilt; store.set(OPTS, opts); sizePanels(); if (host && host.code && game) host.publish(); return gameMenu(); }
     }, "gm-wide");
     const tr = $("#gtilt");
     if (tr) tr.addEventListener("input", () => { opts.tiltAmt = +tr.value; store.set(OPTS, opts); sizePanels(); });
   }
 
-  // picks a random living player, as the dice menu's Random player button and the Game menu's both do
+  // picks a random living player, as the dice menu's Randomizer button and the Game menu's both do
   function randomPlayer() {
     const alive = living();
     if (!alive.length) return "Nobody is left in the game";
     // skip anyone the table already shows as having lost, as passing the turn does
     const can = alive.filter((p) => !losses(p).length), pool = can.length ? can : alive;
-    const pick = pool[Math.floor(Math.random() * pool.length)];
+    const pick = randomPlayer.pick = pool[Math.floor(Math.random() * pool.length)];
     // Before the first turn starts, the random player goes first: the clock waits on their panel.
     if (notStarted()) { const c = game.clock; c.active = c.holder = c.first = pick.id; save(); update(); return "<b>" + esc(pick.name) + "</b> goes first. Tap their clock to start."; }
     return "<b>" + esc(pick.name) + "</b>";
@@ -803,8 +817,8 @@
   function diceMenu(result) {
     const dice = [4, 6, 8, 10, 12, 20];
     const body = '<div class="gm-result">' + (result || "Roll a die or flip a coin") + "</div>" +
-      '<div class="gm-dice"><button data-coin>Coin</button>' + dice.map((d) => '<button data-d="' + d + '">d' + d + "</button>").join("") + '<button data-custom>d?</button></div>' +
-      '<div class="gm-row"><button class="gm-chip on" data-rp>Random player</button><button class="gm-chip" data-ro>Random opponent</button></div>';
+      '<div class="gm-dice"><button data-coin>Coin flip</button>' + dice.map((d) => '<button data-d="' + d + '">d' + d + "</button>").join("") + '<button data-custom>d?</button></div>' +
+      '<div class="gm-row"><button class="gm-chip on" data-rp>Randomizer</button><button class="gm-chip" data-ro>Random opponent</button></div>';
     modal("Dice & coins", body, (e) => {
       const t = e.target.closest("button"); if (!t) return;
       haptic();
@@ -816,17 +830,6 @@
       const alive = living();
       if (!alive.length) return diceMenu("Nobody is left in the game");
       if (t.dataset.ro !== undefined) { const me = game.clock.on ? game.clock.active : null, pool = alive.filter((p) => p.id !== me); if (!pool.length) return diceMenu("No opponent is left"); return diceMenu((me != null ? esc(P(me).name) + " targets " : "") + "<b>" + esc(pool[r(pool.length) - 1].name) + "</b>"); }
-    });
-  }
-
-  function manaMenu() {
-    const m = game.mana, rows = [["W", "White"], ["U", "Blue"], ["B", "Black"], ["R", "Red"], ["G", "Green"], ["C", "Colorless"], ["storm", "Storm count"]];
-    const body = rows.map(([k, l]) => '<div class="gm-mana"><i class="ms ' + (k === "storm" ? "" : k) + '">' + (k === "storm" ? "⚡︎" : k) + "</i><span>" + l + '</span><button class="gm-minus" data-m="' + k + ':-1">−</button><b>' + m[k] + '</b><button class="gm-minus" data-m="' + k + ':1">+</button></div>').join("") +
-      '<div class="gm-row"><button class="gm-chip" data-clear>Clear</button></div>';
-    modal("Mana & storm", body, (e) => {
-      const t = e.target.closest("button"); if (!t) return;
-      if (t.dataset.m) { const [k, d] = t.dataset.m.split(":"); m[k] = Math.max(0, m[k] + +d); haptic(); save(); return manaMenu(); }
-      if (t.dataset.clear !== undefined) { Object.keys(m).forEach((k) => (m[k] = 0)); save(); return manaMenu(); }
     });
   }
 
@@ -855,14 +858,68 @@
     const c = game.clock;
     return {
       life: game.life, day: game.day || "",
-      players: game.players.map((p) => ({ id: p.id, name: p.name, color: p.color, art: p.art || "", art2: p.art2 || "", artY: artY(p), isCmd: !!p.isCmd, ci: cmdColors(p), life: p.life, c: p.c, cmd: p.cmd, ko: !!p.ko, scoop: !!(p.ko && p.scoop) })),
+      look: { tv: opts.screen === "tv", tilt: !!opts.tilt },
+      // the admin's phone shows the suggestion box; it's the phone marked in the table's Phone remotes list
+      admin: opts.adminUid || "", ideas: opts.adminUid ? store.get(IDEAS, []).slice(-40).map((x) => ({ t: x.t, who: x.who || "", text: x.text })) : [],
+      join: !!(host && host.open),
+      roll: lastRoll || null,
+      log: game.log.slice(-40).map((e) => ({ pid: e.pid, kind: e.kind, d: e.d || 0, v: e.v, k: e.k || "", from: e.from == null ? -1 : e.from, turn: e.turn || 0, active: e.active == null ? -1 : e.active })),
+      players: game.players.map((p, i) => ({ id: p.id, name: p.name, color: p.color, bc: p.bc || "", gb: p.gb == null ? 50 : p.gb, turn: seatView(i).turn, toff: seatView(i).off, art: p.art || "", art2: p.art2 || "", artY: artY(p), isCmd: !!p.isCmd, ci: cmdColors(p), life: p.life, c: p.c, cmd: p.cmd, ko: !!p.ko, scoop: !!(p.ko && p.scoop) })),
       threat: Object.assign({}, game.threat || {}),
       whispers: (game.whispers || []).slice(-WKEEP),
       clock: { on: !!c.on, active: c.active, holder: c.holder, running: !!c.running, turn: c.turn, undo: undoOpen() ? undoPass.by : -1, tot: Math.round(totalMark().tot), since: c.running ? totalMark().at : 0 },
     };
   }
+  // A die or coin from a phone: the table rolls it, shows it on that player's panel, and every phone sees it.
+  let lastRoll = null;
+  const rollAt = {};
+  function phoneRoll(pid, sides) {
+    if (![2, 4, 6, 8, 10, 12, 20].includes(sides)) return;
+    const now = Date.now(); if (rollAt[pid] && now - rollAt[pid] < 1500) return;
+    rollAt[pid] = now;
+    const v = 1 + Math.floor(Math.random() * sides);
+    lastRoll = { by: pid, sides, v, n: (lastRoll ? lastRoll.n : 0) + 1 };
+    const txt = sides === 2 ? (v === 1 ? "Heads" : "Tails") : String(v);
+    const el = $('#game .pinner[data-pid="' + pid + '"]');
+    if (el) {
+      const f = document.createElement("div"); f.className = "proll";
+      f.innerHTML = "<small>" + (sides === 2 ? "Coin flip" : "d" + sides) + "</small>" + txt;
+      el.appendChild(f); setTimeout(() => f.remove(), 3500);
+    }
+    save();
+  }
+  // The Randomizer from a phone: picks a living player, the same way the table's button does.
+  function phoneRandomizer(pid) {
+    const now = Date.now(); if (rollAt[pid] && now - rollAt[pid] < 1500) return;
+    rollAt[pid] = now;
+    if (!living().length) return;
+    randomPlayer.pick = null; randomPlayer();
+    const pick = randomPlayer.pick; if (!pick) return;
+    lastRoll = { by: pid, sides: 0, v: pick.id, n: (lastRoll ? lastRoll.n : 0) + 1 };
+    const el = $('#game .pinner[data-pid="' + pick.id + '"]');
+    if (el) { const f = document.createElement("div"); f.className = "proll"; f.innerHTML = "<small>Randomizer</small>🎯"; el.appendChild(f); setTimeout(() => f.remove(), 3500); }
+    save();
+  }
+  // What only the admin's phone may do. The table checks who sent it.
+  function adminOp(op, d) {
+    if (!opts.adminUid || op.uid !== opts.adminUid) return;
+    if (op.k === "adm-idel") { const t = +op.s; store.set(IDEAS, store.get(IDEAS, []).filter((x) => x.t !== t)); }
+    else if (op.k === "adm-iclr") store.set(IDEAS, []);
+    else if (op.k === "adm-lock" && host) { host.setOpen(d > 0); }
+    else return;
+    save();
+  }
+  // A color from the phone's slider, as a hex like the table's own swatches.
+  // The phone's turn-glow brightness, 0..100 (50 is the usual glow), as a size and strength for the panel's turn ring.
+  const glowK = (p) => (0.3 + 1.4 * (p.gb == null ? 50 : p.gb) / 100).toFixed(2);
+  function hueHex(h) {
+    const s = 0.58, l = 0.55, k = (n) => (n + h / 30) % 12, a = s * Math.min(l, 1 - l);
+    const f = (n) => Math.round(255 * (l - a * Math.max(-1, Math.min(k(n) - 3, 9 - k(n), 1)))).toString(16).padStart(2, "0");
+    return "#" + f(0) + f(8) + f(4);
+  }
   function applyRemote(op, pid) {
     if (!game || !P(pid)) return;
+    op.uid = String(op.uid || "");
     const d = Math.max(-50, Math.min(50, Math.trunc(+op.d || 0)));
     if (op.a === "life" && d) changeLife(pid, d);
     else if (op.a === "cmd") {
@@ -885,6 +942,9 @@
         return;
       }
       if (op.k === "boo" || op.k === "fart") return react(pid, op.k);
+      if (op.k === "roll") return phoneRoll(pid, d);
+      if (op.k === "rollp") return phoneRandomizer(pid);
+      if (/^adm-/.test(op.k || "")) return adminOp(op, d);
       const def = COUNTERS.find((x) => x.k === op.k);
       if (def) changeCounter(pid, def.k, def.flag ? 1 : Math.sign(d));
     } else if (op.a === "clock" && game.clock.on) { if (op.k === "undo") fatFingerReturn(pid); else clockTap(pid); }
@@ -905,10 +965,31 @@
       // the phone's "this is my commander" switch
       const on = d > 0; if (on === !!P(pid).isCmd) return;
       P(pid).isCmd = on; save(); setBanner(pid); flashPanel(pid);
+    } else if (op.a === "art" && (op.k === "bc" || op.k === "bc0")) {
+      // the phone's border color: a spot on the color wheel, or back to matching the panel color
+      const c = op.k === "bc0" ? "" : hueHex(Math.round((d + 50) * 3.6)); if (c === (P(pid).bc || "")) return;
+      if (c) P(pid).bc = c; else delete P(pid).bc; save(); render();
+    } else if (op.a === "art" && op.k === "gb") {
+      // the phone's turn-glow brightness
+      const g = Math.max(0, Math.min(100, Math.round(d + 50))); if (g === (P(pid).gb == null ? 50 : P(pid).gb)) return;
+      P(pid).gb = g; save(); render();
+    } else if (op.a === "art" && op.k === "hue") {
+      // the phone's color slider: d is -50..50, round the color wheel
+      const c = hueHex(Math.round((d + 50) * 3.6)); if (c === P(pid).color) return;
+      P(pid).color = c; save(); render();
+    } else if (op.a === "art" && (op.k === "turn" || op.k === "tilt")) {
+      // the phone's panel direction and tilt; they belong to the spot on the table, like the table's own buttons
+      if (opts.screen === "tv") return;
+      const seat = game.players.indexOf(P(pid)), sv = seatView(seat);
+      if (op.k === "turn") { const t = (((d % 4) + 4) % 4) * 90; if (t === sv.turn) return; setSeatView(seat, { turn: t }); render(); }
+      else { if (!opts.tilt) return; const off = d <= 0; if (off === sv.off) return; setSeatView(seat, { off }); sizePanels(); }
+      flashPanel(pid); save();
     } else if (op.a === "art" && op.k === "p") {
       // the phone's partner commander; an empty name removes it
       const n = Array.from(String(op.n || "").replace(/[\u0000-\u001f]/g, "").trim()).slice(0, 150).join("") || null;
       if (n === (P(pid).art2 || null)) return;
+      const base = (v) => String(v || "").replace(/@[^@]*$/, "");
+      if (n && base(n) === base(P(pid).art)) return;   // the same card as the main commander isn't a partner
       P(pid).art2 = n; save(); render(); flashPanel(pid);
     } else if (op.a === "art") {
       // a card name from the phone's search; an empty one clears the background
@@ -921,8 +1002,8 @@
       document.querySelectorAll('#gmodal [data-cmdd^="' + pid + ':0:"]').forEach((b) => { const a = b.closest(".gm-cmd") && b.closest(".gm-cmd").querySelector(".gm-cmdart"); if (a && !cells.includes(a)) cells.push(a); });
       flashPanel(pid);
       cells.forEach((el) => {
-        el.dataset.art = n || ""; el.style.backgroundImage = "";
-        if (n && window.Scry) Scry.art(n, (img) => { if (img && el.dataset.art === n) el.style.backgroundImage = 'url("' + img.art + '")'; });
+        el.dataset.art = n || ""; el.style.backgroundImage = ""; el.classList.remove("cut"); el.style.removeProperty("--cut");
+        if (n && window.Scry) Scry.art(n, (img) => { if (img && el.dataset.art === n) { el.style.backgroundImage = 'url("' + img.art + '")'; cutArt(el); } });
       });
     }
   }
@@ -940,47 +1021,8 @@
     list.push({ who: v.who.slice(0, 30), text: v.text.slice(0, 500), t: v.t, seen: false });
     store.set(IDEAS, list.slice(-200));
     const kept = store.get(IDEAS, []).some((x) => x.t === v.t && x.text === v.text);
-    ideaBadge();
+    if (host && host.code && game) host.publish();   // the admin's phone shows it
     return kept;
-  }
-  function ideaBadge() {
-    const b = $('#game [data-g="menu"]'); if (!b) return;
-    const n = store.get(IDEAS, []).filter((x) => !x.seen).length;
-    let i = b.querySelector(".gbadge");
-    if (!n) { if (i) i.remove(); return; }
-    if (!i) { i = document.createElement("i"); i.className = "gbadge"; b.appendChild(i); }
-    i.textContent = n > 9 ? "9+" : n;
-    b.setAttribute("aria-label", "Game menu, " + n + " new suggestion" + (n === 1 ? "" : "s"));
-  }
-  const ideasText = (list) => list.map((x) => "- " + (x.who ? x.who + ": " : "") + x.text.replace(/\s+/g, " ").trim()).join("\n");
-  function ideasMenu(msg) {
-    const list = store.get(IDEAS, []);
-    const when = (t) => new Date(t).toLocaleString([], { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
-    const body = (msg ? '<div class="gm-result">' + esc(msg) + "</div>" : "") +
-      (list.length ? '<div class="gm-ideas">' + list.slice().reverse().map((x, i) => '<div class="gm-idea' + (x.seen ? "" : " new") + '"><b>' + esc(x.who || "A player") + "</b><span>" + esc(when(x.t)) + '</span><button class="gm-chip gm-share" data-shareidea="' + (list.length - 1 - i) + '">Share</button><p>' + esc(x.text) + "</p></div>").join("") + "</div>" +
-        '<div class="gm-row"><button class="gm-chip on" data-copyideas>Copy all</button><button class="gm-chip" data-clearideas>Clear all</button></div>' +
-        '<div class="gm-note">Tap Share to send one to Claude Duet, or Copy all and paste them there.</div>'
-        : '<div class="gm-note">No suggestions yet. Players can send one from the bottom of their phone remote.</div>') +
-      (host && host.ideasOff ? '<div class="gm-note bad">Suggestions are off: Firebase refused them. Publish the newest rules in the Firebase console, and they turn on within about 20 seconds.</div>' : "");
-    if (list.some((x) => !x.seen)) { store.set(IDEAS, list.map((x) => Object.assign({}, x, { seen: true }))); ideaBadge(); }
-    modal("Suggestions", body, async (e) => {
-      const t = e.target.closest("button"); if (!t) return;
-      if (t.dataset.copyideas !== undefined) {
-        const text = "Suggestions from the Play phone remotes:\n" + ideasText(store.get(IDEAS, []));
-        try { await navigator.clipboard.writeText(text); return ideasMenu("Copied " + list.length + " suggestion" + (list.length === 1 ? "" : "s") + "."); }
-        catch (err) { return ideasMenu("Couldn't copy here. Press and hold a suggestion to select its text instead."); }
-      }
-      if (t.dataset.shareidea) {
-        const x = store.get(IDEAS, [])[+t.dataset.shareidea]; if (!x) return;
-        const text = "Suggestion from " + (x.who || "a player") + " in the Play phone remotes:\n" + x.text;
-        if (navigator.share) {
-          try { await navigator.share({ text }); return; } catch (err) { if (err && err.name === "AbortError") return; }   // otherwise try copying
-        }
-        try { await navigator.clipboard.writeText(text); return ideasMenu("Copied that suggestion. Paste it to Claude Duet."); }
-        catch (err) { return ideasMenu("Couldn't share or copy here. Press and hold the suggestion to select its text instead."); }
-      }
-      if (t.dataset.clearideas !== undefined) { if (!confirm("Delete every suggestion on this device?")) return; store.set(IDEAS, []); ideaBadge(); return ideasMenu(); }
-    });
   }
   function setArtY(pid) {
     const el = $('#game .pinner[data-pid="' + pid + '"] .pbg'); if (el) el.style.backgroundPosition = artPos(P(pid));
@@ -992,8 +1034,10 @@
     const f = document.createElement("div"); f.className = "pflash";
     el.appendChild(f); setTimeout(() => f.remove(), 1200);
   }
+  let lastJoin = null;
   function remoteChanged() {
     if (open) update();
+    if (host && host.code && game && lastJoin !== host.open) { lastJoin = host.open; host.publish(); }   // phones show whether joining is locked
     const m = $("#gmodal .gm[data-phones]"); if (m) phonesMenu();
   }
   // Starts phone remotes, or picks up the room this table made before a reload.
@@ -1047,8 +1091,10 @@
         (host.error ? '<div class="gm-note gm-err">' + esc(host.error) + "</div>" : "") +
         '<label class="gm-lbl">Players</label>' + game.players.map((p) => {
           const uid = host.seats[p.id];
-          return '<div class="gm-seat"><i style="background:' + p.color + '"></i><span>' + esc(p.name) + "</span>" + (uid ? '<em>📱 on a phone</em><button class="gm-chip" data-rfree="' + p.id + '">Free</button>' : "<em>on this table</em>") + "</div>";
+          return '<div class="gm-seat"><i style="background:' + p.color + '"></i><span>' + esc(p.name) + "</span>" + (uid ? '<em>📱 on a phone</em><button class="gm-chip' + (uid === opts.adminUid ? " on" : "") + '" data-radmin="' + esc(uid) + '">' + (uid === opts.adminUid ? "★ Admin" : "Make admin") + '</button><button class="gm-chip" data-rfree="' + p.id + '">Free</button>' : "<em>on this table</em>") + "</div>";
         }).join("") +
+        '<div class="gm-note">The admin phone gets the suggestion box and table controls. This table remembers it for later games.</div>' +
+        (host.ideasOff ? '<div class="gm-note gm-err">Suggestions are off: Firebase refused them. Publish the newest rules in the Firebase console, and they turn on within about 20 seconds.</div>' : "") +
         '<div class="gm-note">' + phones + (phones === 1 ? " phone has" : " phones have") + " joined.</div>" +
         '<div class="gm-row"><button class="gm-chip' + (host.open ? " on" : "") + '" data-ropen>' + (host.open ? "New phones can join" : "Joining is locked") + '</button><button class="gm-chip" data-rstop>Stop phone remotes</button></div>' +
         '<div class="gm-note">Lock joining once everyone is in. Stopping disconnects every phone and deletes this game from the phone service.</div>';
@@ -1057,6 +1103,7 @@
       const t = e.target.closest("button"); if (!t) return;
       if (t.dataset.rstart !== undefined) { ensureHost(false); return phonesMenu(); }
       if (t.dataset.rfree) { host.freeSeat(+t.dataset.rfree); return; }
+      if (t.dataset.radmin) { opts.adminUid = opts.adminUid === t.dataset.radmin ? "" : t.dataset.radmin; store.set(OPTS, opts); save(); return phonesMenu(); }
       if (t.dataset.ropen !== undefined) { host.setOpen(!host.open); return; }
       if (t.dataset.rstop !== undefined) { if (!confirm("Disconnect every phone?")) return; stopRemote(); return phonesMenu(); }
     });
