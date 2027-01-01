@@ -502,7 +502,6 @@ body.ingame{overflow:hidden}
 .pinner.active{--g:var(--glow,color-mix(in srgb,var(--pc) 70%,#fff));box-shadow:inset 0 0 0 calc(4px * var(--gk,1)) var(--g),0 0 calc(34px * var(--gk,1)) color-mix(in srgb,var(--g) min(100%,calc(60% * var(--gk,1))),transparent)}
 /* the player's own border color, from their phone */
 .pinner.hasbc::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;border-radius:inherit;box-shadow:inset 0 0 0 3px var(--bc),inset 0 0 14px color-mix(in srgb,var(--bc) 55%,transparent)}
-.pinner.hasbc.threatened::after{inset:5px;border-radius:14px}
 .pinner.active::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;border-radius:inherit;box-shadow:inset 0 0 0 calc(4px * var(--gk,1)) var(--g),inset 0 0 calc(40px * var(--gk,1)) color-mix(in srgb,var(--g) min(100%,calc(45% * var(--gk,1))),transparent);opacity:min(1,calc(.35 + .65 * var(--gk,1)))}
 #game[data-glow=off] .pinner.active{box-shadow:none}#game[data-glow=off] .pinner.active::before{display:none}
 .gm-dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1px solid rgba(255,255,255,.3)}
@@ -514,19 +513,14 @@ body.ingame{overflow:hidden}
 @keyframes pbleed{0%{opacity:0}12%{opacity:1}100%{opacity:0}}
 .pinner.holder{box-shadow:inset 0 0 0 4px #6fa8ff}
 .pinner.ko{background:#111}.pinner.ko>*:not(.pscoop):not(.pko):not(.pdead){filter:grayscale(1) brightness(.45)}
-/* threat lives in the panel's outer edge: a hazard-striped ring filled clockwise from the top by the share of votes. It stays in the outer 5px, clear of the name,
-   clock and boxes; on the player's turn the turn border moves just inside it so both show */
-@property --th{syntax:"<number>";inherits:true;initial-value:0}
-.pthreat{display:none;position:absolute;inset:0;z-index:5;border-radius:inherit;pointer-events:none;transition:--th .5s;-webkit-mask:conic-gradient(#000 calc(var(--th,0) * 360deg),transparent 0);mask:conic-gradient(#000 calc(var(--th,0) * 360deg),transparent 0)}
+/* threat: the old orange-to-red meter, now filling the bottom strip under the art. The dead button and damage boxes sit on top of it,
+   and it shows in the gaps above and below them, so it still reads with a full row of boxes */
+.pthreat{display:none;position:absolute;left:5px;right:5px;bottom:5px;height:calc(var(--sb) - 8px);z-index:3;border-radius:10px;background:rgba(0,0,0,.6);box-shadow:inset 0 0 0 1px rgba(255,90,60,.75),0 0 0 1px rgba(0,0,0,.35);overflow:hidden;pointer-events:none}
 .pthreat.on{display:block}
-.pthreat i{position:absolute;inset:0;border-radius:inherit;padding:5px;background:repeating-linear-gradient(135deg,#ffd23f 0 7px,#1a0a06 7px 9px,#e0261a 9px 16px,#1a0a06 16px 18px);background-size:25.46px 25.46px;animation:pthreat 1.6s linear infinite;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
-.pthreat i::before,.pthreat i::after{content:"";position:absolute;border-radius:inherit;border:1px solid rgba(0,0,0,.85)}
-.pthreat i::before{inset:0;border:0}.pthreat i::after{inset:4px;border-radius:14px}
-.pinner.active.threatened{box-shadow:inset 0 0 0 calc(4px * var(--gk,1) + 5px) var(--g)}
-.pinner.active.threatened::before{box-shadow:inset 0 0 0 calc(4px * var(--gk,1) + 5px) var(--g),inset 0 0 calc(40px * var(--gk,1)) color-mix(in srgb,var(--g) min(100%,calc(45% * var(--gk,1))),transparent)}
-#game[data-glow=off] .pinner.active.threatened{box-shadow:none}
-@keyframes pthreat{to{background-position:25.46px 0}}
-@media (prefers-reduced-motion:reduce){.pthreat i{animation:none}}
+/* --th is votes out of the most votes possible (every living player, self-votes included): the bar grows from the right end, clear of the skull and boxes, and gets less see-through and brighter with each vote */
+.pthreat i{position:absolute;inset:0;left:auto;width:calc(var(--th,0) * 100%);background:linear-gradient(90deg,#f0c24b,#e8541f,#c0151a);
+  opacity:calc(.6 + .4 * var(--th,0));filter:brightness(calc(.85 + .3 * var(--th,0))) saturate(calc(.7 + .45 * var(--th,0)));
+  box-shadow:0 0 calc(18px * var(--th,0)) rgba(232,84,31,calc(.75 * var(--th,0)));transition:width .4s,opacity .4s,filter .4s}
 .pinner.ko .pthreat{display:none}
 /* the bottom strip: the art stops above it, and the dead button and commander damage boxes sit in it */
 .pinner{--sb:46px}
@@ -833,22 +827,22 @@ a.spot{text-decoration:none;color:inherit}#chase:empty{display:none}
 </nav>
 <div id="sheet-root"></div>
 <datalist id="ctypes"></datalist>
-<script src="engine.js?v=46"></script>
-<script src="effects.js?v=46"></script>
-<script src="layers.js?v=46"></script>
-<script src="synergy.js?v=46"></script>
-<script src="deck.js?v=46"></script>
-<script src="combos.js?v=46"></script>
-<script src="timeline.js?v=46"></script>
-<script src="scry.js?v=46"></script>
-<script src="depth.js?v=46"></script>
-<script src="ring.js?v=46"></script>
-<script src="version.js?v=46"></script>
-<script src="play-shared.js?v=46"></script>
-<script src="firebase-config.js?v=46"></script>
-<script src="remote.js?v=46"></script>
-<script src="play-sounds.js?v=46"></script>
-<script src="play.js?v=46"></script>
-<script src="app.js?v=46"></script>
+<script src="engine.js?v=47"></script>
+<script src="effects.js?v=47"></script>
+<script src="layers.js?v=47"></script>
+<script src="synergy.js?v=47"></script>
+<script src="deck.js?v=47"></script>
+<script src="combos.js?v=47"></script>
+<script src="timeline.js?v=47"></script>
+<script src="scry.js?v=47"></script>
+<script src="depth.js?v=47"></script>
+<script src="ring.js?v=47"></script>
+<script src="version.js?v=47"></script>
+<script src="play-shared.js?v=47"></script>
+<script src="firebase-config.js?v=47"></script>
+<script src="remote.js?v=47"></script>
+<script src="play-sounds.js?v=47"></script>
+<script src="play.js?v=47"></script>
+<script src="app.js?v=47"></script>
 </body>
 </html>
