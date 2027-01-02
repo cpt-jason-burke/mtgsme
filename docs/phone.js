@@ -160,17 +160,19 @@
     const art = waits.art ? waits.art.v : me.art, on = waits.isCmd ? !!waits.isCmd.v : !!me.isCmd;
     return on && art ? [art, myArt2(me)].filter(Boolean).map(cmdName).join(" & ") : "";
   };
-  function oppCmdsHTML(opps) {
-    const list = opps.filter((q) => q.isCmd && q.art);
-    if (!list.length) return "";
-    return '<h2>Opponents\' commanders</h2><div class="cmds">' + list.map((q) => {
-      const names = [q.art, q.art2].filter(Boolean).map(cmdName).join(" & ");
-      const ci = typeof q.ci === "string" ? q.ci : null;
-      // No colors from the table (an older table page, or a name the card list doesn't know): the phone looks them up itself.
-      const ask = ci === null ? ' data-ocmd="' + esc(JSON.stringify([q.art, q.art2].filter(Boolean).map(cmdName))) + '"' : "";
-      return '<div class="ocmd" style="--pc:' + q.color + '"><i></i><div class="ot"><span class="on">' + esc(q.name) + '</span><span class="oc">' + esc(names) + "</span></div>" +
-        '<span class="pips" role="img"' + ask + (ci === null ? "" : ' aria-label="' + esc(pipSaid(ci)) + '"') + ">" + (ci === null ? "" : pipsHTML(ci)) + "</span></div>";
-    }).join("") + "</div>";
+  // One card per opponent: their name, then each of their commanders with its colors and the damage it dealt you.
+  // A player with no commander set still gets one damage line; a partner gets a second line with its own count.
+  function oppHTML(me, q) {
+    const named = q.isCmd && q.art, ci = typeof q.ci === "string" ? q.ci : null;
+    // the colors are the commanders' together, so they sit once, at the right of the player's name
+    const pips = named
+      ? '<span class="pips" role="img"' + (ci === null ? ' data-ocmd="' + esc(JSON.stringify([q.art, q.art2].filter(Boolean).map(cmdName))) + '"' : ' aria-label="' + esc(pipSaid(ci)) + '"') + ">" + (ci === null ? "" : pipsHTML(ci)) + "</span>" : "";
+    const line = (slot) => {
+      const v = cmdShown(me, q.id, slot), card = named ? cmdName(slot ? q.art2 : q.art) : (slot ? "Partner" : "Commander");
+      return '<div class="cmd' + (v >= 21 ? " lethal" : "") + '"><span class="cn"><em class="t">' + esc(card) + "</em></span>" +
+        '<button data-cmd="' + q.id + ":" + slot + ':-1" aria-label="Less damage from ' + esc(card) + '">−</button><b data-cv="' + q.id + ":" + slot + '">' + v + '</b><button data-cmd="' + q.id + ":" + slot + ':1" aria-label="More damage from ' + esc(card) + '">+</button></div>';
+    };
+    return '<div class="opp" style="--pc:' + q.color + '"><div class="oh"><i></i><span>' + esc(q.name) + "</span>" + pips + "</div>" + [0].concat(q.art2 ? [1] : []).map(line).join("") + "</div>";
   }
   const wubrg = (ci) => "WUBRG".split("").filter((x) => String(ci || "").includes(x)).join("");
   // Each color as its mana symbol (Scryfall's own picture); if the picture can't load, a colored dot with the letter stays.
@@ -199,7 +201,7 @@
     const keepScroll = window.scrollY;
     app.innerHTML =
       '<div class="me" style="--pc:' + me.color + '"><div class="bg' + (myArt2(me) ? " split" : "") + '" data-art="' + esc(waits.art ? waits.art.v : me.art) + '" style="background-position:' + posCss(me) + '"></div>' +
-        (myArt2(me) ? '<div class="bg2" data-art="' + esc(myArt2(me)) + '"></div>' : "") +
+        (myArt2(me) ? '<div class="bg2" data-art="' + esc(myArt2(me)) + '" style="background-position:' + posCss2(me) + '"></div>' : "") +
         '<div class="top"><button class="name" data-a="rename">' + esc(waits.name ? waits.name.v : me.name) + ' ✎</button><span class="topr"><button class="artbtn" data-a="art">🎨 My panel</button><span class="dot' + (online ? "" : " off") + '" title="' + (online ? "Connected" : "Reconnecting") + '"></span></span></div>' +
         (myCmdLine(me) ? '<div class="mycmd">' + esc(myCmdLine(me)) + "</div>" : "") +
         '<div id="lost">' + lostHTML(me, why) + "</div>" +
@@ -210,11 +212,7 @@
       "</div>" +
       (online ? "" : '<p class="err center">Reconnecting… your taps will go through once you\'re back online.</p>') +
       clockRow(me) + alertRow() +
-      (opps.length ? '<h2>Commander damage you took</h2><div class="cmds">' + opps.map((q) => [0, q.art2 ? 1 : -1].filter((s) => s >= 0).map((slot) => {
-        const v = cmdShown(me, q.id, slot);
-        return '<div class="cmd' + (v >= 21 ? " lethal" : "") + '" style="--pc:' + q.color + '"><i></i><span>' + esc(q.name) + (slot ? " (partner)" : "") + '</span><button data-cmd="' + q.id + ":" + slot + ':-1" aria-label="Less">−</button><b data-cv="' + q.id + ":" + slot + '">' + v + '</b><button data-cmd="' + q.id + ":" + slot + ':1" aria-label="More">+</button></div>';
-      }).join("")).join("") + '</div><p class="mute small">Commander damage also comes off your life. 21 from one commander loses the game (rule 903.10a).</p>' : "") +
-      oppCmdsHTML(opps) +
+      (opps.length ? '<h2>Opponents &amp; commander damage</h2><div class="cmds">' + opps.map((q) => oppHTML(me, q)).join("") + '</div><p class="mute small">Commander damage also comes off your life. 21 from one commander loses the game (rule 903.10a).</p>' : "") +
       "<h2>Counters</h2><div class=\"cts\">" + COUNTERS.map((d) => {
         const v = ctShown(c, d.k);
         return d.flag
@@ -280,7 +278,8 @@
       '<input id="artq" placeholder="Search any card name" autocomplete="off" autocapitalize="none" spellcheck="false">' +
       '<div class="artres" id="artres"></div>' +
       '<div class="artpos" id="artpos" hidden><label for="arty">Picture position</label><div class="mute small">Slide to choose which part of the art shows on the table.</div>' +
-      '<div class="artprev" id="artprev"></div><input type="range" id="arty" min="0" max="100" step="5" aria-label="Move the picture up or down"></div>' +
+      '<div class="artprevs" id="artprevs"><div class="artcol"><i class="artcap">Commander</i><div class="artprev" id="artprev"></div><input type="range" id="arty" min="0" max="100" step="5" aria-label="Move the picture up or down"></div>' +
+      '<div class="artcol" id="artcol2" hidden><i class="artcap">Partner</i><div class="artprev" id="artprev2"></div><input type="range" id="arty2" min="0" max="100" step="5" aria-label="Move the partner picture up or down"></div></div></div>' +
       '<div class="artcmd" id="artcmd" hidden><label class="sw"><span><b>This card is my commander</b></span><input type="checkbox" class="switch" id="iscmd" role="switch"></label>' +
       '<div class="mute small">Your commander\'s name shows under your name on the table.</div><div id="partnerrow"></div></div>' +
       '</div><div class="artfoot"><button data-art-clear>Remove background</button><button data-art-close>Done</button></div></div>';
@@ -333,6 +332,12 @@
       yLocal = { v: +ys.value, seat: mySeat(), until: Date.now() + 5000 };
       posPreview(); const bg = $(".me .bg"); if (bg) bg.style.backgroundPosition = yLocal.v + "% " + yLocal.v + "%";
       clearTimeout(ySend); ySend = setTimeout(() => send({ a: "art", k: "y", d: yLocal.v - 50 }), 250);
+    });
+    const ys2 = artBox.querySelector("#arty2");
+    ys2.addEventListener("input", () => {
+      yLocal2 = { v: +ys2.value, seat: mySeat(), until: Date.now() + 5000 };
+      posPreview(); const bg2 = $(".me .bg2"); if (bg2) bg2.style.backgroundPosition = yLocal2.v + "% " + yLocal2.v + "%";
+      clearTimeout(ySend2); ySend2 = setTimeout(() => send({ a: "art", k: "y2", d: yLocal2.v - 50 }), 250);
     });
     artBox.querySelector("#iscmd").addEventListener("change", (e) => {
       const me = P(mySeat()); if (!me) return;
@@ -412,8 +417,9 @@
     gl: [["ember", "Ember"], ["player", "Panel color"], ["red", "Red"], ["blue", "Blue"], ["yellow", "Yellow"], ["green", "Green"], ["white", "White"], ["off", "Off"]],
   };
   // A setting with two choices: a switch with both choices named, the chosen one lit.
-  // an either-or setting: its name on one line, then both choices with the switch centered between them
-  const two = (k, label) => '<div class="pick2"><b>' + label + '</b><label class="two"><i>' + PLOOK[k][0][1] + '</i><input type="checkbox" class="switch" data-pl2="' + k + '" role="switch" aria-label="' + label + '"><i>' + PLOOK[k][1][1] + "</i></label></div>";
+  // an either-or setting: a row like every other switch, its name on the left and the switch at the right edge,
+  // with both choices named under the name and the chosen one lit
+  const two = (k, label) => '<label class="sw two"><span><b>' + label + '</b><span class="small"><i>' + PLOOK[k][0][1] + '</i> · <i>' + PLOOK[k][1][1] + '</i></span></span><input type="checkbox" class="switch" data-pl2="' + k + '" role="switch" aria-label="' + label + ": " + PLOOK[k][1][1] + '"></label>';
   const pick = (k) => '<select id="p' + k + '" class="psel" data-plook="' + k + '">' + PLOOK[k].map(([v, l]) => '<option value="' + v + '">' + l + "</option>").join("") + "</select>";
   function plookSend(k, v) { const i = PLOOK[k].findIndex((x) => x[0] === v); if (i < 0) return; lookSet(k, v); send({ a: "art", k, d: i }); }
   // A change on this phone counts for a few seconds, until the table has it.
@@ -493,7 +499,7 @@
     const cb = box.querySelector("#iscmd"); if (cb.checked !== on) cb.checked = on;
     const p2 = waits.art2 ? waits.art2.v : me && me.art2 || "";
     const row = box.querySelector("#partnerrow");
-    const html = p2 ? '<div class="partner">Partner: <b>' + esc(p2) + '</b> <button data-partner-clear>Remove</button></div>' : (on ? '<button class="addpartner" data-partner>+ Add a partner commander</button>' : "");
+    const html = p2 ? '<div class="partner"><span>Partner: <b>' + esc(p2) + '</b></span><button data-partner-clear>Remove</button></div>' : (on ? '<button class="addpartner" data-partner>+ Add a partner commander</button>' : "");
     if (row.innerHTML !== html) row.innerHTML = html;
   }
   // Which part of the art shows: 0 is the top, 100 the bottom. The slider's value counts until the table has it.
@@ -505,6 +511,19 @@
     return me && me.artY != null ? me.artY : 30;
   }
   const posCss = (me) => { const y = yOf(me); return yLocal || (me && me.artY != null) ? y + "% " + y + "%" : "center 30%"; };
+  // the partner's picture has its own position, the same way
+  let yLocal2 = null, ySend2 = 0;
+  function yOf2(me) {
+    if (yLocal2 && (yLocal2.seat !== mySeat() || Date.now() > yLocal2.until || (me && me.artY2 === yLocal2.v))) yLocal2 = null;
+    if (yLocal2) return yLocal2.v;
+    return me && me.artY2 != null ? me.artY2 : 30;
+  }
+  const posCss2 = (me) => { const y = yOf2(me); return yLocal2 || (me && me.artY2 != null) ? y + "% " + y + "%" : "center 30%"; };
+  const loadPrev = (prev, art) => {
+    if (prev.dataset.art === art) return;
+    prev.dataset.art = art; prev.style.backgroundImage = "";
+    if (art && window.Scry) Scry.art(art, (img) => { if (img && prev.dataset.art === art) prev.style.backgroundImage = 'url("' + img.art + '")'; });
+  };
   function posSync(me) {
     cmdSync(me); lookSync(me);
     const box = artBox && artBox.querySelector("#artpos"); if (!box) return;
@@ -513,13 +532,22 @@
     if (!art) return;
     const ys = artBox.querySelector("#arty");
     if (document.activeElement !== ys && !yLocal) ys.value = yOf(me);
-    const prev = artBox.querySelector("#artprev");
-    if (prev.dataset.art !== art) { prev.dataset.art = art; prev.style.backgroundImage = ""; if (window.Scry) Scry.art(art, (img) => { if (img && prev.dataset.art === art) prev.style.backgroundImage = 'url("' + img.art + '")'; }); }
+    loadPrev(artBox.querySelector("#artprev"), art);
+    // with a partner, two pictures side by side, each with its own slider, like the two halves on the table
+    const a2 = myArt2(me || {}), col2 = artBox.querySelector("#artcol2");
+    col2.hidden = !a2; artBox.querySelector("#artprevs").classList.toggle("two", !!a2);
+    if (a2) {
+      const ys2 = artBox.querySelector("#arty2");
+      if (document.activeElement !== ys2 && !yLocal2) ys2.value = yOf2(me);
+      loadPrev(artBox.querySelector("#artprev2"), a2);
+    }
     posPreview();
   }
   function posPreview() {
     const prev = artBox && artBox.querySelector("#artprev"), ys = artBox && artBox.querySelector("#arty");
     if (prev && ys) prev.style.backgroundPosition = ys.value + "% " + ys.value + "%";
+    const prev2 = artBox && artBox.querySelector("#artprev2"), ys2 = artBox && artBox.querySelector("#arty2");
+    if (prev2 && ys2) prev2.style.backgroundPosition = ys2.value + "% " + ys2.value + "%";
   }
   // The other arts of the picked card, as pictures to tap.
   const artCache = new Map();
@@ -915,6 +943,11 @@
     if (view !== "game" || !$("#life")) return;
     const me = P(mySeat()); if (!me) return;
     const nm = $(".me .name"); if (nm) nm.textContent = (waits.name ? waits.name.v : me.name) + " ✎";
+    // A new or removed partner, or the commander switch, changes the layout: redraw it all rather than
+    // mark the layout as drawn when it isn't (that was why a partner set from the phone didn't show there).
+    const bg2 = $(".me .bg2"), mc = $(".mycmd");
+    if ((bg2 ? bg2.dataset.art : "") !== myArt2(me) || (mc ? mc.textContent : "") !== myCmdLine(me)) return renderPlayer(me);
+    if (bg2) bg2.style.backgroundPosition = posCss2(me);
     const bg = $(".me .bg"), art = waits.art ? waits.art.v : me.art || "";
     if (bg && bg.dataset.art !== art) { bg.dataset.art = art; bg.style.backgroundImage = ""; hydrateArt(); }
     if (bg) bg.style.backgroundPosition = posCss(me);
@@ -1008,6 +1041,7 @@
     const lh = lostHTML(me, losses(me, players())), lb = $("#lost"); if (lb.innerHTML !== lh) lb.innerHTML = lh;   // rewriting it would lose a tap mid-press
     koFx(me);
     const bg = $(".me .bg"); if (bg) bg.style.backgroundPosition = posCss(me);
+    const bg2 = $(".me .bg2"); if (bg2) bg2.style.backgroundPosition = posCss2(me);
     posSync(me);
     document.querySelectorAll("[data-cv]").forEach((el) => {
       const [from, slot] = el.dataset.cv.split(":").map(Number), v = cmdShown(me, from, slot);

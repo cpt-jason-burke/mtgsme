@@ -15,6 +15,9 @@
   const artY = (p) => (p && p.artY != null ? p.artY : 30);
   // The same number moves a wide panel's art up or down and a tall panel's left or right; untouched, it stays centred across.
   const artPos = (p) => (p && p.artY != null ? p.artY + "% " + p.artY + "%" : "center 30%");
+  // the partner's picture has its own position, in its own half of the panel
+  const artY2 = (p) => (p && p.artY2 != null ? p.artY2 : 30);
+  const artPos2 = (p) => (p && p.artY2 != null ? p.artY2 + "% " + p.artY2 + "%" : "center 30%");
   const { COLORS, COUNTERS } = window.MTGPlayShared;
   const REMOTE = "remote-room-v1";   // the phone-remote room code, so a reload keeps the same room
   const opts = Object.assign({ count: 4, life: 40, clock: true, limit: 0, random: false, haptics: true }, store.get(OPTS, {}));
@@ -56,7 +59,7 @@
     const seats = (o.seats || []).slice(0, o.count);
     const prev = game ? game.players.map((p) => p.id) : [];   // seats are passed in the current players' order
     let players = Array.from({ length: o.count }, (_, i) => ({
-      id: i, name: (seats[i] && seats[i].name) || "Player " + (i + 1), art: (seats[i] && seats[i].art) || null, art2: (seats[i] && seats[i].art2) || null, artY: seats[i] && seats[i].artY != null ? seats[i].artY : null, isCmd: !!(seats[i] && seats[i].isCmd),
+      id: i, name: (seats[i] && seats[i].name) || "Player " + (i + 1), art: (seats[i] && seats[i].art) || null, art2: (seats[i] && seats[i].art2) || null, artY: seats[i] && seats[i].artY != null ? seats[i].artY : null, artY2: seats[i] && seats[i].artY2 != null ? seats[i].artY2 : null, isCmd: !!(seats[i] && seats[i].isCmd),
       color: (seats[i] && seats[i].color) || COLORS[i % COLORS.length], life: o.life, c: {}, cmd: {}, ko: false, time: 0,
       ...lookKeep(seats[i]),
     }));
@@ -450,14 +453,22 @@
   }
   function panel(p, rot, pos) {
     const opps = game.players.filter((q) => q.id !== p.id);
-    const tiles = opps.map((q) => [0, q.art2 ? 1 : -1].filter((s) => s >= 0).map((slot) =>
-      '<button class="ctile2" data-cmd="' + p.id + ":" + q.id + ":" + slot + '" style="--pc:' + q.color + '" data-art="' + esc(slot ? q.art2 : q.art) + '"><b data-cv="' + p.id + ":" + q.id + ":" + slot + '">0</b><i>' + esc(shortName(q.name)) + "</i></button>").join("")).join("");
+    // one box per opponent; an opponent with a partner gets one joined box with a count for each commander
+    // and their name once across the bottom, the same way the phones list them
+    const tile = (q, slot, named) => '<button class="ctile2" data-cmd="' + p.id + ":" + q.id + ":" + slot + '" style="--pc:' + q.color + '" data-art="' + esc(slot ? q.art2 : q.art) + '"' +
+      (named ? "" : ' aria-label="' + esc(q.name) + (slot ? " partner" : "") + '"') + '><b data-cv="' + p.id + ":" + q.id + ":" + slot + '">0</b>' + (named ? "<i>" + esc(shortName(q.name)) + "</i>" : "") + "</button>";
+    const tiles = opps.map((q) => q.art2
+      ? '<span class="ctpair" style="--pc:' + q.color + '">' + tile(q, 0, false) + tile(q, 1, false) + "<i>" + esc(shortName(q.name)) + "</i></span>"
+      : tile(q, 0, true)).join("");
     const seat = game.players.indexOf(p);
     if (opts.screen !== "tv") rot = turnRot(rot + seatView(seat).turn);
     return '<div class="pcell" data-rot="' + rot + '" data-seat="' + seat + '" style="--pc:' + p.color + ";" + pos + '"><div class="pinner' + (cmdLine(p) ? " hascmd" : "") + (game.clock.on ? " hasclock" : "") + (p.bc ? " hasbc" : "") + '" data-pid="' + p.id + '"' + lookAttrs(p).attrs + ' style="--pc:' + p.color + (p.bc ? ";--bc:" + p.bc : "") + ";--gk:" + glowK(p) + lookAttrs(p).style + '">' +
-      // with a partner, the background splits on a slant: the first commander on the left, the partner on the right
+      // with a partner, the background is two even halves: the first commander on the left, the partner on the right,
+      // each picture fitted to its own half with its own position
       // the two depth layers copy their picture's art; on the TV they drift at different speeds so the art looks 3D
-      '<div class="pbg' + (p.art2 ? " split" : "") + '" data-art="' + esc(p.art) + '" style="background-position:' + artPos(p) + '"><i class="pdep far"></i><i class="pdep near"></i>' + (p.art2 ? '<div class="pbg2" data-art="' + esc(p.art2) + '"><i class="pdep far"></i><i class="pdep near"></i></div><i class="pseam"></i>' : "") + "</div>" +
+      (p.art2 ? '<div class="pbg split"><div class="pbg1" data-art="' + esc(p.art) + '" style="background-position:' + artPos(p) + '"><i class="pdep far"></i><i class="pdep near"></i></div>' +
+        '<div class="pbg2" data-art="' + esc(p.art2) + '" style="background-position:' + artPos2(p) + '"><i class="pdep far"></i><i class="pdep near"></i></div><i class="pseam"></i></div>'
+      : '<div class="pbg" data-art="' + esc(p.art) + '" style="background-position:' + artPos(p) + '"><i class="pdep far"></i><i class="pdep near"></i></div>') +
       '<div class="pfx" aria-hidden="true"><i></i><b class="wt"></b><b class="wr"></b><b class="wb"></b><b class="wl"></b></div>' +
       '<div class="pzone plus" data-z="' + p.id + ':1"><span>+</span></div><div class="pzone minus" data-z="' + p.id + ':-1"><span>−</span></div>' +
       '<button class="pname" data-menu="' + p.id + '">' + banner(p) + "</button>" +
@@ -490,7 +501,7 @@
   }
   // 3D art on the TV: a panel background gets a cut-out of its subject, laid over the rest (see depth.js).
   function cutArt(el) {
-    if (!el.classList || !(el.classList.contains("pbg") || el.classList.contains("pbg2"))) return;
+    if (!el.classList || !(el.classList.contains("pbg") || el.classList.contains("pbg1") || el.classList.contains("pbg2"))) return;
     const m = /url\("?([^")]+)"?\)/.exec(el.style.backgroundImage || ""), n = el.dataset.art;
     if (!m || !window.MTGDepth || opts.depth === false || opts.screen !== "tv") return;
     MTGDepth.cut(m[1]).then((u) => {
@@ -498,7 +509,7 @@
       if (u) { el.style.setProperty("--cut", 'url("' + u + '")'); el.classList.add("cut"); } else el.classList.remove("cut");
     });
   }
-  const cutAll = () => document.querySelectorAll("#game .pbg, #game .pbg2").forEach(cutArt);
+  const cutAll = () => document.querySelectorAll("#game .pbg, #game .pbg1, #game .pbg2").forEach(cutArt);
   // A background's card name, without the printing it picks ("Sol Ring@c21/263" reads "Sol Ring").
   // The full card name, and a short one for the banner ("Zimone, Infinite Analyst" shows as "Zimone").
   const artFull = (v) => String(v || "").replace(/@[^@]*$/, "");
@@ -702,7 +713,9 @@
       body += '<label class="gm-lbl">Name</label><input class="gm-in" id="pname" value="' + esc(p.name) + '" maxlength="40" autocomplete="off">' +
         '<label class="gm-lbl">Background art (any card)</label><input class="gm-in" id="part" placeholder="Search a card name" autocomplete="off" autocapitalize="none"><div id="partres" class="gm-res"></div>' +
         (p.art && window.Scry && Scry.state.enabled ? '<label class="gm-lbl">Art versions of ' + esc(artFull(p.art)) + '</label><div id="partalt" class="gm-alts"><p class="gm-note">Finding other arts…</p></div>' : "") +
-        (p.art ? '<label class="gm-lbl" for="pary">Picture position</label><input type="range" class="gm-range" id="pary" data-pid="' + p.id + '" min="0" max="100" step="5" value="' + artY(p) + '" aria-label="Move the picture up or down"><div class="gm-note">Slide to choose which part of the art shows.</div>' : "") +
+        (p.art ? '<label class="gm-lbl" for="pary">' + (p.art2 ? "Commander picture position" : "Picture position") + '</label><input type="range" class="gm-range" id="pary" data-pid="' + p.id + '" min="0" max="100" step="5" value="' + artY(p) + '" aria-label="Move the picture up or down">' +
+          (p.art2 ? '<label class="gm-lbl" for="pary2">Partner picture position</label><input type="range" class="gm-range" id="pary2" data-pid="' + p.id + '" min="0" max="100" step="5" value="' + artY2(p) + '" aria-label="Move the partner picture up or down">' : "") +
+          '<div class="gm-note">Slide to choose which part of the art shows.</div>' : "") +
         (cmd.length ? '<div class="gm-row">' + cmd.map((n) => '<button class="gm-chip" data-setart="' + esc(n) + '">Use ' + esc(n.split(",")[0]) + "</button>").join("") + "</div>" : "") +
         (p.art ? swRow("data-iscmd", "This card is my commander", p.isCmd) : "") +
         '<div class="gm-row"><button class="gm-chip" data-art2>Partner or second commander art' + (p.art2 ? ": " + esc(artFull(p.art2)) : "") + "</button>" + (p.art2 ? '<button class="gm-chip" data-clear2>Remove</button>' : "") + "</div>" +
@@ -741,11 +754,11 @@
       if (t.dataset.cmdd) { const [from, slot, d] = t.dataset.cmdd.split(":").map(Number); changeCmd(pid, from, slot, d); haptic(); return playerMenu(pid, "cmd"); }
       if (t.dataset.color) { p.color = t.dataset.color; save(); render(); return playerMenu(pid, "player"); }
       if (t.dataset.setalt) { newArt(p, t.dataset.setalt); pickingArt2 = false; save(); render(); return playerMenu(pid, "player"); }
-      if (t.dataset.setart) { if (pickingArt2) { p.art2 = t.dataset.setart; pickingArt2 = false; } else newArt(p, t.dataset.setart); save(); render(); return playerMenu(pid, "player"); }
+      if (t.dataset.setart) { if (pickingArt2) { p.art2 = t.dataset.setart; p.artY2 = null; pickingArt2 = false; } else newArt(p, t.dataset.setart); save(); render(); return playerMenu(pid, "player"); }
       if (t.dataset.art2 !== undefined) { pickingArt2 = true; $("#part").placeholder = "Search the partner's card"; $("#part").focus(); return; }
-      if (t.dataset.clear2 !== undefined) { p.art2 = null; save(); render(); return playerMenu(pid, "player"); }
+      if (t.dataset.clear2 !== undefined) { p.art2 = null; p.artY2 = null; save(); render(); return playerMenu(pid, "player"); }
       if (t.dataset.iscmd !== undefined) { p.isCmd = !p.isCmd; save(); setBanner(pid); return playerMenu(pid, "player"); }
-      if (t.dataset.prof) { const f = store.get(PROFILES, [])[+t.dataset.prof]; Object.assign(p, { name: f.name, art: f.art, art2: f.art2 || null, artY: f.artY != null ? f.artY : null, isCmd: !!f.isCmd, color: f.color || p.color }, lookKeep(f)); save(); render(); return playerMenu(pid, "player"); }
+      if (t.dataset.prof) { const f = store.get(PROFILES, [])[+t.dataset.prof]; Object.assign(p, { name: f.name, art: f.art, art2: f.art2 || null, artY: f.artY != null ? f.artY : null, artY2: f.artY2 != null ? f.artY2 : null, isCmd: !!f.isCmd, color: f.color || p.color }, lookKeep(f)); save(); render(); return playerMenu(pid, "player"); }
       if (t.dataset.saveprof !== undefined) { const profs = store.get(PROFILES, []).filter((f) => f.name !== p.name); profs.push(seatOf(p)); store.set(PROFILES, profs.slice(-30)); return playerMenu(pid, "player"); }
       if (t.dataset.ko !== undefined) { if (!p.ko) markDead(pid); else revive(pid); return playerMenu(pid, "player"); }
       const seat = game.players.indexOf(p);
@@ -770,6 +783,8 @@
     lz && lz.addEventListener("change", () => render());
     const ys = $("#pary");
     if (ys) ys.addEventListener("input", () => { p.artY = +ys.value; setArtY(pid); save(); });
+    const ys2 = $("#pary2");
+    if (ys2) ys2.addEventListener("input", () => { p.artY2 = +ys2.value; setArtY(pid); save(); });
     const name = $("#pname");
     if (name) name.addEventListener("change", () => { p.name = name.value.trim() || p.name; save(); render(); });
     const art = $("#part");
@@ -793,7 +808,7 @@
   function lifeSize(p) { const z = p && +p.lz; return z >= LZ_MIN && z <= LZ_MAX ? z : look(p, "ls") === "big" ? 165 : 100; }
   function look(p, k) { const v = p && p[k], [o, d] = LOOK_OLD[k]; return LOOKS[k].includes(v) ? v : LOOKS[k].includes(opts[o]) ? opts[o] : d; }
   function lookKeep(s) { const o = {}; if (s) ["bc", "gb", "ls", "lz", "lp", "lc", "gl", "tz"].forEach((k) => { if (s[k] != null && s[k] !== "") o[k] = s[k]; }); return o; }
-  function seatOf(p) { return { name: p.name, art: p.art, art2: p.art2, artY: p.artY, isCmd: !!p.isCmd, color: p.color, ...lookKeep(p) }; }
+  function seatOf(p) { return { name: p.name, art: p.art, art2: p.art2, artY: p.artY, artY2: p.artY2, isCmd: !!p.isCmd, color: p.color, ...lookKeep(p) }; }
   function lookAttrs(p) {
     const gc = (GLOWS.find((x) => x[0] === look(p, "gl")) || GLOWS[0])[2];
     return { attrs: ' data-lp="' + look(p, "lp") + '" data-lc="' + look(p, "lc") + '" data-gl="' + look(p, "gl") + '" data-tz="' + look(p, "tz") + '"', style: ";--lz:" + lifeSize(p) / 100 + (gc ? ";--glow:" + gc : "") };
@@ -942,7 +957,7 @@
       join: !!(host && host.open),
       roll: lastRoll || null,
       log: game.log.slice(-40).map((e) => ({ pid: e.pid, kind: e.kind, d: e.d || 0, v: e.v, k: e.k || "", from: e.from == null ? -1 : e.from, turn: e.turn || 0, active: e.active == null ? -1 : e.active })),
-      players: game.players.map((p, i) => ({ id: p.id, name: p.name, color: p.color, bc: p.bc || "", gb: p.gb == null ? 50 : p.gb, ls: look(p, "ls"), lz: lifeSize(p), lp: look(p, "lp"), lc: look(p, "lc"), gl: look(p, "gl"), tz: look(p, "tz"), turn: seatView(i).turn, toff: seatView(i).off, art: p.art || "", art2: p.art2 || "", artY: artY(p), isCmd: !!p.isCmd, ci: cmdColors(p), life: p.life, c: p.c, cmd: p.cmd, ko: !!p.ko, scoop: !!(p.ko && p.scoop) })),
+      players: game.players.map((p, i) => ({ id: p.id, name: p.name, color: p.color, bc: p.bc || "", gb: p.gb == null ? 50 : p.gb, ls: look(p, "ls"), lz: lifeSize(p), lp: look(p, "lp"), lc: look(p, "lc"), gl: look(p, "gl"), tz: look(p, "tz"), turn: seatView(i).turn, toff: seatView(i).off, art: p.art || "", art2: p.art2 || "", artY: artY(p), artY2: artY2(p), isCmd: !!p.isCmd, ci: cmdColors(p), life: p.life, c: p.c, cmd: p.cmd, ko: !!p.ko, scoop: !!(p.ko && p.scoop) })),
       threat: Object.assign({}, game.threat || {}),
       whispers: (game.whispers || []).slice(-WKEEP),
       // the secret ticks (sa, sb) stay on the table
@@ -1042,6 +1057,11 @@
       const y = Math.max(0, Math.min(100, Math.round((d + 50) / 5) * 5));
       if (y === artY(P(pid))) return;
       P(pid).artY = y; save(); setArtY(pid);
+    } else if (op.a === "art" && op.k === "y2") {
+      // the phone's partner picture position, the same way
+      const y = Math.max(0, Math.min(100, Math.round((d + 50) / 5) * 5));
+      if (!P(pid).art2 || y === artY2(P(pid))) return;
+      P(pid).artY2 = y; save(); setArtY(pid);
     } else if (op.a === "art" && op.k === "c") {
       // the phone's "this is my commander" switch
       const on = d > 0; if (on === !!P(pid).isCmd) return;
@@ -1079,6 +1099,7 @@
       if (n === (P(pid).art2 || null)) return;
       const base = (v) => String(v || "").replace(/@[^@]*$/, "");
       if (n && base(n) === base(P(pid).art)) return;   // the same card as the main commander isn't a partner
+      if (n !== P(pid).art2) P(pid).artY2 = null;   // a new partner starts at the usual spot
       P(pid).art2 = n; save(); render(); flashPanel(pid);
     } else if (op.a === "art") {
       // a card name from the phone's search; an empty one clears the background
@@ -1086,7 +1107,7 @@
       if (n === (P(pid).art || null)) return;
       newArt(P(pid), n); save(); setArtY(pid); setBanner(pid);
       // in place, like a rename, so a window open on the table stays open
-      const cells = [...document.querySelectorAll('#game .pinner[data-pid="' + pid + '"] .pbg, #game [data-cmd$=":' + pid + ':0"]')];
+      const cells = [...document.querySelectorAll('#game .pinner[data-pid="' + pid + '"] .pbg:not(.split), #game .pinner[data-pid="' + pid + '"] .pbg1, #game [data-cmd$=":' + pid + ':0"]')];
       // and the commander damage window, if it's open with this player's row
       document.querySelectorAll('#gmodal [data-cmdd^="' + pid + ':0:"]').forEach((b) => { const a = b.closest(".gm-cmd") && b.closest(".gm-cmd").querySelector(".gm-cmdart"); if (a && !cells.includes(a)) cells.push(a); });
       flashPanel(pid);
@@ -1114,8 +1135,11 @@
     return kept;
   }
   function setArtY(pid) {
-    const el = $('#game .pinner[data-pid="' + pid + '"] .pbg'); if (el) el.style.backgroundPosition = artPos(P(pid));
+    const q = '#game .pinner[data-pid="' + pid + '"] ', el = $(q + ".pbg1") || $(q + ".pbg"), el2 = $(q + ".pbg2");
+    if (el) el.style.backgroundPosition = artPos(P(pid));
+    if (el2) el2.style.backgroundPosition = artPos2(P(pid));
     const s = $("#pary"); if (s && +s.dataset.pid === pid) s.value = artY(P(pid));
+    const s2 = $("#pary2"); if (s2 && +s2.dataset.pid === pid) s2.value = artY2(P(pid));
   }
   // A quick ring around a player's panel when their phone changes their name or background, so the table sees it happen.
   function flashPanel(pid) {

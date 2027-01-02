@@ -429,11 +429,38 @@ async function until(fn, what, ms) {
     await p1.click('[data-art-pick="Sol Ring"]');
     await until(() => table.$eval('.pinner[data-pid="0"] .pcn', (e) => e.textContent === "Solemn Simulacrum & Sol Ring").catch(() => false), "both commanders in the banner");
     await until(() => table.$('[data-cmd="1:0:1"]'), "the partner gets its own commander damage tile");
-    eq(await table.$eval('.pinner[data-pid="0"] .pbg', (e) => e.dataset.art), "Solemn Simulacrum@sld/3", "the first commander keeps its half of the background");
+    eq(await table.$eval('.pinner[data-pid="0"] .pbg1', (e) => e.dataset.art), "Solemn Simulacrum@sld/3", "the first commander keeps its half of the background");
+    eq(await table.$eval('.pinner[data-pid="0"] .pbg1', (e) => e.style.backgroundPosition), "80% 80%", "and its position");
+    const halves = await table.$eval('.pinner[data-pid="0"] .pbg', (e) => { const a = e.querySelector(".pbg1"), b = e.querySelector(".pbg2"); return [a.offsetWidth, b.offsetWidth, b.offsetLeft - (a.offsetLeft + a.offsetWidth)]; });
+    if (!(Math.abs(halves[0] - halves[1]) <= 1 && Math.abs(halves[2]) <= 1)) throw new Error("two even halves side by side: " + halves);
     eq(await table.$eval('.pinner[data-pid="0"] .pbg2', (e) => e.dataset.art), "Sol Ring", "the partner gets the other half");
     await until(() => p1.$eval("#pnote", (e) => e.textContent.includes("✓")), "the phone says the table has the partner");
     await until(() => p1.$eval(".me .bg2", (e) => e.dataset.art === "Sol Ring"), "the phone's own panel splits with the partner");
     await until(() => p1.$eval(".mycmd", (e) => e.textContent.includes("Sol Ring")), "and names both commanders");
+    // the partner's picture has its own position, on the phone and the table
+    await until(() => p1.$eval("#artcol2", (e) => !e.hidden), "a second picture and slider for the partner");
+    await p1.$eval("#arty2", (e) => { e.value = 20; e.dispatchEvent(new Event("input", { bubbles: true })); });
+    await until(() => table.$eval('.pinner[data-pid="0"] .pbg2', (e) => e.style.backgroundPosition === "20% 20%"), "table partner picture moved to 20%");
+    await until(() => p1.$eval(".me .bg2", (e) => e.style.backgroundPosition === "20% 20%"), "phone partner picture moved too");
+    eq(await table.$eval('.pinner[data-pid="0"] .pbg1', (e) => e.style.backgroundPosition), "80% 80%", "the first commander's picture stays put");
+    // the other phone lists player 1 once, with both commanders under the name, each with its own damage
+    await p2.bringToFront();
+    await until(() => p2.$$eval('.opp', (els) => els.filter((e) => e.querySelector('[data-cv^="0:"]')).length === 1), "player 1 listed once");
+    await until(() => p2.$eval('.opp:has([data-cv="0:0"])', (e) => e.querySelectorAll(".cmd").length === 2), "with two commander lines");
+    const lines = await p2.$$eval('.opp:has([data-cv="0:0"]) .cmd .t', (els) => els.map((e) => e.textContent));
+    eq(lines.join(" / "), "Solemn Simulacrum / Sol Ring", "each commander by name");
+    const first = await p2.$eval('[data-cv="0:0"]', (e) => e.textContent);
+    await p2.click('[data-cmd="0:1:1"]');
+    await until(() => p2.$eval('[data-cv="0:1"]', (e) => e.textContent === "1"), "partner damage counts on its own");
+    eq(await p2.$eval('[data-cv="0:0"]', (e) => e.textContent), first, "the first commander's count stays");
+    await p2.click('[data-cmd="0:1:-1"]');
+    await until(() => p2.$eval('[data-cv="0:1"]', (e) => e.textContent === "0"), "back to 0");
+    // close and reopen the sheet: the partner and its position are still there
+    await p1.bringToFront();
+    await p1.click("[data-art-close]");
+    await until(async () => !(await p1.$(".artpick")), "closed");
+    await p1.click('[data-a="art"]');
+    await until(() => p1.$eval("#arty2", (e) => +e.value === 20), "partner slider reopens where it was");
     await p1.click("[data-partner-clear]");
     await until(async () => !(await table.$('[data-cmd="1:0:1"]')), "partner removed");
     eq(await table.$('.pinner[data-pid="0"] .pbg2'), null, "and the background is whole again");
