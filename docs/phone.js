@@ -360,6 +360,11 @@
       const v = +e.target.value; lookSet("gb", v); huePreview();
       later("gb", () => send({ a: "art", k: "gb", d: v - 50 }));
     });
+    artBox.querySelector("#plz").addEventListener("input", (e) => {
+      const v = +e.target.value; lookSet("lz", v);
+      later("lz", () => send({ a: "art", k: "lz", d: v / 5 }));
+    });
+    artBox.querySelectorAll("[data-pl2]").forEach((el) => el.addEventListener("change", () => { const k = el.dataset.pl2; plookSend(k, PLOOK[k][el.checked ? 1 : 0][0]); }));
     artBox.querySelectorAll("select[data-plook]").forEach((el) => el.addEventListener("change", () => plookSend(el.dataset.plook, el.value)));
     artBox.querySelector("#ptilt").addEventListener("change", (e) => { lookSet("toff", !e.target.checked); send({ a: "art", k: "tilt", d: e.target.checked ? 1 : 0 }); });
     const pn = artBox.querySelector("#pname");
@@ -392,8 +397,8 @@
       '<div class="lvlends mute small"><span>Dim</span><span>Bright</span></div>' +
       '<label class="sw" for="pgl"><span><b>Turn glow color</b></span>' + pick("gl") + "</label>" +
       '<label class="lk">Life number</label>' +
-      '<div class="seg two" role="radiogroup" aria-label="Life number size">' + PLOOK.ls.map(([v, l]) => '<button role="radio" data-plook="ls" data-v="' + v + '">' + l + "</button>").join("") + "</div>" +
-      '<div class="seg two" role="radiogroup" aria-label="Where the life number sits">' + PLOOK.lp.map(([v, l]) => '<button role="radio" data-plook="lp" data-v="' + v + '">' + l + "</button>").join("") + "</div>" +
+      '<input type="range" id="plz" class="hue lvl" min="40" max="170" step="5" aria-label="Life number size"><div class="lvlends mute small"><span>Small</span><span>Big</span></div>' +
+      two("lp", "Where it sits") + two("tz", "Tap to change life") +
       '<label class="sw" for="plc"><span><b>Life number color</b></span>' + pick("lc") + "</label>" +
       '<div id="seatctl"><label class="lk">Panel direction</label><div class="mute small">Turn your panel on the table until its numbers face you.</div>' +
       '<div class="seg" role="radiogroup">' + TURNS.map(([l, i], n) => '<button role="radio" data-turn="' + n + '"><b>' + i + "</b>" + l + "</button>").join("") + "</div>" +
@@ -402,10 +407,13 @@
   }
   // Each player's own life number and turn glow: the index into each list is what the table gets.
   const PLOOK = {
-    ls: [["small", "Smaller"], ["big", "Big"]], lp: [["middle", "In the middle"], ["top", "Under the name"]],
+    lp: [["middle", "Middle"], ["top", "Under name"]], tz: [["tb", "Top & bottom"], ["lr", "Left & right"]],
     lc: [["player", "Panel color"], ["white", "White"], ["gold", "Gold"]],
     gl: [["ember", "Ember"], ["player", "Panel color"], ["red", "Red"], ["blue", "Blue"], ["yellow", "Yellow"], ["green", "Green"], ["white", "White"], ["off", "Off"]],
   };
+  // A setting with two choices: a switch with both choices named, the chosen one lit.
+  // an either-or setting: its name on one line, then both choices with the switch centered between them
+  const two = (k, label) => '<div class="pick2"><b>' + label + '</b><label class="two"><i>' + PLOOK[k][0][1] + '</i><input type="checkbox" class="switch" data-pl2="' + k + '" role="switch" aria-label="' + label + '"><i>' + PLOOK[k][1][1] + "</i></label></div>";
   const pick = (k) => '<select id="p' + k + '" class="psel" data-plook="' + k + '">' + PLOOK[k].map(([v, l]) => '<option value="' + v + '">' + l + "</option>").join("") + "</select>";
   function plookSend(k, v) { const i = PLOOK[k].findIndex((x) => x[0] === v); if (i < 0) return; lookSet(k, v); send({ a: "art", k, d: i }); }
   // A change on this phone counts for a few seconds, until the table has it.
@@ -444,7 +452,13 @@
     if (document.activeElement !== bs && !lookLocal.bc) bs.value = bcv === "" ? hue : bcv;
     const gbv = lookVal(me, "gb", me.gb == null ? 50 : me.gb), gs = box.querySelector("#pgb");
     if (document.activeElement !== gs && !lookLocal.gb) gs.value = gbv;
-    ["ls", "lp", "lc", "gl"].forEach((k) => {
+    const lzv = lookVal(me, "lz", me.lz || 100), lzs = box.querySelector("#plz");
+    if (document.activeElement !== lzs && !lookLocal.lz) lzs.value = lzv;
+    ["lp", "tz"].forEach((k) => {
+      const v = lookVal(me, k, me[k] || PLOOK[k][0][0]), cb = box.querySelector('[data-pl2="' + k + '"]'), b = v === PLOOK[k][1][0];
+      cb.checked = b; const ii = cb.parentNode.querySelectorAll("i"); ii[0].classList.toggle("on", !b); ii[1].classList.toggle("on", b);
+    });
+    ["lc", "gl"].forEach((k) => {
       const v = lookVal(me, k, me[k] || PLOOK[k][0][0]);
       box.querySelectorAll('button[data-plook="' + k + '"]').forEach((b) => { const on = b.dataset.v === v; b.classList.toggle("on", on); b.setAttribute("aria-checked", on); });
       const sl = box.querySelector('select[data-plook="' + k + '"]'); if (sl && document.activeElement !== sl) sl.value = v;

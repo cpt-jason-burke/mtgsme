@@ -704,16 +704,18 @@
         (p.art && window.Scry && Scry.state.enabled ? '<label class="gm-lbl">Art versions of ' + esc(artFull(p.art)) + '</label><div id="partalt" class="gm-alts"><p class="gm-note">Finding other arts…</p></div>' : "") +
         (p.art ? '<label class="gm-lbl" for="pary">Picture position</label><input type="range" class="gm-range" id="pary" data-pid="' + p.id + '" min="0" max="100" step="5" value="' + artY(p) + '" aria-label="Move the picture up or down"><div class="gm-note">Slide to choose which part of the art shows.</div>' : "") +
         (cmd.length ? '<div class="gm-row">' + cmd.map((n) => '<button class="gm-chip" data-setart="' + esc(n) + '">Use ' + esc(n.split(",")[0]) + "</button>").join("") + "</div>" : "") +
-        (p.art ? '<div class="gm-row"><button class="gm-chip' + (p.isCmd ? " on" : "") + '" data-iscmd>' + (p.isCmd ? "✓ This is my commander" : "Is this your commander?") + "</button></div>" : "") +
+        (p.art ? swRow("data-iscmd", "This card is my commander", p.isCmd) : "") +
         '<div class="gm-row"><button class="gm-chip" data-art2>Partner or second commander art' + (p.art2 ? ": " + esc(artFull(p.art2)) : "") + "</button>" + (p.art2 ? '<button class="gm-chip" data-clear2>Remove</button>' : "") + "</div>" +
         '<label class="gm-lbl">Color</label><div class="gm-row">' + COLORS.map((c) => '<button class="gm-sw' + (c === p.color ? " on" : "") + '" data-color="' + c + '" style="background:' + c + '"></button>').join("") + "</div>" +
-        '<label class="gm-lbl">Life number and turn glow</label>' + [["ls", "Life number size", [["small", "Smaller"], ["big", "Big"]]], ["lp", "Where it sits", [["middle", "In the middle"], ["top", "Under the name"]]],
-          ["lc", "Life number color", [["player", "Panel color"], ["white", "White"], ["gold", "Gold"]]], ["gl", "Turn glow color", GLOWS.map(([k, l]) => [k, l])]].map(([k, l, list]) =>
+        '<label class="gm-lbl">Life number and turn glow</label>' +
+        '<label class="gm-f gm-fr"><span>Life number size</span><input type="range" class="gm-range" id="plz" min="' + LZ_MIN + '" max="' + LZ_MAX + '" step="5" value="' + lifeSize(p) + '" aria-label="Life number size"></label><div class="lvlends"><span>Small</span><span>Big</span></div>' +
+        sw2("data-plp", "Where it sits", "Middle", "Under name", look(p, "lp") === "top") +
+        sw2("data-ptz", "Tap to change life", "Top & bottom", "Left & right", look(p, "tz") === "lr") +
+        [["lc", "Life number color", [["player", "Panel color"], ["white", "White"], ["gold", "Gold"]]], ["gl", "Turn glow color", GLOWS.map(([k, l]) => [k, l])]].map(([k, l, list]) =>
           '<label class="gm-f"><span>' + l + '</span><select class="sel gm-sel" data-plook="' + k + '">' + list.map(([v, t]) => '<option value="' + v + '"' + (v === look(p, k) ? " selected" : "") + ">" + t + "</option>").join("") + "</select></label>").join("") +
         '<label class="gm-lbl">Profiles</label><div class="gm-row">' + profs.map((f, i) => '<button class="gm-chip" data-prof="' + i + '">' + esc(f.name) + "</button>").join("") + '<button class="gm-chip on" data-saveprof>Save as profile</button></div>' +
         (opts.screen !== "tv" ? '<label class="gm-lbl">Panel direction</label><div class="gm-row"><button class="gm-chip" data-turn>↻ Turn this panel</button>' + (sv.turn ? '<button class="gm-chip" data-turn0>Back to its seat</button>' : "") +
-          (opts.tilt ? '<button class="gm-chip' + (sv.off ? "" : " on") + '" data-ptilt>Tilt ' + (sv.off ? "off" : "on") + " for this panel</button>" : "") +
-          '</div><div class="gm-note">Turn the panel a quarter at a time until its numbers face where ' + esc(p.name) + " sits. This setting stays with this spot on the table if players swap seats." + (opts.tilt ? " The tilt turns with it." : " Tilted panels are in ☰ → Tilted panels.") + "</div>" : "") +
+          '</div>' + (opts.tilt ? swRow("data-ptilt", "Tilt this panel", !sv.off) : "") + '<div class="gm-note">Turn the panel a quarter at a time until its numbers face where ' + esc(p.name) + " sits. This setting stays with this spot on the table if players swap seats." + (opts.tilt ? " The tilt turns with it." : " Tilted panels are in ☰ → Tilted panels.") + "</div>" : "") +
         '<div class="gm-row"><button class="gm-chip' + (p.ko ? " on" : "") + '" data-ko>' + (p.ko ? "Back in the game" : "Mark as knocked out") + "</button></div>";
     } else if (tab === "counters") {
       body += '<div class="gm-grid">' + COUNTERS.map((d) => {
@@ -749,6 +751,8 @@
       const seat = game.players.indexOf(p);
       if (t.dataset.turn !== undefined) { setSeatView(seat, { turn: (seatView(seat).turn + 90) % 360 }); render(); return playerMenu(pid, "player"); }
       if (t.dataset.turn0 !== undefined) { setSeatView(seat, { turn: 0 }); render(); return playerMenu(pid, "player"); }
+      if (t.dataset.plp !== undefined) { p.lp = look(p, "lp") === "top" ? "middle" : "top"; save(); render(); return playerMenu(pid, "player"); }
+      if (t.dataset.ptz !== undefined) { p.tz = look(p, "tz") === "lr" ? "tb" : "lr"; save(); render(); return playerMenu(pid, "player"); }
       if (t.dataset.ptilt !== undefined) { setSeatView(seat, { off: !seatView(seat).off }); sizePanels(); return playerMenu(pid, "player"); }
     });
     hydrateArt(bg);
@@ -761,6 +765,9 @@
       alts.innerHTML = list.length > 1 ? list.slice(0, 60).map((a) => '<button class="gm-alt' + (a.v === cur ? " on" : "") + '" data-setalt="' + esc(a.v) + '" style="background-image:url(&quot;' + esc(a.art) + '&quot;)"><i>' + esc(a.label) + "</i></button>").join("") : '<p class="gm-note">This card has only one art.</p>';
       });
     }).catch(() => { if (alts.isConnected) alts.innerHTML = '<p class="gm-note">Couldn\'t reach the card search.</p>'; });
+    const lz = $("#plz");
+    if (lz) lz.addEventListener("input", () => { p.lz = +lz.value; save(); const el = document.querySelector('#game .pinner[data-pid="' + pid + '"]'); if (el) el.style.setProperty("--lz", p.lz / 100); if (host && host.code) host.publish(); });
+    lz && lz.addEventListener("change", () => render());
     const ys = $("#pary");
     if (ys) ys.addEventListener("input", () => { p.artY = +ys.value; setArtY(pid); save(); });
     const name = $("#pname");
@@ -779,14 +786,17 @@
   const GLOWS = [["ember", "Ember", "#e8853f"], ["player", "Player's color", ""], ["red", "Red", "#ff4d4d"], ["blue", "Blue", "#4da3ff"], ["yellow", "Yellow", "#ffd84d"], ["green", "Green", "#5be07a"], ["white", "White", "#ffffff"], ["off", "Off", ""]];
   // Each player's own look: life number size, where it sits and its color, and their turn glow color.
   // Set from their phone or their panel's menu; a player who never set one gets what the table had before.
-  const LOOKS = { ls: ["small", "big"], lp: ["middle", "top"], lc: ["player", "white", "gold"], gl: GLOWS.map((g) => g[0]) };
-  const LOOK_OLD = { ls: ["lsize", "small"], lp: ["lpos", "middle"], lc: ["lcolor", "player"], gl: ["glow", "ember"] };
+  const LOOKS = { ls: ["small", "big"], lp: ["middle", "top"], lc: ["player", "white", "gold"], gl: GLOWS.map((g) => g[0]), tz: ["tb", "lr"] };
+  const LOOK_OLD = { ls: ["lsize", "small"], lp: ["lpos", "middle"], lc: ["lcolor", "player"], gl: ["glow", "ember"], tz: ["", "tb"] };
+  // life number size as a percent of the old "Smaller": 40 to 170 in steps of 5; an old "Big" was about 165
+  const LZ_MIN = 40, LZ_MAX = 170;
+  function lifeSize(p) { const z = p && +p.lz; return z >= LZ_MIN && z <= LZ_MAX ? z : look(p, "ls") === "big" ? 165 : 100; }
   function look(p, k) { const v = p && p[k], [o, d] = LOOK_OLD[k]; return LOOKS[k].includes(v) ? v : LOOKS[k].includes(opts[o]) ? opts[o] : d; }
-  function lookKeep(s) { const o = {}; if (s) ["bc", "gb", "ls", "lp", "lc", "gl"].forEach((k) => { if (s[k] != null && s[k] !== "") o[k] = s[k]; }); return o; }
+  function lookKeep(s) { const o = {}; if (s) ["bc", "gb", "ls", "lz", "lp", "lc", "gl", "tz"].forEach((k) => { if (s[k] != null && s[k] !== "") o[k] = s[k]; }); return o; }
   function seatOf(p) { return { name: p.name, art: p.art, art2: p.art2, artY: p.artY, isCmd: !!p.isCmd, color: p.color, ...lookKeep(p) }; }
   function lookAttrs(p) {
     const gc = (GLOWS.find((x) => x[0] === look(p, "gl")) || GLOWS[0])[2];
-    return { attrs: ' data-ls="' + look(p, "ls") + '" data-lp="' + look(p, "lp") + '" data-lc="' + look(p, "lc") + '" data-gl="' + look(p, "gl") + '"', style: gc ? ";--glow:" + gc : "" };
+    return { attrs: ' data-lp="' + look(p, "lp") + '" data-lc="' + look(p, "lc") + '" data-gl="' + look(p, "gl") + '" data-tz="' + look(p, "tz") + '"', style: ";--lz:" + lifeSize(p) / 100 + (gc ? ";--glow:" + gc : "") };
   }
   function setGlow() {
     const g = $("#game"); if (!g) return;
@@ -795,39 +805,49 @@
     g.dataset.depth = opts.depth !== false ? "on" : "off";
     g.dataset.view = opts.screen === "tv" ? "tv" : "table";
   }
+  // One look for every on/off and two-choice setting: a switch, with both choices named where there are two.
+  function swRow(attr, label, on, note) {
+    return '<div class="gm-f"><span>' + label + (note ? "<em>" + note + "</em>" : "") + '</span><button class="switch' + (on ? " on" : "") + '" ' + attr + ' role="switch" aria-checked="' + !!on + '" aria-label="' + label + '"></button></div>';
+  }
+  function sw2(attr, label, a, b, onB) {
+    return '<div class="gm-f"><span>' + label + '</span><button class="sw2" ' + attr + ' role="switch" aria-checked="' + !!onB + '" aria-label="' + label + ": " + (onB ? b : a) + '">' +
+      '<span' + (onB ? "" : ' class="on"') + ">" + a + '</span><i class="switch' + (onB ? " on" : "") + '"></i><span' + (onB ? ' class="on"' : "") + ">" + b + "</span></button></div>";
+  }
   function gameMenu() {
     const c = game.clock, tv = opts.screen === "tv";
-    // compact controls: a dropdown for each pick-one list, a switch for each on/off
+    // Every box has three rows of the same height, so the boxes line up two by two.
     const sel = (id, label, list, cur) => '<label class="gm-f"><span>' + label + '</span><select class="sel gm-sel" id="' + id + '">' +
       list.map(([v, l]) => '<option value="' + v + '"' + (String(v) === String(cur) ? " selected" : "") + ">" + l + "</option>").join("") + "</select></label>";
-    const sw = (key, label, on, note) => '<div class="gm-f"><span>' + label + (note ? '<em>' + note + "</em>" : "") + '</span><button class="switch' + (on ? " on" : "") + '" data-' + key + ' role="switch" aria-checked="' + !!on + '" aria-label="' + label + '"></button></div>';
+    const sw = (key, label, on, note) => swRow("data-" + key, label, on, note);
+    const b3 = (list) => '<div class="gm-b3">' + list.map(([k, l]) => '<button class="gm-chip" data-' + k + ">" + l + "</button>").join("") + "</div>";
     const sounds = COUNTERS.filter((d) => window.MTGPlaySounds && MTGPlaySounds.has(d.k)).map((d) => [d.k, d.icon + " " + d.label]).concat([["boo", "👎 Boo"], ["fart", "💨 Fart"]]);
+    const snd = opts.sounds !== false;
     const body = '<section class="gm-sec"><label class="gm-lbl">New game</label>' +
       sel("gcount", "Players", [2, 3, 4, 5, 6].map((n) => [n, n + " players"]), game.players.length) +
       sel("glife", "Starting life", [20, 25, 30, 40].map((l) => [l, l + " life"]), game.life) +
-      '<div class="gm-row"><button class="gm-chip on" data-restart>Restart, same players</button><button class="gm-chip" data-seat>Randomize seating</button><button class="gm-chip" data-gmrp>Randomizer</button><button class="gm-chip" data-arrange>Match your table</button></div>' +
+      b3([["restart", "Restart"], ["seat", "Shuffle seats"], ["arrange", "Match table"]]) +
       '</section><section class="gm-sec"><label class="gm-lbl">During the game</label>' +
       sw("clockon", "Chess clock", c.on) +
       sel("glimit", "Turn limit", [0, 1, 2, 3, 5].map((m) => [m, m ? m + " min turns" : "No turn limit"]), c.limit || 0) +
-      '<div class="gm-row"><button class="gm-chip" data-resetclock>Reset all clocks</button><button class="gm-chip" data-resetthreat>Clear threat votes</button></div>' +
+      b3([["gmrp", "Randomizer"], ["resetclock", "Reset clocks"], ["resetthreat", "Clear votes"]]) +
       '</section><section class="gm-sec"><label class="gm-lbl">Screen</label>' +
-      sel("gscreen", "Showing on", [["table", "Tablet on the table"], ["tv", "TV or casting"]], tv ? "tv" : "table") +
-      (tv ? sw("tvfx", "Portals", opts.tvfx !== false) : "") +
+      sw2("data-screen", "Showing on", "Tablet", "TV", tv) +
       sw("depth", "3D art", opts.depth !== false) +
-      (!tv ? sw("tilt", "Tilted panels", opts.tilt, "Leans each panel toward its player") : "") +
-      (!tv && opts.tilt ? sel("gtlook", "Tilt look", [["bold", "Bold"], ["plain", "Plain"]], opts.tlook === "plain" ? "plain" : "bold") +
-        '<label class="gm-f gm-fr"><span>Tilt strength</span><input type="range" class="gm-range" id="gtilt" min="10" max="40" step="5" value="' + (opts.tiltAmt == null ? 25 : opts.tiltAmt) + '" aria-label="How strong the tilt is"></label>' : "") +
+      (tv ? sw("tvfx", "Portals", opts.tvfx !== false) : sw("tilt", "Tilted panels", opts.tilt)) +
       '</section><section class="gm-sec"><label class="gm-lbl">Sounds and device</label>' +
-      sw("snd", "Table sounds", opts.sounds !== false, "Phones stay quiet") +
-      (opts.sounds !== false ? '<div class="gm-f"><select class="sel gm-sel" id="ghear" aria-label="Sound to test">' + sounds.map(([k, l]) => '<option value="' + k + '">' + l + "</option>").join("") + '</select><button class="gm-chip" data-hear>▶ Play</button></div>' : "") +
-      sw("hap", "Haptic taps", opts.haptics, "iPhone only") +
-      '</section><section class="gm-sec"><label class="gm-lbl">Version</label><div class="gm-note gm-ver">' + (window.MTG_VERSION ? MTG_VERSION.label() : "Unknown") + '</div><div class="gm-note" id="gvernew">Checking for a newer push…</div>' +
-      '<div class="gm-note">Each player sets their own name, colors, turn glow and life numbers on their phone, or in their panel\'s menu here.</div></section>';
+      sw("snd", "Table sounds", snd, "Phones stay quiet") +
+      '<div class="gm-f"><select class="sel gm-sel gm-grow" id="ghear" aria-label="Sound to test"' + (snd ? "" : " disabled") + ">" + sounds.map(([k, l]) => '<option value="' + k + '">' + l + "</option>").join("") + '</select><button class="gm-chip gm-play" data-hear' + (snd ? "" : " disabled") + ">▶ Play</button></div>" +
+      sw("hap", "Haptic taps", opts.haptics, "iPhone only") + "</section>" +
+      (!tv && opts.tilt ? '<section class="gm-sec gm-full gm-two"><label class="gm-lbl">Tilted panels</label>' + sw2("data-tlook", "Look", "Plain", "Bold", opts.tlook !== "plain") +
+        '<label class="gm-f"><span>Strength</span><input type="range" class="gm-range gm-grow" id="gtilt" min="10" max="40" step="5" value="' + (opts.tiltAmt == null ? 25 : opts.tiltAmt) + '" aria-label="How strong the tilt is"></label></section>' : "") +
+      '<section class="gm-sec gm-full gm-two gm-verbox"><label class="gm-lbl">Version</label><div class="gm-f"><span class="gm-ver">' + (window.MTG_VERSION ? MTG_VERSION.label() : "Unknown") + '</span></div><div class="gm-f"><span class="gm-note" id="gvernew">Checking for a newer push…</span></div></section>' +
+      '<p class="gm-note gm-foot">Each player sets their own name, colors, turn glow and life number on their phone, or in their panel\'s menu here.</p>';
     if (window.MTG_VERSION) MTG_VERSION.check().then((l) => {
       const el = document.getElementById("gvernew"); if (!el) return;
       if (!l) { el.textContent = "Couldn't check for a newer push just now."; return; }
       if (!MTG_VERSION.newer(l)) { el.textContent = "This is the newest push."; return; }
       el.innerHTML = "Build " + l.n + " (pushed " + esc(MTG_VERSION.when(l.at)) + ') is out. <button class="gm-chip on" data-vload>Load it</button>';
+      el.closest(".gm-f") && el.closest(".gm-f").classList.add("gm-new");
       el.querySelector("[data-vload]").addEventListener("click", () => MTG_VERSION.reload(l));
     });
     const again = () => gameMenu();
@@ -849,6 +869,8 @@
       if (t.dataset.gmrp !== undefined) { haptic(); return diceMenu(randomPlayer()); }
       if (t.dataset.tvfx !== undefined) { opts.tvfx = opts.tvfx === false; store.set(OPTS, opts); setGlow(); return again(); }
       if (t.dataset.depth !== undefined) { opts.depth = opts.depth === false; store.set(OPTS, opts); setGlow(); cutAll(); return again(); }
+      if (t.dataset.screen !== undefined) { opts.screen = tv ? "table" : "tv"; store.set(OPTS, opts); render(); if (host && host.code && game) host.publish(); return again(); }
+      if (t.dataset.tlook !== undefined) { opts.tlook = opts.tlook === "plain" ? "bold" : "plain"; store.set(OPTS, opts); setGlow(); return again(); }
       if (t.dataset.tilt !== undefined) { opts.tilt = !opts.tilt; store.set(OPTS, opts); sizePanels(); if (host && host.code && game) host.publish(); return again(); }
     }, "gm-wide");
     const tr = $("#gtilt");
@@ -857,8 +879,6 @@
     on("gcount", (el) => { const n = +el.value; if (!confirm("Start a new " + n + "-player game?")) { el.value = game.players.length; return; } opts.count = n; store.set(OPTS, opts); newGame({ ...opts, life: game.life, seats: game.players.map(seatOf) }); closeModal(); render(); });
     on("glife", (el) => { const l = +el.value; if (!confirm("Start a new game at " + l + " life?")) { el.value = game.life; return; } opts.life = l; store.set(OPTS, opts); newGame({ ...opts, count: game.players.length, seats: game.players.map(seatOf) }); closeModal(); render(); });
     on("glimit", (el) => { c.limit = +el.value; c.warned = 0; opts.limit = c.limit; store.set(OPTS, opts); save(); update(); });
-    on("gscreen", (el) => { opts.screen = el.value === "tv" ? "tv" : "table"; store.set(OPTS, opts); render(); if (host && host.code && game) host.publish(); again(); });
-    on("gtlook", (el) => { opts.tlook = el.value === "plain" ? "plain" : "bold"; store.set(OPTS, opts); setGlow(); });
   }
 
   // picks a random living player, as the dice menu's Randomizer button and the Game menu's both do
@@ -922,7 +942,7 @@
       join: !!(host && host.open),
       roll: lastRoll || null,
       log: game.log.slice(-40).map((e) => ({ pid: e.pid, kind: e.kind, d: e.d || 0, v: e.v, k: e.k || "", from: e.from == null ? -1 : e.from, turn: e.turn || 0, active: e.active == null ? -1 : e.active })),
-      players: game.players.map((p, i) => ({ id: p.id, name: p.name, color: p.color, bc: p.bc || "", gb: p.gb == null ? 50 : p.gb, ls: look(p, "ls"), lp: look(p, "lp"), lc: look(p, "lc"), gl: look(p, "gl"), turn: seatView(i).turn, toff: seatView(i).off, art: p.art || "", art2: p.art2 || "", artY: artY(p), isCmd: !!p.isCmd, ci: cmdColors(p), life: p.life, c: p.c, cmd: p.cmd, ko: !!p.ko, scoop: !!(p.ko && p.scoop) })),
+      players: game.players.map((p, i) => ({ id: p.id, name: p.name, color: p.color, bc: p.bc || "", gb: p.gb == null ? 50 : p.gb, ls: look(p, "ls"), lz: lifeSize(p), lp: look(p, "lp"), lc: look(p, "lc"), gl: look(p, "gl"), tz: look(p, "tz"), turn: seatView(i).turn, toff: seatView(i).off, art: p.art || "", art2: p.art2 || "", artY: artY(p), isCmd: !!p.isCmd, ci: cmdColors(p), life: p.life, c: p.c, cmd: p.cmd, ko: !!p.ko, scoop: !!(p.ko && p.scoop) })),
       threat: Object.assign({}, game.threat || {}),
       whispers: (game.whispers || []).slice(-WKEEP),
       // the secret ticks (sa, sb) stay on the table
@@ -1034,6 +1054,10 @@
       // the phone's turn-glow brightness
       const g = Math.max(0, Math.min(100, Math.round(d + 50))); if (g === (P(pid).gb == null ? 50 : P(pid).gb)) return;
       P(pid).gb = g; save(); render();
+    } else if (op.a === "art" && op.k === "lz") {
+      // the phone's life number size slider: d is the size in fives
+      const z = Math.round(d) * 5; if (z < LZ_MIN || z > LZ_MAX || z === lifeSize(P(pid))) return;
+      P(pid).lz = z; save(); render();
     } else if (op.a === "art" && LOOKS[op.k]) {
       // the phone's life number and turn glow choices: d picks from the list
       const v = LOOKS[op.k][Math.round(d)]; if (!v || v === look(P(pid), op.k)) return;
@@ -1221,12 +1245,12 @@
     h += '<section class="block"><h2>New game</h2><div class="panel item">' +
       '<div class="d">Players</div><div class="chips" style="padding-top:6px">' + [2, 3, 4, 5, 6].map((n) => '<button class="chip' + (opts.count === n ? " on" : "") + '" data-p="count" data-v="' + n + '">' + n + "</button>").join("") + "</div>" +
       '<div class="d" style="margin-top:10px">Starting life</div><div class="chips" style="padding-top:6px">' + [20, 25, 30, 40].map((n) => '<button class="chip' + (opts.life === n ? " on" : "") + '" data-p="life" data-v="' + n + '">' + n + "</button>").join("") + "</div>" +
-      '<div class="d" style="margin-top:10px">Chess clock</div><div class="chips" style="padding-top:6px"><button class="chip' + (opts.clock ? " on" : "") + '" data-p="clock">' + (opts.clock ? "On" : "Off") + "</button>" +
-      [0, 1, 2, 3, 5].map((m) => '<button class="chip' + (opts.limit === m ? " on" : "") + '" data-p="limit" data-v="' + m + '">' + (m ? m + " min turns" : "No turn limit") + "</button>").join("") + "</div>" +
-      '<div class="chips"><button class="chip' + (opts.random ? " on" : "") + '" data-p="random">Random seating</button></div>' +
+      swRow('data-p="clock"', "Chess clock", opts.clock) +
+      '<div class="chips" style="padding-top:6px">' + [0, 1, 2, 3, 5].map((m) => '<button class="chip' + (opts.limit === m ? " on" : "") + '" data-p="limit" data-v="' + m + '">' + (m ? m + " min turns" : "No turn limit") + "</button>").join("") + "</div>" +
+      swRow('data-p="random"', "Random seating", opts.random) +
       (profs.length ? '<div class="d" style="margin-top:10px">Saved players: ' + profs.map((f) => esc(f.name)).join(", ") + " · load them from a player's menu during the game</div>" : "") +
       '<div class="chips"><button class="btn primary" data-p="start">' + (g ? "Start a new game" : "Start game") + "</button></div></div></section>" +
-      '<div class="d" style="margin:14px 2px">Set the iPad in the middle of the table. Each panel faces its player (casting to a TV? Pick TV in the ☰ menu to keep them all upright). Tap the top of a panel for +1 and the bottom for −1; hold for 10. Tap a player\'s name for counters, commander damage and art. With the clock on, tap your own clock to pass the turn, or another player\'s clock to give them priority.</div>';
+      '<div class="d" style="margin:14px 2px">Set the iPad in the middle of the table. Each panel faces its player (casting to a TV? Pick TV in the ☰ menu to keep them all upright). Tap the top of a panel for +1 and the bottom for −1 (each player can switch to left and right in their panel\'s menu); hold for 10. Tap a player\'s name for counters, commander damage and art. With the clock on, tap your own clock to pass the turn, or another player\'s clock to give them priority.</div>';
     el.innerHTML = h;
   }
   function initSetup() {
